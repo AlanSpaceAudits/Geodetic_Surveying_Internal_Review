@@ -14,7 +14,12 @@ SP4 = dict(id="sp4", n=1, key="sp4", pdf="project_sources/pdf/1900_Schott_Transc
            harvard="Schott, C.A. (1900) <i>The transcontinental triangulation and the American arc of the parallel</i>. U.S. Coast and "
                    "Geodetic Survey Special Publication No. 4. Washington, DC: Government Printing Office.",
            url="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no41900.pdf")
-SOURCES = [SP4]
+IP86 = dict(id="ip86", n=2, key="ip86", pdf="project_sources/pdf/1886_Ibanez_Perrier_Jonction_Algerie_Espagne.pdf", lang="fra", dpi=170,
+            offsets=[(0, 30)],
+            harvard="Ibáñez, C. and Perrier, F. (1886) <i>Jonction géodésique et astronomique de l'Algérie avec l'Espagne, exécutée en "
+                    "commun en 1879</i>. Paris: Imprimerie nationale.",
+            url="https://gallica.bnf.fr/ark:/12148/bpt6k317496c")
+SOURCES = [SP4, IP86]
 
 CITES = [
     dict(id="sl", src="sp4", label="p. 47", pages=[dict(page=47, find=[
@@ -121,6 +126,44 @@ CITES += [
     dict(id="first", src="sp4", label="p. 364", pages=[dict(page=364, find=["Adjusted triangles"],
         why="The first page of the triangle tables (pp. 364-610). Each triangle prints its observed angles, the figure-adjustment "
             "corrections, the spherical angles and the computed excess; most also print the observed sum.")]),
+]
+
+CITES += [
+    dict(id="j_red", src="ip86", label="p. 9", pages=[dict(page=9, find=["Ajoutons qu'en chacune de nos stations, les directions réduites sont encore soumises à une correction",
+            "dans laquelle r est la distance horizontale"],
+        why="Why the directions are reduced to the centre: the four stations were occupied at the same time, so the light projectors "
+            "stood around each station centre, not on it. The correction for each direction is r sin ω ÷ (D′ sin 1″): r the measured "
+            "distance from the station centre to the projector, ω the measured angle at the centre, D′ the length of the line. "
+            "The elements were measured on the ground and drawn in Plate VI.")]),
+    dict(id="j_helio", src="ip86", label="p. 10", pages=[dict(page=10, find=["seraient certainement visibles dans les lunettes des instruments de géodésie, à des distances voisines de 300 kilomètres",
+            "mais ces deux conditions sont rarement remplies en Algérie"],
+        why="Heliotropes of about one square decimetre would be visible in the telescopes at close to 300 km in bright sun and clear "
+            "air, but those conditions are rarely met in Algeria near the sea; summer haze carries fine Sahara sand. Larger "
+            "heliotropes, 3 dm square, were built for the junction.")]),
+    dict(id="j_night", src="ip86", label="p. 44", pages=[dict(page=44, find=["elles ont été exécutées exclusivement de nuit, les signaux solaires n'ayant jamais été aperçus à travers le détroit",
+            "chaque direction observée correspondent huit pointés au micromètre", "quarante-huit tours d'horizon complets"],
+        why="Mulhacén: every observation was made at night, because the sunlight signals were never seen across the strait. Each "
+            "direction is eight micrometer pointings, four in one sense and four in the other. 48 complete rounds of the horizon.")]),
+    dict(id="j_ecc", src="ip86", label="p. 45", pages=[dict(page=45, find=["DISTANCES DU CENTRE DE LA STATION", "ANGLES AU CENTRE DE LA STATION"],
+        why="The reduction elements at Mulhacén: the distances from the station centre to the reflector aimed at M'Sabiha "
+            "(6.020 m) and to the one aimed at Filhaoussen (6.905 m), and the angles between them at the centre.")]),
+    dict(id="j_series", src="ip86", label="pp. 46-48", pages=[
+        dict(page=46, find=["Tableau des directions azimutales observées"],
+             why="Every series observed at Mulhacén, numbered, with the date, the hour, the position of the circle and the "
+                 "reading on each light: Tetica, Filhaoussen, M'Sabiha. Rounds where a light did not show have a dash."),
+        dict(page=47, find=["STATION DE MULHACÉN"], why="The series continue to the end of the occupation."),
+        dict(page=48, find=["Tableau des groupes de séries de poids égal"],
+             why="Series that saw the same lights are grouped with equal weight and the station directions are solved from all of them.")]),
+    dict(id="j_88", src="ip86", label="p. 88", pages=[dict(page=88, find=["ÉLÉMENTS POUR LA COMPENSATION DU QUADRILATÈRE", "EXCÈS SPHÉRIQUES ET ERREURS DE FERMETURE DES TRIANGLES"],
+        why="The station directions reduced to the station centres, the computed spherical excess of each of the four triangles and "
+            "its closing error before the figure adjustment: +0.26″, -0.71″, +1.93″, +0.95″.")]),
+]
+
+CITES += [
+    dict(id="j_proj", src="ip86", label="pp. 16-17", pages=[
+        dict(page=16, find=["Mais, au sortir du miroir"], why="The night signal: an electric arc lamp at the focus of a silvered "
+             "aplanatic mirror, throwing a beam across the sea toward the far station."),
+        dict(page=17, find=["La distance focale OF est de 60 centimètres"], why="Mirror focal length 60 cm; the arc's bright core about 6 mm.")]),
 ]
 
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
@@ -230,5 +273,38 @@ SECTIONS = [
         ("verdict", "Partly true. The individual readings of all series are not printed; two series of 152 are, as an example, and the "
                     "rest are in the original computation. The station values are not averages taken within a tolerance window: all "
                     "series enter with equal weight, and the report prints the probable error that results."),
+    ]),
+    dict(id="spain", title="8. The same questions, put to the 1879 Spain-Algeria junction", blocks=[
+        ("p", "Our own work uses the 1879 junction of Spain and Algeria across the Mediterranean, four stations, sides of 105 to "
+              "270 km. The memoir (Ibáñez and Perrier, 1886) is checked here against the same claims."),
+        ("h3", "Could they see the points?"),
+        ("q", "elles ont été exécutées exclusivement de nuit, les signaux solaires n'ayant jamais été aperçus à travers le détroit "
+              "{{j_night}}"),
+        ("p", "In English: the observations were made only at night, because the sunlight signals were never seen across the strait. "
+              "The memoir explains why: ordinary heliotropes reach close to 300 km in clear air, but summer haze with Sahara sand "
+              "over the sea rarely allows it {{j_helio}}. The lines were observed at night on electric arc lamps in mirror projectors {{j_proj}}. Each "
+              "direction is eight micrometer pointings, and Mulhacén took 48 complete rounds of the horizon {{j_night}}."),
+        ("h3", "Are the raw measurements printed?"),
+        ("p", "Yes. Every series at every station is printed, with the date, the hour, the position of the circle and the reading on "
+              "each light. A light that did not show is a dash {{j_series}}. The station directions are solved from all series, "
+              "grouped with equal weight {{j_series}}."),
+        ("h3", "How large are the corrections, and do they assume R?"),
+        ("p", "The largest correction is the reduction to the station centre. The four stations were occupied at the same time, so "
+              "the projectors stood a few metres from each centre {{j_red}}. At Mulhacén the reflectors were 6.020 m and 6.905 m "
+              "from the centre {{j_ecc}}. The correction is r sin ω ÷ (D′ sin 1″), with r and ω measured on the ground "
+              "{{j_red}}: plane geometry, no radius of the Earth. An offset of 6 m seen from 105 to 270 km is 4.6″ to 11.8″."),
+        ("p", "Its effect on the triangle sums, from the directions before reduction (pp. 51, 62, 75, 85) and after (p. 88) {{j_88}}:"),
+        ("html", '<table class="t"><tr><th>Triangle</th><th>Sum − 180°, before reduction″</th><th>After reduction″</th>'
+                 '<th>Computed excess″</th></tr>'
+                 '<tr><td>Filhaoussen, Tetica, Mulhacén</td><td>64.275</td><td>54.426</td><td>54.165</td></tr>'
+                 '<tr><td>M\'Sabiha, Mulhacén, Filhaoussen</td><td>87.124</td><td>70.030</td><td>70.744</td></tr>'
+                 '<tr><td>M\'Sabiha, Tetica, Mulhacén</td><td>47.413</td><td>45.424</td><td>43.498</td></tr>'
+                 '<tr><td>Filhaoussen, M\'Sabiha, Tetica</td><td>70.262</td><td>61.028</td><td>60.076</td></tr></table>'),
+        ("p", "The reduction changes the corner angles by -17.48″ (Mulhacén), +8.31″ (Tetica), -5.80″ (M'Sabiha) and -4.11″ "
+              "(Filhaoussen). Before it, the sums run 4″ to 16″ above the computed excess; after it, within 2″."),
+        ("verdict", "On the three claims the 1879 memoir holds: night-only observations with the reason stated, every series printed, "
+                    "and corrections that use measured offsets and no radius. The reduction to centre is large here, up to 17.5″ on "
+                    "one corner, and the 115″ of the quadrilateral depends on it. Its elements are printed (p. 45 for Mulhacén and "
+                    "Plate VI); recomputing all four stations' reductions from them is the next check."),
     ]),
 ]

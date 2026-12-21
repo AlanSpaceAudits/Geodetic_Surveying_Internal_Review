@@ -35,14 +35,27 @@ def scan_of(src, page):
     return page + off
 
 
-def words(pdf, scan):
-    """word boxes of one scan page, as fractions of the page size"""
+def words(pdf, scan, lang="eng"):
+    """word boxes of one scan page, as fractions of the page size; scan-only PDFs fall back to tesseract (cached)"""
     out = subprocess.run(["pdftotext", "-bbox", "-f", str(scan), "-l", str(scan), str(pdf), "-"], capture_output=True, text=True).stdout
     out = re.sub(r"<!DOCTYPE[^>]*>", "", out).replace("xmlns=\"http://www.w3.org/1999/xhtml\"", "")
     root = ET.fromstring(out)
     pg = root.find(".//page"); W, H = float(pg.get("width")), float(pg.get("height"))
-    return [(norm(w.text or ""), float(w.get("xMin")) / W, float(w.get("yMin")) / H, float(w.get("xMax")) / W, float(w.get("yMax")) / H)
-            for w in pg.iter("word") if norm(w.text or "")]
+    ws = [(norm(w.text or ""), float(w.get("xMin")) / W, float(w.get("yMin")) / H, float(w.get("xMax")) / W, float(w.get("yMax")) / H)
+          for w in pg.iter("word") if norm(w.text or "")]
+    if ws:
+        return ws
+    tsv = PAGES / f"{pathlib.Path(pdf).stem[:24]}_s{scan:04d}.tsv"
+    if not tsv.exists():
+        tmp = PAGES / "ocr"
+        subprocess.run(["pdftoppm", "-r", "250", "-f", str(scan), "-l", str(scan), "-png", "-singlefile", str(pdf), str(tmp)], check=True)
+        t = subprocess.run(["tesseract", str(tmp) + ".png", "-", "-l", lang, "tsv"], capture_output=True, text=True).stdout
+        tsv.write_text(t); pathlib.Path(str(tmp) + ".png").unlink()
+    rows = [r.split("\t") for r in tsv.read_text().splitlines()[1:]]
+    pw = next((r for r in rows if r[0] == "1"), None)
+    W, H = float(pw[8]), float(pw[9])
+    return [(norm(r[11]), int(r[6]) / W, int(r[7]) / H, (int(r[6]) + int(r[8])) / W, (int(r[7]) + int(r[9])) / H)
+            for r in rows if len(r) > 11 and r[0] == "5" and norm(r[11])]
 
 
 def _sim(a, b):
@@ -104,7 +117,7 @@ def page_asset(src, page):
     img = PAGES / f"{src['key']}_s{scan:04d}.webp"
     if not img.exists():
         tmp = PAGES / "tmp"
-        subprocess.run(["pdftoppm", "-r", "110", "-f", str(scan), "-l", str(scan), "-png", "-singlefile", str(R / src["pdf"]), str(tmp)], check=True)
+        subprocess.run(["pdftoppm", "-r", str(src.get("dpi", 110)), "-f", str(scan), "-l", str(scan), "-png", "-singlefile", str(R / src["pdf"]), str(tmp)], check=True)
         subprocess.run(["magick", str(tmp) + ".png", "-quality", "82", str(img)], check=True)
         (tmp.parent / "tmp.png").unlink()
     return scan, img
@@ -118,7 +131,7 @@ def build():
         pages = []
         for p in c["pages"]:
             scan, img = page_asset(s, p["page"])
-            ws = words(R / s["pdf"], scan)
+            ws = words(R / s["pdf"], scan, s.get("lang", "eng"))
             boxes, at = [], 0
             for ph in p.get("find", []):   # later phrases are looked for after the earlier ones first
                 bx, end = find(ws, ph, at)
