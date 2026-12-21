@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the Big Triangulations Were Measured: an Internal Review</title>
+<style>
+:root{--ink:#1d232b;--dim:#5b6573;--rule:#d9dee5;--pink:rgba(255,105,180,.28);--pinkline:#e0559b;--acc:#1f5f9a;--bg:#fbfbf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:36px 22px 80px}
+h1{font:600 30px/1.2 system-ui,sans-serif;margin:0 0 10px}
+h2{font:600 22px/1.3 system-ui,sans-serif;margin:46px 0 10px;border-bottom:1px solid var(--rule);padding-bottom:5px}
+h3{font:600 17px/1.3 system-ui,sans-serif;margin:26px 0 6px}
+.intro{color:var(--dim)}
+nav ol{font:14px/1.6 system-ui,sans-serif;padding-left:20px}
+blockquote{margin:14px 0;padding:6px 16px;border-left:3px solid var(--pinkline);background:#fff;font-style:italic}
+.claim{margin:14px 0;padding:10px 14px;background:#f2f4f7;border-radius:6px;font:15px/1.5 system-ui,sans-serif}
+.claim::before{content:"Claim  ";font-weight:700;color:#7a2e12}
+.verdict{margin:14px 0;padding:10px 14px;background:#eef6f0;border-left:4px solid #2f8a57;border-radius:0 6px 6px 0;font:15px/1.5 system-ui,sans-serif}
+a.ct{color:var(--acc);cursor:pointer;font:600 13.5px system-ui,sans-serif;text-decoration:none;border-bottom:1px dotted var(--acc)}
+a.ct:hover{background:#e7f0fa}
+.refs li{margin:6px 0;font-size:15px}
+/* citation window */
+#cw{position:fixed;inset:0;background:rgba(15,20,28,.55);display:none;z-index:50}
+#cw.on{display:block}
+#frame{position:absolute;inset:3.5vh 3vw;background:#fff;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden}
+#bar{display:flex;align-items:center;gap:12px;padding:9px 14px;background:#1d2733;color:#fff;font:14px system-ui,sans-serif}
+#bar b{font-weight:600}#bar .sp{flex:1}
+#bar button{background:#33475e;color:#fff;border:1px solid #4d6683;border-radius:5px;padding:4px 11px;cursor:pointer;font:13px system-ui,sans-serif}
+#bar button:hover{background:#446080}
+#src{padding:7px 14px;font:13.5px/1.45 system-ui,sans-serif;color:var(--dim);border-bottom:1px solid var(--rule)}
+#pg{flex:1;overflow:auto;padding:16px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;margin-bottom:26px}
+.pi{position:relative;border:1px solid var(--rule);background:#eee}
+.pi img{display:block;width:100%}
+.hl{position:absolute;background:var(--pink);outline:1.5px solid var(--pinkline);border-radius:2px}
+.why{font:14.5px/1.55 system-ui,sans-serif;position:sticky;top:0;align-self:start;background:#fff;padding:4px 2px}
+.why .pn{font-weight:700;margin-bottom:6px}
+.why .zoom{margin-top:10px;font-size:13px;color:var(--dim)}
+@media(max-width:900px){.pr{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>How the Big Triangulations Were Measured: an Internal Review</h1>
+<div class="intro"><p>This review checks claims made about the large nineteenth- and early twentieth-century triangulation surveys against the printed survey reports themselves, starting with the United States Coast and Geodetic Survey's <i>Transcontinental Triangulation and the American Arc of the Parallel</i> (Schott, 1900). Each quotation from a report carries a citation in brackets. Click it to open the cited pages with the passage highlighted.</p><p>The same questions are then put to our own work on the 1879 Spain-Algeria junction and the Hanover triangulation.</p></div>
+<nav><ol><li><a href="#claims">1. The claims</a></li><li><a href="#r">2. &quot;Insane corrections assuming the r value&quot;</a></li><li><a href="#see">3. &quot;They rarely even can see all the points&quot;</a></li><li><a href="#raw">4. &quot;They don&#x27;t provide all the raw measurements&quot;</a></li></ol></nav>
+<section id="claims"><h2>1. The claims</h2>
+<p>The claims under review were made in a Discord discussion of the spherical excess in the 1879 Spain-Algeria junction and the large American surveys. In the words of the person making them:</p>
+<div class="claim">&quot;They tell you themselves they make insane corrections assuming the r value.&quot;</div>
+<div class="claim">&quot;They rarely even can see all the points.&quot; &quot;They say themselves they couldn&#x27;t actually see them a lot of the time. So how&#x27;d they get a value? They literally just calculated it based on the geodetic manual which they cite in the survey.&quot;</div>
+<div class="claim">&quot;They have averages they took within the tolerance window and they don&#x27;t provide all the raw measurements used to get the averages. Then they show the corrected values beside them in the table.&quot;</div>
+<p>The survey he names is the transcontinental triangulation along the 39th parallel (Schott, 1900). Each claim is checked below against that report.</p>
+</section>
+<section id="r"><h2>2. &quot;Insane corrections assuming the r value&quot;</h2>
+<h3>The one correction for the Earth&#x27;s shape: reduction to sea level</h3>
+<blockquote>The resulting directions at a station, as given in the abstracts, still need a small correction to reduce them to what they would have been had the object observed upon been at the sea level. [<a class="ct" data-c="sl">1, p. 47</a>]</blockquote>
+<blockquote>About the Salina base stations the average reduction of a sight to the sea level is but 0″.02. [<a class="ct" data-c="sl">1, p. 47</a>]</blockquote>
+<p>The correction is 0.000066″ × sin 2α × h, with h the height in metres of the station sighted. For a 4,000 m summit it is at most 0.26″. It was applied only from the Salina base westward. East of Salina it was left out &quot;on account of the lower altitudes and consequent smallness of the correction&quot; [<a class="ct" data-c="sl">1, p. 47</a>].</p>
+<h3>The radius enters the computed excess, not the measured angles</h3>
+<p>The spherical excess printed beside each triangle is computed from its sides and a radius of curvature, by Legendre&#x27;s theorem [<a class="ct" data-c="se">1, pp. 51-53</a>]. It is the value the observed angle sum is compared with. For the largest triangle, Tushar, Wheeler Peak and Mount Nebo, the computed excess is 73.758″ on Clarke&#x27;s spheroid. On Bessel&#x27;s spheroid it is 73.776″:</p>
+<blockquote>The difference in the value of ε is 0″.0171, or 1/4314 part of itself. [<a class="ct" data-c="se">1, pp. 51-53</a>]</blockquote>
+<div class="verdict">Not supported. The report&#x27;s correction for the Earth&#x27;s shape is the sea-level reduction: hundredths to a few tenths of a second per direction, applied only in the high country. The assumed radius sets the comparison value, and changing the spheroid moves it by 0.017″ in 73.8″. The observed angles are measured without it.</div>
+</section>
+<section id="see"><h2>3. &quot;They rarely even can see all the points&quot;</h2>
+<p>The report says plainly that not every signal was visible every time. Directions were observed in series [<a class="ct" data-c="series">1, p. 36</a>], and:</p>
+<blockquote>In the usual case occurring in practice, in which not all of the signals are observed in each series ... [<a class="ct" data-c="notall">1, p. 40</a>]</blockquote>
+<p>That is what the station adjustment is for. Each series contributes the directions to whichever signals were showing, and a least-squares adjustment combines all series into one set of directions for the station, with every observation given the same weight [<a class="ct" data-c="equal">1, p. 39</a>]. A missing signal in one series costs that series&#x27; reading, not the direction.</p>
+<p>For the long lines in the mountains the signals were sunlight: heliotropes.</p>
+<blockquote>with but few exceptions the horizontal directions and zenith distances were observed upon heliotrope light. [<a class="ct" data-c="helio">1, p. 553</a>]</blockquote>
+<blockquote>these powerful lights were easily discernible with the unaided eye by the heliotropers, even up to distances of 150 statute miles (240 kilometres) [<a class="ct" data-c="helio">1, p. 553</a>]</blockquote>
+<div class="verdict">Partly true, and the conclusion drawn from it is not supported. Signals were not all visible in every series, as the report says. Each direction rests on the series in which its signal was seen, combined by the station adjustment. Nothing is filled in from a manual.</div>
+</section>
+<section id="raw"><h2>4. &quot;They don&#x27;t provide all the raw measurements&quot;</h2>
+<p>One observation of a direction is two pointings, telescope direct and reversed, each read at the microscopes [<a class="ct" data-c="pointing">1, p. 47</a>]. The report does not print those pointings. For each station it prints the direction from the station adjustment, its probable error, then the sea-level reduction, the correction from the figure adjustment and the final value, each in its own column [<a class="ct" data-c="abstract">1, pp. 555-556</a>].</p>
+<p>So the angle sums can be rebuilt from the station-adjusted directions alone, before the sea-level reduction, the figure adjustment or any spheroid. Done for the 23 triangles of the Colorado-Utah section (pp. 555-566):</p>
+<p><b>Raw excess 5.28″ to 49.43″, rising with area. Fitting excess = area ÷ R² gives R = 6,372 ± 22 km.</b> Adding the sea-level reduction changes no triangle sum by more than 0.19″ (R = 6,371 ± 23 km).</p>
+<div class="verdict">True that the individual pointings are not printed; they are in the original field records. Not true that only corrected values are given: the uncorrected station result and every correction are printed side by side, and the uncorrected values alone give the excess and a radius of 6,372 ± 22 km.</div>
+</section>
+<h2 id="refs">References</h2><ol class="refs"><li id="ref1">Schott, C.A. (1900) <i>The transcontinental triangulation and the American arc of the parallel</i>. U.S. Coast and Geodetic Survey Special Publication No. 4. Washington, DC: Government Printing Office. Available at: <a href="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no41900.pdf">https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no41900.pdf</a></li></ol>
+</main>
+<div id="cw"><div id="frame">
+ <div id="bar"><b id="ttl"></b><span class="sp"></span><button id="zm" title="Image size">Zoom</button><button id="x" title="Close (Esc)">Close ✕</button></div>
+ <div id="src"></div><div id="pg"></div>
+</div></div>
+<script>
+const CITES={"sl": {"src": 1, "label": "p. 47", "pages": [{"page": 47, "scan": 48, "img": "build/pages/sp4_s0048.webp", "boxes": [[0.2121, 0.2, 0.8049, 0.2107], [0.1794, 0.2148, 0.3583, 0.2255], [0.2136, 0.3991, 0.8049, 0.4098], [0.1805, 0.4142, 0.2446, 0.4249], [0.5105, 0.4142, 0.802, 0.4249]], "why": "The only correction made to the observed directions for the Earth's shape: the reduction to sea level. Its size is 0.000066\u2033 \u00d7 sin 2\u03b1 \u00d7 height of the station sighted, in metres. Around the Salina base it averages 0.02\u2033 per sight, and it was not applied at all east of Salina."}]}, "se": {"src": 1, "label": "pp. 51-53", "pages": [{"page": 51, "scan": 52, "img": "build/pages/sp4_s0052.webp", "boxes": [[0.3363, 0.2231, 0.7993, 0.2339], [0.169, 0.2385, 0.7993, 0.2493], [0.169, 0.2534, 0.3128, 0.2642]], "why": "The spherical excess printed in the triangle tables is computed, from the sides and a radius of curvature (Legendre's theorem). It is the value the observed angle sums are compared with. It does not enter the observed angles."}, {"page": 52, "scan": 53, "img": "build/pages/sp4_s0053.webp", "boxes": [[0.5813, 0.1783, 0.7104, 0.1893], [0.1913, 0.3221, 0.4903, 0.3331]], "why": "The worked example: the largest triangle, Tushar, Wheeler Peak and Mount Nebo, with a computed excess of 73.758\u2033."}, {"page": 53, "scan": 54, "img": "build/pages/sp4_s0054.webp", "boxes": [[0.6017, 0.2033, 0.7787, 0.2133], [0.5884, 0.2308, 0.6374, 0.2406]], "why": "Changing the reference spheroid from Clarke (1866) to Bessel (1841) changes the computed excess of that triangle by 0.0171\u2033, 1/4314 of itself. The assumed figure of the Earth moves the comparison value in the fourth decimal."}]}, "series": {"src": 1, "label": "p. 36", "pages": [{"page": 36, "scan": 37, "img": "build/pages/sp4_s0037.webp", "boxes": [[0.5938, 0.6952, 0.8272, 0.7063], [0.2032, 0.71, 0.8272, 0.721], [0.2032, 0.725, 0.3612, 0.7361]], "why": "How the angles were observed: directions read in repeated series, each with the circle turned to a new position, so that errors of the graduation average out."}]}, "pointing": {"src": 1, "label": "p. 47", "pages": [{"page": 47, "scan": 48, "img": "build/pages/sp4_s0048.webp", "boxes": [[0.7288, 0.5332, 0.8049, 0.5444], [0.1805, 0.5487, 0.6531, 0.5594], [0.237, 0.5638, 0.8042, 0.5745]], "why": "What one 'observation' is: two pointings (telescope direct and reversed), each read at usually three microscopes, forward and backward."}]}, "equal": {"src": 1, "label": "p. 39", "pages": [{"page": 39, "scan": 40, "img": "build/pages/sp4_s0040.webp", "boxes": [[0.4915, 0.3331, 0.8112, 0.3441], [0.1898, 0.3482, 0.6885, 0.3592]], "why": "The station adjustment gives every observation the same weight. Nothing about the Earth's shape enters it."}]}, "notall": {"src": 1, "label": "p. 40", "pages": [{"page": 40, "scan": 41, "img": "build/pages/sp4_s0041.webp", "boxes": [[0.2199, 0.7312, 0.8128, 0.7428], [0.1822, 0.7471, 0.2606, 0.7581]], "why": "Not every signal is visible in every series, and the report says so. The station adjustment is built for it: each series contributes the directions to the signals that were showing, and all series are combined."}]}, "helio": {"src": 1, "label": "p. 553", "pages": [{"page": 553, "scan": 574, "img": "build/pages/sp4_s0574.webp", "boxes": [[0.1861, 0.1637, 0.8159, 0.1744], [0.1865, 0.1786, 0.2995, 0.1892], [0.4992, 0.2537, 0.8159, 0.2644], [0.1867, 0.2689, 0.8152, 0.2795]], "why": "How the far stations were seen in the Nevada series: heliotropes, mirrors reflecting sunlight toward the observer. 3-inch mirrors for 80 to 100-mile lines, 4-inch for 100 to 150 miles, 6-inch for the longest."}]}, "abstract": {"src": 1, "label": "pp. 555-556", "pages": [{"page": 555, "scan": 576, "img": "build/pages/sp4_s0576.webp", "boxes": [[0.2414, 0.1947, 0.4248, 0.2046], [0.2651, 0.6548, 0.58, 0.6648]], "why": "What the report prints for each station: the direction from the station adjustment, its probable error, the reduction to sea level, the correction from the figure adjustment, and the final value, each in its own column. Tushar 1885: sea-level reductions -0.24\u2033 to +0.23\u2033, figure corrections -0.39\u2033 to +0.37\u2033."}, {"page": 556, "scan": 577, "img": "build/pages/sp4_s0577.webp", "boxes": [[0.2567, 0.5011, 0.5684, 0.5106]], "why": "The same layout for Wasatch, Mount Waas, Mount Ellen and Treasury Mountain. Probable error of one observation of a direction: \u00b10.58\u2033 to \u00b10.95\u2033."}]}};
+const cw=document.getElementById("cw"),pg=document.getElementById("pg");
+let big=false;
+function open(id){const c=CITES[id];if(!c)return;
+ document.getElementById("ttl").textContent="["+c.src+"] "+c.label;
+ document.getElementById("src").innerHTML=document.getElementById("ref"+c.src).innerHTML;
+ pg.innerHTML=c.pages.map(p=>`<div class="pr"><div class="pi"><img src="${p.img}" loading="lazy" alt="page ${p.page}">${p.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>
+  <div class="why"><div class="pn">Page ${p.page}${p.scan!=p.page?` <span style="font-weight:400;color:#5b6573">(scan ${p.scan})</span>`:""}</div>${p.why}</div></div>`).join("");
+ pg.scrollTop=0;cw.classList.add("on");
+ const h=pg.querySelector(".hl");if(h)setTimeout(()=>h.scrollIntoView({block:"center"}),60);}
+document.addEventListener("click",e=>{const a=e.target.closest("a.ct");if(a){e.preventDefault();open(a.dataset.c);}});
+document.getElementById("x").onclick=()=>cw.classList.remove("on");
+cw.addEventListener("click",e=>{if(e.target===cw)cw.classList.remove("on");});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")cw.classList.remove("on");});
+document.getElementById("zm").onclick=()=>{big=!big;document.querySelectorAll(".pr").forEach(r=>r.style.gridTemplateColumns=big?"1fr":"");};
+</script></body></html>
