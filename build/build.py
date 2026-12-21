@@ -112,8 +112,8 @@ def find(ws, phrase, start=0):
     return [[round(v, 4) for v in l] for l in lines], bj
 
 
-def page_asset(src, page):
-    scan = scan_of(src, page)
+def page_asset(src, page, scan=None):
+    scan = scan or scan_of(src, page)
     img = PAGES / f"{src['key']}_s{scan:04d}.webp"
     if not img.exists():
         tmp = PAGES / "tmp"
@@ -130,7 +130,7 @@ def build():
         s = srcs[c["src"]]
         pages = []
         for p in c["pages"]:
-            scan, img = page_asset(s, p["page"])
+            scan, img = page_asset(s, p["page"], p.get("scan"))
             ws = words(R / s["pdf"], scan, s.get("lang", "eng"))
             boxes, at = [], 0
             for ph in p.get("find", []):   # later phrases are looked for after the earlier ones first

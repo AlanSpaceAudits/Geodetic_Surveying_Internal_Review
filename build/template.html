@@ -57,7 +57,7 @@ function open(id){const c=CITES[id];if(!c)return;
  document.getElementById("ttl").textContent="["+c.src+"] "+c.label;
  document.getElementById("src").innerHTML=document.getElementById("ref"+c.src).innerHTML;
  pg.innerHTML=c.pages.map(p=>`<div class="pr"><div class="pi"><img src="${p.img}" loading="lazy" alt="page ${p.page}">${p.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>
-  <div class="why"><div class="pn">Page ${p.page}${p.scan!=p.page?` <span style="font-weight:400;color:#5b6573">(scan ${p.scan})</span>`:""}</div>${p.why}</div></div>`).join("");
+  <div class="why"><div class="pn">${typeof p.page=="number"?"Page "+p.page:p.page}${p.scan!=p.page?` <span style="font-weight:400;color:#5b6573">(scan ${p.scan})</span>`:""}</div>${p.why}</div></div>`).join("");
  pg.scrollTop=0;cw.classList.add("on");
  const h=pg.querySelector(".hl");if(h)setTimeout(()=>h.scrollIntoView({block:"center"}),60);}
 document.addEventListener("click",e=>{const a=e.target.closest("a.ct");if(a){e.preventDefault();open(a.dataset.c);}});

@@ -235,6 +235,13 @@ CITES += [
             "cites Wright's Treatise on the Adjustment of Observations (1884), pp. 315-320.")]),
 ]
 
+CITES += [
+    dict(id="j_pl6", src="ip86", label="Plate VI", pages=[dict(page="Plate VI", scan=326, find=[],
+        why="Plate VI, Éléments de réduction au centre des stations: the station centre and the pillars of the lights at each of the "
+            "four stations, with the distances and angles of pp. 45, 56, 69 and 83. At Tetica the lights are counted "
+            "counterclockwise from the Mulhacén reflector, the same sense as the directions.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -250,7 +257,7 @@ SECTIONS = [
                  '<tr><td>Light seen from 3,000 km</td><td>Not supported. Longest lines about 240 km, on heliotropes with the mirror size stated.</td><td><a href="#lights">6</a></td></tr>'
                  '<tr><td>Averages within a tolerance window</td><td>Not supported. All series with equal weight in a least-squares solution; rejected values are printed and marked.</td><td><a href="#tolerance">7</a></td></tr>'
                  '<tr><td>Lights in 1820</td><td>Not supported. Sunlight from small mirrors (heliotrope, 1821); Gauss printed every angle and misclosure.</td><td><a href="#gauss">9</a></td></tr>'
-                 '<tr><td>Corrected values beside the observed</td><td>True. The final angles are adjusted to close on the computed excess (up to 2.31″ per triangle). The observed values are printed beside them and carry the excess on their own.</td><td><a href="#effects">11</a></td></tr><tr><td>Our 1879 work</td><td>Night projectors, all series printed. Reduction to centre up to 17.5″, no R in it; recomputed from the printed offsets to 0.002″ in 5 of 6 checks.</td><td><a href="#spain">8</a></td></tr></table>'),
+                 '<tr><td>Corrected values beside the observed</td><td>True. The final angles are adjusted to close on the computed excess (up to 2.31″ per triangle). The observed values are printed beside them and carry the excess on their own.</td><td><a href="#effects">11</a></td></tr><tr><td>Our 1879 work</td><td>Night projectors, all series printed. Reduction to centre up to 17.5″, no R in it; recomputed from the printed offsets to 0.002″ in 7 of 8 checks.</td><td><a href="#spain">8</a></td></tr></table>'),
     ]),
     dict(id="claims", title="1. The claims", blocks=[
         ("p", "The claims under review were made in a Discord discussion of the spherical excess in the 1879 Spain-Algeria "
@@ -395,14 +402,17 @@ SECTIONS = [
                  '<tr><td>Tetica: Filhaoussen − Mulhacén</td><td>+6.407</td><td>+6.407</td><td>0.000</td></tr>'
                  '<tr><td>Tetica: M\'Sabiha − Mulhacén</td><td>+8.305</td><td>+8.304</td><td>−0.001</td></tr>'
                  '<tr><td>M\'Sabiha: Mulhacén − Filhaoussen</td><td>+6.673</td><td>+6.675</td><td>+0.002</td></tr>'
-                 '<tr><td>Filhaoussen: Mulhacén − M\'Sabiha</td><td>−4.111</td><td>−4.112</td><td>−0.001</td></tr></table>'),
-        ("p", "Five of six agree within 0.002″. The largest, 17.48″ at Mulhacén, is Filhaoussen's projector 10.940 m off its "
-              "centre seen from 269.9 km (8.15″) plus Tetica's reflector 4.460 m off seen from 82.8 km (9.33″). The two directions "
-              "that use Tetica's reflectors for Filhaoussen and M'Sabiha need the pillar layout of Plate VI and are not in the table."),
+                 '<tr><td>Filhaoussen: Mulhacén − M\'Sabiha</td><td>−4.111</td><td>−4.112</td><td>−0.001</td></tr>'
+                 '<tr><td>M\'Sabiha: Filhaoussen − Tetica</td><td>−5.795</td><td>−5.797</td><td>−0.002</td></tr>'
+                 '<tr><td>Filhaoussen: Tetica − M\'Sabiha</td><td>−5.337</td><td>−5.338</td><td>−0.001</td></tr></table>'),
+        ("p", "Seven of eight agree within 0.002″; the layout of the pillars at Tetica is taken from Plate VI {{j_pl6}}. The largest, "
+              "17.48″ at Mulhacén, is Filhaoussen's projector 10.940 m off its centre seen from 269.9 km (8.15″) plus Tetica's "
+              "reflector 4.460 m off seen from 82.8 km (9.33″). The one that differs, 0.12″ at Mulhacén on M'Sabiha, uses "
+              "M'Sabiha's projector for Mulhacén (5.636 m, 26.06 grades)."),
         ("verdict", "On the three claims the 1879 memoir holds: night-only observations with the reason stated, every series printed, "
                     "and a reduction to centre built from measured offsets with no radius in it. The reduction is large here, up to "
                     "17.5″ on one corner, and the 115″ of the quadrilateral depends on it; recomputed from the printed offsets it "
-                    "comes back to 0.002″ in five of six checks and 0.12″ in the sixth."),
+                    "comes back to 0.002″ in seven of eight checks and 0.12″ in the eighth."),
     ]),
     dict(id="gauss", title="9. \"Lights from super far distances in 1820?\" Gauss and the Hanover survey", blocks=[
         ("p", "The light used in the 1820s was the Sun's. Gauss built the heliotrope for the Hanover arc and described it in 1821. "

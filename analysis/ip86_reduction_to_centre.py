@@ -1,6 +1,6 @@
 """1879 junction: the reduction to the station centre, recomputed from the printed elements (Ibáñez and Perrier 1886).
 Correction to a direction observed from station A on station B: r sin w / (D' sin 1"), r and w the offset of B's light
-aimed at A, measured at B (p. 9). Elements: Mulhacén p. 45, Tetica p. 56, M'Sabiha p. 69, Filhaoussen p. 83.
+aimed at A, measured at B (p. 9). Elements: Mulhacén p. 45, Tetica p. 56, M'Sabiha p. 69, Filhaoussen p. 83, layout Plate VI.
 Printed change = (direction reduced) - (direction without reduction), each relative to the station's first target
 (pp. 51, 62, 75, 85). Sides D': p. 92 and the law of cosines."""
 import math
@@ -23,6 +23,10 @@ EL = {("Tet", "Mul"): (4.460, dms(57, 11)),
       ("Mul", "Tet"): (4.140, dms(49, 2) + dms(22, 2) + dms(26, 34)),
       ("Mul", "MSa"): (6.920, 360 - dms(49, 2) - dms(309, 59, 34.066)),
       ("Mul", "Fil"): (6.905, 360 - dms(71, 4) - dms(287, 30, 48.797)),
+      # Tetica, Plate VI: lights counted counterclockwise from the Mulhacén reflector, as the directions (Filhaoussen
+      # 89 39 16.2, M'Sabiha 113 40 27.3 from Mulhacén)
+      ("Tet", "Fil"): (5.265, dms(89, 39, 16.210) - (dms(131, 48) - dms(57, 11))),
+      ("Tet", "MSa"): (4.235, dms(113, 40, 27.271) - (dms(131, 48) + dms(27, 18) - dms(57, 11))),
       ("MSa", "Tet"): (5.707, gon(23.93)), ("MSa", "Mul"): (5.636, gon(26.06)), ("MSa", "Fil"): (5.941, gon(23.73)),
       ("Fil", "MSa"): (6.882, gon(32.45)), ("Fil", "Tet"): (6.638, gon(50.85)), ("Fil", "Mul"): (10.940, gon(114.37))}
 
@@ -38,7 +42,9 @@ CHECKS = [("Mulhacén: Filhaoussen - Tetica", 48.797 - 31.3151, corr("Mul", "Fil
           ("Tetica: Filhaoussen - Mulhacén", 16.210 - 9.803, -corr("Tet", "Fil") + corr("Tet", "Mul")),
           ("Tetica: M'Sabiha - Mulhacén", 27.271 - 18.966, -corr("Tet", "MSa") + corr("Tet", "Mul")),
           ("M'Sabiha: Mulhacén - Filhaoussen", (52.219 - 51.341) - (37.782 - 43.577), abs(corr("MSa", "Mul")) + corr("MSa", "Fil")),
-          ("Filhaoussen: Mulhacén - M'Sabiha", 39.198 - 43.309, abs(corr("Fil", "Mul")) - corr("Fil", "MSa"))]
+          ("Filhaoussen: Mulhacén - M'Sabiha", 39.198 - 43.309, abs(corr("Fil", "Mul")) - corr("Fil", "MSa")),
+          ("M'Sabiha: Filhaoussen - Tetica", 37.782 - 43.577, -corr("MSa", "Fil") + corr("MSa", "Tet")),
+          ("Filhaoussen: Tetica - M'Sabiha", 12.185 - 17.522, -corr("Fil", "Tet") - corr("Fil", "MSa"))]
 
 if __name__ == "__main__":
     print(f"D' M'Sabiha-Mulhacén {SM:,.0f} m, M'Sabiha-Tetica {ST:,.0f} m")
