@@ -35,3 +35,16 @@ Script: `analysis/sp4_colorado_utah_raw_closures.py`, output `.txt`. Angles from
 - Station adjustment, eccentric reductions, phase (pp. 36-46, scans 37-47).
 - Abstracts of horizontal directions: number of observations per direction, probable errors, whether rejected values are listed (claim: "only averages, no raw measurements").
 - Triangle closures against the excess for the Rocky Mountain and Nevada series.
+
+## Status 2026-12-21 (review.html sections 1-11)
+- SP4 p. 44: 2 of 152 Mount Helena series printed raw; "no series included all ten signals".
+- SP4 p. 553: broken series re-observed; 20+ days per station. pp. 572-573: ~2 months per station (Nevada/Utah).
+- SP4 rejections printed: azimuth p. 745 (bracketed "Rejected"), heights p. 311.
+- Whole arc: 485 triangles with printed observed sums, R = 6,381 +- 18 km, rms 1.47".
+- SP7: 267 triangles, R = 6,472 +- 48 km, obs-SE mean -0.22", sd 1.44".
+- Colorado-Utah: sea level <= 0.19" per triangle sum; figure adjustment <= 2.31" (mean 0.81").
+- 1879: night only (p. 44), all series printed (pp. 46-48), reduction formula p. 9; recomputed from elements
+  (analysis/ip86_reduction_to_centre.py): 5 of 6 within 0.002", Mulhacen M'Sabiha-Tetica off 0.123".
+  Two directions on Tetica's Filhaoussen/M'Sabiha reflectors need Plate VI.
+- Gauss: heliotrope GGA 1821 (Werke IX pp. 461-463), mirrors 2 x 1 1/4 in; p. 300 misclosures; p. 367 Olbers letter.
+- Open: SP11/SP13/SP19 not transcribed; IGE Memorias VII and CR t. 89 public links not found.
