@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transcontinental Triangulation (Schott 1900): every triangle, what was measured</title>
+<style>
+:root{--ink:#1d232b;--dim:#5b6573;--rule:#d9dee5;--ok:#2a9d8f;--two:#e07a1f;--base:#c1121f;--pink:rgba(255,105,180,.28);--pinkline:#e0559b}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:14px/1.45 system-ui,sans-serif;color:var(--ink);background:#f4f2ec}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 430px;height:100vh}
+#mapw{position:relative;overflow:hidden;background:#e8eef2}
+svg{width:100%;height:100%;cursor:grab;display:block}svg.drag{cursor:grabbing}
+.state{fill:#f7f5ef;stroke:#b9b4a6;stroke-width:.6;vector-effect:non-scaling-stroke}
+.tri{stroke:#24323f;stroke-width:.5;vector-effect:non-scaling-stroke;cursor:pointer;fill-opacity:.35}
+.tri.ok{fill:var(--ok)}.tri.two{fill:var(--two);fill-opacity:.7}.tri:hover{fill-opacity:.8}
+.tri.sel{stroke:#000;stroke-width:2.2;fill-opacity:.85}.tri.dim{fill-opacity:.06;stroke-opacity:.25}
+.oneway{stroke:#7b2cbf;stroke-width:1.6;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none}
+.base{stroke:var(--base);stroke-width:3.5;vector-effect:non-scaling-stroke;pointer-events:none}
+.stn{fill:#fff;stroke:#24323f;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}.stn.sel{fill:#ffd60a}
+#legend{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.95);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;max-width:380px}
+#legend h1{font-size:15px;margin:0 0 4px}#legend .row{display:flex;gap:8px;align-items:center;margin:3px 0}
+.sw{width:22px;height:12px;border:1px solid #24323f;display:inline-block;flex:none}
+#legend label{display:flex;gap:6px;align-items:center;margin-top:6px;cursor:pointer}
+#legend input[type=text]{width:100%;margin-top:6px;padding:4px 6px;border:1px solid var(--rule);border-radius:5px}
+#side{overflow:auto;background:#fff;border-left:1px solid var(--rule);padding:14px 16px}
+#side h2{font-size:17px;margin:0 0 2px}#side h3{font-size:14px;margin:16px 0 6px}
+.sub{color:var(--dim);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:4px 0}th,td{border-bottom:1px solid var(--rule);padding:4px 5px;text-align:left;vertical-align:top}
+th{background:#eef1f5;font-weight:600}
+.y{color:#1b7f4a;font-weight:600}.n{color:#b3261e;font-weight:600}
+.box{padding:9px 11px;border-radius:6px;margin:10px 0}.good{background:#eaf6f2;border-left:4px solid var(--ok)}.warn{background:#fdf0e3;border-left:4px solid var(--two)}
+button.pg{background:#1d2733;color:#fff;border:0;border-radius:5px;padding:5px 10px;cursor:pointer;font:13px system-ui;margin-top:6px}
+#chart{width:100%;height:210px;border:1px solid var(--rule);border-radius:6px;margin-top:6px}
+#cw{position:fixed;inset:0;background:rgba(15,20,28,.55);display:none;z-index:50}#cw.on{display:block}
+#frame{position:absolute;inset:3.5vh 4vw;background:#fff;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden}
+#bar{display:flex;align-items:center;gap:12px;padding:9px 14px;background:#1d2733;color:#fff}#bar .sp{flex:1}
+#bar button{background:#33475e;color:#fff;border:1px solid #4d6683;border-radius:5px;padding:4px 11px;cursor:pointer}
+#src{padding:7px 14px;font-size:13px;color:var(--dim);border-bottom:1px solid var(--rule)}
+#pg{flex:1;overflow:auto;padding:16px;display:flex;justify-content:center}
+.pi{position:relative;border:1px solid var(--rule);max-width:900px;width:100%;align-self:flex-start}.pi img{display:block;width:100%}
+.hl{position:absolute;background:var(--pink);outline:1.5px solid var(--pinkline);border-radius:2px}
+</style></head><body>
+<div id="app">
+ <div id="mapw"><svg id="svg"><g id="vp"><g id="gs"></g><g id="gt"></g><g id="gl"></g><g id="gn"></g></g></svg>
+  <div id="legend">
+   <h1>Transcontinental triangulation, 39th parallel</h1>
+   <div class="sub">Schott (1900), Part III, triangle tables pp. 364-610. Click a triangle or a station. Drag to pan, wheel to zoom.</div>
+   <div class="row"><span class="sw" style="background:var(--ok);opacity:.6"></span><span id="c_ok"></span></div>
+   <div class="row"><span class="sw" style="background:var(--two)"></span><span id="c_two"></span></div>
+   <div class="row"><span class="sw" style="height:0;border:0;border-top:3px dashed #7b2cbf"></span>line sighted from one end only</div>
+   <div class="row"><span class="sw" style="height:0;border:0;border-top:4px solid var(--base)"></span>base line, measured on the ground</div>
+   <label><input type="checkbox" id="only2"> show only the triangles with a computed angle</label>
+   <input type="text" id="q" placeholder="find a station…">
+  </div>
+ </div>
+ <div id="side"></div>
+</div>
+<div id="cw"><div id="frame"><div id="bar"><b id="ttl"></b><span class="sp"></span><button id="x">Close ✕</button></div><div id="src"></div><div id="pg"></div></div></div>
+<script>
+const D=%DATA%;
+const K=Math.cos(39*Math.PI/180), P=ll=>[ll[1]*K,-ll[0]];
+const NS="http://www.w3.org/2000/svg", el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const svg=document.getElementById("svg"), vp=document.getElementById("vp");
+// states
+for(const f of D.states.features){const g=f.geometry, polys=g.type=="Polygon"?[g.coordinates]:g.coordinates;
+ for(const p of polys)for(const r of p){document.getElementById("gs").appendChild(el("path",{class:"state",d:"M"+r.map(c=>P([c[1],c[0]]).join(",")).join("L")+"Z"}));}}
+// triangles
+const TE={};
+D.tris.forEach((t,i)=>{const e=el("polygon",{class:"tri "+(t.corners.every(c=>c.measured)?"ok":"two"),points:t.ll.map(p=>P(p).join(",")).join(" ")});
+ e.onclick=ev=>{ev.stopPropagation();showTri(i)};TE[i]=e;document.getElementById("gt").appendChild(e);});
+// one-way lines and base lines from the triangle sides
+const seen=new Set();
+D.tris.forEach(t=>t.sides.forEach(s=>{const k=[s.a,s.b].sort().join("|");if(seen.has(k))return;seen.add(k);
+ const a=t.ll[t.corners.findIndex(c=>c.name==s.a)], b=t.ll[t.corners.findIndex(c=>c.name==s.b)];if(!a||!b)return;
+ const [x1,y1]=P(a),[x2,y2]=P(b);
+ if(s.base)document.getElementById("gl").appendChild(el("line",{class:"base",x1,y1,x2,y2}));
+ else if(s.fa===false||s.fb===false)document.getElementById("gl").appendChild(el("line",{class:"oneway",x1,y1,x2,y2}));}));
+for(const b of D.bases){const [x1,y1]=P(b.ll[0]),[x2,y2]=P(b.ll[1]);const l=el("line",{class:"base",x1,y1,x2,y2});
+ const tt=el("title",{});tt.textContent=`${b.name}: ${b.m.toLocaleString("en")} m, measured with ${b.app}`;l.appendChild(tt);l.style.pointerEvents="stroke";document.getElementById("gl").appendChild(l);}
+// stations
+const SE={};
+D.stations.forEach((s,i)=>{const [x,y]=P(s.ll);const c=el("circle",{class:"stn",cx:x,cy:y,r:.035});c.onclick=ev=>{ev.stopPropagation();showStn(i)};SE[s.name]=c;document.getElementById("gn").appendChild(c);});
+const nOK=D.tris.filter(t=>t.corners.every(c=>c.measured)).length;
+document.getElementById("c_ok").textContent=`${nOK} triangles: all three angles measured, observed sum printed and used`;
+document.getElementById("c_two").textContent=`${D.tris.length-nOK} triangles: two angles measured, third computed; no observed sum, not used`;
+// pan / zoom
+let vb=[-125*K,-42.6,(125-73)*K,8.5];const setVB=()=>svg.setAttribute("viewBox",vb.join(" "));setVB();
+svg.addEventListener("wheel",e=>{e.preventDefault();const r=svg.getBoundingClientRect(),s=Math.min(vb[2]/r.width,vb[3]/r.height);
+ const mx=vb[0]+(e.clientX-r.left)*s-(r.width*s-vb[2])/2, my=vb[1]+(e.clientY-r.top)*s-(r.height*s-vb[3])/2, f=e.deltaY>0?1.2:1/1.2;
+ vb=[mx-(mx-vb[0])*f,my-(my-vb[1])*f,vb[2]*f,vb[3]*f];setVB();rad();},{passive:false});
+let drag=null;svg.onmousedown=e=>{drag=[e.clientX,e.clientY,vb[0],vb[1]];svg.classList.add("drag")};
+window.onmouseup=()=>{drag=null;svg.classList.remove("drag")};
+window.onmousemove=e=>{if(!drag)return;const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);vb[0]=drag[2]-(e.clientX-drag[0])*s;vb[1]=drag[3]-(e.clientY-drag[1])*s;setVB();};
+function rad(){const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);for(const c of Object.values(SE))c.setAttribute("r",Math.max(s*3.2,.004));}
+rad();window.onresize=rad;
+function zoomTo(lls){const xs=lls.map(p=>P(p)[0]),ys=lls.map(p=>P(p)[1]);const w=Math.max(...xs)-Math.min(...xs),h=Math.max(...ys)-Math.min(...ys),m=Math.max(w,h)*1.8+.3;
+ vb=[(Math.max(...xs)+Math.min(...xs))/2-m*1.3,(Math.max(...ys)+Math.min(...ys))/2-m/2,m*2.2,m];setVB();rad();}
+// filters
+document.getElementById("only2").onchange=e=>D.tris.forEach((t,i)=>TE[i].classList.toggle("dim",e.target.checked&&t.corners.every(c=>c.measured)));
+document.getElementById("q").oninput=e=>{const q=e.target.value.toLowerCase();if(q.length<3)return;const i=D.stations.findIndex(s=>s.name.toLowerCase().includes(q));if(i>=0){zoomTo([D.stations[i].ll]);showStn(i);}};
+// page window
+function openPg(pg,title){document.getElementById("ttl").textContent=title;document.getElementById("src").innerHTML=D.ref;
+ document.getElementById("pg").innerHTML=`<div class="pi"><img src="${pg.img}">${pg.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>`;
+ document.getElementById("cw").classList.add("on");const h=document.querySelector("#pg .hl");if(h)setTimeout(()=>h.scrollIntoView({block:"center"}),80);}
+document.getElementById("x").onclick=()=>document.getElementById("cw").classList.remove("on");
+document.getElementById("cw").onclick=e=>{if(e.target.id=="cw")e.target.classList.remove("on")};
+document.addEventListener("keydown",e=>{if(e.key=="Escape")document.getElementById("cw").classList.remove("on")});
+const side=document.getElementById("side"), E=s=>String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const yn=v=>v===true?'<span class="y">yes</span>':v===false?'<span class="n">no</span>':'<span class="sub">no record</span>';
+let SEL=null;
+function showTri(i){const t=D.tris[i];if(SEL!=null)TE[SEL].classList.remove("sel");SEL=i;TE[i].classList.add("sel");
+ const all=t.corners.every(c=>c.measured);
+ side.innerHTML=`<h2>Triangle ${E(t.id)}: ${t.corners.map(c=>E(c.name)).join(", ")}</h2>
+ <div class="sub">${E(t.series)}, no. ${E(t.no)} · Schott (1900), p. ${t.pg.page}</div>
+ <div class="box ${all?"good":"warn"}">${all?
+  `All three angles were measured at their stations. Observed sum: 180° + ${E(t.sum)}″. Computed excess ${E(t.se)}″. <b>Used</b> in the radius fit.`:
+  `Two angles measured. At <b>${t.corners.filter(c=>!c.measured).map(c=>E(c.name)).join(", ")}</b> the print gives degrees and minutes only: that station did not sight ${t.corners.filter(c=>!c.measured).map(c=>c.unseen.map(E).join(" / ")||"one of its two lines").join("; ")}, so the angle there is the remainder, not a measurement. No observed sum is printed. <b>Not used</b> in the radius fit.`}</div>
+ <h3>Angles</h3><table><tr><th>Corner</th><th>Observed angle</th><th>Measured?</th><th>Figure corr.</th><th>Station occupied</th></tr>
+ ${t.corners.map(c=>`<tr><td>${E(c.name)}</td><td>${E(c.obs)}</td><td>${c.measured?'<span class="y">yes</span>':'<span class="n">no, computed</span>'}</td><td>${E(c.corr)}</td><td>${c.occupied?'<span class="y">yes</span> <span class="sub">'+E(c.when)+'</span>':'<span class="sub">no abstract</span>'}</td></tr>`).join("")}</table>
+ <h3>Sides</h3><table><tr><th>Side</th><th>Length</th><th>How the length is known</th><th>Sighted from each end</th></tr>
+ ${t.sides.map(s=>`<tr><td>${E(s.a)} – ${E(s.b)}</td><td>${s.m.toLocaleString("en",{maximumFractionDigits:2})} m</td><td>${s.base?'<span class="y">measured</span> '+E(s.base):'computed from the base lines through the measured angles'}</td><td>${E(s.a)}: ${yn(s.fa)}<br>${E(s.b)}: ${yn(s.fb)}</td></tr>`).join("")}</table>
+ ${t.note?`<div class="sub">Transcription note: ${E(t.note)}</div>`:""}
+ <button class="pg" id="bpg">Open p. ${t.pg.page}</button>
+ <h3>Observed excess against area, all ${D.fit.n} used triangles</h3><svg id="chart"></svg>
+ <div class="sub">Fit through the origin, excess = area ÷ R²: R = ${Math.round(D.fit.R).toLocaleString("en")} ± ${Math.round(D.fit.sR)} km, rms ${D.fit.rms.toFixed(2)}″. ${all?"This triangle is the black dot.":"This triangle has no observed sum, so it has no dot."}</div>`;
+ document.getElementById("bpg").onclick=()=>openPg(t.pg,`[1] p. ${t.pg.page}: triangle ${t.id}`);
+ chart(all?t:null);}
+function chart(t){const c=document.getElementById("chart"),W=c.clientWidth,H=c.clientHeight,pad=34;
+ const used=D.tris.filter(x=>x.use&&x.raw!=null),mx=Math.max(...used.map(x=>x.area)),my=Math.max(...used.map(x=>x.raw));
+ const X=a=>pad+a/mx*(W-pad-8),Y=v=>H-pad+(-v/my)*(H-pad-8);let s=`<line x1="${pad}" y1="${H-pad}" x2="${W-8}" y2="${H-pad}" stroke="#999"/><line x1="${pad}" y1="${H-pad}" x2="${pad}" y2="8" stroke="#999"/>`;
+ s+=`<text x="${W/2}" y="${H-6}" font-size="11" text-anchor="middle" fill="#5b6573">area, km² (0 to ${Math.round(mx).toLocaleString("en")})</text><text x="10" y="${H/2}" font-size="11" fill="#5b6573" transform="rotate(-90 10 ${H/2})" text-anchor="middle">excess ″</text>`;
+ const k=206264.806/D.fit.R**2;s+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(mx)}" y2="${Y(k*mx)}" stroke="#e0559b" stroke-width="1.5"/>`;
+ for(const u of used)s+=`<circle cx="${X(u.area)}" cy="${Y(u.raw)}" r="2.2" fill="#2a9d8f" opacity=".6"/>`;
+ if(t&&t.raw!=null)s+=`<circle cx="${X(t.area)}" cy="${Y(t.raw)}" r="5" fill="#000"/>`;c.innerHTML=s;}
+function showStn(i){const s=D.stations[i];document.querySelectorAll(".stn.sel").forEach(e=>e.classList.remove("sel"));SE[s.name].classList.add("sel");
+ side.innerHTML=`<h2>${E(s.name)}</h2><div class="sub">${E(s.series||"")}</div>
+ ${s.when?`<table><tr><th>Occupied</th><td>${E(s.when)}</td></tr><tr><th>Observers</th><td>${E(s.who)}</td></tr><tr><th>Instrument</th><td>${E(s.inst)}</td></tr><tr><th>Precision</th><td>${E(s.pe)}</td></tr></table>
+ <h3>Directions observed at this station</h3><table><tr><th>To</th><th>Direction as printed</th></tr>${(s.dirs||[]).map(d=>`<tr><td>${E(d.to)}</td><td>${E(d.v)}${d.note?'<div class="sub">'+E(d.note)+'</div>':""}</td></tr>`).join("")}</table>
+ ${s.pg?`<button class="pg" id="bpg">Open the station abstract, p. ${s.pg.page}</button>`:""}`:
+ `<div class="box warn">No station abstract printed: a base-net or base-line station, or a point only sighted from others.</div>`}
+ <h3>Triangles at this station</h3><div>${D.tris.map((t,j)=>t.corners.some(c=>c.name==s.name||c.name.startsWith(s.name.split(" ")[0])&&s.name.includes("Light"))?`<a href="#" data-j="${j}">${E(t.id)}</a>`:"").filter(Boolean).join(" · ")}</div>`;
+ side.querySelectorAll("a[data-j]").forEach(a=>a.onclick=e=>{e.preventDefault();showTri(+a.dataset.j)});
+ const b=document.getElementById("bpg");if(b)b.onclick=()=>openPg(s.pg,`[1] p. ${s.pg.page}: ${s.name}`);}
+svg.onclick=()=>{};
+side.innerHTML=`<h2>Every triangle of the 39th-parallel arc</h2><p>${D.tris.length} triangles from the printed tables. ${nOK} have all three angles measured at their stations and an observed sum printed beside the computed excess; these are the triangles used to test the excess against area.</p>
+<p>${D.tris.length-nOK} have only two angles measured. In every one, the station at the third corner sighted one of its two lines from the far end only, and the print gives that direction in degrees and minutes only (at Cape May Light-House it is footnoted "Computed value", p. 357). These triangles have no observed sum and are left out.</p>
+<p>Every side except the base lines (red, ${D.bases.length} of them, measured with bars, rods or tapes) is computed from the measured bases through the measured angles. Hover a base line for its length and apparatus.</p>
+<h3>Observed excess against area</h3><svg id="chart"></svg><div class="sub">R = ${Math.round(D.fit.R).toLocaleString("en")} ± ${Math.round(D.fit.sR)} km from ${D.fit.n} triangles, rms ${D.fit.rms.toFixed(2)}″.</div>`;
+chart(null);
+</script></body></html>
