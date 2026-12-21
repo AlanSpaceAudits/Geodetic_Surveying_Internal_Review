@@ -1,0 +1,29 @@
+No | Triangle | Area km2 | Raw closure | After sea level | Schott SE | Raw - SE
+1 | Wasatch - Tushar - Mount Nebo | 4,263 | 22.353 | 22.325 | 21.643 | +0.710
+2 | Mount Ellen - Tushar - Wasatch | 6,761 | 34.078 | 34.111 | 34.332 | -0.254
+3 | Patmos Head - Wasatch - Mount Nebo | 4,364 | 22.448 | 22.417 | 22.153 | +0.295
+4 | Patmos Head - Mount Ellen - Wasatch | 6,607 | 32.475 | 32.472 | 33.549 | -1.074
+5 | Mount Waas - Mount Ellen - Patmos Head | 9,592 | 48.504 | 48.581 | 48.709 | -0.205
+6 | Tavaputs - Mount Waas - Patmos Head | 6,228 | 30.419 | 30.352 | 31.622 | -1.203
+7 | Treasury Mountain - Mount Waas - Tavaputs | 9,718 | 49.434 | 49.531 | 49.345 | +0.089
+8 | Uncompahgre - Mount Waas - Tavaputs | 9,089 | 45.382 | 45.494 | 46.152 | -0.770
+9 | Uncompahgre - Mount Waas - Treasury Mountain | 8,898 | 44.997 | 44.951 | 45.184 | -0.187
+10 | Treasury Mountain - Uncompahgre - Tavaputs | 9,527 | 49.049 | 48.988 | 48.378 | +0.671
+11 | Uncompahgre - Mount Ellen - Mount Waas | 7,008 | 36.051 | 36.064 | 35.592 | +0.459
+12 | Mount Ouray - Uncompahgre - Treasury Mountain | 5,032 | 26.144 | 26.159 | 25.554 | +0.590
+13 | Mount Elbert - Uncompahgre - Treasury Mountain | 2,770 | 15.415 | 15.420 | 14.064 | +1.351
+14 | Mount Elbert - Mount Ouray - Treasury Mountain | 2,292 | 13.549 | 13.527 | 11.639 | +1.910
+15 | Mount Ouray - Uncompahgre - Mount Elbert | 4,555 | 24.278 | 24.266 | 23.128 | +1.150
+16 | Bison - Mount Ouray - Mount Elbert | 3,288 | 15.704 | 15.692 | 16.695 | -0.991
+17 | Pikes Peak - Mount Ouray - Mount Elbert | 4,404 | 20.930 | 20.933 | 22.362 | -1.432
+18 | Pikes Peak - Mount Ouray - Bison | 3,177 | 16.406 | 16.471 | 16.130 | +0.276
+19 | Bison - Pikes Peak - Mount Elbert | 2,061 | 11.180 | 11.230 | 10.463 | +0.717
+20 | Plateau - Mount Ouray - Pikes Peak | 3,536 | 18.876 | 18.705 | 17.954 | +0.922
+21 | Divide - Pikes Peak - Bison | 1,521 | 6.960 | 6.770 | 7.721 | -0.761
+22 | Big Springs - Plateau - Pikes Peak | 1,503 | 9.794 | 9.941 | 7.630 | +2.164
+23 | Big Springs - Pikes Peak - Divide | 1,103 | 5.278 | 5.415 | 5.602 | -0.324
+raw: k = 50.8034 "/1e4 km2 +- 0.3557  R = 6,372 +- 22 km  rms 0.969"  | with intercept: c = +0.722 +- 0.413", slope 49.7103 +- 0.7117
+sea level: k = 50.8173 "/1e4 km2 +- 0.3603  R = 6,371 +- 23 km  rms 0.981"  | with intercept: c = +0.713 +- 0.420", slope 49.7392 +- 0.7237
+Schott SE: k = 50.7780 "/1e4 km2 +- 0.0008  R = 6,373 +- 0 km  rms 0.002"  | with intercept: c = -0.002 +- 0.001", slope 50.7806 +- 0.0017
+raw - SE: mean +0.178, sd 0.973, min -1.432, max +2.164
+min raw closure 5.2780000000000005

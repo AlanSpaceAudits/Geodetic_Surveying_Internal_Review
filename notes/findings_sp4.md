@@ -13,6 +13,23 @@ Page = printed page; scan = page of the NOAA PDF. Part I: scan = page + 1. Part 
 - **Nevada series signals** (p. 553, scan 574): "with but few exceptions the horizontal directions and zenith distances were observed upon heliotrope light". 3-inch mirrors sufficed for 80 to 100-mile lines, 4-inch for 100 to 150 miles, 6-inch (15 cm) for the longest line. Call lights of 8 to 12-inch reflectors were "easily discernible with the unaided eye by the heliotropers, even up to distances of 150 statute miles (240 kilometres)".
 - Vertical angle measures "spread over not less than twelve days, at least for the main lines" (same page).
 
+## Claim: "they rarely even can see all the points" (the station adjustment)
+
+- **Station adjustment** (pp. 36-40, scans 37-41): directions observed in series with different circle positions; a least-squares adjustment per station. "In the usual case occurring in practice, in which not all of the signals are observed in each series..." (p. 40). The method exists to combine series in which only some signals were showing. All observations get equal weight (p. 39). No radius enters.
+
+## Claim: "they only give averages and the corrected values beside them"
+
+- **Abstract of directions** (pp. 555-556, scans 576-577), e.g. Tushar 1885, Mount Nebo 1887: per direction, the result of the station adjustment, its probable error (±0.05″ to ±0.12″), the reduction to sea level, the correction from the figure adjustment, and the final value. Probable error of one observation of a direction ±0.58″ to ±0.95″. Observing spans of 2 to 6 weeks per station.
+- True: individual pointings are not printed (they are in the field records). Also true: every correction is printed separately, so the sums can be rebuilt from the station-adjusted directions before any correction.
+
+## Raw closures, Colorado-Utah, 23 triangles (pp. 555-566)
+
+Script: `analysis/sp4_colorado_utah_raw_closures.py`, output `.txt`. Angles from the station-adjusted directions only: no sea-level reduction, no figure adjustment, no spheroid.
+
+- Raw excess 5.28″ to 49.43″ over areas of 1,103 to 9,718 km².
+- Fit excess = k × area through the origin: **R = 6,372 ± 22 km** (rms 0.97″). With the sea-level reduction added: 6,371 ± 23 km.
+- Raw minus Schott's computed excess: mean +0.18″, sd 0.97″, range -1.43″ to +2.16″.
+
 ## Still to read
 
 - Station adjustment, eccentric reductions, phase (pp. 36-46, scans 37-47).
