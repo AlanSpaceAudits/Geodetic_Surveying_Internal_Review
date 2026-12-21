@@ -1,7 +1,77 @@
 # Geodetic Surveying Internal Review
 
-Review of how the angles of large triangulation surveys were observed, corrected and adjusted, read from the survey reports themselves.
+A check of how the angles of the large triangulation surveys were observed, corrected and adjusted, read from the survey reports themselves. Every claim links to the printed page.
 
-- `project_sources/master_source.md`: every source, with full citation and download link.
-- `project_sources/pdf/`: the source volumes.
-- `scripts/`: tools used for the review.
+## Contents
+
+| File | What it is |
+|---|---|
+| `review.html` | The written review. Each quotation carries a citation such as [1, p. 47]; click it to open the cited pages with the passage highlighted in pink and a note on what the page supports. |
+| `World_Triangulation_Map.html` | Interactive map of every transcribed survey (19 surveys, 1,938 triangles). |
+| `Transcontinental_Triangulation_Map.html` | The same map for the U.S. arc of the 39th parallel alone (Schott, 1900), 504 triangles. |
+| `project_sources/master_source.md` | Every source with full citation and download link. |
+| `project_sources/pdf/` | The source volumes. |
+| `analysis/` | Scripts and outputs for the calculations in the review. |
+| `build/`, `sim/` | Builders for the review and the maps. |
+
+Open the HTML files from the repository folder: they load their page images from `build/pages/` and `sim/img/`.
+
+## The maps
+
+### Map and colours
+
+- **Teal triangle:** all three angles measured at their stations; the observed angle sum is used in the fits.
+- **Orange triangle:** one angle not measured. That station sighted one of its two lines from the far end only, so the angle there is the remainder of the other two. No observed sum; not in the fits.
+- **Grey triangle:** no observed sum printed, or left out by the source check (the reason is shown when clicked).
+- **Dashed purple line:** a line sighted from one end only.
+- **Red line:** a base line, a length measured on the ground with bars, rods or tapes.
+- **Dots:** stations.
+- Drag to pan, mouse wheel to zoom.
+
+### Survey list and survey analysis (world map)
+
+Click a survey in the list to zoom to it and open its analysis:
+
+- Counts: triangles drawn, triangles with three measured angles, triangles with an observed sum used.
+- **Excess against area:** every used triangle's observed excess (sum of the three measured angles minus 180°) against its area, with the fit through the origin, excess = area ÷ R², and the radius R it gives with its 1σ uncertainty and rms scatter. A dashed line shows R = 6,371 km for comparison.
+- Observed minus computed excess: mean and range.
+- Distances: shortest, longest and median side; range of computed excess; range of triangle areas.
+- **Base lines:** each measured base of the survey with its length and dates; click one for its record.
+- How the angles were measured, and how the computed excess was found, as stated by the source.
+- The source citation, and a list of any triangles not drawn with the reason (a vertex without a printed position, or placed positions that do not give the printed sides).
+
+### Excess threshold filter (world map)
+
+The **Minimum computed excess** slider drops every triangle whose computed excess is below the value, in all surveys at once. Dropped triangles fade on the map, and every fit, chart and radius in the survey list is recomputed for the triangles left.
+
+### Clicking a triangle
+
+- Status: whether all three angles were measured, the observed and computed excess, and whether it is in the fit.
+- **Angles table:** each corner's printed angle, whether it was measured, the figure-adjustment correction (where printed) and when the station was occupied.
+- **Click a corner:** opens the station's own printed record. For the U.S. arc this is the station abstract page with the station heading and the two direction rows that make that angle highlighted, the two printed directions, their difference and the table angle; where the table's degrees or minutes differ from the station's directions while the seconds agree, the panel says whether the book or the transcription is at fault. For the other surveys it opens the station record pages with the printed values.
+- **Sides table:** each side's length, how the length is known (measured base, inside a base net, or carried through the angles from the named base nets), and whether each end sighted it.
+- **Open the printed page:** the triangle table page with the triangle's rows highlighted.
+- A chart of the survey's excess against area with this triangle marked.
+
+### Clicking a station
+
+Occupation dates, observers, instrument, precision, every direction or angle observed there as printed, a button to the station record page, and links to every triangle at that station. Where a survey prints no coordinates (the Struve Arc), the panel says the map position is computed from the printed sides, for drawing only.
+
+### Clicking a base line
+
+Length as printed, dates, observers, apparatus, probable error, reductions and repeat measures, with its base net drawn on the map and a button to the source pages (for the U.S. arc, Table I on p. 54 with the base's row highlighted and the base's own account).
+
+### Other controls
+
+- **Show only the triangles with a computed angle:** fades every triangle with three measured angles.
+- **Find a station:** type three or more letters to zoom to a station and open it.
+
+## Rebuilding
+
+```
+python3 build/build.py          # review.html
+python3 sim/build_map.py        # Transcontinental_Triangulation_Map.html
+python3 sim/build_world.py      # World_Triangulation_Map.html
+```
+
+The map builders read the transcribed survey data (stations, triangles, station records, bases) and the per-triangle observed sums and areas from the companion data projects.

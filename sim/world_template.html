@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The big triangulations of the world: every triangle, what was measured</title>
+<style>
+:root{--ink:#1d232b;--dim:#5b6573;--rule:#d9dee5;--ok:#2a9d8f;--two:#e07a1f;--base:#c1121f;--pink:rgba(255,105,180,.28);--pinkline:#e0559b}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:14px/1.45 system-ui,sans-serif;color:var(--ink);background:#f4f2ec}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 430px;height:100vh}
+#mapw{position:relative;overflow:hidden;background:#e8eef2}
+svg{width:100%;height:100%;cursor:grab;display:block}svg.drag{cursor:grabbing}
+.land{fill:#f7f5ef;stroke:#b9b4a6;stroke-width:.5;vector-effect:non-scaling-stroke}.state{fill:#f7f5ef;stroke:#b9b4a6;stroke-width:.6;vector-effect:non-scaling-stroke}
+.tri{stroke:#24323f;stroke-width:.5;vector-effect:non-scaling-stroke;cursor:pointer;fill-opacity:.35}
+tr.crow{cursor:pointer}tr.crow:hover{background:#fff6d6}.why table{font-size:13px}
+.tri.ok{fill:var(--ok)}.tri.two{fill:var(--two);fill-opacity:.7}.tri:hover{fill-opacity:.8}
+.tri.sel{stroke:#000;stroke-width:2.2;fill-opacity:.85}.tri.dim{fill-opacity:.06;stroke-opacity:.25}
+.oneway{stroke:#7b2cbf;stroke-width:1.6;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none}
+.base{stroke:var(--base);stroke-width:3.5;vector-effect:non-scaling-stroke;pointer-events:none}.base.sel{stroke:#ffd60a;stroke-width:6}
+.stn{fill:#fff;stroke:#24323f;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}.stn.sel{fill:#ffd60a}
+#legend{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.95);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;max-width:380px}
+#legend h1{font-size:15px;margin:0 0 4px}#legend .row{display:flex;gap:8px;align-items:center;margin:3px 0}
+.sw{width:22px;height:12px;border:1px solid #24323f;display:inline-block;flex:none}
+#legend label{display:flex;gap:6px;align-items:center;margin-top:6px;cursor:pointer}
+#legend input[type=text]{width:100%;margin-top:6px;padding:4px 6px;border:1px solid var(--rule);border-radius:5px}
+#side{overflow:auto;background:#fff;border-left:1px solid var(--rule);padding:14px 16px}
+#side h2{font-size:17px;margin:0 0 2px}#side h3{font-size:14px;margin:16px 0 6px}
+.sub{color:var(--dim);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:4px 0}th,td{border-bottom:1px solid var(--rule);padding:4px 5px;text-align:left;vertical-align:top}
+th{background:#eef1f5;font-weight:600}
+.y{color:#1b7f4a;font-weight:600}.n{color:#b3261e;font-weight:600}
+.box{padding:9px 11px;border-radius:6px;margin:10px 0}.good{background:#eaf6f2;border-left:4px solid var(--ok)}.warn{background:#fdf0e3;border-left:4px solid var(--two)}
+button.pg{background:#1d2733;color:#fff;border:0;border-radius:5px;padding:5px 10px;cursor:pointer;font:13px system-ui;margin-top:6px}
+#chart{width:100%;height:210px;border:1px solid var(--rule);border-radius:6px;margin-top:6px}
+#cw{position:fixed;inset:0;background:rgba(15,20,28,.55);display:none;z-index:50}#cw.on{display:block}
+#frame{position:absolute;inset:3.5vh 4vw;background:#fff;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden}
+#bar{display:flex;align-items:center;gap:12px;padding:9px 14px;background:#1d2733;color:#fff}#bar .sp{flex:1}
+#bar button{background:#33475e;color:#fff;border:1px solid #4d6683;border-radius:5px;padding:4px 11px;cursor:pointer}
+#src{padding:7px 14px;font-size:13px;color:var(--dim);border-bottom:1px solid var(--rule)}
+#pg{flex:1;overflow:auto;padding:16px;display:flex;justify-content:center}
+.pi{position:relative;border:1px solid var(--rule);max-width:900px;width:100%;align-self:flex-start}.pi img{display:block;width:100%}
+.hl{position:absolute;background:var(--pink);outline:1.5px solid var(--pinkline);border-radius:2px}
+.tri.nos{fill:#8d99ae;fill-opacity:.45}.tri.low{fill-opacity:.05;stroke-opacity:.25}
+#slist{max-height:34vh;overflow:auto;margin-top:6px;border-top:1px solid var(--rule)}#slist div{padding:3px 2px;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+#slist div:hover{background:#eef6f2}#slist div.on{background:#d8efe9;font-weight:600}#slist span{color:var(--dim);font-size:12px;white-space:nowrap}
+.kv td:first-child{color:var(--dim);white-space:nowrap}.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}.stat div{background:#f3f5f8;border-radius:6px;padding:6px 8px}.stat b{display:block;font-size:16px}
+</style></head><body>
+<div id="app">
+ <div id="mapw"><svg id="svg"><g id="vp"><g id="gs"></g><g id="gt"></g><g id="gl"></g><g id="gn"></g></g></svg>
+  <div id="legend">
+   <h1>The big triangulations: every triangle</h1>
+   <div class="sub">Click a survey, a triangle, a station or a red base line. Drag to pan, wheel to zoom.</div>
+   <div class="row"><span class="sw" style="background:var(--ok);opacity:.6"></span>three angles measured, observed sum used</div>
+   <div class="row"><span class="sw" style="background:var(--two)"></span>an angle not measured (computed)</div>
+   <div class="row"><span class="sw" style="background:#8d99ae"></span>no observed sum / left out by the source check</div>
+   <div class="row"><span class="sw" style="height:0;border:0;border-top:3px dashed #7b2cbf"></span>line sighted from one end only</div>
+   <div class="row"><span class="sw" style="height:0;border:0;border-top:4px solid var(--base)"></span>base line, measured on the ground</div>
+   <label style="display:block;margin-top:8px">Minimum computed excess: <b id="thv">0″</b><input type="range" id="th" min="0" max="40" step="0.5" value="0" style="width:100%"></label>
+   <div class="sub" id="thn"></div>
+   <label><input type="checkbox" id="only2"> show only the triangles with a computed angle</label>
+   <input type="text" id="q" placeholder="find a station…">
+   <div id="slist"></div>
+  </div>
+ </div>
+ <div id="side"></div>
+</div>
+<div id="cw"><div id="frame"><div id="bar"><b id="ttl"></b><span class="sp"></span><button id="x">Close ✕</button></div><div id="src"></div><div id="pg"></div></div></div>
+<script>
+const D=%DATA%, SV=D.surveys;
+const K=Math.cos(35*Math.PI/180), P=ll=>[ll[1]*K,-ll[0]];
+const NS="http://www.w3.org/2000/svg", el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const svg=document.getElementById("svg"), side=document.getElementById("side"), E=s=>String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const yn=v=>v===true?'<span class="y">yes</span>':v===false?'<span class="n">no</span>':'<span class="sub">no record</span>';
+for(const f of D.world.features){const g=f.geometry,polys=g.type=="Polygon"?[g.coordinates]:g.coordinates;
+ for(const p of polys)for(const r of p)document.getElementById("gs").appendChild(el("path",{class:"land",d:"M"+r.map(c=>P([c[1],c[0]]).join(",")).join("L")+"Z"}));}
+// flatten
+const T=[],S=[],BB=[];SV.forEach((s,si)=>{s.tris.forEach(t=>{t.s=si;T.push(t)});s.stations.forEach(x=>{x.s=si;S.push(x)});s.bases.forEach(b=>{b.s=si;BB.push(b)})});
+const allm=t=>t.corners.every(c=>c.measured);
+let TH=0;const inFit=t=>t.use&&t.raw!=null&&(t.sev??0)>=TH;
+const TE=T.map((t,i)=>{const e=el("polygon",{points:t.ll.map(p=>P(p).join(",")).join(" ")});e.onclick=ev=>{ev.stopPropagation();showTri(i)};document.getElementById("gt").appendChild(e);return e});
+function paint(){const o2=document.getElementById("only2").checked;T.forEach((t,i)=>{const cls=!allm(t)?"two":t.use&&t.raw!=null?"ok":"nos";
+ TE[i].setAttribute("class",`tri ${cls}${(t.sev??0)<TH?" low":""}${o2&&allm(t)?" dim":""}${SEL===i?" sel":""}`)});
+ const n=T.filter(inFit).length;document.getElementById("thn").textContent=`${n} triangles in the fits at this threshold`;}
+// one-way lines
+SV.forEach(sv=>{const seen=new Set();sv.tris.forEach(t=>t.sides.forEach(s=>{const k=[s.a,s.b].sort().join("|");if(seen.has(k))return;seen.add(k);
+ if(!(s.fa===false||s.fb===false))return;const a=t.ll[t.corners.findIndex(c=>c.name==s.a)],b=t.ll[t.corners.findIndex(c=>c.name==s.b)];if(!a||!b)return;
+ const [x1,y1]=P(a),[x2,y2]=P(b);document.getElementById("gl").appendChild(el("line",{class:"oneway",x1,y1,x2,y2}));}))});
+// bases
+const hv=(a,b)=>{const r=Math.PI/180,d=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 2*6371000*Math.asin(Math.sqrt(d))};
+BB.forEach(b=>b.drawn=!!(b.m&&b.ll.every(p=>p&&p[0]!=null)&&Math.abs(hv(b.ll[0],b.ll[1])/b.m-1)<0.05));
+const BE=BB.map((b,i)=>{if(!b.drawn)return el("line",{});const [x1,y1]=P(b.ll[0]),[x2,y2]=P(b.ll[1]);const g=el("line",{x1,y1,x2,y2,stroke:"transparent","stroke-width":14,"vector-effect":"non-scaling-stroke",style:"cursor:pointer"});
+ const l=el("line",{class:"base",x1,y1,x2,y2});g.onclick=l.onclick=ev=>{ev.stopPropagation();showBase(i)};document.getElementById("gl").appendChild(l);document.getElementById("gl").appendChild(g);return l});
+const GN=el("g",{});document.getElementById("gl").appendChild(GN);
+// stations
+const SE=S.map((s,i)=>{const [x,y]=P(s.ll);const c=el("circle",{class:"stn",cx:x,cy:y,r:.035});c.onclick=ev=>{ev.stopPropagation();showStn(i)};document.getElementById("gn").appendChild(c);return c});
+// pan / zoom
+let vb=[-130*K,-62,250*K,75];const setVB=()=>svg.setAttribute("viewBox",vb.join(" "));setVB();
+svg.addEventListener("wheel",e=>{e.preventDefault();const r=svg.getBoundingClientRect(),s=Math.min(vb[2]/r.width,vb[3]/r.height);
+ const mx=vb[0]+(e.clientX-r.left)*s-(r.width*s-vb[2])/2,my=vb[1]+(e.clientY-r.top)*s-(r.height*s-vb[3])/2,f=e.deltaY>0?1.2:1/1.2;
+ vb=[mx-(mx-vb[0])*f,my-(my-vb[1])*f,vb[2]*f,vb[3]*f];setVB();rad();},{passive:false});
+let drag=null;svg.onmousedown=e=>{drag=[e.clientX,e.clientY,vb[0],vb[1]];svg.classList.add("drag")};
+window.onmouseup=()=>{drag=null;svg.classList.remove("drag")};
+window.onmousemove=e=>{if(!drag)return;const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);vb[0]=drag[2]-(e.clientX-drag[0])*s;vb[1]=drag[3]-(e.clientY-drag[1])*s;setVB();};
+function rad(){const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);SE.forEach(c=>c.setAttribute("r",Math.max(s*3.2,.004)));}
+rad();window.onresize=rad;
+function zoomTo(lls){lls=lls.filter(Boolean);const xs=lls.map(p=>P(p)[0]),ys=lls.map(p=>P(p)[1]);const w=Math.max(...xs)-Math.min(...xs),h=Math.max(...ys)-Math.min(...ys),m=Math.max(w/2,h)*1.25+.3;
+ const r=svg.getBoundingClientRect(),asp=r.width/r.height,lg=(document.getElementById("legend").offsetWidth+24)/r.width;
+ let hh=Math.max(h*1.15,w*1.15/asp/(1-lg),.4),ww=hh*asp;const cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;
+ vb=[cx-ww*(lg+(1-lg)/2),cy-hh/2,ww,hh];setVB();rad();}
+// fit through the origin: excess = k area, R = sqrt(rho / k)
+function fit(ts){const a=ts.map(t=>t.area),e=ts.map(t=>t.raw);if(ts.length<2)return null;const saa=a.reduce((s,x)=>s+x*x,0);if(!saa)return null;
+ const k=a.reduce((s,x,i)=>s+x*e[i],0)/saa,res=e.map((v,i)=>v-k*a[i]),sk=Math.sqrt(res.reduce((s,x)=>s+x*x,0)/(ts.length-1)/saa);
+ const R=Math.sqrt(206264.806/k);return {n:ts.length,R,sR:R*sk/(2*k),rms:Math.sqrt(res.reduce((s,x)=>s+x*x,0)/ts.length),k}}
+const fmtR=f=>f?`R = ${Math.round(f.R).toLocaleString("en")} ± ${Math.round(f.sR).toLocaleString("en")} km from ${f.n} triangles, rms ${f.rms.toFixed(2)}″`:"too few triangles at this threshold for a fit";
+function chart(id,ts,hi){const c=document.getElementById(id);if(!c)return;const W=c.clientWidth,H=c.clientHeight,pad=34,f=fit(ts);if(!ts.length){c.innerHTML="";return}
+ const mx=Math.max(...ts.map(x=>x.area))||1,my=Math.max(...ts.map(x=>x.raw),1),mn=Math.min(0,...ts.map(x=>x.raw));
+ const X=a=>pad+a/mx*(W-pad-8),Y=v=>H-pad-(v-mn)/(my-mn)*(H-pad-8);let s=`<line x1="${pad}" y1="${Y(0)}" x2="${W-8}" y2="${Y(0)}" stroke="#999"/><line x1="${pad}" y1="${H-pad}" x2="${pad}" y2="8" stroke="#999"/>`;
+ s+=`<text x="${W/2}" y="${H-6}" font-size="11" text-anchor="middle" fill="#5b6573">area, km² (0 to ${Math.round(mx).toLocaleString("en")})</text><text x="10" y="${H/2}" font-size="11" fill="#5b6573" transform="rotate(-90 10 ${H/2})" text-anchor="middle">observed excess ″ (to ${my.toFixed(1)})</text>`;
+ if(f)s+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(mx)}" y2="${Y(f.k*mx)}" stroke="#e0559b" stroke-width="1.5"/><line x1="${X(0)}" y1="${Y(0)}" x2="${X(mx)}" y2="${Y(206264.806/6371**2*mx)}" stroke="#999" stroke-dasharray="4 3"/>`;
+ for(const u of ts)s+=`<circle cx="${X(u.area)}" cy="${Y(u.raw)}" r="2.4" fill="#2a9d8f" opacity=".65"/>`;
+ if(hi&&hi.raw!=null)s+=`<circle cx="${X(hi.area)}" cy="${Y(hi.raw)}" r="5" fill="#000"/>`;c.innerHTML=s;}
+// page window
+let REF="";
+function openPg(pg,title,note){const pgs=(Array.isArray(pg)?pg:[pg]).filter(p=>p&&p.img);document.getElementById("ttl").textContent=title;document.getElementById("src").innerHTML=REF;
+ document.getElementById("pg").innerHTML=`<div style="display:flex;gap:18px;align-items:flex-start;width:100%;justify-content:center">${note?`<div class="why" style="flex:0 0 330px;font-size:14px;position:sticky;top:0">${note}</div>`:""}<div style="flex:1;max-width:900px">`+
+ (pgs.length?pgs.map(pg=>`<div class="sub" style="margin:4px 0">${typeof pg.page=="number"?"Page "+pg.page:E(pg.page)}${pg.scan?` (scan ${pg.scan})`:""}</div><div class="pi" style="margin-bottom:18px"><img src="${pg.img}">${pg.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>`).join(""):'<div class="sub">No page image for this record.</div>')+`</div></div>`;
+ document.getElementById("cw").classList.add("on");const h=document.querySelector("#pg .hl");if(h)setTimeout(()=>h.scrollIntoView({block:"center"}),80);}
+document.getElementById("x").onclick=()=>document.getElementById("cw").classList.remove("on");
+document.getElementById("cw").onclick=e=>{if(e.target.id=="cw")e.target.classList.remove("on")};
+document.addEventListener("keydown",e=>{if(e.key=="Escape")document.getElementById("cw").classList.remove("on")});
+const refOf=si=>E(SV[si].refs[0]||SV[si].title);
+// survey list
+const med=a=>{a=[...a].sort((x,y)=>x-y);return a.length?a[Math.floor(a.length/2)]:NaN};
+function listSurveys(){document.getElementById("slist").innerHTML=SV.map((s,i)=>{const f=fit(s.tris.filter(inFit));return `<div data-i="${i}" class="${CUR===i?"on":""}">${E(s.title)}<span>${f?Math.round(f.R).toLocaleString("en")+" km":"–"}</span></div>`}).join("");
+ document.querySelectorAll("#slist div").forEach(d=>d.onclick=()=>showSurvey(+d.dataset.i));}
+let CUR=null,SEL=null;
+function showSurvey(si){CUR=si;const s=SV[si];REF=refOf(si);listSurveys();zoomTo(s.tris.flatMap(t=>t.ll).concat(s.bases.flatMap(b=>b.ll)));
+ const used=s.tris.filter(inFit),f=fit(used),sides=s.tris.flatMap(t=>t.sides.map(x=>x.m/1000)),ex=s.tris.map(t=>t.sev).filter(x=>x!=null);
+ const n3=s.tris.filter(allm).length,nUse=s.tris.filter(t=>t.use&&t.raw!=null).length,res=used.map(t=>t.raw-t.sev);
+ side.innerHTML=`<h2>${E(s.title)}</h2><div class="sub">${E(s.years||"")} · ${E(s.region||"")}</div>
+ <div class="stat"><div><b>${s.tris.length}</b>triangles drawn${s.skipped.length?` (${s.skipped.length} more without printed positions)`:""}</div><div><b>${n3}</b>with three measured angles</div><div><b>${nUse}</b>with an observed sum used</div>
+ <div><b>${f?Math.round(f.R).toLocaleString("en"):"–"}</b>R km at ≥ ${TH}″</div><div><b>${f?"±"+Math.round(f.sR):"–"}</b>km (1σ)</div><div><b>${f?f.rms.toFixed(2):"–"}″</b>rms scatter</div></div>
+ <h3>Observed excess against area (triangles with computed excess ≥ ${TH}″)</h3><svg id="chart"></svg>
+ <div class="sub">Pink: fit through the origin, excess = area ÷ R². Dashed grey: R = 6,371 km for comparison. ${fmtR(f)}. Move the slider to drop small triangles.</div>
+ ${res.length?`<div class="sub">Observed minus computed excess: mean ${(res.reduce((a,b)=>a+b,0)/res.length).toFixed(2)}″, from ${Math.min(...res).toFixed(2)}″ to ${Math.max(...res).toFixed(2)}″.</div>`:""}
+ <h3>Distances and excess</h3><table class="kv">
+ <tr><td>Side lengths</td><td>${sides.length?`${Math.min(...sides).toFixed(1)} to ${Math.max(...sides).toFixed(1)} km, median ${med(sides).toFixed(1)} km`:"not printed"}</td></tr>
+ <tr><td>Computed excess</td><td>${ex.length?`${Math.min(...ex).toFixed(2)}″ to ${Math.max(...ex).toFixed(2)}″, median ${med(ex).toFixed(2)}″`:"–"}</td></tr>
+ <tr><td>Triangle areas</td><td>${s.tris.length?`${Math.min(...s.tris.map(t=>t.area)).toFixed(0)} to ${Math.max(...s.tris.map(t=>t.area)).toFixed(0)} km²`:""}</td></tr></table>
+ <h3>Base lines: the measured lengths every side is carried from</h3>
+ ${s.bases.length?`<table><tr><th>Base</th><th>Length</th><th>Measured</th></tr>${s.bases.map(b=>`<tr><td><a href="#" data-b="${BB.indexOf(b)}">${E(b.name)}</a></td><td>${b.m?b.m.toLocaleString("en",{maximumFractionDigits:3})+" m":""}${b.drawn?"":'<div class="sub">not drawn: its end positions do not give its length</div>'}</td><td>${E(b.dates||"")}</td></tr>`).join("")}</table>`:'<div class="sub">No base line transcribed for this survey; its sides are carried from a base or side of a connected survey, as the source states below.</div>'}
+ <h3>How the angles were measured</h3><div>${E(s.angle_status||"")}</div>
+ <h3>How the computed excess was found</h3><div>${E(s.excess_formula||"")}</div>
+ <h3>Source</h3><div>${E(s.summary||"")}</div><ul>${s.refs.map(r=>`<li>${E(r)}</li>`).join("")}</ul>
+ ${s.skipped.length?`<details><summary>${s.skipped.length} triangles not drawn (a vertex has no printed position)</summary><div class="sub">${s.skipped.map(E).join("<br>")}</div></details>`:""}`;
+ side.querySelectorAll("a[data-b]").forEach(a=>a.onclick=e=>{e.preventDefault();showBase(+a.dataset.b)});
+ chart("chart",used,null);}
+function showBase(i){const b=BB[i];REF=refOf(b.s);BE.forEach(e=>e.classList.remove("sel"));BE[i].classList.add("sel");
+ GN.innerHTML="";const pos=b.netll||{};
+ for(const [a,c] of b.net){if(!pos[a]||!pos[c])continue;const [x1,y1]=P(pos[a]),[x2,y2]=P(pos[c]);GN.appendChild(el("line",{x1,y1,x2,y2,stroke:"#c1121f","stroke-width":1.4,"stroke-dasharray":"2 2","vector-effect":"non-scaling-stroke","pointer-events":"none"}));}
+ zoomTo(b.net.flatMap(l=>l.map(n=>pos[n])).concat(b.drawn?b.ll:[]).concat(b.drawn?[]:SV[b.s].tris.flatMap(t=>t.ll)));
+ side.innerHTML=`<h2>${E(b.name)}</h2><div class="sub"><a href="#" id="bs">${E(SV[b.s].title)}</a> · a base line: a length measured on the ground. The triangle sides of this survey are carried from base lengths through the measured angles.</div>
+ <table class="kv">${b.m?`<tr><td>Length</td><td><b>${b.m.toLocaleString("en",{maximumFractionDigits:4})} m</b><div class="sub">${E(b.printed||"")}</div></td></tr>`:""}
+ ${[["Measured",b.dates],["Observers",b.who],["Apparatus",b.app],["Probable error",b.pe],["Reductions",b.red&&(typeof b.red=="string"?b.red:Object.entries(b.red).map(([k,v])=>k+": "+v).join("; "))],["Repeat measures",b.second],["Pages",b.pages]].filter(x=>x[1]).map(([k,v])=>`<tr><td>${k}</td><td>${E(v)}</td></tr>`).join("")}</table>
+ ${b.net.length?`<h3>Its base net</h3><div>${b.net.length} lines (dashed red on the map) connect the base to the main chain.</div>`:""}
+ ${b.cite&&b.cite.length?`<button class="pg" id="bpg">Open the base's pages</button>`:""}`;
+ document.getElementById("bs").onclick=e=>{e.preventDefault();showSurvey(b.s)};
+ const bp=document.getElementById("bpg");if(bp)bp.onclick=()=>openPg(b.cite,b.name,`<b>${E(b.name)}</b><br>${b.m?b.m.toLocaleString("en")+" m":""}${b.dates?", measured "+E(b.dates):""}.`);}
+function showTri(i){const t=T[i],sv=SV[t.s];REF=refOf(t.s);SEL=i;paint();
+ const all=allm(t),used=sv.tris.filter(inFit),f=fit(used);
+ const status=!all?`<div class="box warn">Not all three angles were measured. At <b>${t.corners.filter(c=>!c.measured).map(c=>E(c.name)).join(", ")}</b> the angle is the remainder${t.corners.some(c=>!c.measured&&c.unseen.length)?`: that station did not sight ${t.corners.filter(c=>!c.measured).map(c=>c.unseen.map(E).join(" / ")).join("; ")}`:""}. No observed sum. <b>Not used</b> in the radius fit.</div>`
+  :t.use&&t.raw!=null?`<div class="box ${inFit(t)?"good":"warn"}">All three angles measured. Observed excess ${t.raw.toFixed(3)}″ against a computed ${t.sev!=null?t.sev.toFixed(3)+"″":"–"}. ${inFit(t)?"<b>Used</b> in the radius fit.":`<b>Below the ${TH}″ threshold</b>, left out of the fit.`}</div>`
+  :`<div class="box warn">Three angles listed, but this triangle is not in the fit${t.why?": "+E(t.why):""}.</div>`;
+ side.innerHTML=`<h2>Triangle ${E(t.id)}: ${t.corners.map(c=>E(c.name)).join(", ")}</h2>
+ <div class="sub"><a href="#" id="ts">${E(sv.title)}</a>${t.series&&t.series!=sv.title?" · "+E(t.series):""} · ${E(typeof t.pg.page=="number"?"p. "+t.pg.page:t.pg.page)}</div>${status}
+ <h3>Angles <span class="sub">(click a corner for the station's record)</span></h3><table><tr><th>Corner</th><th>Observed angle</th><th>Measured?</th>${t.corners.some(c=>c.corr)?"<th>Figure corr.</th>":""}<th>Station occupied</th></tr>
+ ${t.corners.map((c,ci)=>`<tr class="crow" data-ci="${ci}"><td><a href="#">${E(c.name)}</a></td><td>${E(c.obs)}</td><td>${c.measured?'<span class="y">yes</span>':'<span class="n">no, computed</span>'}</td>${t.corners.some(c=>c.corr)?`<td>${E(c.corr)}</td>`:""}<td>${c.occupied?'<span class="y">yes</span> <span class="sub">'+E(c.when)+'</span>':'<span class="sub">no record</span>'}</td></tr>`).join("")}</table>
+ <h3>Sides</h3><table><tr><th>Side</th><th>Length</th><th>How the length is known</th><th>Sighted from each end</th></tr>
+ ${t.sides.map(s=>`<tr><td>${E(s.a)} – ${E(s.b)}</td><td>${(+s.m).toLocaleString("en",{maximumFractionDigits:2})} m</td><td>${s.base?'<span class="y">'+E(s.how)+'</span>':E(s.how)}</td><td>${E(s.a)}: ${yn(s.fa)}<br>${E(s.b)}: ${yn(s.fb)}</td></tr>`).join("")}</table>
+ ${t.note?`<div class="sub">Transcription note: ${E(t.note)}</div>`:""}
+ ${t.pg.img?`<button class="pg" id="bpg">Open the printed page</button>`:""}
+ <h3>This survey: observed excess against area</h3><svg id="chart"></svg><div class="sub">${fmtR(f)}. ${inFit(t)?"This triangle is the black dot.":"This triangle is not in the fit."}</div>`;
+ document.getElementById("ts").onclick=e=>{e.preventDefault();showSurvey(t.s)};
+ const bp=document.getElementById("bpg");if(bp)bp.onclick=()=>openPg(t.pg,`${sv.title}: triangle ${t.id}`);
+ side.querySelectorAll("tr.crow").forEach(r=>r.onclick=e=>{e.preventDefault();const c=t.corners[+r.dataset.ci];
+  if(!c.cite){openPg([],`Station ${c.name}`,`No station record transcribed for <b>${E(c.name)}</b>.`);return}
+  const ds=c.cite.dirs;
+  const note=`<b>Angle at ${E(c.name)}</b> in triangle ${E(t.id)}<br>between ${E(ds[0].to)} and ${E(ds[1].to)}.<br><br>As printed at ${E(c.name)}:<table>${ds.map(d=>`<tr><td>${E(d.to)}</td><td>${E(d.v??"not found")}${d.fig?` <span class="sub">figure corr. ${E(d.fig)}, final ${E(d.fin)}</span>`:""}${d.note?`<div class="sub">${E(d.note)}</div>`:""}</td></tr>`).join("")}</table>
+  ${c.cite.diff?`Difference of the two directions: <b>${c.cite.diff}</b>. Observed angle in the triangle table: <b>${E(c.obs)}</b>.`:""}
+  ${c.measured?"":`<div class="n" style="margin-top:6px">This angle was not measured at this station.</div>`}
+  <br><span class="sub">Occupied ${E(c.when||"")}${ds[0].who?". Observer: "+E(ds[0].who):""}</span>`;
+  openPg(c.cite.pages,`Station ${c.name}: record for triangle ${t.id}`,note);});
+ chart("chart",used,inFit(t)?t:null);}
+function showStn(i){const s=S[i];REF=refOf(s.s);SE.forEach(c=>c.classList.remove("sel"));SE[i].classList.add("sel");
+ side.innerHTML=`<h2>${E(s.name)}</h2><div class="sub"><a href="#" id="ss">${E(SV[s.s].title)}</a>${s.series?" · "+E(s.series):""}</div>${s.calcpos?'<div class="sub">No printed latitude and longitude: the position on the map is computed from the printed sides, for drawing only.</div>':""}
+ ${s.when||s.dirs?`<table class="kv"><tr><td>Occupied</td><td>${E(s.when)}</td></tr><tr><td>Observers</td><td>${E(s.who)}</td></tr><tr><td>Instrument</td><td>${E(s.inst)}</td></tr><tr><td>Precision</td><td>${E(s.pe)}</td></tr></table>
+ <h3>Directions or angles observed here</h3><table><tr><th>To</th><th>As printed</th></tr>${(s.dirs||[]).map(d=>`<tr><td>${E(d.to)}</td><td>${E(d.v)}${d.note?'<div class="sub">'+E(d.note)+'</div>':""}</td></tr>`).join("")}</table>
+ ${s.pg?`<button class="pg" id="bpg">Open the station record</button>`:""}`:`<div class="box warn">No station record transcribed.</div>`}
+ <h3>Triangles at this station</h3><div>${T.map((t,j)=>t.s==s.s&&t.corners.some(c=>c.name==s.name)?`<a href="#" data-j="${j}">${E(t.id)}</a>`:"").filter(Boolean).join(" · ")}</div>`;
+ document.getElementById("ss").onclick=e=>{e.preventDefault();showSurvey(s.s)};
+ side.querySelectorAll("a[data-j]").forEach(a=>a.onclick=e=>{e.preventDefault();showTri(+a.dataset.j)});
+ const b=document.getElementById("bpg");if(b)b.onclick=()=>openPg(s.pg,`Station ${s.name}`);}
+// controls
+document.getElementById("th").oninput=e=>{TH=+e.target.value;document.getElementById("thv").textContent=TH+"″";paint();listSurveys();
+ if(CUR!=null&&side.querySelector("#chart")&&side.innerHTML.includes("Base lines: the measured"))showSurvey(CUR);else if(SEL!=null&&side.innerHTML.includes("Triangle "))showTri(SEL);};
+document.getElementById("only2").onchange=paint;
+document.getElementById("q").oninput=e=>{const q=e.target.value.toLowerCase();if(q.length<3)return;const i=S.findIndex(s=>s.name.toLowerCase().includes(q));if(i>=0){zoomTo([S[i].ll]);showStn(i);}};
+paint();listSurveys();zoomTo(T.flatMap(t=>t.ll));
+const all=T.filter(inFit),fa=fit(all);
+side.innerHTML=`<h2>The big triangulations</h2><p>${SV.length} surveys, ${T.length} triangles drawn from the printed tables, ${T.filter(t=>t.use&&t.raw!=null).length} with an observed angle sum used to test the excess against area.</p>
+<p>Click a survey in the list for its analysis: the excess against area and the radius it gives, the base lines its sides hang from, the spread of distances, and how its angles were measured. The slider drops triangles whose computed excess is below the threshold, in every survey at once, and refits.</p>
+<h3>All surveys together</h3><svg id="chart"></svg><div class="sub">${fmtR(fa)}.</div>`;
+chart("chart",all,null);
+</script></body></html>

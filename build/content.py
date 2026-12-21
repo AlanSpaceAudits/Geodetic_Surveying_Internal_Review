@@ -478,7 +478,7 @@ SECTIONS = [
     ]),
     dict(id="map", title="12. Every triangle on the map: which angles were measured", blocks=[
         ("p", "<a href=\"Transcontinental_Triangulation_Map.html\"><b>Open the interactive map</b></a> of all 504 triangles of the "
-              "39th-parallel arc. Click a triangle for its printed angles, whether each was measured, the figure corrections, the "
+              "39th-parallel arc (or <a href=\"World_Triangulation_Map.html\"><b>the world map</b></a> of every transcribed survey). Click a triangle for its printed angles, whether each was measured, the figure corrections, the "
               "observed sum and computed excess, how each side is known and from which ends it was sighted, and the printed page. "
               "Click a station for its occupation dates, observers, instrument and every direction it observed."),
         ("p", "485 triangles have all three angles measured and an observed sum printed. 19 have two. In every one of the 19 the "

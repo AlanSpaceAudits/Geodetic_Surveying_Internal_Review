@@ -231,8 +231,9 @@ print(f"{len(tris)} triangles, {fit['n']} used: R = {Rkm:,.0f} +- {sR:,.0f} km, 
       f"{sum(not c['measured'] for t in tris for c in t['corners'])} unmeasured corners; {len(pages)} page images")
 
 print(len(bases), "base lines")
-states = json.load(open(R / "sim/us_states.json"))
-doc = (R / "sim/map_template.html").read_text()
-doc = doc.replace("%DATA%", json.dumps(dict(tris=tris, stations=stations, bases=bases, fit=fit, states=states,
+if __name__ == "__main__":
+  states = json.load(open(R / "sim/us_states.json"))
+  doc = (R / "sim/map_template.html").read_text()
+  doc = doc.replace("%DATA%", json.dumps(dict(tris=tris, stations=stations, bases=bases, fit=fit, states=states,
                                             ref=SP4["harvard"] + " Available at: " + SP4["url"]), separators=(",", ":")))
-(R / "Transcontinental_Triangulation_Map.html").write_text(doc)
+  (R / "Transcontinental_Triangulation_Map.html").write_text(doc)
