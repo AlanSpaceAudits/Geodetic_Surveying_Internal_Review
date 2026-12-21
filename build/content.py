@@ -410,9 +410,9 @@ SECTIONS = [
               "reflector 4.460 m off seen from 82.8 km (9.33″). The one that differs, 0.12″ at Mulhacén on M'Sabiha, uses "
               "M'Sabiha's projector for Mulhacén (5.636 m, 26.06 grades)."),
         ("verdict", "On the three claims the 1879 memoir holds: night-only observations with the reason stated, every series printed, "
-                    "and a reduction to centre built from measured offsets with no radius in it. The reduction is large here, up to "
-                    "17.5″ on one corner, and the 115″ of the quadrilateral depends on it; recomputed from the printed offsets it "
-                    "comes back to 0.002″ in seven of eight checks and 0.12″ in the eighth."),
+                    "and a reduction to centre built from measured offsets with no radius in it. The reduction, up to 17.5″ on one "
+                    "corner, is plane geometry on offsets measured on the ground; recomputed from the printed offsets it comes back "
+                    "to 0.002″ in seven of eight checks and 0.12″ in the eighth."),
     ]),
     dict(id="gauss", title="9. \"Lights from super far distances in 1820?\" Gauss and the Hanover survey", blocks=[
         ("p", "The light used in the 1820s was the Sun's. Gauss built the heliotrope for the Hanover arc and described it in 1821. "
