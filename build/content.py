@@ -229,6 +229,12 @@ CITES += [
             "direction. Weighted mean ±0.82″ for an angle.")]),
 ]
 
+CITES += [
+    dict(id="wright", src="sp4", label="p. 37", pages=[dict(page=37, find=["See Wright's Treatise on Adjustment of Observations"],
+        why="The station adjustment by least squares: one unknown for each series and one for each direction. The footnote "
+            "cites Wright's Treatise on the Adjustment of Observations (1884), pp. 315-320.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -306,7 +312,7 @@ SECTIONS = [
               "Clarke's spheroid {{se}}. But the triangle tables print it beside the observed excess, the sum of the observed "
               "angles minus 180° {{tri}}. The computed value is the check; the observed value is what the theodolites measured."),
         ("p", "The textbooks the report cites, Clarke's Geodesy and Helmert (1880) for the excess {{se}} and Wright's Treatise "
-              "on the Adjustment of Observations (1884) for the station adjustment {{equal}}, supply formulas for the computation. "
+              "on the Adjustment of Observations (1884) for the station adjustment {{wright}}, supply formulas for the computation. "
               "None of them supplies the observed angles."),
         ("p", "For the Colorado-Utah section, all 23 triangles, the observed excess rebuilt from the station results alone, the "
               "observed excess as printed, and the computed excess:"),
