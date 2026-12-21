@@ -50,3 +50,9 @@ Download point for all five: NOAA Central Library, "Coast and Geodetic Survey Sp
 10. Gerling, C.L. (1839) *Beiträge zur Geographie Kurhessens und der umliegenden Gegenden*. Cassel: Krieger.
     - Download: TIB Hannover, PPN 867444134 (Public Domain Mark 1.0), <https://goobi.tib.eu/viewer/metadata/867444134/1>
     - File: `pdf/1839_Gerling_Beitraege_Geographie_Kurhessens.pdf` (196 MB, kept out of git: over the GitHub file limit)
+
+11. U.S. Coast and Geodetic Survey (1889) *Report of the Superintendent of the U.S. Coast and Geodetic Survey showing the progress of the work during the fiscal year ending with June, 1888*. Washington, DC: Government Printing Office.
+   - Download: NOAA Central Library, <https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs/002_pdf/CSC-0087.PDF>
+   - File: `pdf/1889_USCGS_Annual_Report_1888.pdf` (scan page = report page + 30)
+
+Original field records (not online): U.S. National Archives, Record Group 23, Records of the Coast and Geodetic Survey, "Observations of horizontal and vertical angles" ("GH" series), 1817-1948. Guide: <https://www.archives.gov/research/guide-fed-records/groups/023.html>

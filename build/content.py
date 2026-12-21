@@ -29,7 +29,12 @@ SP7 = dict(id="sp7", n=4, key="sp7", pdf="project_sources/pdf/1902_Schott_Easter
            harvard="Schott, C.A. (1902) <i>The eastern oblique arc of the United States and osculating spheroid</i>. U.S. Coast and "
                    "Geodetic Survey Special Publication No. 7. Washington, DC: Government Printing Office.",
            url="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no71902.pdf")
-SOURCES = [SP4, IP86, GW, SP7]
+AR88 = dict(id="ar88", n=5, key="ar88", pdf="project_sources/pdf/1889_USCGS_Annual_Report_1888.pdf", offsets=[(0, 30)],
+            harvard="U.S. Coast and Geodetic Survey (1889) <i>Report of the Superintendent of the U.S. Coast and Geodetic Survey "
+                    "showing the progress of the work during the fiscal year ending with June, 1888</i>. Washington, DC: Government "
+                    "Printing Office.",
+            url="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs/002_pdf/CSC-0087.PDF")
+SOURCES = [SP4, IP86, GW, SP7, AR88]
 
 CITES = [
     dict(id="sl", src="sp4", label="p. 47", pages=[dict(page=47, find=[
@@ -242,6 +247,19 @@ CITES += [
             "counterclockwise from the Mulhacén reflector, the same sense as the directions.")]),
 ]
 
+CITES += [
+    dict(id="ar_guyot", src="ar88", label="p. 86", pages=[dict(page=86, find=["heliotropers (twelve in number) were posted",
+            "was occupied in completing the records and computations of his field-work"],
+        why="Eimbeck's season of 1887: at Mount Guyot, Utah, signals were built and twelve heliotropers posted before observing "
+            "began; in the winter he completed the records and computations of the field work.")]),
+    dict(id="ar_arch", src="ar88", label="p. 143", pages=[dict(page=143, find=["619 volumes and 1 package of geodetic observations"],
+        why="Archives and Library report for the year to June 1888: 619 volumes of geodetic observations and 224 cahiers of "
+            "geodetic computations were registered in the Survey's archives in that one year.")]),
+    dict(id="capemay", src="sp4", label="p. 357", pages=[dict(page=357, find=["Cape May Light-house, Cape May County", "Computed value"],
+        why="Cape May Light-House, occupied June 30 to July 19, 1896. The direction to Mahon is printed as 93° 53′ with no observed "
+            "seconds; the final value carries an asterisk: \"Computed value.\" Mahon was sighted from the other end only.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -257,7 +275,7 @@ SECTIONS = [
                  '<tr><td>Light seen from 3,000 km</td><td>Not supported. Longest lines about 240 km, on heliotropes with the mirror size stated.</td><td><a href="#lights">6</a></td></tr>'
                  '<tr><td>Averages within a tolerance window</td><td>Not supported. All series with equal weight in a least-squares solution; rejected values are printed and marked.</td><td><a href="#tolerance">7</a></td></tr>'
                  '<tr><td>Lights in 1820</td><td>Not supported. Sunlight from small mirrors (heliotrope, 1821); Gauss printed every angle and misclosure.</td><td><a href="#gauss">9</a></td></tr>'
-                 '<tr><td>Corrected values beside the observed</td><td>True. The final angles are adjusted to close on the computed excess (up to 2.31″ per triangle). The observed values are printed beside them and carry the excess on their own.</td><td><a href="#effects">11</a></td></tr><tr><td>Our 1879 work</td><td>Night projectors, all series printed. Reduction to centre up to 17.5″, no R in it; recomputed from the printed offsets to 0.002″ in 7 of 8 checks.</td><td><a href="#spain">8</a></td></tr></table>'),
+                 '<tr><td>Corrected values beside the observed</td><td>True. The final angles are adjusted to close on the computed excess (up to 2.31″ per triangle). The observed values are printed beside them and carry the excess on their own.</td><td><a href="#effects">11</a></td></tr><tr><td>Connected triangles to points they could not see</td><td>Not supported. 19 of 504 triangles have one angle computed because one line was sighted from the far end only; the print marks each, and none is in the fit.</td><td><a href="#map">12</a></td></tr><tr><td>Our 1879 work</td><td>Night projectors, all series printed. Reduction to centre up to 17.5″, no R in it; recomputed from the printed offsets to 0.002″ in 7 of 8 checks.</td><td><a href="#spain">8</a></td></tr></table>'),
     ]),
     dict(id="claims", title="1. The claims", blocks=[
         ("p", "The claims under review were made in a Discord discussion of the spherical excess in the 1879 Spain-Algeria "
@@ -310,6 +328,11 @@ SECTIONS = [
               "figure adjustment or any spheroid. Done for the 23 triangles of the Colorado-Utah section (pp. 555-566):"),
         ("p", "**Raw excess 5.28″ to 49.43″, rising with area. Fitting excess = area ÷ R² gives R = 6,372 ± 22 km.** Adding the "
               "sea-level reduction changes no triangle sum by more than 0.19″ (R = 6,371 ± 23 km)."),
+        ("p", "The field books themselves went to the Survey's archives: in the year to June 1888 alone, 619 volumes of geodetic "
+              "observations were registered there {{ar_arch}}, and observers spent the winter completing the records of the season's "
+              "field work {{ar_guyot}}. They are now held by the U.S. National Archives in Record Group 23, Records of the Coast and "
+              "Geodetic Survey, series \"Observations of horizontal and vertical angles\" (GH series), 1817-1948. No scanned copy "
+              "of those volumes has been found online."),
         ("verdict", "True that the individual pointings are not printed; they are in the original field records. Not true that only "
                     "corrected values are given: the uncorrected station result and every correction are printed side by side, and the "
                     "uncorrected values alone give the excess and a radius of 6,372 ± 22 km."),
@@ -452,5 +475,19 @@ SECTIONS = [
         ("verdict", "Where the claim and the record overlap: the final adjusted angles are made to close on the computed excess, so "
                     "the printed final values carry the spheroid. The observed values do not. They are printed in their own column, "
                     "and before any adjustment they already sum to 5″ to 49″ over 180° in step with the areas."),
+    ]),
+    dict(id="map", title="12. Every triangle on the map: which angles were measured", blocks=[
+        ("p", "<a href=\"Transcontinental_Triangulation_Map.html\"><b>Open the interactive map</b></a> of all 504 triangles of the "
+              "39th-parallel arc. Click a triangle for its printed angles, whether each was measured, the figure corrections, the "
+              "observed sum and computed excess, how each side is known and from which ends it was sighted, and the printed page. "
+              "Click a station for its occupation dates, observers, instrument and every direction it observed."),
+        ("p", "485 triangles have all three angles measured and an observed sum printed. 19 have two. In every one of the 19 the "
+              "station at the third corner was occupied, but one of its two lines was sighted from the far end only, so the print "
+              "gives that direction in degrees and minutes with no observed seconds. At Cape May Light-House the final value is "
+              "footnoted \"Computed value\" {{capemay}}. At Wheeler Peak, Pilot Peak was not sighted, and triangle 10-35 prints "
+              "\"....\" in that corner {{longest}}. The Eastern Oblique Arc report counts such triangles openly: \"including those "
+              "few triangles of which but two angles were measured\" {{e_235}}."),
+        ("verdict", "Those 19 triangles have no observed sum and none of them is in the radius fit. Dropping them changes nothing: "
+                    "the 485 triangles with three measured angles give R = 6,381 ± 18 km."),
     ]),
 ]
