@@ -13,7 +13,7 @@ tr.crow{cursor:pointer}tr.crow:hover{background:#fff6d6}.why table{font-size:13p
 .tri.ok{fill:var(--ok)}.tri.two{fill:var(--two);fill-opacity:.7}.tri:hover{fill-opacity:.8}
 .tri.sel{stroke:#000;stroke-width:2.2;fill-opacity:.85}.tri.dim{fill-opacity:.06;stroke-opacity:.25}
 .oneway{stroke:#7b2cbf;stroke-width:1.6;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none}
-.base{stroke:var(--base);stroke-width:3.5;vector-effect:non-scaling-stroke;pointer-events:none}
+.base{stroke:var(--base);stroke-width:3.5;vector-effect:non-scaling-stroke;pointer-events:none}.base.sel{stroke:#ffd60a;stroke-width:6}
 .stn{fill:#fff;stroke:#24323f;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}.stn.sel{fill:#ffd60a}
 #legend{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.95);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;max-width:380px}
 #legend h1{font-size:15px;margin:0 0 4px}#legend .row{display:flex;gap:8px;align-items:center;margin:3px 0}
@@ -73,8 +73,24 @@ D.tris.forEach(t=>t.sides.forEach(s=>{const k=[s.a,s.b].sort().join("|");if(seen
  const [x1,y1]=P(a),[x2,y2]=P(b);
  if(s.base)document.getElementById("gl").appendChild(el("line",{class:"base",x1,y1,x2,y2}));
  else if(s.fa===false||s.fb===false)document.getElementById("gl").appendChild(el("line",{class:"oneway",x1,y1,x2,y2}));}));
-for(const b of D.bases){const [x1,y1]=P(b.ll[0]),[x2,y2]=P(b.ll[1]);const l=el("line",{class:"base",x1,y1,x2,y2});
- const tt=el("title",{});tt.textContent=`${b.name}: ${b.m.toLocaleString("en")} m, measured with ${b.app}`;l.appendChild(tt);l.style.pointerEvents="stroke";document.getElementById("gl").appendChild(l);}
+const BE=[];
+D.bases.forEach((b,i)=>{const [x1,y1]=P(b.ll[0]),[x2,y2]=P(b.ll[1]);const g=el("line",{x1,y1,x2,y2,stroke:"transparent","stroke-width":14,"vector-effect":"non-scaling-stroke",style:"cursor:pointer"});
+ const l=el("line",{class:"base",x1,y1,x2,y2});g.onclick=l.onclick=ev=>{ev.stopPropagation();showBase(i)};BE.push(l);
+ document.getElementById("gl").appendChild(l);document.getElementById("gl").appendChild(g);});
+const GN=el("g",{});document.getElementById("gl").appendChild(GN);
+function showBase(i){const b=D.bases[i];BE.forEach(e=>e.classList.remove("sel"));BE[i].classList.add("sel");
+ const pos=b.netll;GN.innerHTML="";
+ for(const [a,c] of b.net){if(!pos[a]||!pos[c])continue;const [x1,y1]=P(pos[a]),[x2,y2]=P(pos[c]);GN.appendChild(el("line",{x1,y1,x2,y2,stroke:"#c1121f","stroke-width":1.4,"stroke-dasharray":"2 2","vector-effect":"non-scaling-stroke","pointer-events":"none"}));}
+ zoomTo(b.net.flatMap(l=>l.map(n=>pos[n])).filter(Boolean).concat(b.ll));
+ side.innerHTML=`<h2>${E(b.name)}</h2><div class="sub">A base line: a length measured on the ground. Every triangle side in the arc is carried from these lengths through the measured angles.</div>
+ <table><tr><th>Length</th><td><b>${b.m.toLocaleString("en",{maximumFractionDigits:4})} m</b><div class="sub">${E(b.printed||"")}</div></td></tr>
+ <tr><th>Measured</th><td>${E(b.dates)}</td></tr><tr><th>Observers</th><td>${E(b.who)}</td></tr><tr><th>Apparatus</th><td>${E(b.app)}</td></tr>
+ ${b.pe?`<tr><th>Probable error</th><td>${E(b.pe)}</td></tr>`:""}${b.red?`<tr><th>Reductions</th><td>${E(typeof b.red=="string"?b.red:Object.entries(b.red).map(([k,v])=>k+": "+v).join("; "))}</td></tr>`:""}
+ ${b.second?`<tr><th>Repeat measures</th><td>${E(b.second)}</td></tr>`:""}
+ <tr><th>Pages</th><td>Schott (1900), ${E(b.pages)}</td></tr></table>
+ <h3>Its base net</h3><div>${b.net.length} lines (dashed red on the map) connect the base to the main chain. The net is adjusted first, on its own; the lengths of its outer lines are then held fixed in the main triangulation.</div>
+ <button class="pg" id="bpg">Open Table I (p. 54) and the base's pages</button>`;
+ document.getElementById("bpg").onclick=()=>openPg(b.cite,`[1] ${b.name}`,`<b>${E(b.name)}</b><br>${b.m.toLocaleString("en")} m, measured ${E(b.dates)}.<br><br>Table I (p. 54) lists every base with its apparatus and length; the next page is the base's own account.`);}
 // stations
 const SE={};
 D.stations.forEach((s,i)=>{const [x,y]=P(s.ll);const c=el("circle",{class:"stn",cx:x,cy:y,r:.035});c.onclick=ev=>{ev.stopPropagation();showStn(i)};SE[s.name]=c;document.getElementById("gn").appendChild(c);});
@@ -116,7 +132,7 @@ function showTri(i){const t=D.tris[i];if(SEL!=null)TE[SEL].classList.remove("sel
  <h3>Angles</h3><table><tr><th>Corner</th><th>Observed angle</th><th>Measured?</th><th>Figure corr.</th><th>Station occupied</th></tr>
  ${t.corners.map((c,ci)=>`<tr class="crow" data-ci="${ci}" title="Click for the station's printed directions"><td><a href="#">${E(c.name)}</a></td><td>${E(c.obs)}</td><td>${c.measured?'<span class="y">yes</span>':'<span class="n">no, computed</span>'}</td><td>${E(c.corr)}</td><td>${c.occupied?'<span class="y">yes</span> <span class="sub">'+E(c.when)+'</span>':'<span class="sub">no abstract</span>'}</td></tr>`).join("")}</table>
  <h3>Sides</h3><table><tr><th>Side</th><th>Length</th><th>How the length is known</th><th>Sighted from each end</th></tr>
- ${t.sides.map(s=>`<tr><td>${E(s.a)} – ${E(s.b)}</td><td>${s.m.toLocaleString("en",{maximumFractionDigits:2})} m</td><td>${s.base?'<span class="y">measured</span> '+E(s.base):'computed from the base lines through the measured angles'}</td><td>${E(s.a)}: ${yn(s.fa)}<br>${E(s.b)}: ${yn(s.fb)}</td></tr>`).join("")}</table>
+ ${t.sides.map(s=>`<tr><td>${E(s.a)} – ${E(s.b)}</td><td>${s.m.toLocaleString("en",{maximumFractionDigits:2})} m</td><td>${s.base?'<span class="y">'+E(s.how)+'</span>':E(s.how)}</td><td>${E(s.a)}: ${yn(s.fa)}<br>${E(s.b)}: ${yn(s.fb)}</td></tr>`).join("")}</table>
  ${t.note?`<div class="sub">Transcription note: ${E(t.note)}</div>`:""}
  <button class="pg" id="bpg">Open p. ${t.pg.page}</button>
  <h3>Observed excess against area, all ${D.fit.n} used triangles</h3><svg id="chart"></svg>
@@ -153,7 +169,7 @@ function showStn(i){const s=D.stations[i];document.querySelectorAll(".stn.sel").
 svg.onclick=()=>{};
 side.innerHTML=`<h2>Every triangle of the 39th-parallel arc</h2><p>${D.tris.length} triangles from the printed tables. ${nOK} have all three angles measured at their stations and an observed sum printed beside the computed excess; these are the triangles used to test the excess against area.</p>
 <p>${D.tris.length-nOK} have only two angles measured. In every one, the station at the third corner sighted one of its two lines from the far end only, and the print gives that direction in degrees and minutes only (at Cape May Light-House it is footnoted "Computed value", p. 357). These triangles have no observed sum and are left out.</p>
-<p>Every side except the base lines (red, ${D.bases.length} of them, measured with bars, rods or tapes) is computed from the measured bases through the measured angles. Hover a base line for its length and apparatus.</p>
+<p>Every side except the base lines (red, ${D.bases.length} of them, measured with bars, rods or tapes) is computed from the measured bases through the measured angles. Click a base line for its record.</p>
 <h3>Observed excess against area</h3><svg id="chart"></svg><div class="sub">R = ${Math.round(D.fit.R).toLocaleString("en")} ± ${Math.round(D.fit.sR)} km from ${D.fit.n} triangles, rms ${D.fit.rms.toFixed(2)}″.</div>`;
 chart(null);
 </script></body></html>

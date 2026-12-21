@@ -64,10 +64,11 @@ def lines_of(scan):
             L.append([(w[2] + w[4]) / 2, [w]])
     return [sorted(l[1], key=lambda w: w[1]) for l in L]
 
-def has(line, name):
+def has(line, name, strict=False):
     toks = [B.norm(t) for t in name.split() if B.norm(t)]
     ln = [w[0] for w in line]
-    return any(all(i + j < len(ln) and B._sim(ln[i + j], t) for j, t in enumerate(toks)) for i in range(len(ln)))
+    eq = lambda a, t: a == t if strict and len(t) <= 5 else B._sim(a, t)
+    return any(all(i + j < len(ln) and eq(ln[i + j], t) for j, t in enumerate(toks)) for i in range(len(ln)))
 
 def row_boxes(p, station, targets):
     """boxes: the station heading (name ... County) and the full rows of the target directions inside that station's block"""
@@ -145,6 +146,32 @@ def page(p, finds):
         pages[key] = dict(page=p, scan=scan, img=f"build/pages/{img.name}", boxes=boxes)
     return pages[key]
 
+def row_page(p_, name):
+    """page with the first text line naming `name` highlighted across its full width"""
+    L = lines_of(B.scan_of(SP4, p_))
+    r = next((l for l in L if has(l, name, True)), None)
+    bx = [[round(min(w[1] for w in r), 4), round(min(w[2] for w in r), 4), round(max(w[3] for w in r), 4), round(max(w[4] for w in r), 4)]] if r else []
+    return dict(page(p_, []), boxes=bx)
+
+BREC = [b for b in json.load(open(SRC.parent / "bases/bases.json"))["records"] if b.get("survey") == "us39n" and b.get("type") == "base"]
+bases = []
+for b in BREC:
+    pr = [int(x) for x in re.findall(r"\d+", " ".join(b.get("pages") or []))]
+    first = pr[1] if len(pr) > 1 else (pr[0] if pr else None)
+    bases.append(dict(name=b["name"], ll=[[e["lat"], e["lon"]] for e in b["ends"]], m=b["length_m"], printed=b.get("length_printed"),
+                      app=b.get("apparatus"), dates=b.get("dates"), who=b.get("observers"), pe=b.get("probable_error_printed"),
+                      red=b.get("reductions"),
+                      second="; ".join(f"{x.get('apparatus')}: {x.get('length_printed') or 'partial'}" for x in b.get("second_measurements") or []) if isinstance(b.get("second_measurements"), list) else b.get("second_measurements"), pages=", ".join(b.get("pages") or []),
+                      net=[[canon(x) for x in l] for l in b.get("net_lines") or []],
+                      netll={canon(x["name"]): [x["lat"], x["lon"]] for x in b.get("net_stations") or []},
+                      cite=[row_page(54, b["name"].replace(" Base", ""))] + ([row_page(first, b["name"])] if first else [])))
+NETLINE = {frozenset(l): b["name"] for b in bases for l in b["net"]}
+LON = sorted((sum(e[1] for e in b["ll"]) / 2, b["name"]) for b in bases)
+def bracket(lls):
+    """the base nets east and west of a triangle along the chain"""
+    x = sum(p[1] for p in lls) / 3
+    west = [n for lo, n in LON if lo <= x]; east = [n for lo, n in LON if lo > x]
+    return (west[-1] if west else None), (east[0] if east else None)
 tris, used_area, used_ex = [], [], []
 for t in full:
     sec = t["section"].split(".")[0]; tid = f"{sec}-{t['no']}"
@@ -164,7 +191,12 @@ for t in full:
     for k, m in t["sides_m"].items():
         p, q = k.split("-", 1) if k.count("-") == 1 else next((k[:i], k[i + 1:]) for i in range(len(k)) if k[i] == "-" and k[:i] in t["vertices"])
         bs = BASE.get(frozenset((canon(p), canon(q))))
-        sides.append(dict(a=p, b=q, m=m, base=bs and f"{bs['base']}: {bs['apparatus'].split(' (')[0]}",
+        net = NETLINE.get(frozenset((canon(p), canon(q))))
+        w_, e_ = bracket(ll)
+        how = (f"measured: {bs['base']}, {bs['apparatus'].split(' (')[0]}" if bs else
+               f"in the {net} net: computed from the {net} through the net's measured angles" if net else
+               f"carried through the measured angles from the base nets at the ends of this section: {e_ or '-'} (east) and {w_ or '-'} (west)")
+        sides.append(dict(a=p, b=q, m=m, base=bool(bs), how=how,
                           fa=LINE.get((canon(p), canon(q))), fb=LINE.get((canon(q), canon(p)))))
     use = bool(r.get("use"))
     if use:
@@ -198,8 +230,6 @@ fit = dict(n=len(used_area), R=Rkm, sR=sR, rms=math.sqrt(sum(x * x for x in res)
 print(f"{len(tris)} triangles, {fit['n']} used: R = {Rkm:,.0f} +- {sR:,.0f} km, rms {fit['rms']:.2f}\"; "
       f"{sum(not c['measured'] for t in tris for c in t['corners'])} unmeasured corners; {len(pages)} page images")
 
-bases = [dict(name=b["name"], ll=[[e["lat"], e["lon"]] for e in b["ends"]], m=b["length_m"], app=b["apparatus"].split(" (")[0])
-         for b in json.load(open(SRC.parent / "bases/bases.json"))["records"] if b.get("survey") == "us39n" and len(b.get("ends", [])) == 2]
 print(len(bases), "base lines")
 states = json.load(open(R / "sim/us_states.json"))
 doc = (R / "sim/map_template.html").read_text()
