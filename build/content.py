@@ -63,6 +63,17 @@ CITES = [
                  "of a direction: ±0.58″ to ±0.95″.")]),
 ]
 
+CITES += [
+    dict(id="tri", src="sp4", label="pp. 564-566", pages=[
+        dict(page=564, find=["Adjusted triangles, Colorado and Utah", "Observed angles"],
+             why="The triangle table. For each triangle: the observed angles (from the station results above, reduced to sea level), "
+                 "the corrections from the figure adjustment, the adjusted spherical angles and the computed spherical excess. "
+                 "Under each triangle: the observed excess (sum of the observed angles minus 180°) and the computed excess side by side. "
+                 "Triangle 1, Wasatch, Tushar and Mount Nebo: observed 22.325″, computed 21.643″."),
+        dict(page=565, find=["Uncompahgre"], why="Triangles 9 to 17 of the Colorado-Utah section, same layout."),
+        dict(page=566, find=["Big Springs"], why="Triangles 18 to 23, ending at Big Springs, Pikes Peak and Divide.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -123,5 +134,18 @@ SECTIONS = [
         ("verdict", "True that the individual pointings are not printed; they are in the original field records. Not true that only "
                     "corrected values are given: the uncorrected station result and every correction are printed side by side, and the "
                     "uncorrected values alone give the excess and a radius of 6,372 ± 22 km."),
+    ]),
+    dict(id="manual", title="5. \"They literally just calculated it based on the geodetic manual\"", blocks=[
+        ("p", "The computed spherical excess does come from the textbook formula: Legendre's theorem with the radii of curvature of "
+              "Clarke's spheroid {{se}}. But the triangle tables print it beside the observed excess, the sum of the observed "
+              "angles minus 180° {{tri}}. The computed value is the check; the observed value is what the theodolites measured."),
+        ("p", "For the Colorado-Utah section, all 23 triangles, the observed excess rebuilt from the station results alone, the "
+              "observed excess as printed, and the computed excess:"),
+        ("html", '<table class="t"><tr><th>No.</th><th>Triangle</th><th>Area km²</th><th>Raw excess″<br><small>station results only</small></th><th>Printed observed excess″<br><small>after sea-level reduction</small></th><th>Computed excess″</th><th>Raw − computed″</th></tr><tr><td>1</td><td>Wasatch, Tushar, Mount Nebo</td><td>4,263</td><td>22.353</td><td>22.325</td><td>21.643</td><td>+0.710</td></tr><tr><td>2</td><td>Mount Ellen, Tushar, Wasatch</td><td>6,761</td><td>34.078</td><td>34.111</td><td>34.332</td><td>-0.254</td></tr><tr><td>3</td><td>Patmos Head, Wasatch, Mount Nebo</td><td>4,364</td><td>22.448</td><td>22.417</td><td>22.153</td><td>+0.295</td></tr><tr><td>4</td><td>Patmos Head, Mount Ellen, Wasatch</td><td>6,607</td><td>32.475</td><td>32.472</td><td>33.549</td><td>-1.074</td></tr><tr><td>5</td><td>Mount Waas, Mount Ellen, Patmos Head</td><td>9,592</td><td>48.504</td><td>48.581</td><td>48.709</td><td>-0.205</td></tr><tr><td>6</td><td>Tavaputs, Mount Waas, Patmos Head</td><td>6,228</td><td>30.419</td><td>30.352</td><td>31.622</td><td>-1.203</td></tr><tr><td>7</td><td>Treasury Mountain, Mount Waas, Tavaputs</td><td>9,718</td><td>49.434</td><td>49.531</td><td>49.345</td><td>+0.089</td></tr><tr><td>8</td><td>Uncompahgre, Mount Waas, Tavaputs</td><td>9,089</td><td>45.382</td><td>45.494</td><td>46.152</td><td>-0.770</td></tr><tr><td>9</td><td>Uncompahgre, Mount Waas, Treasury Mountain</td><td>8,898</td><td>44.997</td><td>44.951</td><td>45.184</td><td>-0.187</td></tr><tr><td>10</td><td>Treasury Mountain, Uncompahgre, Tavaputs</td><td>9,527</td><td>49.049</td><td>48.988</td><td>48.378</td><td>+0.671</td></tr><tr><td>11</td><td>Uncompahgre, Mount Ellen, Mount Waas</td><td>7,008</td><td>36.051</td><td>36.064</td><td>35.592</td><td>+0.459</td></tr><tr><td>12</td><td>Mount Ouray, Uncompahgre, Treasury Mountain</td><td>5,032</td><td>26.144</td><td>26.159</td><td>25.554</td><td>+0.590</td></tr><tr><td>13</td><td>Mount Elbert, Uncompahgre, Treasury Mountain</td><td>2,770</td><td>15.415</td><td>15.420</td><td>14.064</td><td>+1.351</td></tr><tr><td>14</td><td>Mount Elbert, Mount Ouray, Treasury Mountain</td><td>2,292</td><td>13.549</td><td>13.527</td><td>11.639</td><td>+1.910</td></tr><tr><td>15</td><td>Mount Ouray, Uncompahgre, Mount Elbert</td><td>4,555</td><td>24.278</td><td>24.266</td><td>23.128</td><td>+1.150</td></tr><tr><td>16</td><td>Bison, Mount Ouray, Mount Elbert</td><td>3,288</td><td>15.704</td><td>15.692</td><td>16.695</td><td>-0.991</td></tr><tr><td>17</td><td>Pikes Peak, Mount Ouray, Mount Elbert</td><td>4,404</td><td>20.930</td><td>20.933</td><td>22.362</td><td>-1.432</td></tr><tr><td>18</td><td>Pikes Peak, Mount Ouray, Bison</td><td>3,177</td><td>16.406</td><td>16.471</td><td>16.130</td><td>+0.276</td></tr><tr><td>19</td><td>Bison, Pikes Peak, Mount Elbert</td><td>2,061</td><td>11.180</td><td>11.230</td><td>10.463</td><td>+0.717</td></tr><tr><td>20</td><td>Plateau, Mount Ouray, Pikes Peak</td><td>3,536</td><td>18.876</td><td>18.705</td><td>17.954</td><td>+0.922</td></tr><tr><td>21</td><td>Divide, Pikes Peak, Bison</td><td>1,521</td><td>6.960</td><td>6.770</td><td>7.721</td><td>-0.761</td></tr><tr><td>22</td><td>Big Springs, Plateau, Pikes Peak</td><td>1,503</td><td>9.794</td><td>9.941</td><td>7.630</td><td>+2.164</td></tr><tr><td>23</td><td>Big Springs, Pikes Peak, Divide</td><td>1,103</td><td>5.278</td><td>5.415</td><td>5.602</td><td>-0.324</td></tr></table>'),
+        ("p", "The observed sums follow the computed excess triangle by triangle, from 5″ in the smallest triangle to 49″ in the "
+              "largest, with a scatter of about 1″ (rms 0.97″). A formula fills in the computed column; it cannot make 23 sets of "
+              "measured angles each come out 5″ to 49″ over 180° in proportion to their areas."),
+        ("verdict", "Not supported. The excess formula gives the comparison column. The observed angles are printed beside it, they "
+                    "carry the excess themselves, and the two columns agree to about one second."),
     ]),
 ]

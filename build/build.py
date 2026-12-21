@@ -146,7 +146,7 @@ def build():
             t = re.sub(r"\{\{([^}]+)\}\}", cite_html, t)
             t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
             body.append({"p": f"<p>{t}</p>", "q": f'<blockquote>{t}</blockquote>', "claim": f'<div class="claim">{t}</div>',
-                         "verdict": f'<div class="verdict">{t}</div>', "h3": f"<h3>{t}</h3>"}[blk[0]])
+                         "verdict": f'<div class="verdict">{t}</div>', "h3": f"<h3>{t}</h3>", "html": blk[1]}[blk[0]])
         body.append("</section>")
     refs = "".join(f'<li id="ref{s["n"]}">{s["harvard"]} Available at: <a href="{E(s["url"])}">{E(s["url"])}</a></li>' for s in sorted(C.SOURCES, key=lambda s: s["n"]))
     toc = "".join(f'<li><a href="#{s["id"]}">{E(s["title"])}</a></li>' for s in C.SECTIONS)
