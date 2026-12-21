@@ -242,7 +242,7 @@ RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: stat
 
 SECTIONS = [
     dict(id="summary", title="Findings at a glance", blocks=[
-        ("html", '<table class="t"><tr><th>Claim</th><th>Finding</th><th>Section</th></tr>'
+        ("html", '<table class="t s"><tr><th>Claim</th><th>Finding</th><th>Section</th></tr>'
                  '<tr><td>Insane corrections assuming the r value</td><td>Not supported. The one shape correction to the angles is the sea-level reduction, 0.02″ average. R sets only the computed comparison value.</td><td><a href="#r">2</a></td></tr>'
                  '<tr><td>They rarely can see all the points</td><td>Partly true, stated in the report. Broken series are observed again and combined; nothing is filled in.</td><td><a href="#see">3</a></td></tr>'
                  '<tr><td>Raw measurements not provided</td><td>Pointings: not printed in the 1900 report (2 of 152 series as an example). Station results and every correction: printed side by side. The 1879 memoir prints every series.</td><td><a href="#raw">4</a>, <a href="#tolerance">7</a>, <a href="#spain">8</a></td></tr>'
