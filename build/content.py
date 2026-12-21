@@ -19,7 +19,12 @@ IP86 = dict(id="ip86", n=2, key="ip86", pdf="project_sources/pdf/1886_Ibanez_Per
             harvard="Ibáñez, C. and Perrier, F. (1886) <i>Jonction géodésique et astronomique de l'Algérie avec l'Espagne, exécutée en "
                     "commun en 1879</i>. Paris: Imprimerie nationale.",
             url="https://gallica.bnf.fr/ark:/12148/bpt6k317496c")
-SOURCES = [SP4, IP86]
+GW = dict(id="gw", n=3, key="gw", pdf="project_sources/pdf/1903_Gauss_Werke_Bd09_Geodaesie.pdf", lang="deu", dpi=150,
+          offsets=[(0, 7)],
+          harvard="Gauss, C.F. (1903) <i>Werke, Band IX: Geodäsie</i>. Edited by L. Krüger. Göttingen: Königliche Gesellschaft der "
+                  "Wissenschaften.",
+          url="https://gdz.sub.uni-goettingen.de/id/PPN23601515X")
+SOURCES = [SP4, IP86, GW]
 
 CITES = [
     dict(id="sl", src="sp4", label="p. 47", pages=[dict(page=47, find=[
@@ -182,12 +187,48 @@ CITES += [
             "and reduced to the centre (48.797″, 34.066″). Tetica, M'Sabiha and Filhaoussen print the same pair on pp. 62, 75 and 85.")]),
 ]
 
+CITES += [
+    dict(id="g_helio", src="gw", label="pp. 461-463", pages=[
+        dict(page=461, find=["Die Messungen bei Nacht mit Hülfe Argandscher Lampen sind zwar diesen Fehlern nicht unterworfen"],
+             why="Göttingische gelehrte Anzeigen, 9 August 1821. Tower signals are hard to see and point at over great distances; "
+                 "night measures on Argand lamps avoid that but are impractical on remote mountains."),
+        dict(page=462, find=["dass das von einem nur sehr kleinen Planspiegel reflectirte Sonnenlicht auch in den allergrössten Entfernungen",
+                             "den Namen eines Heliotrops zu führen"],
+             why="Gauss's answer: sunlight reflected by a very small plane mirror is bright enough as a target at the greatest "
+                 "distances that occur in triangulation. The instrument that aims it is named the heliotrope."),
+        dict(page=463, find=["dass alle zur Reflexion angewandten Spiegel eine Breite von 2 Zoll und eine Höhe von 1¼ Zoll haben"],
+             why="The mirrors used were 2 inches wide and 1¼ inches high; experience confirmed larger ones are unnecessary.")]),
+    dict(id="g_comet", src="gw", label="p. 440", pages=[dict(page=440, find=["Das Heliotroplicht ist dann öfters eine cometenartige Scheibe",
+            "in ein feines Fixsternlicht von grosser Intensität übergeht"],
+        why="Gauss to Schumacher: in the morning over flat country the heliotrope light is often a comet-like disc up to a minute "
+            "across; toward evening it shrinks to a fine, intense star-like point.")]),
+    dict(id="g_300", src="gw", label="p. 300", pages=[dict(page=300, find=["Zusammenstellung der beobachteten Dreiecke und ihrer Widersprüche"],
+        why="Gauss's table of his observed triangles: each corner angle, the sum, the computed excess and the misclosure. "
+            "Triangle 4, Hohehagen, Brocken and Inselsberg: sum 180° 0′ 14.173″, excess 14.853″, misclosure -0.680″.")]),
+    dict(id="g_367", src="gw", label="p. 367", pages=[dict(page=367, find=["Das grosse Dreieck Hohehagen- Brocken - Inselsberg",
+            "geben sie aber doch einen vortrefflichen Schluss dieses grossen Dreiecks"],
+        why="Gauss to Olbers, 16 November 1823: the angle at Inselsberg was measured by Gerling; bad weather on the Brocken allowed "
+            "only 15 intersections in 1823, which with the 15 of 1821 differ by less than 1″ and close the great triangle well. "
+            "Where a target was not a heliotrope, he wanted to go back and take the direction on heliotrope light.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
     ("Big Springs, Pikes Peak, Divide", 1103, 5.278)]
 
 SECTIONS = [
+    dict(id="summary", title="Findings at a glance", blocks=[
+        ("html", '<table class="t"><tr><th>Claim</th><th>Finding</th><th>Section</th></tr>'
+                 '<tr><td>Insane corrections assuming the r value</td><td>Not supported. The one shape correction to the angles is the sea-level reduction, 0.02″ average. R sets only the computed comparison value.</td><td><a href="#r">2</a></td></tr>'
+                 '<tr><td>They rarely can see all the points</td><td>Partly true, stated in the report. Broken series are observed again and combined; nothing is filled in.</td><td><a href="#see">3</a></td></tr>'
+                 '<tr><td>Raw measurements not provided</td><td>Pointings: not printed in the 1900 report (2 of 152 series as an example). Station results and every correction: printed side by side. The 1879 memoir prints every series.</td><td><a href="#raw">4</a>, <a href="#tolerance">7</a>, <a href="#spain">8</a></td></tr>'
+                 '<tr><td>Calculated from the geodetic manual</td><td>Not supported. The formula gives the computed excess; the observed angles are printed beside it and agree to about 1″ over 485 triangles (R = 6,381 ± 18 km).</td><td><a href="#manual">5</a></td></tr>'
+                 '<tr><td>Light seen from 3,000 km</td><td>Not supported. Longest lines about 240 km, on heliotropes with the mirror size stated.</td><td><a href="#lights">6</a></td></tr>'
+                 '<tr><td>Averages within a tolerance window</td><td>Not supported. All series with equal weight in a least-squares solution; rejected values are printed and marked.</td><td><a href="#tolerance">7</a></td></tr>'
+                 '<tr><td>Lights in 1820</td><td>Not supported. Sunlight from small mirrors (heliotrope, 1821); Gauss printed every angle and misclosure.</td><td><a href="#gauss">9</a></td></tr>'
+                 '<tr><td>Our 1879 work</td><td>Night projectors, all series printed. Reduction to centre up to 17.5″, no R in it; recomputed from the printed offsets to 0.002″ in 5 of 6 checks.</td><td><a href="#spain">8</a></td></tr></table>'),
+    ]),
     dict(id="claims", title="1. The claims", blocks=[
         ("p", "The claims under review were made in a Discord discussion of the spherical excess in the 1879 Spain-Algeria "
               "junction and the large American surveys. In the words of the person making them:"),
@@ -336,5 +377,23 @@ SECTIONS = [
                     "and a reduction to centre built from measured offsets with no radius in it. The reduction is large here, up to "
                     "17.5″ on one corner, and the 115″ of the quadrilateral depends on it; recomputed from the printed offsets it "
                     "comes back to 0.002″ in five of six checks and 0.12″ in the sixth."),
+    ]),
+    dict(id="gauss", title="9. \"Lights from super far distances in 1820?\" Gauss and the Hanover survey", blocks=[
+        ("p", "The light used in the 1820s was the Sun's. Gauss built the heliotrope for the Hanover arc and described it in 1821. "
+              "Tower signals are hard to see at great distances and night lamps are impractical on remote summits {{g_helio}}:"),
+        ("q", "dass das von einem nur sehr kleinen Planspiegel reflectirte Sonnenlicht auch in den allergrössten Entfernungen, welche "
+              "nur bei Triangulirungen vorkommen können, noch hinlängliche Kraft haben müsse, um den schönsten Zielpunkt abzugeben. "
+              "{{g_helio}}"),
+        ("p", "In English: sunlight reflected by only a very small plane mirror must still be strong enough, even at the greatest "
+              "distances that occur in triangulation, to give the finest target. His mirrors were 2 by 1¼ inches {{g_helio}}. Seen in "
+              "the telescope the light was a point; in the morning heat over flat land it could swell to a comet-like disc, and "
+              "toward evening it shrank again to a fine star-like point {{g_comet}}."),
+        ("p", "Gauss printed his observed triangles with each angle, the sum, the computed excess and the misclosure {{g_300}}. "
+              "His great triangle Hohehagen, Brocken, Inselsberg sums to 180° 0′ 14.173″ against a computed excess of 14.853″: "
+              "misclosure -0.680″. The Inselsberg angle was measured by Gerling, and the Brocken direction to Inselsberg from 15 "
+              "intersections in 1823 that agree with the 15 of 1821 to under 1″ {{g_367}}."),
+        ("verdict", "Not supported. The far targets of the 1820s were reflected sunlight from small mirrors, with the method published "
+                    "in 1821. Gauss printed each observed angle and the misclosure of each triangle, and states where a direction "
+                    "was not yet taken on heliotrope light."),
     ]),
 ]
