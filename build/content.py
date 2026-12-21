@@ -114,6 +114,15 @@ CITES += [
         why="Heights: six values for the height of Pine Hill, all printed; the two left out are named and the reason given.")]),
 ]
 
+CITES += [
+    dict(id="big", src="sp4", label="p. 591", pages=[dict(page=591, find=["Mount Nebo", "Tushar", "Wheeler Peak"],
+        why="Triangle 10-32, Mount Nebo, Tushar and Wheeler Peak, the largest in the arc. Observed angles 48° 03′ 65.671″, "
+            "88° 16′ 31.284″ and 43° 40′ 38.377″: sum 180° + 75.33″ as printed. Computed excess 73.759″.")]),
+    dict(id="first", src="sp4", label="p. 364", pages=[dict(page=364, find=["Adjusted triangles"],
+        why="The first page of the triangle tables (pp. 364-610). Each triangle prints its observed angles, the figure-adjustment "
+            "corrections, the spherical angles and the computed excess; most also print the observed sum.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -185,6 +194,10 @@ SECTIONS = [
         ("p", "The observed sums follow the computed excess triangle by triangle, from 5″ in the smallest triangle to 49″ in the "
               "largest, with a scatter of about 1″ (rms 0.97″). A formula fills in the computed column; it cannot make 23 sets of "
               "measured angles each come out 5″ to 49″ over 180° in proportion to their areas."),
+        ("p", "The same holds over the whole arc. Of the 504 triangles in the tables {{first}}, 485 print an observed sum. Their "
+              "observed excess runs from about 0″ to 75.3″ for the largest triangle, Mount Nebo, Tushar and Wheeler Peak, where the "
+              "computed value is 73.76″ {{big}}. **A fit of observed excess against area over all 485 gives R = 6,381 ± 18 km, rms "
+              "1.47″.** Observed minus computed: mean -0.12″, standard deviation 1.41″."),
         ("verdict", "Not supported. The excess formula gives the comparison column. The observed angles are printed beside it, they "
                     "carry the excess themselves, and the two columns agree to about one second."),
     ]),
