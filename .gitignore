@@ -1,0 +1,5 @@
+# files over the GitHub 100 MB limit: download links in project_sources/master_source.md
+project_sources/pdf/1839_Gerling_Beitraege_Geographie_Kurhessens.pdf
+__pycache__/
+*.pyc
+work/
