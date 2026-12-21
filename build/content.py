@@ -24,7 +24,12 @@ GW = dict(id="gw", n=3, key="gw", pdf="project_sources/pdf/1903_Gauss_Werke_Bd09
           harvard="Gauss, C.F. (1903) <i>Werke, Band IX: Geodäsie</i>. Edited by L. Krüger. Göttingen: Königliche Gesellschaft der "
                   "Wissenschaften.",
           url="https://gdz.sub.uni-goettingen.de/id/PPN23601515X")
-SOURCES = [SP4, IP86, GW]
+SP7 = dict(id="sp7", n=4, key="sp7", pdf="project_sources/pdf/1902_Schott_Eastern_Oblique_Arc_SP7.pdf",
+           offsets=[(0, 7), (235, 12)],
+           harvard="Schott, C.A. (1902) <i>The eastern oblique arc of the United States and osculating spheroid</i>. U.S. Coast and "
+                   "Geodetic Survey Special Publication No. 7. Washington, DC: Government Printing Office.",
+           url="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no71902.pdf")
+SOURCES = [SP4, IP86, GW, SP7]
 
 CITES = [
     dict(id="sl", src="sp4", label="p. 47", pages=[dict(page=47, find=[
@@ -212,6 +217,16 @@ CITES += [
             "Where a target was not a heliotrope, he wanted to go back and take the direction on heliotrope light.")]),
 ]
 
+CITES += [
+    dict(id="e_110", src="sp7", label="p. 110", pages=[dict(page=110, find=["Trescott Rock"],
+        why="The first of the Eastern Oblique Arc triangle tables (pp. 110-218): observed angle, figure-adjustment correction, "
+            "spherical angle, one third of the computed excess, log side and side in metres. No observed-sum line is printed; "
+            "the sums here are added from the printed angles.")]),
+    dict(id="e_235", src="sp7", label="p. 235", pages=[dict(page=235, find=["SOME STATISTICS OF THE TRIANGULATION", "Weighted mean"],
+        why="Section by section: number of triangles, mean error of an angle from the closing errors, and probable error of a "
+            "direction. Weighted mean ±0.82″ for an angle.")]),
+]
+
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
     ("Mount Ellen, Tushar, Wasatch", 6761, 34.078), ("Mount Waas, Mount Ellen, Patmos Head", 9592, 48.504),
     ("Treasury Mountain, Mount Waas, Tavaputs", 9718, 49.434), ("Mount Elbert, Mount Ouray, Treasury Mountain", 2292, 13.549),
@@ -395,5 +410,14 @@ SECTIONS = [
         ("verdict", "Not supported. The far targets of the 1820s were reflected sunlight from small mirrors, with the method published "
                     "in 1821. Gauss printed each observed angle and the misclosure of each triangle, and states where a direction "
                     "was not yet taken on heliotrope light."),
+    ]),
+    dict(id="sp7", title="10. The same test on the Eastern Oblique Arc (Schott, 1902)", blocks=[
+        ("p", "The companion report covers the arc from Maine to the Gulf of Mexico, observed from 1833 to 1898. Its triangle tables "
+              "print the observed angles beside the figure corrections and the computed excess {{e_110}}. From the observed angles of "
+              "267 triangles: excess up to 26.7″, observed minus computed mean -0.22″, standard deviation 1.44″, and a fit of "
+              "excess against area gives R = 6,472 ± 48 km. The report gives a mean error of an angle of ±0.82″ from the closing "
+              "errors {{e_235}}."),
+        ("p", "The triangles here are smaller than in the western mountains, so the same 1.4″ scatter is a larger share of the "
+              "excess, and the radius comes out with a wider margin: 6,472 ± 48 km against 6,381 ± 18 km for the 39th parallel."),
     ]),
 ]
