@@ -73,7 +73,7 @@ def find(ws, phrase, start=0):
         if first is not None and n > best[0]:
             best = (n, first, last + 1, j)
     n, bi, bj, end = best
-    if n < max(2, 0.55 * len(target)):
+    if n < max(min(2, len(target)), 0.55 * len(target)):
         return [], start
     # highlighter-pen span: first line from the first word to the line's end, middle lines whole, last line to the last word
     # (words the OCR missed, e.g. italics, are covered too)

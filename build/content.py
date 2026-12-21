@@ -10,7 +10,7 @@ INTRO = ("<p>This review checks claims made about the large nineteenth- and earl
          "<p>The same questions are then put to our own work on the 1879 Spain-Algeria junction and the Hanover triangulation.</p>")
 
 SP4 = dict(id="sp4", n=1, key="sp4", pdf="project_sources/pdf/1900_Schott_Transcontinental_Triangulation_SP4.pdf",
-           offsets=[(0, 1)],
+           offsets=[(0, 1), (88, 2), (154, 3), (264, 4), (291, 5), (321, 6), (350, 7), (354, 8), (372, 9), (400, 10), (430, 11), (481, 12), (520, 13), (552, 14), (554, 21), (558, 24), (568, 25), (572, 26), (579, 27), (584, 28), (600, 29), (601, 30), (621, 31)],
            harvard="Schott, C.A. (1900) <i>The transcontinental triangulation and the American arc of the parallel</i>. U.S. Coast and "
                    "Geodetic Survey Special Publication No. 4. Washington, DC: Government Printing Office.",
            url="https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/cgs_specpubs/QB275U35no41900.pdf")
@@ -70,8 +70,48 @@ CITES += [
                  "the corrections from the figure adjustment, the adjusted spherical angles and the computed spherical excess. "
                  "Under each triangle: the observed excess (sum of the observed angles minus 180°) and the computed excess side by side. "
                  "Triangle 1, Wasatch, Tushar and Mount Nebo: observed 22.325″, computed 21.643″."),
-        dict(page=565, find=["Uncompahgre"], why="Triangles 9 to 17 of the Colorado-Utah section, same layout."),
+        dict(page=565, find=["Mount Ouray"], why="Triangles 9 to 17 of the Colorado-Utah section, same layout."),
         dict(page=566, find=["Big Springs"], why="Triangles 18 to 23, ending at Big Springs, Pikes Peak and Divide.")]),
+]
+
+CITES += [
+    dict(id="helena", src="sp4", label="pp. 43-46", pages=[
+        dict(page=43, find=["The following portions of the local adjustment at the station Mount Helena"],
+             why="A worked example of the station adjustment at Mount Helena, California, 1876, with the readings themselves."),
+        dict(page=44, find=["In the abstract proper two series only, the thirty-third and thirty-sixth, are here given out of the 152 series shown in the original computation",
+                            "no series included all ten signals"],
+             why="Two of the 152 series are printed as raw readings: the mean of the three microscopes for each signal, telescope "
+                 "direct, then reversed. The other 150 are in the original computation. No series at Mount Helena caught all ten signals."),
+        dict(page=46, find=["Hence the probable error of a single observation of a direction"],
+             why="From those 152 series and 683 observations: probable error of one observation of a direction ±0.60″, and of the "
+                 "adjusted angle between Table Mountain and Mount Diablo ±0.10″.")]),
+    dict(id="broken", src="sp4", label="p. 553", pages=[dict(page=553, find=[
+        "on account of unavoidable broken series their numbers had generally to be increased for each position",
+        "observations were extended over twenty or more days"],
+        why="Nevada series: when a signal did not show and a series broke, more series were observed in that position of the "
+            "circle, not fewer. Each station was observed over twenty days or more.")]),
+    dict(id="season", src="sp4", label="pp. 572-573", pages=[
+        dict(page=572, find=["On an average two stations were occupied in a season", "each requiring about two months"],
+             why="Nevada and Utah (the Davidson quadrilateral and Great Hexagon): about two months at each station, two stations a season. On Wheeler Peak the party was snowed in "
+                 "and dug trenches through the drifts along the lines of sight so the observations on the distant stations could go on."),
+        dict(page=573, find=["might be continued, deep and broad trenches had to be cut through the snowdrifts in the line of sight"],
+             why="The trenches through the snowdrifts, cut along the lines of sight.")]),
+    dict(id="night", src="sp4", label="pp. 418, 435", pages=[
+        dict(page=418, find=["All the observations were made on lights at night"],
+             why="Indiana series, 1879: lights at night from towers above the forest. Average side 32 km (19.9 miles); more than "
+                 "34 series at each station."),
+        dict(page=435, find=["after that all observations were made on lights at night"],
+             why="Same practice on the next series east, from 1881 on.")]),
+    dict(id="longest", src="sp4", label="p. 591", pages=[dict(page=591, find=["Wheeler Peak"],
+        why="The Utah-Nevada triangles. The side Tushar-Wheeler Peak is 237,770 m (148 miles), among the longest in the arc.")]),
+]
+
+CITES += [
+    dict(id="rejaz", src="sp4", label="p. 745", pages=[dict(page=745, find=["Rejected"],
+        why="Astronomic azimuth at Cape Henlopen Light-House, 1897: every set is printed with its residual. A set that was not used "
+            "is still printed, in brackets, marked \"Rejected\".")]),
+    dict(id="rejh", src="sp4", label="p. 311", pages=[dict(page=311, find=["two of which are very doubtful and are therefore rejected"],
+        why="Heights: six values for the height of Pine Hill, all printed; the two left out are named and the reason given.")]),
 ]
 
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
@@ -147,5 +187,35 @@ SECTIONS = [
               "measured angles each come out 5″ to 49″ over 180° in proportion to their areas."),
         ("verdict", "Not supported. The excess formula gives the comparison column. The observed angles are printed beside it, they "
                     "carry the excess themselves, and the two columns agree to about one second."),
+    ]),
+    dict(id="lights", title="6. \"You think you can shine a light and see it from 3000 km away?\"", blocks=[
+        ("p", "No line in the survey is anywhere near 3,000 km. The longest sides are in Utah and Nevada, such as Tushar to Wheeler "
+              "Peak, 237,770 m (148 miles) {{longest}}. The report gives the mirror size for each length of line:"),
+        ("q", "a 3-inch mirror sufficed for lines of from 80 to 100 miles, but 4-inch mirrors were needed for lines of 100 to 150 "
+              "miles; the longest line demanded a square mirror of 6 inches (15 centimetres). {{helio}}"),
+        ("p", "These are heliotropes: mirrors turned to throw sunlight at the observing station. Lamps were used at night on the "
+              "shorter lines in the forested Midwest, from towers, on sides of about 32 km {{night}}."),
+        ("p", "Where a signal did not show, the series broke and was observed again. The report says so for the Nevada series {{broken}}, "
+              "and in Nevada and Utah the party spent about two months at each station {{season}}:"),
+        ("q", "deep and broad trenches had to be cut through the snowdrifts in the line of sight. {{season}}"),
+        ("verdict", "Not supported. The longest lines are about 240 km, observed on sunlight from mirrors 3 to 6 inches across, with "
+                    "the mirror size stated for each length. Signals that did not show cost time, not data."),
+    ]),
+    dict(id="tolerance", title="7. \"Averages within the tolerance window, raw measurements not provided\"", blocks=[
+        ("p", "The report shows how a station's directions are made from the raw readings, with a worked example from Mount Helena, "
+              "California, in 1876 {{helena}}:"),
+        ("q", "In the abstract proper two series only, the thirty-third and thirty-sixth, are here given out of the 152 series shown in "
+              "the original computation. The first line gives the seconds of the mean reading of the three microscopes for each signal "
+              "sighted with the telescope direct. {{helena}}"),
+        ("q", "no series included all ten signals {{helena}}"),
+        ("p", "The adjustment uses every series. All observations have equal weight {{equal}}, and the station result is the least-squares "
+              "solution of all 683 observations, not an average of the ones that fell inside a window. The report gives the "
+              "probable error that comes out of them: ±0.60″ for one observation of a direction at Mount Helena {{helena}}."),
+        ("p", "Rejections are printed where they were made. In the astronomic azimuth tables every set is listed and a rejected set "
+              "is shown in brackets with the word \"Rejected\" {{rejaz}}. In the heights, two of six values for Pine Hill were rejected and "
+              "the report says which and why {{rejh}}."),
+        ("verdict", "Partly true. The individual readings of all series are not printed; two series of 152 are, as an example, and the "
+                    "rest are in the original computation. The station values are not averages taken within a tolerance window: all "
+                    "series enter with equal weight, and the report prints the probable error that results."),
     ]),
 ]
