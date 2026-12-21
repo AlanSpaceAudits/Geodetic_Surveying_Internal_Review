@@ -27,11 +27,19 @@ def scan_of(src, page):
         t = subprocess.run(["pdftotext", "-layout", str(R / src["pdf"]), "-"], capture_output=True, text=True).stdout
         _TXT[src["key"]] = t.split("\f")
     P = _TXT[src["key"]]
-    pat = re.compile(rf"(^\s*{page}\s)|(\s{page}\s*$)")
-    for scan in sorted(range(page, min(len(P), page + 60) + 1), key=lambda s: abs(s - page - off)):
-        head = [l for l in P[scan - 1].split("\n") if l.strip()][:1]
-        if head and pat.search(head[0]):
-            return scan
+    def hit(pg):
+        pat = re.compile(rf"(^\s*{pg}[\s.])|(\s{pg}\s*\.?\s*$)")
+        for scan in sorted(range(max(1, pg), min(len(P), pg + 60) + 1), key=lambda x: abs(x - pg - off)):
+            head = [l for l in P[scan - 1].split("\n") if l.strip()][:3]
+            if any(pat.search(h) for h in head):
+                return scan
+    s = hit(page)
+    if s:
+        return s
+    for d in (1, -1, 2, -2):       # page header unreadable: count from a neighbouring page
+        s = hit(page - d)
+        if s:
+            return s + d
     return page + off
 
 

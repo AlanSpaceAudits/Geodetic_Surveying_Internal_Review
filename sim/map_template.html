@@ -9,6 +9,7 @@
 svg{width:100%;height:100%;cursor:grab;display:block}svg.drag{cursor:grabbing}
 .state{fill:#f7f5ef;stroke:#b9b4a6;stroke-width:.6;vector-effect:non-scaling-stroke}
 .tri{stroke:#24323f;stroke-width:.5;vector-effect:non-scaling-stroke;cursor:pointer;fill-opacity:.35}
+tr.crow{cursor:pointer}tr.crow:hover{background:#fff6d6}.why table{font-size:13px}
 .tri.ok{fill:var(--ok)}.tri.two{fill:var(--two);fill-opacity:.7}.tri:hover{fill-opacity:.8}
 .tri.sel{stroke:#000;stroke-width:2.2;fill-opacity:.85}.tri.dim{fill-opacity:.06;stroke-opacity:.25}
 .oneway{stroke:#7b2cbf;stroke-width:1.6;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none}
@@ -96,8 +97,8 @@ function zoomTo(lls){const xs=lls.map(p=>P(p)[0]),ys=lls.map(p=>P(p)[1]);const w
 document.getElementById("only2").onchange=e=>D.tris.forEach((t,i)=>TE[i].classList.toggle("dim",e.target.checked&&t.corners.every(c=>c.measured)));
 document.getElementById("q").oninput=e=>{const q=e.target.value.toLowerCase();if(q.length<3)return;const i=D.stations.findIndex(s=>s.name.toLowerCase().includes(q));if(i>=0){zoomTo([D.stations[i].ll]);showStn(i);}};
 // page window
-function openPg(pg,title){document.getElementById("ttl").textContent=title;document.getElementById("src").innerHTML=D.ref;
- document.getElementById("pg").innerHTML=`<div class="pi"><img src="${pg.img}">${pg.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>`;
+function openPg(pg,title,note){const pgs=Array.isArray(pg)?pg:[pg];document.getElementById("ttl").textContent=title;document.getElementById("src").innerHTML=D.ref;
+ document.getElementById("pg").innerHTML=`<div style="display:flex;gap:18px;align-items:flex-start;width:100%;justify-content:center">${note?`<div class="why" style="flex:0 0 330px;font-size:14px;position:sticky;top:0">${note}</div>`:""}<div style="flex:1;max-width:900px">`+pgs.map(pg=>`<div class="sub" style="margin:4px 0">Page ${pg.page} (scan ${pg.scan})</div><div class="pi" style="margin-bottom:18px"><img src="${pg.img}">${pg.boxes.map(b=>`<div class="hl" style="left:${b[0]*100}%;top:${b[1]*100}%;width:${(b[2]-b[0])*100}%;height:${(b[3]-b[1])*100}%"></div>`).join("")}</div>`).join("")+`</div></div>`;
  document.getElementById("cw").classList.add("on");const h=document.querySelector("#pg .hl");if(h)setTimeout(()=>h.scrollIntoView({block:"center"}),80);}
 document.getElementById("x").onclick=()=>document.getElementById("cw").classList.remove("on");
 document.getElementById("cw").onclick=e=>{if(e.target.id=="cw")e.target.classList.remove("on")};
@@ -113,7 +114,7 @@ function showTri(i){const t=D.tris[i];if(SEL!=null)TE[SEL].classList.remove("sel
   `All three angles were measured at their stations. Observed sum: 180° + ${E(t.sum)}″. Computed excess ${E(t.se)}″. <b>Used</b> in the radius fit.`:
   `Two angles measured. At <b>${t.corners.filter(c=>!c.measured).map(c=>E(c.name)).join(", ")}</b> the print gives degrees and minutes only: that station did not sight ${t.corners.filter(c=>!c.measured).map(c=>c.unseen.map(E).join(" / ")||"one of its two lines").join("; ")}, so the angle there is the remainder, not a measurement. No observed sum is printed. <b>Not used</b> in the radius fit.`}</div>
  <h3>Angles</h3><table><tr><th>Corner</th><th>Observed angle</th><th>Measured?</th><th>Figure corr.</th><th>Station occupied</th></tr>
- ${t.corners.map(c=>`<tr><td>${E(c.name)}</td><td>${E(c.obs)}</td><td>${c.measured?'<span class="y">yes</span>':'<span class="n">no, computed</span>'}</td><td>${E(c.corr)}</td><td>${c.occupied?'<span class="y">yes</span> <span class="sub">'+E(c.when)+'</span>':'<span class="sub">no abstract</span>'}</td></tr>`).join("")}</table>
+ ${t.corners.map((c,ci)=>`<tr class="crow" data-ci="${ci}" title="Click for the station's printed directions"><td><a href="#">${E(c.name)}</a></td><td>${E(c.obs)}</td><td>${c.measured?'<span class="y">yes</span>':'<span class="n">no, computed</span>'}</td><td>${E(c.corr)}</td><td>${c.occupied?'<span class="y">yes</span> <span class="sub">'+E(c.when)+'</span>':'<span class="sub">no abstract</span>'}</td></tr>`).join("")}</table>
  <h3>Sides</h3><table><tr><th>Side</th><th>Length</th><th>How the length is known</th><th>Sighted from each end</th></tr>
  ${t.sides.map(s=>`<tr><td>${E(s.a)} – ${E(s.b)}</td><td>${s.m.toLocaleString("en",{maximumFractionDigits:2})} m</td><td>${s.base?'<span class="y">measured</span> '+E(s.base):'computed from the base lines through the measured angles'}</td><td>${E(s.a)}: ${yn(s.fa)}<br>${E(s.b)}: ${yn(s.fb)}</td></tr>`).join("")}</table>
  ${t.note?`<div class="sub">Transcription note: ${E(t.note)}</div>`:""}
@@ -121,6 +122,17 @@ function showTri(i){const t=D.tris[i];if(SEL!=null)TE[SEL].classList.remove("sel
  <h3>Observed excess against area, all ${D.fit.n} used triangles</h3><svg id="chart"></svg>
  <div class="sub">Fit through the origin, excess = area ÷ R²: R = ${Math.round(D.fit.R).toLocaleString("en")} ± ${Math.round(D.fit.sR)} km, rms ${D.fit.rms.toFixed(2)}″. ${all?"This triangle is the black dot.":"This triangle has no observed sum, so it has no dot."}</div>`;
  document.getElementById("bpg").onclick=()=>openPg(t.pg,`[1] p. ${t.pg.page}: triangle ${t.id}`);
+ side.querySelectorAll("tr.crow").forEach(r=>r.onclick=e=>{e.preventDefault();const c=t.corners[+r.dataset.ci];if(!c.cite)return;
+  const o=c.corners;const ds=c.cite.dirs;
+  const note=`<b>Angle at ${E(c.name)}</b> in triangle ${E(t.id)}<br>between ${E(ds[0].to)} and ${E(ds[1].to)}.<br><br>Printed directions at ${E(c.name)} (station adjustment):<table>${ds.map(d=>`<tr><td>${E(d.to)}</td><td>${E(d.v??"not found")}${d.fig?` <span class="sub">figure corr. ${E(d.fig)}, final ${E(d.fin)}</span>`:""}${d.note?`<div class="sub">${E(d.note)}</div>`:""}</td></tr>`).join("")}</table>
+  ${c.cite.diff?`Difference of the two directions: <b>${c.cite.diff}</b>.<br>Observed angle in the triangle table: <b>${E(c.obs)}</b>. The table angle also carries the base-net and, west of Salina, sea-level corrections where they apply.${(()=>{const sx=x=>{const m=String(x).match(/(\d+)\D+(\d+)\D+([\d.]+)/);return m?[+m[1]*60+ +m[2],+m[3]]:null};const a=sx(c.cite.diff),b=sx(c.obs);
+   if(!(a&&b&&a[0]!=b[0]&&Math.abs(a[1]-b[1])<1))return "";
+   const tot=t.corners.reduce((s,k)=>{const m=String(k.obs).match(/(\d+)\D+(\d+)/);return s+(m?+m[1]*60+ +m[2]:0)},0), ok=Math.abs(tot-10800)<=2;
+   return ok?`<div class="box warn" style="margin-top:8px">The station's directions, as transcribed for this map, give different degrees or minutes from the triangle table, while the seconds agree. The table's three angles sum to 180°, so the table is right and the difference is a transcription slip in the station data. The seconds, and so the excess, are unaffected.</div>`
+    :`<div class="box warn" style="margin-top:8px">The degrees or minutes printed in the triangle table differ from the station's own directions, while the seconds agree. The three angles sum to 180° only with the station value, so the table entry is a misprint in the book. The seconds, and so the excess, are unaffected.</div>`})()}`:
+   `<span class="n">This angle was not measured:</span> one of the two directions has no observed value at this station.`}
+  <br><br><span class="sub">Occupied ${E(c.when||"")}${ds[0].who?". Observer: "+E(ds[0].who):""}</span>`;
+  openPg(c.cite.pages,`[1] Station ${c.name}: directions for triangle ${t.id}`,note);});
  chart(all?t:null);}
 function chart(t){const c=document.getElementById("chart"),W=c.clientWidth,H=c.clientHeight,pad=34;
  const used=D.tris.filter(x=>x.use&&x.raw!=null),mx=Math.max(...used.map(x=>x.area)),my=Math.max(...used.map(x=>x.raw));

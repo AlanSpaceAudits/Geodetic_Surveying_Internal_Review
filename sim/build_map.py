@@ -37,19 +37,105 @@ def place(names):
     return out
 
 ST = {s["name"]: s for s in obs["stations"]}
+STS = {}
+for x in obs["stations"]:
+    STS.setdefault(x["name"], []).append(x)
+
+def rec(v, others):
+    """station record; duplicated names take the record whose directions reach the triangle's other vertices"""
+    c = STS.get(canon(v)) or STS.get(v) or []
+    tgt = {canon(o) for o in others}
+    return max(c, key=lambda x: sum(canon(d.get("to") or d.get("to_printed") or "") in tgt for d in x.get("directions") or []), default=None)
+
+def dms_s(t):
+    m = re.match(r"\s*(\d+)\s+(\d+)\s+([\d.]+)", t or "")
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
+
+def fmt(x):
+    x %= 1296000; d = int(x // 3600); m = int(x % 3600 // 60); return f"{d}° {m:02d}′ {x % 60:06.3f}″"
+
+def lines_of(scan):
+    ws = WS.get(scan) or WS.setdefault(scan, B.words(R / SP4["pdf"], scan))
+    L = []
+    for w in sorted(ws, key=lambda w: ((w[2] + w[4]) / 2, w[1])):
+        if L and abs((w[2] + w[4]) / 2 - L[-1][0]) < 0.006:
+            L[-1][1].append(w)
+        else:
+            L.append([(w[2] + w[4]) / 2, [w]])
+    return [sorted(l[1], key=lambda w: w[1]) for l in L]
+
+def has(line, name):
+    toks = [B.norm(t) for t in name.split() if B.norm(t)]
+    ln = [w[0] for w in line]
+    return any(all(i + j < len(ln) and B._sim(ln[i + j], t) for j, t in enumerate(toks)) for i in range(len(ln)))
+
+def row_boxes(p, station, targets):
+    """boxes: the station heading (name ... County) and the full rows of the target directions inside that station's block"""
+    scan = B.scan_of(SP4, p)
+    L = lines_of(scan)
+    heads = [i for i, l in enumerate(L) if any(w[0] == "county" for w in l)]
+    h = next((i for i in heads if has(L[i], station)), None)
+    if h is None and heads:      # italic station name missing from the text layer: the heading whose block holds the targets
+        blk = lambda i: L[i + 1:next((j for j in heads if j > i), len(L))]
+        sc = {i: sum(any(has(l, t) for l in blk(i)) for t in targets) for i in heads}
+        best = max(sc, key=sc.get)
+        before = sum(any(has(l, t) for l in L[:heads[0]]) for t in targets)
+        h = best if sc[best] > before else None
+    start = h if h is not None else 0
+    end = next((i for i in heads if i > start), len(L))
+    box = lambda ws: [round(min(w[1] for w in ws), 4), round(min(w[2] for w in ws), 4), round(max(w[3] for w in ws), 4), round(max(w[4] for w in ws), 4)]
+    out = []
+    if h is not None:
+        k = next(j for j, w in enumerate(L[h]) if w[0] == "county")
+        out.append(box(L[h][:k + 1]))
+    for t in targets:
+        r = next((L[i] for i in range(start + 1, end) if has(L[i], t)), None)
+        if r:
+            out.append(box(r))
+    return out
+
+def corner_cite(st, v, a, b):
+    """the station abstract pages with the heading and the two direction rows of this angle highlighted"""
+    if not st:
+        return None
+    hp = int(re.search(r"p\. (\d+)", st["source"])[1])
+    dirs = []
+    for o in (a, b):
+        d = next((d for d in st.get("directions") or [] if canon(d.get("to") or d.get("to_printed") or "") == canon(o)), None)
+        dirs.append(d)
+    want = {hp: []}
+    for d in dirs:
+        if d:
+            dp = int(re.search(r"\d+", d.get("page") or f"p. {hp}")[0])
+            want.setdefault(dp, []).append(d.get("to_printed") or d.get("to"))
+    pgs = []
+    for p_, tg in sorted(want.items()):
+        pg_ = page(p_, [])
+        bx = row_boxes(p_, st.get("name_printed") or v, tg)
+        if any("omputed" in (d.get("note") or "") for d in dirs if d):
+            bx += B.find(WS[B.scan_of(SP4, p_)], "Computed value", 0)[0]
+        pgs.append(dict(pg_, boxes=bx))
+    out = dict(pages=pgs,
+               dirs=[dict(to=o, v=d and d.get("value_printed"), fin=d and d.get("final_seconds_printed"), fig=d and d.get("correction_figure_adjustment"),
+                          note=d and (d.get("note") or ""), who=d and d.get("observer"), when=d and d.get("dates")) for o, d in zip((a, b), dirs)])
+    va, vb = (dms_s(d and d.get("value_printed")) for d in dirs)
+    if va is not None and vb is not None and all(d and "omputed" not in (d.get("note") or "") and "only degrees" not in (d.get("note") or "") for d in dirs):
+        out["diff"] = fmt(abs(vb - va)) if abs(vb - va) <= 648000 else fmt(1296000 - abs(vb - va))
+    return out
+
 LINE = {}
 for l in obs["lines"]:
     LINE[(l["a"], l["b"])] = l["observed_from_a"]; LINE[(l["b"], l["a"])] = l["observed_from_b"]
 BASE = {frozenset(map(canon, b["side"].split(" - "))): b for b in based}
 
 SP4 = C.SP4
-pages = {}
+pages, WS = {}, {}
 def page(p, finds):
     """page image + highlight boxes (cached per page and phrase set)"""
     key = (p, tuple(finds))
     if key not in pages:
         scan, img = B.page_asset(SP4, p)
-        ws = B.words(R / SP4["pdf"], scan)
+        ws = WS.get(scan) or WS.setdefault(scan, B.words(R / SP4["pdf"], scan))
         boxes, at = [], 0
         for ph in finds:
             bx, end = B.find(ws, ph, at)
@@ -67,12 +153,13 @@ for t in full:
     corners = []
     for i, v in enumerate(t["vertices"]):
         a, b = [w for w in t["vertices"] if w != v]
-        st = ST.get(canon(v)) or ST.get(v)
+        st = rec(v, (a, b))
         measured = ".." not in t["angles_printed"][i]
         fa, fb = LINE.get((canon(v), canon(a))), LINE.get((canon(v), canon(b)))
         corners.append(dict(name=v, obs=t["angles_printed"][i], corr=t["corrections_printed"][i], sph=t["spherical_angles_printed"][i],
                             measured=measured, occupied=bool(st and st.get("occupied")),
-                            when=(st or {}).get("occupied"), unseen=[x for x, f in ((a, fa), (b, fb)) if f is False or (not measured and f is None)]))
+                            when=(st or {}).get("occupied"), unseen=[x for x, f in ((a, fa), (b, fb)) if f is False or (not measured and f is None)],
+                            cite=corner_cite(st, v, a, b)))
     sides = []
     for k, m in t["sides_m"].items():
         p, q = k.split("-", 1) if k.count("-") == 1 else next((k[:i], k[i + 1:]) for i in range(len(k)) if k[i] == "-" and k[:i] in t["vertices"])
