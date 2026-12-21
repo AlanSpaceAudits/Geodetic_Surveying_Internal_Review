@@ -146,7 +146,7 @@ CITES += [
             "direction is eight micrometer pointings, four in one sense and four in the other. 48 complete rounds of the horizon.")]),
     dict(id="j_ecc", src="ip86", label="p. 45", pages=[dict(page=45, find=["DISTANCES DU CENTRE DE LA STATION", "ANGLES AU CENTRE DE LA STATION"],
         why="The reduction elements at Mulhacén: the distances from the station centre to the reflector aimed at M'Sabiha "
-            "(6.020 m) and to the one aimed at Filhaoussen (6.905 m), and the angles between them at the centre.")]),
+            "(6.920 m) and to the one aimed at Filhaoussen (6.905 m), and to the collimator aimed at Tetica (4.140 m), and the angles between them at the centre.")]),
     dict(id="j_series", src="ip86", label="pp. 46-48", pages=[
         dict(page=46, find=["Tableau des directions azimutales observées"],
              why="Every series observed at Mulhacén, numbered, with the date, the hour, the position of the circle and the "
@@ -164,6 +164,22 @@ CITES += [
         dict(page=16, find=["Mais, au sortir du miroir"], why="The night signal: an electric arc lamp at the focus of a silvered "
              "aplanatic mirror, throwing a beam across the sea toward the far station."),
         dict(page=17, find=["La distance focale OF est de 60 centimètres"], why="Mirror focal length 60 cm; the arc's bright core about 6 mm.")]),
+]
+
+CITES += [
+    dict(id="j_el", src="ip86", label="pp. 56, 69, 83", pages=[
+        dict(page=56, find=["DISTANCES DU CENTRE DE LA STATION", "ANGLES AU CENTRE DE LA STATION"],
+             why="Tetica: reflectors aimed at Mulhacén 4.460 m, Filhaoussen 5.265 m and M'Sabiha 4.235 m from the centre, and the "
+                 "angles between them at the centre."),
+        dict(page=69, find=["ÉLÉMENTS DE RÉDUCTION", "DISTANCES DU CENTRE DE LA STATION AUX CENTRES DES PROJECTEURS"],
+             why="M'Sabiha: projectors for Tetica, Mulhacén and Filhaoussen at 5.707, 5.636 and 5.941 m, with their angles in "
+                 "grades (23.93, 26.06, 23.73)."),
+        dict(page=83, find=["Les éléments de réduction pour les trois projecteurs au centre de station"],
+             why="Filhaoussen: projectors for M'Sabiha, Tetica and Mulhacén at 6.882, 6.638 and 10.940 m, angles 32.45, 50.85 and "
+                 "114.37 grades.")]),
+    dict(id="j_51", src="ip86", label="p. 51", pages=[dict(page=51, find=["DIRECTIONS LES PLUS PROBABLES", "RÉDUITES AU CENTRE DE LA STATION"],
+        why="Mulhacén: the station directions without reduction (Filhaoussen 287° 30′ 31.3151″, M'Sabiha 309° 59′ 22.8944″) "
+            "and reduced to the centre (48.797″, 34.066″). Tetica, M'Sabiha and Filhaoussen print the same pair on pp. 62, 75 and 85.")]),
 ]
 
 RAW = [  # Colorado-Utah, from analysis/sp4_colorado_utah_raw_closures.txt: station-adjusted directions only
@@ -290,7 +306,7 @@ SECTIONS = [
               "grouped with equal weight {{j_series}}."),
         ("h3", "How large are the corrections, and do they assume R?"),
         ("p", "The largest correction is the reduction to the station centre. The four stations were occupied at the same time, so "
-              "the projectors stood a few metres from each centre {{j_red}}. At Mulhacén the reflectors were 6.020 m and 6.905 m "
+              "the projectors stood a few metres from each centre {{j_red}}. At Mulhacén the lights were 6.920 m, 6.905 m and 4.140 m "
               "from the centre {{j_ecc}}. The correction is r sin ω ÷ (D′ sin 1″), with r and ω measured on the ground "
               "{{j_red}}: plane geometry, no radius of the Earth. An offset of 6 m seen from 105 to 270 km is 4.6″ to 11.8″."),
         ("p", "Its effect on the triangle sums, from the directions before reduction (pp. 51, 62, 75, 85) and after (p. 88) {{j_88}}:"),
@@ -302,9 +318,23 @@ SECTIONS = [
                  '<tr><td>Filhaoussen, M\'Sabiha, Tetica</td><td>70.262</td><td>61.028</td><td>60.076</td></tr></table>'),
         ("p", "The reduction changes the corner angles by -17.48″ (Mulhacén), +8.31″ (Tetica), -5.80″ (M'Sabiha) and -4.11″ "
               "(Filhaoussen). Before it, the sums run 4″ to 16″ above the computed excess; after it, within 2″."),
+        ("h3", "Recomputed from the printed elements"),
+        ("p", "Each station prints its offsets and angles {{j_ecc,j_el}} and its directions before and after reduction {{j_51}}. "
+              "With the formula on p. 9 {{j_red}} the reductions come back from the elements alone:"),
+        ("html", '<table class="t"><tr><th>Station: pair of directions</th><th>Printed change″</th><th>From the elements″</th>'
+                 '<th>Difference″</th></tr>'
+                 '<tr><td>Mulhacén: Filhaoussen − Tetica</td><td>+17.482</td><td>+17.482</td><td>0.000</td></tr>'
+                 '<tr><td>Mulhacén: M\'Sabiha − Tetica</td><td>+11.172</td><td>+11.049</td><td>−0.123</td></tr>'
+                 '<tr><td>Tetica: Filhaoussen − Mulhacén</td><td>+6.407</td><td>+6.407</td><td>0.000</td></tr>'
+                 '<tr><td>Tetica: M\'Sabiha − Mulhacén</td><td>+8.305</td><td>+8.304</td><td>−0.001</td></tr>'
+                 '<tr><td>M\'Sabiha: Mulhacén − Filhaoussen</td><td>+6.673</td><td>+6.675</td><td>+0.002</td></tr>'
+                 '<tr><td>Filhaoussen: Mulhacén − M\'Sabiha</td><td>−4.111</td><td>−4.112</td><td>−0.001</td></tr></table>'),
+        ("p", "Five of six agree within 0.002″. The largest, 17.48″ at Mulhacén, is Filhaoussen's projector 10.940 m off its "
+              "centre seen from 269.9 km (8.15″) plus Tetica's reflector 4.460 m off seen from 82.8 km (9.33″). The two directions "
+              "that use Tetica's reflectors for Filhaoussen and M'Sabiha need the pillar layout of Plate VI and are not in the table."),
         ("verdict", "On the three claims the 1879 memoir holds: night-only observations with the reason stated, every series printed, "
-                    "and corrections that use measured offsets and no radius. The reduction to centre is large here, up to 17.5″ on "
-                    "one corner, and the 115″ of the quadrilateral depends on it. Its elements are printed (p. 45 for Mulhacén and "
-                    "Plate VI); recomputing all four stations' reductions from them is the next check."),
+                    "and a reduction to centre built from measured offsets with no radius in it. The reduction is large here, up to "
+                    "17.5″ on one corner, and the 115″ of the quadrilateral depends on it; recomputed from the printed offsets it "
+                    "comes back to 0.002″ in five of six checks and 0.12″ in the sixth."),
     ]),
 ]

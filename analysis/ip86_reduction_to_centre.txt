@@ -1,0 +1,18 @@
+D' M'Sabiha-Mulhacén 269,859 m, M'Sabiha-Tetica 225,723 m
+  light at Tet  aimed at Mul   r  4.460 m  w   57.183 deg  ->   9.334"
+  light at Mul  aimed at Tet   r  4.140 m  w   97.633 deg  ->  10.218"
+  light at Mul  aimed at MSa   r  6.920 m  w    0.974 deg  ->   0.090"
+  light at Mul  aimed at Fil   r  6.905 m  w    1.420 deg  ->   0.131"
+  light at MSa  aimed at Tet   r  5.707 m  w   21.537 deg  ->   1.914"
+  light at MSa  aimed at Mul   r  5.636 m  w   23.454 deg  ->   1.715"
+  light at MSa  aimed at Fil   r  5.941 m  w   21.357 deg  ->   4.243"
+  light at Fil  aimed at MSa   r  6.882 m  w   29.205 deg  ->   6.585"
+  light at Fil  aimed at Tet   r  6.638 m  w   45.765 deg  ->   3.811"
+  light at Fil  aimed at Mul   r 10.940 m  w  102.933 deg  ->   8.148"
+check                                printed   from elements   difference
+  Mulhacén: Filhaoussen - Tetica        +17.482"    +17.482"      +0.000"
+  Mulhacén: M'Sabiha - Tetica           +11.172"    +11.049"      -0.123"
+  Tetica: Filhaoussen - Mulhacén         +6.407"     +6.407"      +0.000"
+  Tetica: M'Sabiha - Mulhacén            +8.305"     +8.304"      -0.001"
+  M'Sabiha: Mulhacén - Filhaoussen       +6.673"     +6.675"      +0.002"
+  Filhaoussen: Mulhacén - M'Sabiha       -4.111"     -4.112"      -0.001"
