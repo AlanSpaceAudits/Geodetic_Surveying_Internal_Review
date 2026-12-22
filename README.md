@@ -103,10 +103,15 @@ The map builders read the transcribed survey data (stations, triangles, station 
 
 ## Master Triangle Table
 
-- **Columns:** survey, triangle number, stations, the measured angles as printed, area, provenance tier, observed excess (the three measured angles minus 180°), sea-level reduction, figure adjustment, computed excess, observed minus computed, z (observed excess ÷ the survey's σ), SNR, page, and why a triangle is not used.
-- **Sorting:** click any column header; click again to reverse. It opens sorted by the largest figure adjustment.
-- **Filters:** surveys, minimum |figure adjustment|, minimum |observed − computed|, observed higher or lower than computed, minimum observed and computed excess, minimum SNR, tiers A/B/C, only triangles with an observed sum, and a station or survey search.
+- **Opening chart:** observed excess and change needed against triangle area on one scale, with the flat-surface line at 0″, and the same data by area class. It follows the filters. Hover a point for its values; click it for the chain map.
+- **Screen sizes:** text and chart sizes follow the window width. On a phone the filters fold away, each triangle is a card, and the chain map drags and pinches by touch.
+- **Source page:** the triangle window shows the printed page beside the map with the triangle marked in light pink. Click the page to enlarge it.
+- **Computed angles:** triangles with a computed third angle enter no fit. The section above the table gives the pages of Schott (1900, 1902) and Delambre and Méchain (1806) on these triangles.
+- **Print slips:** † marks a row where the printed angles, sum or corrections do not add up; hover for the slip.
+- **Columns:** survey, triangle number, stations, the measured angles, how each angle was obtained (printed, printed with the sea-level reduction, difference of directions, printed correction removed, or only the sum recovered), area, provenance tier, observed excess (the three measured angles minus 180°), sea-level reduction, change needed (computed excess minus observed excess, after the sea-level reduction), change printed (the total correction the book prints for the triangle), computed excess, observed minus computed, z (observed excess ÷ the survey's σ), SNR, page, and why a triangle is not used.
+- **Sorting:** click any column header; click again to reverse. It opens sorted by the largest area. A button sorts by the largest change needed.
+- **Filters:** surveys, minimum |change needed|, how the angles were obtained, minimum |observed − computed|, observed higher or lower than computed, minimum observed and computed excess, minimum SNR, tiers A/B/C, only triangles with an observed sum, and a station or survey search.
 - **Summary tiles** and the **per-survey sigma table** recompute on the filtered triangles. Click a survey in the sigma table to bring its triangles to the top of the table.
 - **Sigma analysis** follows Goose's pre-declared rule: σ per survey = 1.4826 × the median absolute residual from the survey's own fit, excess = k × area; SNR = (area ÷ 6,371²) ÷ σ; weighted least squares through the origin with weights tier ÷ σ² and a sandwich error inflated by √(χ²/dof). Also shown: the share of positive excesses with a sign test, and mean ÷ standard error.
 - **Chain map:** click a triangle row. The survey's chain is drawn on land with the same colours as the world map; the selected triangle has a yellow outline, station names, measured angles and side lengths. A computed corner is ringed and labelled, a line sighted from one end only is dashed purple and labelled with the end that sighted it. Click a triangle on the map to switch; click again on overlapping triangles to cycle through them.
-- **Shading:** rows whose |figure adjustment| is at least the value set above the table are shaded.
+- **Shading:** rows whose |change needed| is at least the value set above the table are shaded.
