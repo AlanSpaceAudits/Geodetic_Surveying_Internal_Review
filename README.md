@@ -1,6 +1,23 @@
-# Geodetic Surveying Internal Review
+# How the Big Triangulations Were Measured
+
+### ▶ [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/)
 
 A check of how the angles of the large triangulation surveys were observed, corrected and adjusted, read from the survey reports themselves. Every claim links to the printed page.
+
+| Item | Open |
+|---|---|
+| The review: claims about the surveys checked against the printed reports, with every citation opening the page | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/review.html) |
+| World triangulation map: 19 surveys, 1,938 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
+| The 39th-parallel arc, triangle by triangle (Schott, 1900) | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Transcontinental_Triangulation_Map.html) |
+| Sources with download links | [List](project_sources/master_source.md) |
+
+## Related work
+
+| Item | Open | Author |
+|---|---|---|
+| Curvature measured from surveyors' triangles: report and the pre-declared analysis rule | [Read](https://alanspaceaudits.github.io/theorema-egregium/goose/) · [Source repository](https://github.com/rooster-ninja/TheoremaEgregium_CurvatureMeasuredFromSurveyorsTriangles) | Goose |
+| Gauss's Great Triangle: Hohehagen, Brocken and Inselsberg, from the Braak base through the chain to the observed angle sum, the spherical excess, its error budget and the implied radius | [Launch](https://rooster-ninja.github.io/simulations/gauss-great-triangle/) | Goose |
+| Theorema Egregium and the Shape of the Earth, with the raw triangle excess of 20 surveys, the 1879 junction and the Hanover triangulation | [Launch](https://alanspaceaudits.github.io/theorema-egregium/) · [Repository](https://github.com/AlanSpaceAudits/theorema-egregium) | Aether Cosmology Research Group |
 
 ## Contents
 
@@ -12,9 +29,10 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | `project_sources/master_source.md` | Every source with full citation and download link. |
 | `project_sources/pdf/` | The source volumes. |
 | `analysis/` | Scripts and outputs for the calculations in the review. |
+| `index.html` | Landing page. |
 | `build/`, `sim/` | Builders for the review and the maps. |
 
-Open the HTML files from the repository folder: they load their page images from `build/pages/` and `sim/img/`.
+The pages run in the browser from the links above, or offline from a clone of this repository (they load their page images from `build/pages/` and `sim/img/`).
 
 ## The maps
 
