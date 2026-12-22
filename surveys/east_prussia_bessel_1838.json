@@ -1,0 +1,1408 @@
+{
+"id": "east_prussia_bessel_1838",
+"title": "East Prussia, Bessel and Baeyer",
+"years": "1832 to 1834 (printed 1838)",
+"region": "Trunz near Elbing north-east past Königsberg to Memel, near 54.2 to 55.7 N",
+"summary": "F. W. Bessel and J. J. Baeyer joined the Prussian and Russian chains with this net from Trunz to Memel. The book prints 22 triangles with the three observed angles, their sum and 180° plus the computed excess (pp. 141-148). The scale comes from their own base line Trenk-Mednicken, measured twice in August 1834; the two measurements differ by 2.102 lines (4.7 mm) in 935 toises (p. 50).",
+"angle_status": "The angles are printed as observed, before the network adjustment. The bracketed numbers beside them stand for the corrections that were still to be found (p. 141).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Trenk",
+"Mednicken",
+"Fuchsberg"
+],
+"ang": [
+"83 30 34.866",
+"66 2 43.605",
+"30 26 41.908"
+],
+"raw": 0.379,
+"obs": 0.379,
+"se": 0.015,
+"area": 2975492.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 141",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p141.webp",
+"box": [
+0.1,
+0.0885,
+0.71,
+0.2458
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -0.364,
+"note": "The angle at Trenk looks like 88° on the page. The printed sum, and the direction 83° 30′ 35.18″ on p. 166, give 83°.",
+"printed": [
+"83 30 34.866",
+"66 2 43.605",
+"30 26 41.908"
+]
+},
+{
+"id": "II",
+"v": [
+"Trenk",
+"Mednicken",
+"Wargelitten"
+],
+"ang": [
+"72 45 46.178",
+"66 56 10.619",
+"40 18 4.140"
+],
+"raw": 0.937,
+"obs": 0.937,
+"se": 0.011,
+"area": 2255883.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 141",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p141.webp",
+"box": [
+0.1,
+0.287,
+0.71,
+0.4443
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -0.926,
+"note": "",
+"printed": [
+"72 45 46.178",
+"66 56 10.619",
+"40 18 4.140"
+]
+},
+{
+"id": "III",
+"v": [
+"Wargelitten",
+"Trenk",
+"Fuchsberg"
+],
+"ang": [
+"13 17 5.983",
+"156 16 21.044",
+"10 26 32.472"
+],
+"raw": -0.501,
+"obs": -0.501,
+"se": 0.009,
+"area": 1714119.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 141",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p141.webp",
+"box": [
+0.1,
+0.484,
+0.71,
+0.6397
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.51,
+"note": "",
+"printed": [
+"13 17 5.983",
+"156 16 21.044",
+"10 26 32.472"
+]
+},
+{
+"id": "V",
+"v": [
+"Galtgarben",
+"Wargelitten",
+"Fuchsberg"
+],
+"ang": [
+"29 46 29.263",
+"94 9 40.652",
+"56 3 48.765"
+],
+"raw": -1.32,
+"obs": -1.32,
+"se": 0.14,
+"area": 27594682.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 142",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p142.webp",
+"box": [
+0.1,
+0.0855,
+0.71,
+0.2412
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 1.46,
+"note": "",
+"printed": [
+"29 46 29.263",
+"94 9 40.652",
+"56 3 48.765"
+]
+},
+{
+"id": "VI",
+"v": [
+"Galtgarben",
+"Trenk",
+"Fuchsberg"
+],
+"ang": [
+"16 23 21.805",
+"97 6 16.093",
+"66 30 21.237"
+],
+"raw": -0.865,
+"obs": -0.865,
+"se": 0.088,
+"area": 17419861.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 142",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p142.webp",
+"box": [
+0.1,
+0.287,
+0.71,
+0.4443
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.953,
+"note": "",
+"printed": [
+"16 23 21.805",
+"97 6 16.093",
+"66 30 21.237"
+]
+},
+{
+"id": "VII",
+"v": [
+"Galtgarben",
+"Mednicken",
+"Fuchsberg"
+],
+"ang": [
+"13 38 14.275",
+"130 18 5.059",
+"36 3 39.329"
+],
+"raw": -1.337,
+"obs": -1.337,
+"se": 0.062,
+"area": 12156471.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 142",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p142.webp",
+"box": [
+0.1,
+0.484,
+0.71,
+0.6397
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 1.399,
+"note": "",
+"printed": [
+"13 38 14.275",
+"130 18 5.059",
+"36 3 39.329"
+]
+},
+{
+"id": "X",
+"v": [
+"Fuchsberg",
+"Wargelitten",
+"Haferberg"
+],
+"ang": [
+"73 11 36.248",
+"78 2 17.900",
+"28 46 7.773"
+],
+"raw": 1.921,
+"obs": 1.921,
+"se": 0.163,
+"area": 32224630.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 143",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p143.webp",
+"box": [
+0.1,
+0.3527,
+0.71,
+0.5053
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.758,
+"note": "",
+"printed": [
+"73 11 36.248",
+"78 2 17.900",
+"28 46 7.773"
+]
+},
+{
+"id": "XI",
+"v": [
+"Fuchsberg",
+"Galtgarben",
+"Haferberg"
+],
+"ang": [
+"129 15 25.013",
+"25 32 5.251",
+"25 12 30.919"
+],
+"raw": 1.183,
+"obs": 1.183,
+"se": 0.266,
+"area": 52350119.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 143",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p143.webp",
+"box": [
+0.1,
+0.5328,
+0.71,
+0.6855
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -0.917,
+"note": "",
+"printed": [
+"129 15 25.013",
+"25 32 5.251",
+"25 12 30.919"
+]
+},
+{
+"id": "XIII",
+"v": [
+"Galtgarben",
+"Haferberg",
+"Condehnen"
+],
+"ang": [
+"31 8 45.303",
+"105 39 54.694",
+"43 11 21.374"
+],
+"raw": 1.371,
+"obs": 1.371,
+"se": 0.815,
+"area": 160657426.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 144",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p144.webp",
+"box": [
+0.1,
+0.084,
+0.71,
+0.2412
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -0.556,
+"note": "",
+"printed": [
+"31 8 45.303",
+"105 39 54.694",
+"43 11 21.374"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Fuchsberg",
+"Haferberg",
+"Condehnen"
+],
+"ang": [
+"59 56 5.428",
+"80 27 23.775",
+"39 36 31.257"
+],
+"raw": 0.46,
+"obs": 0.46,
+"se": 0.465,
+"area": 91602216.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 144",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p144.webp",
+"box": [
+0.1,
+0.2855,
+0.71,
+0.4427
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.005,
+"note": "",
+"printed": [
+"59 56 5.428",
+"80 27 23.775",
+"39 36 31.257"
+]
+},
+{
+"id": "XVI",
+"v": [
+"Wildenhof",
+"Condehnen",
+"Galtgarben"
+],
+"ang": [
+"32 34 16.829",
+"74 6 17.486",
+"73 19 28.892"
+],
+"raw": 3.207,
+"obs": 3.207,
+"se": 3.794,
+"area": 747859863.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 144",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p144.webp",
+"box": [
+0.1,
+0.7847,
+0.71,
+0.942
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.587,
+"note": "",
+"printed": [
+"32 34 16.829",
+"74 6 17.486",
+"73 19 28.892"
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Galtgarben",
+"Wildenhof",
+"Trunz"
+],
+"ang": [
+"47 28 59.536",
+"90 59 10.468",
+"41 31 57.860"
+],
+"raw": 7.864,
+"obs": 7.864,
+"se": 7.864,
+"area": 1550220040.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p145.webp",
+"box": [
+0.1,
+0.3969,
+0.71,
+0.5542
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.0,
+"note": "",
+"printed": [
+"47 28 59.536",
+"90 59 10.468",
+"41 31 57.860"
+]
+},
+{
+"id": "XIX",
+"v": [
+"Galtgarben",
+"Condehnen",
+"Lattenwalde"
+],
+"ang": [
+"49 43 40.382",
+"90 53 40.054",
+"39 22 40.873"
+],
+"raw": 1.309,
+"obs": 1.309,
+"se": 2.666,
+"area": 525470993.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p145.webp",
+"box": [
+0.1,
+0.5939,
+0.71,
+0.7511
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 1.357,
+"note": "",
+"printed": [
+"49 43 40.382",
+"90 53 40.054",
+"39 22 40.873"
+]
+},
+{
+"id": "XX",
+"v": [
+"Legitten",
+"Condehnen",
+"Lattenwalde"
+],
+"ang": [
+"75 36 39.074",
+"67 18 30.506",
+"37 4 54.120"
+],
+"raw": 3.7,
+"obs": 3.7,
+"se": 1.841,
+"area": 362964931.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p145.webp",
+"box": [
+0.1,
+0.7893,
+0.71,
+0.9466
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.859,
+"note": "The page prints the names Condehnen and Lattenwalde against each other’s angle. The directions on pp. 167 and 168 give 67° 18′ at Condehnen and 37° 4′ at Lattenwalde.",
+"printed": [
+"75 36 39.074",
+"67 18 30.506",
+"37 4 54.120"
+]
+},
+{
+"id": "XXI",
+"v": [
+"Gilge",
+"Lattenwalde",
+"Legitten"
+],
+"ang": [
+"71 22 57.648",
+"41 0 1.275",
+"67 37 2.521"
+],
+"raw": 1.444,
+"obs": 1.444,
+"se": 1.862,
+"area": 367034505.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p146.webp",
+"box": [
+0.1,
+0.084,
+0.71,
+0.2412
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.418,
+"note": "",
+"printed": [
+"71 22 57.648",
+"41 0 1.275",
+"67 37 2.521"
+]
+},
+{
+"id": "XXII",
+"v": [
+"Lattenwalde",
+"Gilge",
+"Kalleninken"
+],
+"ang": [
+"27 23 34.215",
+"89 37 57.705",
+"62 58 31.189"
+],
+"raw": 3.109,
+"obs": 3.109,
+"se": 1.43,
+"area": 281922056.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p146.webp",
+"box": [
+0.1,
+0.3176,
+0.71,
+0.4748
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.679,
+"note": "",
+"printed": [
+"27 23 34.215",
+"89 37 57.705",
+"62 58 31.189"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Lattenwalde",
+"Gilge",
+"Nidden"
+],
+"ang": [
+"72 48 58.999",
+"46 21 3.787",
+"60 50 1.026"
+],
+"raw": 3.812,
+"obs": 3.812,
+"se": 2.192,
+"area": 432137224.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p146.webp",
+"box": [
+0.1,
+0.5511,
+0.71,
+0.7084
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.62,
+"note": "",
+"printed": [
+"72 48 58.999",
+"46 21 3.787",
+"60 50 1.026"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Gilge",
+"Kalleninken",
+"Nidden"
+],
+"ang": [
+"43 16 53.918",
+"110 28 16.910",
+"26 14 51.868"
+],
+"raw": 2.696,
+"obs": 2.696,
+"se": 1.073,
+"area": 211469486.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p146.webp",
+"box": [
+0.1,
+0.7832,
+0.71,
+0.9405
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.623,
+"note": "",
+"printed": [
+"43 16 53.918",
+"110 28 16.910",
+"26 14 51.868"
+]
+},
+{
+"id": "XXV",
+"v": [
+"Galtgarben",
+"Lattenwalde",
+"Nidden"
+],
+"ang": [
+"3 48 2.901",
+"169 43 24.733",
+"6 28 34.609"
+],
+"raw": 2.243,
+"obs": 2.243,
+"se": 0.577,
+"area": 113790060.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p147.webp",
+"box": [
+0.1,
+0.0901,
+0.71,
+0.2473
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": -1.666,
+"note": "",
+"printed": [
+"3 48 2.901",
+"169 43 24.733",
+"6 28 34.609"
+]
+},
+{
+"id": "XXVIII",
+"v": [
+"Kalleninken",
+"Algeberg",
+"Nidden"
+],
+"ang": [
+"97 32 32.305",
+"46 24 35.223",
+"36 2 53.179"
+],
+"raw": 0.707,
+"obs": 0.707,
+"se": 1.43,
+"area": 281838176.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p148.webp",
+"box": [
+0.1,
+0.087,
+0.71,
+0.2443
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.723,
+"note": "",
+"printed": [
+"97 32 32.305",
+"46 24 35.223",
+"36 2 53.179"
+]
+},
+{
+"id": "XXIX",
+"v": [
+"Algeberg",
+"Lepaizi",
+"Nidden"
+],
+"ang": [
+"95 8 4.613",
+"40 50 6.392",
+"44 1 51.163"
+],
+"raw": 2.168,
+"obs": 2.168,
+"se": 3.52,
+"area": 694003953.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p148.webp",
+"box": [
+0.1,
+0.2794,
+0.71,
+0.4382
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 1.352,
+"note": "",
+"printed": [
+"95 8 4.613",
+"40 50 6.392",
+"44 1 51.163"
+]
+},
+{
+"id": "XXX",
+"v": [
+"Lepaizi",
+"Leuchtethurm",
+"Nidden"
+],
+"ang": [
+"58 21 18.604",
+"81 37 46.934",
+"40 0 57.751"
+],
+"raw": 3.289,
+"obs": 3.289,
+"se": 4.269,
+"area": 841502166.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Bessel, F. W., & Baeyer, J. J. (1838). Gradmessung in Ostpreussen und ihre Verbindung mit preussischen und russischen Dreiecksketten. Königliche Akademie der Wissenschaften.",
+"img": "east_prussia_bessel_1838/p148.webp",
+"box": [
+0.1,
+0.4748,
+0.71,
+0.6321
+],
+"src": "P",
+"how": "Observed angles as printed. The page also prints their sum and the sum with the computed excess.",
+"pc": 0.98,
+"note": "",
+"printed": [
+"58 21 18.604",
+"81 37 46.934",
+"40 0 57.751"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Trunz",
+"lat": 54.2198517,
+"lon": 19.5347956
+},
+{
+"name": "Galtgarben",
+"lat": 54.80722,
+"lon": 20.2372801
+},
+{
+"name": "Haferberg",
+"lat": 54.697412,
+"lon": 20.502795
+},
+{
+"name": "Wargelitten",
+"lat": 54.7519904,
+"lon": 20.3521931
+},
+{
+"name": "Wildenhof",
+"lat": 54.3435826,
+"lon": 20.4111959
+},
+{
+"name": "Nidden",
+"lat": 55.3061833,
+"lon": 20.9953611
+},
+{
+"name": "Lattenwalde",
+"lat": 55.1042737,
+"lon": 20.7497357
+},
+{
+"name": "Condehnen",
+"lat": 54.7863898,
+"lon": 20.6955686
+},
+{
+"name": "Fuchsberg",
+"lat": 54.7891979,
+"lon": 20.4142932
+},
+{
+"name": "Mednicken",
+"lat": 54.775117,
+"lon": 20.3643757
+},
+{
+"name": "Trenk",
+"lat": 54.764589,
+"lon": 20.3860628
+},
+{
+"name": "Kalleninken",
+"lat": 55.1599311,
+"lon": 21.3231433
+},
+{
+"name": "Gilge",
+"lat": 55.0138076,
+"lon": 21.2422768
+},
+{
+"name": "Leuchtethurm",
+"lat": 55.728566,
+"lon": 21.0972478
+},
+{
+"name": "Lepaizi",
+"lat": 55.6374861,
+"lon": 21.6438927
+},
+{
+"name": "Algeberg",
+"lat": 55.2946476,
+"lon": 21.5651545
+},
+{
+"name": "Legitten",
+"lat": 54.8444465,
+"lon": 21.0248596
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Trenk",
+"Mednicken",
+"Fuchsberg"
+],
+"angles_printed": [
+"83 30 34.866",
+"66 2 43.605",
+"30 26 41.908"
+],
+"spherical_excess_printed": "0.015",
+"sides_m": {
+"Trenk-Mednicken": 1822.3,
+"Mednicken-Fuchsberg": 3573.4,
+"Fuchsberg-Trenk": 3286.6
+},
+"page": "p. 141"
+},
+{
+"no": "II",
+"vertices": [
+"Trenk",
+"Mednicken",
+"Wargelitten"
+],
+"angles_printed": [
+"72 45 46.178",
+"66 56 10.619",
+"40 18 4.140"
+],
+"spherical_excess_printed": "0.011",
+"sides_m": {
+"Trenk-Mednicken": 1822.3,
+"Mednicken-Wargelitten": 2690.9,
+"Wargelitten-Trenk": 2592.2
+},
+"page": "p. 141"
+},
+{
+"no": "III",
+"vertices": [
+"Wargelitten",
+"Trenk",
+"Fuchsberg"
+],
+"angles_printed": [
+"13 17 5.983",
+"156 16 21.044",
+"10 26 32.472"
+],
+"spherical_excess_printed": "0.009",
+"sides_m": {
+"Wargelitten-Trenk": 2592.2,
+"Trenk-Fuchsberg": 3286.6,
+"Fuchsberg-Wargelitten": 5755.1
+},
+"page": "p. 141"
+},
+{
+"no": "V",
+"vertices": [
+"Galtgarben",
+"Wargelitten",
+"Fuchsberg"
+],
+"angles_printed": [
+"29 46 29.263",
+"94 9 40.652",
+"56 3 48.765"
+],
+"spherical_excess_printed": "0.14",
+"sides_m": {
+"Galtgarben-Wargelitten": 9615.0,
+"Wargelitten-Fuchsberg": 5755.1,
+"Fuchsberg-Galtgarben": 11558.6
+},
+"page": "p. 142"
+},
+{
+"no": "VI",
+"vertices": [
+"Galtgarben",
+"Trenk",
+"Fuchsberg"
+],
+"angles_printed": [
+"16 23 21.805",
+"97 6 16.093",
+"66 30 21.237"
+],
+"spherical_excess_printed": "0.088",
+"sides_m": {
+"Galtgarben-Trenk": 10682.4,
+"Trenk-Fuchsberg": 3286.6,
+"Fuchsberg-Galtgarben": 11558.6
+},
+"page": "p. 142"
+},
+{
+"no": "VII",
+"vertices": [
+"Galtgarben",
+"Mednicken",
+"Fuchsberg"
+],
+"angles_printed": [
+"13 38 14.275",
+"130 18 5.059",
+"36 3 39.329"
+],
+"spherical_excess_printed": "0.062",
+"sides_m": {
+"Galtgarben-Mednicken": 8921.4,
+"Mednicken-Fuchsberg": 3573.4,
+"Fuchsberg-Galtgarben": 11558.6
+},
+"page": "p. 142"
+},
+{
+"no": "X",
+"vertices": [
+"Fuchsberg",
+"Wargelitten",
+"Haferberg"
+],
+"angles_printed": [
+"73 11 36.248",
+"78 2 17.900",
+"28 46 7.773"
+],
+"spherical_excess_printed": "0.163",
+"sides_m": {
+"Fuchsberg-Wargelitten": 5755.1,
+"Wargelitten-Haferberg": 11447.2,
+"Haferberg-Fuchsberg": 11698.4
+},
+"page": "p. 143"
+},
+{
+"no": "XI",
+"vertices": [
+"Fuchsberg",
+"Galtgarben",
+"Haferberg"
+],
+"angles_printed": [
+"129 15 25.013",
+"25 32 5.251",
+"25 12 30.919"
+],
+"spherical_excess_printed": "0.266",
+"sides_m": {
+"Fuchsberg-Galtgarben": 11558.6,
+"Galtgarben-Haferberg": 21013.8,
+"Haferberg-Fuchsberg": 11698.4
+},
+"page": "p. 143"
+},
+{
+"no": "XIII",
+"vertices": [
+"Galtgarben",
+"Haferberg",
+"Condehnen"
+],
+"angles_printed": [
+"31 8 45.303",
+"105 39 54.694",
+"43 11 21.374"
+],
+"spherical_excess_printed": "0.815",
+"sides_m": {
+"Galtgarben-Haferberg": 21013.8,
+"Haferberg-Condehnen": 15880.5,
+"Condehnen-Galtgarben": 29563.2
+},
+"page": "p. 144"
+},
+{
+"no": "XIV",
+"vertices": [
+"Fuchsberg",
+"Haferberg",
+"Condehnen"
+],
+"angles_printed": [
+"59 56 5.428",
+"80 27 23.775",
+"39 36 31.257"
+],
+"spherical_excess_printed": "0.465",
+"sides_m": {
+"Fuchsberg-Haferberg": 11698.4,
+"Haferberg-Condehnen": 15880.5,
+"Condehnen-Fuchsberg": 18095.3
+},
+"page": "p. 144"
+},
+{
+"no": "XVI",
+"vertices": [
+"Wildenhof",
+"Condehnen",
+"Galtgarben"
+],
+"angles_printed": [
+"32 34 16.829",
+"74 6 17.486",
+"73 19 28.892"
+],
+"spherical_excess_printed": "3.794",
+"sides_m": {
+"Wildenhof-Condehnen": 52605.4,
+"Condehnen-Galtgarben": 29563.2,
+"Galtgarben-Wildenhof": 52815.2
+},
+"page": "p. 144"
+},
+{
+"no": "XVIII",
+"vertices": [
+"Galtgarben",
+"Wildenhof",
+"Trunz"
+],
+"angles_printed": [
+"47 28 59.536",
+"90 59 10.468",
+"41 31 57.860"
+],
+"spherical_excess_printed": "7.864",
+"sides_m": {
+"Galtgarben-Wildenhof": 52815.2,
+"Wildenhof-Trunz": 58712.3,
+"Trunz-Galtgarben": 79644.4
+},
+"page": "p. 145"
+},
+{
+"no": "XIX",
+"vertices": [
+"Galtgarben",
+"Condehnen",
+"Lattenwalde"
+],
+"angles_printed": [
+"49 43 40.382",
+"90 53 40.054",
+"39 22 40.873"
+],
+"spherical_excess_printed": "2.666",
+"sides_m": {
+"Galtgarben-Condehnen": 29563.2,
+"Condehnen-Lattenwalde": 35553.3,
+"Lattenwalde-Galtgarben": 46592.2
+},
+"page": "p. 145"
+},
+{
+"no": "XX",
+"vertices": [
+"Legitten",
+"Condehnen",
+"Lattenwalde"
+],
+"angles_printed": [
+"75 36 39.074",
+"67 18 30.506",
+"37 4 54.120"
+],
+"spherical_excess_printed": "1.841",
+"sides_m": {
+"Legitten-Condehnen": 22131.2,
+"Condehnen-Lattenwalde": 35553.3,
+"Lattenwalde-Legitten": 33863.6
+},
+"page": "p. 145"
+},
+{
+"no": "XXI",
+"vertices": [
+"Gilge",
+"Lattenwalde",
+"Legitten"
+],
+"angles_printed": [
+"71 22 57.648",
+"41 0 1.275",
+"67 37 2.521"
+],
+"spherical_excess_printed": "1.862",
+"sides_m": {
+"Gilge-Lattenwalde": 33041.4,
+"Lattenwalde-Legitten": 33863.6,
+"Legitten-Gilge": 23443.4
+},
+"page": "p. 146"
+},
+{
+"no": "XXII",
+"vertices": [
+"Lattenwalde",
+"Gilge",
+"Kalleninken"
+],
+"angles_printed": [
+"27 23 34.215",
+"89 37 57.705",
+"62 58 31.189"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"Lattenwalde-Gilge": 33041.4,
+"Gilge-Kalleninken": 17065.1,
+"Kalleninken-Lattenwalde": 37090.5
+},
+"page": "p. 146"
+},
+{
+"no": "XXIII",
+"vertices": [
+"Lattenwalde",
+"Gilge",
+"Nidden"
+],
+"angles_printed": [
+"72 48 58.999",
+"46 21 3.787",
+"60 50 1.026"
+],
+"spherical_excess_printed": "2.192",
+"sides_m": {
+"Lattenwalde-Gilge": 33041.4,
+"Gilge-Nidden": 36150.1,
+"Nidden-Lattenwalde": 27379.5
+},
+"page": "p. 146"
+},
+{
+"no": "XXIV",
+"vertices": [
+"Gilge",
+"Kalleninken",
+"Nidden"
+],
+"angles_printed": [
+"43 16 53.918",
+"110 28 16.910",
+"26 14 51.868"
+],
+"spherical_excess_printed": "1.073",
+"sides_m": {
+"Gilge-Kalleninken": 17065.1,
+"Kalleninken-Nidden": 26454.4,
+"Nidden-Gilge": 36150.1
+},
+"page": "p. 146"
+},
+{
+"no": "XXV",
+"vertices": [
+"Galtgarben",
+"Lattenwalde",
+"Nidden"
+],
+"angles_printed": [
+"3 48 2.901",
+"169 43 24.733",
+"6 28 34.609"
+],
+"spherical_excess_printed": "0.577",
+"sides_m": {
+"Galtgarben-Lattenwalde": 46592.2,
+"Lattenwalde-Nidden": 27379.5,
+"Nidden-Galtgarben": 73694.5
+},
+"page": "p. 147"
+},
+{
+"no": "XXVIII",
+"vertices": [
+"Kalleninken",
+"Algeberg",
+"Nidden"
+],
+"angles_printed": [
+"97 32 32.305",
+"46 24 35.223",
+"36 2 53.179"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"Kalleninken-Algeberg": 21493.4,
+"Algeberg-Nidden": 36208.7,
+"Nidden-Kalleninken": 26454.4
+},
+"page": "p. 148"
+},
+{
+"no": "XXIX",
+"vertices": [
+"Algeberg",
+"Lepaizi",
+"Nidden"
+],
+"angles_printed": [
+"95 8 4.613",
+"40 50 6.392",
+"44 1 51.163"
+],
+"spherical_excess_printed": "3.52",
+"sides_m": {
+"Algeberg-Lepaizi": 38488.0,
+"Lepaizi-Nidden": 55152.8,
+"Nidden-Algeberg": 36208.7
+},
+"page": "p. 148"
+},
+{
+"no": "XXX",
+"vertices": [
+"Lepaizi",
+"Leuchtethurm",
+"Nidden"
+],
+"angles_printed": [
+"58 21 18.604",
+"81 37 46.934",
+"40 0 57.751"
+],
+"spherical_excess_printed": "4.269",
+"sides_m": {
+"Lepaizi-Leuchtethurm": 35844.9,
+"Leuchtethurm-Nidden": 47458.0,
+"Nidden-Lepaizi": 55152.8
+},
+"page": "p. 148"
+}
+]
+},
+"bases": [
+{
+"id": "east_prussia_base",
+"type": "base",
+"survey": "east_prussia_bessel_1838",
+"name": "Trenk-Mednicken base",
+"country": "East Prussia",
+"ends": [
+{
+"name": "Trenk",
+"lat": 54.764589,
+"lon": 20.3860628
+},
+{
+"name": "Mednicken",
+"lat": 54.775117,
+"lon": 20.3643757
+}
+],
+"length_printed": "934.997807 toises measured; 934.993124 toises at sea level",
+"length_m": 1822.336,
+"apparatus": "Bessel’s base apparatus, bars laid with glass wedges between the ends",
+"dates": "August 1834",
+"reductions": "Reduced to sea level with a mean height of 16.4 toises",
+"pages": "pp. 50, 166"
+}
+]
+}

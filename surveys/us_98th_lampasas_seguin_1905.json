@@ -1,0 +1,4072 @@
+{
+"id": "us_98th_lampasas_seguin_1905",
+"title": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"years": "1903 to 1904",
+"region": "Texas, from the Lampasas base south to the Seguin base",
+"summary": "The chain runs from the line May-Gabriel to the Seguin base net. The field work was done from November 1903 to early January 1904. Each triangle in the table on pp. 255-259 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"Baldwin, A. L. (1902). On the measurement of nine base lines along the ninety-eighth meridian. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Buzzard",
+"May",
+"Gabriel"
+],
+"ang": [
+"84 56 56.71",
+"40 12 14.31",
+"54 50 48.91"
+],
+"raw": -0.07,
+"obs": -0.07,
+"se": 1.53,
+"area": 301602584.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 255",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p255.webp",
+"box": [
+0.1101,
+0.7927,
+0.8899,
+0.8421
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.6,
+"note": "",
+"printed": [
+"84 56 57.26",
+"40 12 16.05",
+"54 50 48.22"
+]
+},
+{
+"id": "2",
+"v": [
+"Post",
+"May",
+"Buzzard"
+],
+"ang": [
+"121 00 13.18",
+"35 54 50.35",
+"23 04 58.88"
+],
+"raw": 2.41,
+"obs": 2.41,
+"se": 0.52,
+"area": 102893741.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 255",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p255.webp",
+"box": [
+0.1101,
+0.8496,
+0.8899,
+0.8977
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.89,
+"note": "",
+"printed": [
+"121 00 12.96",
+"35 54 48.66",
+"23 04 58.90"
+]
+},
+{
+"id": "3",
+"v": [
+"Travis",
+"Buzzard",
+"Gabriel"
+],
+"ang": [
+"49 30 52.51",
+"93 54 53.97",
+"36 34 18.04"
+],
+"raw": 4.52,
+"obs": 4.52,
+"se": 0.95,
+"area": 186833211.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 255",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p255.webp",
+"box": [
+0.1101,
+0.9084,
+0.8899,
+0.9548
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.57,
+"note": "",
+"printed": [
+"49 30 50.07",
+"93 54 52.51",
+"36 34 18.37"
+]
+},
+{
+"id": "4",
+"v": [
+"Shovel",
+"Post",
+"Buzzard"
+],
+"ang": [
+"33 25 39.52",
+"53 40 58.51",
+"92 53 20.41"
+],
+"raw": -1.56,
+"obs": -1.56,
+"se": 1.33,
+"area": 262347842.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.1308,
+0.8912,
+0.1763
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.89,
+"note": "",
+"printed": [
+"33 25 42.14",
+"53 40 58.46",
+"92 53 20.73"
+]
+},
+{
+"id": "5",
+"v": [
+"Shovel",
+"Buzzard",
+"Travis"
+],
+"ang": [
+"37 08 21.81",
+"65 09 50.03",
+"77 41 48.60"
+],
+"raw": 0.44,
+"obs": 0.44,
+"se": 1.1,
+"area": 215457604.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.1832,
+0.8912,
+0.2275
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.66,
+"note": "",
+"printed": [
+"37 08 20.05",
+"65 09 50.60",
+"77 41 50.45"
+]
+},
+{
+"id": "6",
+"v": [
+"Shingle",
+"Shovel",
+"Travis"
+],
+"ang": [
+"66 09 19.51",
+"65 02 24.74",
+"48 48 18.15"
+],
+"raw": 2.4,
+"obs": 2.4,
+"se": 1.26,
+"area": 247231136.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.2354,
+0.8912,
+0.2797
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.14,
+"note": "",
+"printed": [
+"66 09 19.01",
+"65 02 24.64",
+"48 48 17.61"
+]
+},
+{
+"id": "7",
+"v": [
+"Barton",
+"Shovel",
+"Travis"
+],
+"ang": [
+"36 27 04.86",
+"39 48 11.59",
+"103 44 46.58"
+],
+"raw": 3.03,
+"obs": 3.03,
+"se": 1.76,
+"area": 346916074.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.2876,
+0.8912,
+0.3319
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.27,
+"note": "",
+"printed": [
+"36 27 04.66",
+"39 48 11.47",
+"103 44 45.63"
+]
+},
+{
+"id": "8",
+"v": [
+"Barton",
+"Shingle",
+"Travis"
+],
+"ang": [
+"57 56 43.70",
+"67 06 49.77",
+"54 56 28.43"
+],
+"raw": 1.9,
+"obs": 1.9,
+"se": 1.47,
+"area": 289774552.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.3393,
+0.8912,
+0.3841
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"57 56 43.47",
+"67 06 49.97",
+"54 56 28.03"
+]
+},
+{
+"id": "9",
+"v": [
+"Shingle",
+"Shovel",
+"Barton"
+],
+"ang": [
+"133 16 09.28",
+"25 14 13.15",
+"21 29 38.84"
+],
+"raw": 1.27,
+"obs": 1.27,
+"se": 0.97,
+"area": 190089614.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.3915,
+0.8912,
+0.4359
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.3,
+"note": "",
+"printed": [
+"133 16 08.98",
+"25 14 13.17",
+"21 29 38.82"
+]
+},
+{
+"id": "10",
+"v": [
+"Cedar",
+"Shingle",
+"Barton"
+],
+"ang": [
+"87 52 29.00",
+"43 10 48.26",
+"48 56 42.72"
+],
+"raw": -0.02,
+"obs": -0.02,
+"se": 0.8,
+"area": 156862181.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.4437,
+0.8912,
+0.4876
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.82,
+"note": "",
+"printed": [
+"87 52 29.53",
+"43 10 48.67",
+"48 56 42.60"
+]
+},
+{
+"id": "11",
+"v": [
+"Loneman",
+"Shingle",
+"Cedar"
+],
+"ang": [
+"47 33 22.23",
+"45 30 50.67",
+"86 55 50.39"
+],
+"raw": 3.29,
+"obs": 3.29,
+"se": 0.85,
+"area": 166990446.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.4955,
+0.8912,
+0.5402
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.44,
+"note": "",
+"printed": [
+"47 33 21.59",
+"45 30 49.30",
+"86 55 49.96"
+]
+},
+{
+"id": "12",
+"v": [
+"Carpenter",
+"Cedar",
+"Barton"
+],
+"ang": [
+"41 46 23.76",
+"109 22 39.98",
+"28 50 58.33"
+],
+"raw": 2.07,
+"obs": 2.07,
+"se": 0.5,
+"area": 97325921.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.5477,
+0.8912,
+0.5924
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.57,
+"note": "",
+"printed": [
+"41 46 22.85",
+"109 22 39.79",
+"28 50 57.86"
+]
+},
+{
+"id": "13",
+"v": [
+"Carpenter",
+"Loneman",
+"Cedar"
+],
+"ang": [
+"65 50 38.14",
+"38 20 21.87",
+"75 49 00.63"
+],
+"raw": 0.64,
+"obs": 0.64,
+"se": 0.54,
+"area": 106563509.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.6002,
+0.8912,
+0.6446
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.1,
+"note": "",
+"printed": [
+"65 50 37.90",
+"38 20 21.92",
+"75 49 00.72"
+]
+},
+{
+"id": "14",
+"v": [
+"Krueger",
+"Loneman",
+"Carpenter"
+],
+"ang": [
+"69 32 01.81",
+"54 42 53.59",
+"55 45 04.59"
+],
+"raw": -0.01,
+"obs": -0.01,
+"se": 0.67,
+"area": 131463333.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.6524,
+0.8912,
+0.6971
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.68,
+"note": "",
+"printed": [
+"69 32 02.65",
+"54 42 53.28",
+"55 45 04.74"
+]
+},
+{
+"id": "15",
+"v": [
+"Hugo",
+"Loneman",
+"Carpenter"
+],
+"ang": [
+"35 40 10.75",
+"115 00 15.02",
+"29 19 38.91"
+],
+"raw": 4.68,
+"obs": 4.68,
+"se": 0.71,
+"area": 138960642.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.7046,
+0.8912,
+0.7493
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.97,
+"note": "",
+"printed": [
+"35 40 07.44",
+"115 00 14.06",
+"29 19 39.21"
+]
+},
+{
+"id": "16",
+"v": [
+"Hugo",
+"Loneman",
+"Krueger"
+],
+"ang": [
+"62 16 37.95",
+"60 17 21.43",
+"57 26 03.42"
+],
+"raw": 2.8,
+"obs": 2.8,
+"se": 0.6,
+"area": 117498002.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.756,
+0.8912,
+0.8011
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.2,
+"note": "",
+"printed": [
+"62 16 37.05",
+"60 17 20.79",
+"57 26 02.76"
+]
+},
+{
+"id": "17",
+"v": [
+"Krueger",
+"Hugo",
+"Carpenter"
+],
+"ang": [
+"126 58 05.23",
+"26 36 27.20",
+"26 25 25.68"
+],
+"raw": -1.89,
+"obs": -1.89,
+"se": 0.56,
+"area": 110000694.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.8082,
+0.8912,
+0.8537
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.45,
+"note": "",
+"printed": [
+"126 58 05.40",
+"26 36 29.62",
+"26 25 25.54"
+]
+},
+{
+"id": "18",
+"v": [
+"Gus",
+"Hugo",
+"Krueger"
+],
+"ang": [
+"53 40 07.18",
+"80 01 12.28",
+"46 18 40.63"
+],
+"raw": 0.09,
+"obs": 0.09,
+"se": 0.62,
+"area": 120925981.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.8611,
+0.8912,
+0.9055
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.53,
+"note": "",
+"printed": [
+"53 40 07.57",
+"80 01 11.96",
+"46 18 41.09"
+]
+},
+{
+"id": "19",
+"v": [
+"Tieken",
+"Gus",
+"Krueger"
+],
+"ang": [
+"46 22 41.49",
+"103 24 18.75",
+"30 13 00.73"
+],
+"raw": 0.97,
+"obs": 0.97,
+"se": 0.7,
+"area": 138260144.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p256.webp",
+"box": [
+0.1088,
+0.9125,
+0.8912,
+0.9572
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.27,
+"note": "",
+"printed": [
+"46 22 41.62",
+"103 24 18.68",
+"30 13 00.40"
+]
+},
+{
+"id": "20",
+"v": [
+"Bear",
+"Hugo",
+"Gus"
+],
+"ang": [
+"53 16 25.76",
+"40 26 39.60",
+"86 16 55.71"
+],
+"raw": 1.07,
+"obs": 1.07,
+"se": 0.45,
+"area": 89012324.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.1278,
+0.8902,
+0.1735
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.62,
+"note": "",
+"printed": [
+"53 16 25.52",
+"40 26 39.50",
+"86 16 55.43"
+]
+},
+{
+"id": "21",
+"v": [
+"Seguin West Base",
+"Gus",
+"Tieken"
+],
+"ang": [
+"50 46 30.18",
+"30 03 36.91",
+"99 09 54.61"
+],
+"raw": 1.7,
+"obs": 1.7,
+"se": 0.32,
+"area": 63077454.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.1784,
+0.8902,
+0.2253
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.38,
+"note": "",
+"printed": [
+"50 46 30.04",
+"30 03 36.21",
+"99 09 54.07"
+]
+},
+{
+"id": "22",
+"v": [
+"Seguin West Base",
+"Bear",
+"Gus"
+],
+"ang": [
+"34 53 32.22",
+"58 31 26.47",
+"86 35 01.45"
+],
+"raw": 0.14,
+"obs": 0.14,
+"se": 0.55,
+"area": 107446726.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.2316,
+0.8902,
+0.2777
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.41,
+"note": "",
+"printed": [
+"34 53 32.01",
+"58 31 26.42",
+"86 35 02.12"
+]
+},
+{
+"id": "23",
+"v": [
+"Seguin East Base",
+"Seguin West Base",
+"Tieken"
+],
+"ang": [
+"105 07 13.29",
+"28 41 34.46",
+"46 11 13.88"
+],
+"raw": 1.63,
+"obs": 1.63,
+"se": 0.08,
+"area": 14826492.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.2844,
+0.8902,
+0.3297
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.55,
+"note": "",
+"printed": [
+"105 07 12.41",
+"28 41 33.75",
+"46 11 13.92"
+]
+},
+{
+"id": "24",
+"v": [
+"Seguin East Base",
+"Seguin West Base",
+"Gus"
+],
+"ang": [
+"78 41 56.63",
+"79 28 04.64",
+"21 50 00.39"
+],
+"raw": 1.66,
+"obs": 1.66,
+"se": 0.3,
+"area": 59838379.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.3367,
+0.8902,
+0.3824
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.36,
+"note": "",
+"printed": [
+"78 41 56.47",
+"79 28 03.80",
+"21 50 00.03"
+]
+},
+{
+"id": "25",
+"v": [
+"Tieken",
+"Seguin East Base",
+"Gus"
+],
+"ang": [
+"145 21 08.49",
+"26 25 16.66",
+"8 13 36.52"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 0.09,
+"area": 18065567.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.3883,
+0.8902,
+0.4344
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.58,
+"note": "",
+"printed": [
+"145 21 07.99",
+"26 25 15.93",
+"8 13 36.17"
+]
+},
+{
+"id": "26",
+"v": [
+"Seguin East Base",
+"Seguin West Base",
+"Bear"
+],
+"ang": [
+"51 02 43.54",
+"114 21 36.86",
+"14 35 41.87"
+],
+"raw": 2.27,
+"obs": 2.27,
+"se": 0.33,
+"area": 64895648.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.4415,
+0.8902,
+0.4868
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.94,
+"note": "",
+"printed": [
+"51 02 43.22",
+"114 21 35.80",
+"14 35 41.31"
+]
+},
+{
+"id": "27",
+"v": [
+"Mission",
+"Bear",
+"Gus"
+],
+"ang": [
+"63 34 51.94",
+"73 09 40.69",
+"43 15 25.95"
+],
+"raw": -1.42,
+"obs": -1.42,
+"se": 0.27,
+"area": 52874451.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.4943,
+0.8902,
+0.5392
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.69,
+"note": "",
+"printed": [
+"63 34 52.74",
+"73 09 41.43",
+"43 15 26.10"
+]
+},
+{
+"id": "28",
+"v": [
+"Mission",
+"Gus",
+"Tieken"
+],
+"ang": [
+"56 46 37.79",
+"73 23 12.41",
+"49 50 10.42"
+],
+"raw": 0.62,
+"obs": 0.62,
+"se": 0.44,
+"area": 86499513.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.5467,
+0.8902,
+0.5916
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.18,
+"note": "",
+"printed": [
+"56 46 37.71",
+"73 23 12.23",
+"49 50 10.50"
+]
+},
+{
+"id": "29",
+"v": [
+"Seguin East Base",
+"Bear",
+"Gus"
+],
+"ang": [
+"27 39 13.09",
+"43 55 44.60",
+"108 25 01.84"
+],
+"raw": -0.47,
+"obs": -0.47,
+"se": 0.52,
+"area": 102389456.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.5991,
+0.8902,
+0.6443
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.99,
+"note": "",
+"printed": [
+"27 39 13.26",
+"43 55 45.11",
+"108 25 02.15"
+]
+},
+{
+"id": "30",
+"v": [
+"Mission",
+"Gus",
+"Seguin East Base"
+],
+"ang": [
+"71 59 53.93",
+"65 09 35.89",
+"42 50 29.83"
+],
+"raw": -0.35,
+"obs": -0.35,
+"se": 0.53,
+"area": 104664413.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.651,
+0.8902,
+0.6963
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.88,
+"note": "",
+"printed": [
+"71 59 53.86",
+"65 09 36.05",
+"42 50 30.62"
+]
+},
+{
+"id": "31",
+"v": [
+"Mission",
+"Gus",
+"Seguin West Base"
+],
+"ang": [
+"90 53 13.86",
+"43 19 35.50",
+"45 47 10.37"
+],
+"raw": -0.27,
+"obs": -0.27,
+"se": 0.4,
+"area": 78933144.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.7038,
+0.8902,
+0.7487
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.67,
+"note": "",
+"printed": [
+"90 53 13.82",
+"43 19 36.02",
+"45 47 10.56"
+]
+},
+{
+"id": "32",
+"v": [
+"Mission",
+"Bear",
+"Seguin West Base"
+],
+"ang": [
+"154 28 05.80",
+"14 38 14.22",
+"10 53 38.15"
+],
+"raw": -1.83,
+"obs": -1.83,
+"se": 0.12,
+"area": 24360870.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.7558,
+0.8902,
+0.8011
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.95,
+"note": "",
+"printed": [
+"154 28 06.56",
+"14 38 15.01",
+"10 53 38.55"
+]
+},
+{
+"id": "33",
+"v": [
+"Mission",
+"Bear",
+"Seguin East Base"
+],
+"ang": [
+"135 34 45.87",
+"29 13 56.09",
+"15 11 16.74"
+],
+"raw": -1.3,
+"obs": -1.3,
+"se": 0.28,
+"area": 55149408.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.8078,
+0.8902,
+0.8535
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.58,
+"note": "",
+"printed": [
+"135 34 46.61",
+"29 13 56.31",
+"15 11 17.36"
+]
+},
+{
+"id": "34",
+"v": [
+"Seguin West Base",
+"Mission",
+"Tieken"
+],
+"ang": [
+"96 33 40.55",
+"34 06 36.07",
+"49 19 44.19"
+],
+"raw": 0.81,
+"obs": 0.81,
+"se": 0.28,
+"area": 55511086.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.8602,
+0.8902,
+0.9059
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.53,
+"note": "",
+"printed": [
+"96 33 40.61",
+"34 06 36.10",
+"49 19 43.57"
+]
+},
+{
+"id": "35",
+"v": [
+"Seguin East Base",
+"Mission",
+"Tieken"
+],
+"ang": [
+"69 15 46.49",
+"15 13 16.14",
+"95 30 58.07"
+],
+"raw": 0.7,
+"obs": 0.7,
+"se": 0.18,
+"area": 36230468.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p257.webp",
+"box": [
+0.1098,
+0.913,
+0.8902,
+0.9586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.52,
+"note": "",
+"printed": [
+"69 15 46.55",
+"15 13 16.14",
+"95 30 57.49"
+]
+},
+{
+"id": "36",
+"v": [
+"Seguin West Base",
+"Mission",
+"Seguin East Base"
+],
+"ang": [
+"125 15 15.01",
+"18 53 19.93",
+"35 51 26.80"
+],
+"raw": 1.74,
+"obs": 1.74,
+"se": 0.17,
+"area": 34107110.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.1276,
+0.891,
+0.1734
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.57,
+"note": "",
+"printed": [
+"125 15 14.36",
+"18 53 19.95",
+"35 51 25.86"
+]
+},
+{
+"id": "37",
+"v": [
+"Herndon",
+"Mission",
+"Seguin West Base"
+],
+"ang": [
+"38 38 03.89",
+"42 29 17.02",
+"98 52 40.12"
+],
+"raw": 1.03,
+"obs": 1.03,
+"se": 0.41,
+"area": 80778060.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.1799,
+0.891,
+0.2245
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.62,
+"note": "",
+"printed": [
+"38 38 03.73",
+"42 29 16.81",
+"98 52 39.87"
+]
+},
+{
+"id": "38",
+"v": [
+"Herndon",
+"Mission",
+"Seguin East Base"
+],
+"ang": [
+"53 13 24.85",
+"61 22 36.95",
+"65 23 58.46"
+],
+"raw": 0.26,
+"obs": 0.26,
+"se": 0.74,
+"area": 146347803.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.232,
+0.891,
+0.2769
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"53 13 25.56",
+"61 22 36.76",
+"65 23 58.42"
+]
+},
+{
+"id": "39",
+"v": [
+"Herndon",
+"Mission",
+"Tieken"
+],
+"ang": [
+"44 53 37.72",
+"76 35 53.09",
+"58 30 30.22"
+],
+"raw": null,
+"obs": null,
+"se": 0.78,
+"area": 152381659.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.2844,
+0.891,
+0.3294
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Tieken was not observed: the table prints no correction and no closure.",
+"printed": [
+"44 53 37.65",
+"76 35 52.91",
+"58 30 30.22"
+]
+},
+{
+"id": "40",
+"v": [
+"Mott",
+"Mission",
+"Tieken"
+],
+"ang": [
+"42 36 07.51",
+"34 59 33.60",
+"102 24 20.72"
+],
+"raw": 1.83,
+"obs": 1.83,
+"se": 0.55,
+"area": 107280924.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.3369,
+0.891,
+0.3819
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.28,
+"note": "",
+"printed": [
+"42 36 07.11",
+"34 59 33.53",
+"102 24 19.91"
+]
+},
+{
+"id": "41",
+"v": [
+"Mott",
+"Seguin West Base",
+"Tieken"
+],
+"ang": [
+"41 36 38.12",
+"85 18 47.02",
+"53 04 36.53"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 0.25,
+"area": 49570012.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.3893,
+0.891,
+0.4343
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.42,
+"note": "",
+"printed": [
+"41 36 37.34",
+"85 18 46.58",
+"53 04 36.33"
+]
+},
+{
+"id": "42",
+"v": [
+"Mott",
+"Seguin West Base",
+"Seguin East Base"
+],
+"ang": [
+"38 13 13.79",
+"56 37 12.56",
+"85 09 33.54"
+],
+"raw": -0.11,
+"obs": -0.11,
+"se": 0.16,
+"area": 31044336.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.4418,
+0.891,
+0.486
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.27,
+"note": "",
+"printed": [
+"38 13 13.24",
+"56 37 12.83",
+"85 09 34.09"
+]
+},
+{
+"id": "43",
+"v": [
+"Mott",
+"Mission",
+"Seguin East Base"
+],
+"ang": [
+"39 12 43.18",
+"19 46 17.46",
+"121 01 00.34"
+],
+"raw": 0.98,
+"obs": 0.98,
+"se": 0.34,
+"area": 67351273.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.4935,
+0.891,
+0.5385
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.64,
+"note": "",
+"printed": [
+"39 12 43.01",
+"19 46 17.38",
+"121 00 59.95"
+]
+},
+{
+"id": "44",
+"v": [
+"Mott",
+"Herndon",
+"Mission"
+],
+"ang": [
+"56 04 54.37",
+"82 18 46.93",
+"41 36 19.49"
+],
+"raw": 0.79,
+"obs": 0.79,
+"se": 0.76,
+"area": 150073285.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.5464,
+0.891,
+0.5909
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"56 04 54.54",
+"82 18 46.84",
+"41 36 19.38"
+]
+},
+{
+"id": "45",
+"v": [
+"Mott",
+"Herndon",
+"Seguin West Base"
+],
+"ang": [
+"57 04 23.76",
+"43 40 43.04",
+"79 14 52.31"
+],
+"raw": -0.89,
+"obs": -0.89,
+"se": 0.36,
+"area": 71495052.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.5988,
+0.891,
+0.643
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.25,
+"note": "",
+"printed": [
+"57 04 24.31",
+"43 40 43.11",
+"79 14 52.94"
+]
+},
+{
+"id": "46",
+"v": [
+"Mott",
+"Herndon",
+"Seguin East Base"
+],
+"ang": [
+"95 17 37.55",
+"29 05 22.08",
+"55 37 01.88"
+],
+"raw": 1.51,
+"obs": 1.51,
+"se": 0.36,
+"area": 71076756.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.6509,
+0.891,
+0.6955
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.15,
+"note": "",
+"printed": [
+"95 17 37.55",
+"29 05 21.28",
+"55 37 01.53"
+]
+},
+{
+"id": "47",
+"v": [
+"Mott",
+"Herndon",
+"Tieken"
+],
+"ang": [
+"98 41 01.88",
+"37 25 09.21",
+"43 53 49.69"
+],
+"raw": null,
+"obs": null,
+"se": 0.53,
+"area": 104972551.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.7034,
+0.891,
+0.7479
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Tieken was not observed: the table prints no correction and no closure.",
+"printed": [
+"98 41 01.65",
+"37 25 09.19",
+"43 53 49.69"
+]
+},
+{
+"id": "48",
+"v": [
+"Seguin East Base",
+"Herndon",
+"Tieken"
+],
+"ang": [
+"134 39 44.95",
+"8 19 47.13",
+"37 00 27.27"
+],
+"raw": null,
+"obs": null,
+"se": 0.15,
+"area": 30196612.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.7554,
+0.891,
+0.8
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Tieken was not observed: the table prints no correction and no closure.",
+"printed": [
+"134 39 44.97",
+"8 19 47.91",
+"37 00 27.27"
+]
+},
+{
+"id": "49",
+"v": [
+"Seguin West Base",
+"Tieken",
+"Herndon"
+],
+"ang": [
+"164 33 39.33",
+"9 10 46.64",
+"6 15 33.83"
+],
+"raw": null,
+"obs": null,
+"se": 0.08,
+"area": 16092513.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.8075,
+0.891,
+0.8525
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Tieken was not observed: the table prints no correction and no closure.",
+"printed": [
+"164 33 39.52",
+"9 10 46.64",
+"6 15 33.92"
+]
+},
+{
+"id": "50",
+"v": [
+"Seguin West Base",
+"Mott",
+"Mission"
+],
+"ang": [
+"178 07 32.43",
+"0 59 29.39",
+"0 52 57.53"
+],
+"raw": -0.65,
+"obs": -0.65,
+"se": 0.01,
+"area": 2199826.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.86,
+0.891,
+0.9049
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.66,
+"note": "",
+"printed": [
+"178 07 32.81",
+"0 59 29.77",
+"0 52 57.43"
+]
+},
+{
+"id": "51",
+"v": [
+"Seguin East Base",
+"Tieken",
+"Mott"
+],
+"ang": [
+"169 43 13.17",
+"6 53 22.65",
+"3 23 24.33"
+],
+"raw": 0.15,
+"obs": 0.15,
+"se": 0.02,
+"area": 3699182.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p258.webp",
+"box": [
+0.109,
+0.9124,
+0.891,
+0.9574
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.13,
+"note": "",
+"printed": [
+"169 43 13.50",
+"6 53 22.42",
+"3 23 24.10"
+]
+},
+{
+"id": "52",
+"v": [
+"Seguin West Base",
+"Seguin East Base",
+"Herndon"
+],
+"ang": [
+"135 52 04.87",
+"29 32 31.66",
+"14 35 20.96"
+],
+"raw": -2.51,
+"obs": -2.51,
+"se": 0.16,
+"area": 31462632.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.1853,
+0.8897,
+0.252
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.67,
+"note": "",
+"printed": [
+"135 52 05.77",
+"29 32 32.56",
+"14 35 21.83"
+]
+},
+{
+"id": "53",
+"v": [
+"Central",
+"Herndon",
+"Mott"
+],
+"ang": [
+"111 07 35.81",
+"40 43 22.71",
+"28 09 02.15"
+],
+"raw": 0.67,
+"obs": 0.67,
+"se": 0.2,
+"area": 39983292.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.2618,
+0.8897,
+0.3274
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.47,
+"note": "",
+"printed": [
+"111 07 35.59",
+"40 43 22.63",
+"28 09 01.98"
+]
+},
+{
+"id": "54",
+"v": [
+"Central",
+"Herndon",
+"Seguin West Base"
+],
+"ang": [
+"63 34 52.63",
+"84 24 05.75",
+"32 01 02.13"
+],
+"raw": 0.51,
+"obs": 0.51,
+"se": 0.27,
+"area": 52111012.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.3389,
+0.8897,
+0.4039
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.24,
+"note": "",
+"printed": [
+"63 34 52.28",
+"84 24 05.73",
+"32 01 02.26"
+]
+},
+{
+"id": "55",
+"v": [
+"Central",
+"Herndon",
+"Seguin East Base"
+],
+"ang": [
+"85 29 08.72",
+"69 48 44.79",
+"24 42 08.59"
+],
+"raw": 2.1,
+"obs": 2.1,
+"se": 0.35,
+"area": 69401500.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.4148,
+0.8897,
+0.4799
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.75,
+"note": "",
+"printed": [
+"85 29 08.26",
+"69 48 43.90",
+"24 42 08.19"
+]
+},
+{
+"id": "56",
+"v": [
+"Central",
+"Seguin West Base",
+"Seguin East Base"
+],
+"ang": [
+"21 54 16.09",
+"103 51 02.74",
+"54 14 40.25"
+],
+"raw": -0.92,
+"obs": -0.92,
+"se": 0.25,
+"area": 48753120.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.4908,
+0.8897,
+0.5564
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.17,
+"note": "",
+"printed": [
+"21 54 15.99",
+"103 51 03.51",
+"54 14 40.75"
+]
+},
+{
+"id": "57",
+"v": [
+"Central",
+"Seguin West Base",
+"Mott"
+],
+"ang": [
+"47 32 43.18",
+"47 13 50.18",
+"85 13 25.91"
+],
+"raw": -0.73,
+"obs": -0.73,
+"se": 0.3,
+"area": 59367331.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.5673,
+0.8897,
+0.6329
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.03,
+"note": "",
+"printed": [
+"47 32 43.32",
+"47 13 50.68",
+"85 13 26.30"
+]
+},
+{
+"id": "58",
+"v": [
+"Mott",
+"Central",
+"Seguin East Base"
+],
+"ang": [
+"123 26 39.70",
+"25 38 27.09",
+"30 54 53.29"
+],
+"raw": 0.08,
+"obs": 0.08,
+"se": 0.21,
+"area": 41658547.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.645,
+0.8897,
+0.71
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.13,
+"note": "",
+"printed": [
+"123 26 39.53",
+"25 38 27.33",
+"30 54 53.35"
+]
+},
+{
+"id": "59",
+"v": [
+"Thomas",
+"Central",
+"Mott"
+],
+"ang": [
+"34 28 31.78",
+"97 59 25.23",
+"47 32 03.37"
+],
+"raw": 0.38,
+"obs": 0.38,
+"se": 0.39,
+"area": 76496049.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.7209,
+0.8897,
+0.7854
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.01,
+"note": "",
+"printed": [
+"34 28 31.76",
+"97 59 25.12",
+"47 32 03.51"
+]
+},
+{
+"id": "60",
+"v": [
+"Lavernia",
+"Herndon",
+"Central"
+],
+"ang": [
+"17 49 15.18",
+"76 48 25.01",
+"85 22 19.93"
+],
+"raw": 0.12,
+"obs": 0.12,
+"se": 0.5,
+"area": 98290910.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.8003,
+0.8897,
+0.8619
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.38,
+"note": "",
+"printed": [
+"17 49 15.15",
+"76 48 25.27",
+"85 22 20.08"
+]
+},
+{
+"id": "61",
+"v": [
+"Lavernia",
+"Central",
+"Thomas"
+],
+"ang": [
+"33 58 05.62",
+"65 30 39.03",
+"80 31 15.54"
+],
+"raw": 0.19,
+"obs": 0.19,
+"se": 0.82,
+"area": 161722852.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Hayford, J. F. (1905). Triangulation along the ninety-eighth meridian, Lampasas to Seguin, Tex. In Report of the Superintendent of the Coast and Geodetic Survey for 1905 (Appendix 5). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_lampasas_seguin_1905/p259.webp",
+"box": [
+0.1103,
+0.874,
+0.8897,
+0.9384
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.63,
+"note": "",
+"printed": [
+"33 58 05.85",
+"65 30 39.21",
+"80 31 15.76"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Barton",
+"lat": 30.304942,
+"lon": -97.840074
+},
+{
+"name": "Bear",
+"lat": 29.785256,
+"lon": -98.214626
+},
+{
+"name": "Buzzard",
+"lat": 30.64882,
+"lon": -98.086495
+},
+{
+"name": "Carpenter",
+"lat": 30.093986,
+"lon": -97.891384
+},
+{
+"name": "Cedar",
+"lat": 30.189618,
+"lon": -97.954577
+},
+{
+"name": "Central",
+"lat": 29.522468,
+"lon": -98.036705
+},
+{
+"name": "Gabriel",
+"lat": 30.761568,
+"lon": -97.899223
+},
+{
+"name": "Gus",
+"lat": 29.812971,
+"lon": -98.09447
+},
+{
+"name": "Herndon",
+"lat": 29.544868,
+"lon": -98.113787
+},
+{
+"name": "Hugo",
+"lat": 29.939978,
+"lon": -98.143265
+},
+{
+"name": "Krueger",
+"lat": 29.96204,
+"lon": -97.973808
+},
+{
+"name": "Lavernia",
+"lat": 29.314446,
+"lon": -98.137567
+},
+{
+"name": "Loneman",
+"lat": 30.076721,
+"lon": -98.08858
+},
+{
+"name": "May",
+"lat": 30.865385,
+"lon": -98.230678
+},
+{
+"name": "Mission",
+"lat": 29.714656,
+"lon": -98.164721
+},
+{
+"name": "Mott",
+"lat": 29.598218,
+"lon": -97.965175
+},
+{
+"name": "Post",
+"lat": 30.751738,
+"lon": -98.244455
+},
+{
+"name": "Seguin East Base",
+"lat": 29.677338,
+"lon": -97.992866
+},
+{
+"name": "Seguin West Base",
+"lat": 29.654509,
+"lon": -98.058002
+},
+{
+"name": "Shingle",
+"lat": 30.303673,
+"lon": -98.096314
+},
+{
+"name": "Shovel",
+"lat": 30.441821,
+"lon": -98.248556
+},
+{
+"name": "Thomas",
+"lat": 29.428024,
+"lon": -97.937948
+},
+{
+"name": "Tieken",
+"lat": 29.717841,
+"lon": -97.998339
+},
+{
+"name": "Travis",
+"lat": 30.516339,
+"lon": -97.994586
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Buzzard",
+"May",
+"Gabriel"
+],
+"angles_printed": [
+"84 56 56.71",
+"40 12 14.31",
+"54 50 48.91"
+],
+"corrections_printed": [
+"+0.55",
+"+1.74",
+"-0.69"
+],
+"spherical_excess_printed": "1.53",
+"sides_m": {
+"Buzzard-May": 27694.8,
+"Buzzard-Gabriel": 21865.3,
+"May-Gabriel": 33741.2
+},
+"page": 255
+},
+{
+"no": "2",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Post",
+"May",
+"Buzzard"
+],
+"angles_printed": [
+"121 00 13.18",
+"35 54 50.35",
+"23 04 58.88"
+],
+"corrections_printed": [
+"-0.22",
+"-1.69",
+"+0.02"
+],
+"spherical_excess_printed": "0.52",
+"sides_m": {
+"Post-May": 12667.9,
+"Post-Buzzard": 18952.3,
+"May-Buzzard": 27694.8
+},
+"page": 255
+},
+{
+"no": "3",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Travis",
+"Buzzard",
+"Gabriel"
+],
+"angles_printed": [
+"49 30 52.51",
+"93 54 53.97",
+"36 34 18.04"
+],
+"corrections_printed": [
+"-2.44",
+"-1.46",
+"+0.33"
+],
+"spherical_excess_printed": "0.95",
+"sides_m": {
+"Travis-Buzzard": 17129.4,
+"Travis-Gabriel": 28681.8,
+"Buzzard-Gabriel": 21865.3
+},
+"page": 255
+},
+{
+"no": "4",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Shovel",
+"Post",
+"Buzzard"
+],
+"angles_printed": [
+"33 25 39.52",
+"53 40 58.51",
+"92 53 20.41"
+],
+"corrections_printed": [
+"+2.62",
+"-0.05",
+"+0.32"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"Shovel-Post": 34359.2,
+"Shovel-Buzzard": 27720.2,
+"Post-Buzzard": 18952.3
+},
+"page": 256
+},
+{
+"no": "5",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Shovel",
+"Buzzard",
+"Travis"
+],
+"angles_printed": [
+"37 08 21.81",
+"65 09 50.03",
+"77 41 48.60"
+],
+"corrections_printed": [
+"-1.76",
+"+0.57",
+"+1.85"
+],
+"spherical_excess_printed": "1.10",
+"sides_m": {
+"Shovel-Buzzard": 27720.2,
+"Shovel-Travis": 25747.7,
+"Buzzard-Travis": 17129.4
+},
+"page": 256
+},
+{
+"no": "6",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Shingle",
+"Shovel",
+"Travis"
+],
+"angles_printed": [
+"66 09 19.51",
+"65 02 24.74",
+"48 48 18.15"
+],
+"corrections_printed": [
+"-0.50",
+"-0.10",
+"-0.54"
+],
+"spherical_excess_printed": "1.26",
+"sides_m": {
+"Shingle-Shovel": 21182.5,
+"Shingle-Travis": 25521.4,
+"Shovel-Travis": 25747.7
+},
+"page": 256
+},
+{
+"no": "7",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Barton",
+"Shovel",
+"Travis"
+],
+"angles_printed": [
+"36 27 04.86",
+"39 48 11.59",
+"103 44 46.58"
+],
+"corrections_printed": [
+"-0.20",
+"-0.12",
+"-0.95"
+],
+"spherical_excess_printed": "1.76",
+"sides_m": {
+"Barton-Shovel": 42095.2,
+"Barton-Travis": 27741.8,
+"Shovel-Travis": 25747.7
+},
+"page": 256
+},
+{
+"no": "8",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Barton",
+"Shingle",
+"Travis"
+],
+"angles_printed": [
+"57 56 43.70",
+"67 06 49.77",
+"54 56 28.43"
+],
+"corrections_printed": [
+"-0.23",
+"+0.20",
+"-0.40"
+],
+"spherical_excess_printed": "1.47",
+"sides_m": {
+"Barton-Shingle": 24648.7,
+"Barton-Travis": 27741.8,
+"Shingle-Travis": 25521.4
+},
+"page": 256
+},
+{
+"no": "9",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Shingle",
+"Shovel",
+"Barton"
+],
+"angles_printed": [
+"133 16 09.28",
+"25 14 13.15",
+"21 29 38.84"
+],
+"corrections_printed": [
+"-0.30",
+"+0.02",
+"-0.02"
+],
+"spherical_excess_printed": "0.97",
+"sides_m": {
+"Shingle-Shovel": 21182.5,
+"Shingle-Barton": 24648.7,
+"Shovel-Barton": 42095.2
+},
+"page": 256
+},
+{
+"no": "10",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Cedar",
+"Shingle",
+"Barton"
+],
+"angles_printed": [
+"87 52 29.00",
+"43 10 48.26",
+"48 56 42.72"
+],
+"corrections_printed": [
+"+0.53",
+"+0.41",
+"-0.12"
+],
+"spherical_excess_printed": "0.80",
+"sides_m": {
+"Cedar-Shingle": 18599.9,
+"Cedar-Barton": 16878.6,
+"Shingle-Barton": 24648.7
+},
+"page": 256
+},
+{
+"no": "11",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Loneman",
+"Shingle",
+"Cedar"
+],
+"angles_printed": [
+"47 33 22.23",
+"45 30 50.67",
+"86 55 50.39"
+],
+"corrections_printed": [
+"-0.64",
+"-1.37",
+"-0.43"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"Loneman-Shingle": 25169.1,
+"Loneman-Cedar": 17981.8,
+"Shingle-Cedar": 18599.9
+},
+"page": 256
+},
+{
+"no": "12",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Carpenter",
+"Cedar",
+"Barton"
+],
+"angles_printed": [
+"41 46 23.76",
+"109 22 39.98",
+"28 50 58.33"
+],
+"corrections_printed": [
+"-0.91",
+"-0.19",
+"-0.47"
+],
+"spherical_excess_printed": "0.50",
+"sides_m": {
+"Carpenter-Cedar": 12225.0,
+"Carpenter-Barton": 23901.1,
+"Cedar-Barton": 16878.6
+},
+"page": 256
+},
+{
+"no": "13",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Carpenter",
+"Loneman",
+"Cedar"
+],
+"angles_printed": [
+"65 50 38.14",
+"38 20 21.87",
+"75 49 00.63"
+],
+"corrections_printed": [
+"-0.24",
+"+0.05",
+"+0.09"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Carpenter-Loneman": 19106.9,
+"Carpenter-Cedar": 12225.0,
+"Loneman-Cedar": 17981.8
+},
+"page": 256
+},
+{
+"no": "14",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Krueger",
+"Loneman",
+"Carpenter"
+],
+"angles_printed": [
+"69 32 01.81",
+"54 42 53.59",
+"55 45 04.59"
+],
+"corrections_printed": [
+"+0.84",
+"-0.31",
+"+0.15"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Krueger-Loneman": 16857.9,
+"Krueger-Carpenter": 16647.5,
+"Loneman-Carpenter": 19106.9
+},
+"page": 256
+},
+{
+"no": "15",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Hugo",
+"Loneman",
+"Carpenter"
+],
+"angles_printed": [
+"35 40 10.75",
+"115 00 15.02",
+"29 19 38.91"
+],
+"corrections_printed": [
+"-3.31",
+"-0.96",
+"+0.30"
+],
+"spherical_excess_printed": "0.71",
+"sides_m": {
+"Hugo-Loneman": 16049.8,
+"Hugo-Carpenter": 29696.9,
+"Loneman-Carpenter": 19106.9
+},
+"page": 256
+},
+{
+"no": "16",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Hugo",
+"Loneman",
+"Krueger"
+],
+"angles_printed": [
+"62 16 37.95",
+"60 17 21.43",
+"57 26 03.42"
+],
+"corrections_printed": [
+"-0.90",
+"-0.64",
+"-0.66"
+],
+"spherical_excess_printed": "0.60",
+"sides_m": {
+"Hugo-Loneman": 16049.8,
+"Hugo-Krueger": 16540.4,
+"Loneman-Krueger": 16857.9
+},
+"page": 256
+},
+{
+"no": "17",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Krueger",
+"Hugo",
+"Carpenter"
+],
+"angles_printed": [
+"126 58 05.23",
+"26 36 27.20",
+"26 25 25.68"
+],
+"corrections_printed": [
+"+0.17",
+"+2.42",
+"-0.14"
+],
+"spherical_excess_printed": "0.56",
+"sides_m": {
+"Krueger-Hugo": 16540.4,
+"Krueger-Carpenter": 16647.5,
+"Hugo-Carpenter": 29696.9
+},
+"page": 256
+},
+{
+"no": "18",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Gus",
+"Hugo",
+"Krueger"
+],
+"angles_printed": [
+"53 40 07.18",
+"80 01 12.28",
+"46 18 40.63"
+],
+"corrections_printed": [
+"+0.39",
+"-0.32",
+"+0.46"
+],
+"spherical_excess_printed": "0.62",
+"sides_m": {
+"Gus-Hugo": 14846.5,
+"Gus-Krueger": 20221.0,
+"Hugo-Krueger": 16540.4
+},
+"page": 256
+},
+{
+"no": "19",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Tieken",
+"Gus",
+"Krueger"
+],
+"angles_printed": [
+"46 22 41.49",
+"103 24 18.75",
+"30 13 00.73"
+],
+"corrections_printed": [
+"+0.13",
+"-0.07",
+"-0.33"
+],
+"spherical_excess_printed": "0.70",
+"sides_m": {
+"Tieken-Gus": 14057.9,
+"Tieken-Krueger": 27172.0,
+"Gus-Krueger": 20221.0
+},
+"page": 256
+},
+{
+"no": "20",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Bear",
+"Hugo",
+"Gus"
+],
+"angles_printed": [
+"53 16 25.76",
+"40 26 39.60",
+"86 16 55.71"
+],
+"corrections_printed": [
+"-0.24",
+"-0.10",
+"-0.28"
+],
+"spherical_excess_printed": "0.45",
+"sides_m": {
+"Bear-Hugo": 18484.4,
+"Bear-Gus": 12016.3,
+"Hugo-Gus": 14846.5
+},
+"page": 257
+},
+{
+"no": "21",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Gus",
+"Tieken"
+],
+"angles_printed": [
+"50 46 30.18",
+"30 03 36.91",
+"99 09 54.61"
+],
+"corrections_printed": [
+"-0.14",
+"-0.70",
+"-0.54"
+],
+"spherical_excess_printed": "0.32",
+"sides_m": {
+"Seguin West Base-Gus": 17915.3,
+"Seguin West Base-Tieken": 9090.0,
+"Gus-Tieken": 14057.9
+},
+"page": 257
+},
+{
+"no": "22",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Bear",
+"Gus"
+],
+"angles_printed": [
+"34 53 32.22",
+"58 31 26.47",
+"86 35 01.45"
+],
+"corrections_printed": [
+"-0.21",
+"-0.05",
+"+0.67"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Seguin West Base-Bear": 20968.9,
+"Seguin West Base-Gus": 17915.3,
+"Bear-Gus": 12016.3
+},
+"page": 257
+},
+{
+"no": "23",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Seguin West Base",
+"Tieken"
+],
+"angles_printed": [
+"105 07 13.29",
+"28 41 34.46",
+"46 11 13.88"
+],
+"corrections_printed": [
+"-0.88",
+"-0.71",
+"+0.04"
+],
+"spherical_excess_printed": "0.08",
+"sides_m": {
+"Seguin East Base-Seguin West Base": 6794.6,
+"Seguin East Base-Tieken": 4520.7,
+"Seguin West Base-Tieken": 9090.0
+},
+"page": 257
+},
+{
+"no": "24",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Seguin West Base",
+"Gus"
+],
+"angles_printed": [
+"78 41 56.63",
+"79 28 04.64",
+"21 50 00.39"
+],
+"corrections_printed": [
+"-0.16",
+"-0.84",
+"-0.36"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Seguin East Base-Seguin West Base": 6794.6,
+"Seguin East Base-Gus": 17961.8,
+"Seguin West Base-Gus": 17915.3
+},
+"page": 257
+},
+{
+"no": "25",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Tieken",
+"Seguin East Base",
+"Gus"
+],
+"angles_printed": [
+"145 21 08.49",
+"26 25 16.66",
+"8 13 36.52"
+],
+"corrections_printed": [
+"-0.50",
+"-0.73",
+"-0.35"
+],
+"spherical_excess_printed": "0.09",
+"sides_m": {
+"Tieken-Seguin East Base": 4520.7,
+"Tieken-Gus": 14057.9,
+"Seguin East Base-Gus": 17961.8
+},
+"page": 257
+},
+{
+"no": "26",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Seguin West Base",
+"Bear"
+],
+"angles_printed": [
+"51 02 43.54",
+"114 21 36.86",
+"14 35 41.87"
+],
+"corrections_printed": [
+"-0.32",
+"-1.06",
+"-0.56"
+],
+"spherical_excess_printed": "0.33",
+"sides_m": {
+"Seguin East Base-Seguin West Base": 6794.6,
+"Seguin East Base-Bear": 24564.1,
+"Seguin West Base-Bear": 20968.9
+},
+"page": 257
+},
+{
+"no": "27",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Bear",
+"Gus"
+],
+"angles_printed": [
+"63 34 51.94",
+"73 09 40.69",
+"43 15 25.95"
+],
+"corrections_printed": [
+"+0.80",
+"+0.74",
+"+0.15"
+],
+"spherical_excess_printed": "0.27",
+"sides_m": {
+"Mission-Bear": 9194.7,
+"Mission-Gus": 12842.2,
+"Bear-Gus": 12016.3
+},
+"page": 257
+},
+{
+"no": "28",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Gus",
+"Tieken"
+],
+"angles_printed": [
+"56 46 37.79",
+"73 23 12.41",
+"49 50 10.42"
+],
+"corrections_printed": [
+"-0.08",
+"-0.18",
+"+0.08"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Mission-Gus": 12842.2,
+"Mission-Tieken": 16103.2,
+"Gus-Tieken": 14057.9
+},
+"page": 257
+},
+{
+"no": "29",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Bear",
+"Gus"
+],
+"angles_printed": [
+"27 39 13.09",
+"43 55 44.60",
+"108 25 01.84"
+],
+"corrections_printed": [
+"+0.17",
+"+0.51",
+"+0.31"
+],
+"spherical_excess_printed": "0.52",
+"sides_m": {
+"Seguin East Base-Bear": 24564.1,
+"Seguin East Base-Gus": 17961.8,
+"Bear-Gus": 12016.3
+},
+"page": 257
+},
+{
+"no": "30",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Gus",
+"Seguin East Base"
+],
+"angles_printed": [
+"71 59 53.93",
+"65 09 35.89",
+"42 50 29.83"
+],
+"corrections_printed": [
+"-0.07",
+"+0.16",
+"+0.79"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Mission-Gus": 12842.2,
+"Mission-Seguin East Base": 17139.0,
+"Gus-Seguin East Base": 17961.8
+},
+"page": 257
+},
+{
+"no": "31",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Gus",
+"Seguin West Base"
+],
+"angles_printed": [
+"90 53 13.86",
+"43 19 35.50",
+"45 47 10.37"
+],
+"corrections_printed": [
+"-0.04",
+"+0.52",
+"+0.19"
+],
+"spherical_excess_printed": "0.40",
+"sides_m": {
+"Mission-Gus": 12842.2,
+"Mission-Seguin West Base": 12294.2,
+"Gus-Seguin West Base": 17915.3
+},
+"page": 257
+},
+{
+"no": "32",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Bear",
+"Seguin West Base"
+],
+"angles_printed": [
+"154 28 05.80",
+"14 38 14.22",
+"10 53 38.15"
+],
+"corrections_printed": [
+"+0.76",
+"+0.79",
+"+0.40"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"Mission-Bear": 9194.7,
+"Mission-Seguin West Base": 12294.2,
+"Bear-Seguin West Base": 20968.9
+},
+"page": 257
+},
+{
+"no": "33",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mission",
+"Bear",
+"Seguin East Base"
+],
+"angles_printed": [
+"135 34 45.87",
+"29 13 56.09",
+"15 11 16.74"
+],
+"corrections_printed": [
+"+0.74",
+"+0.22",
+"+0.62"
+],
+"spherical_excess_printed": "0.28",
+"sides_m": {
+"Mission-Bear": 9194.7,
+"Mission-Seguin East Base": 17139.0,
+"Bear-Seguin East Base": 24564.1
+},
+"page": 257
+},
+{
+"no": "34",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Mission",
+"Tieken"
+],
+"angles_printed": [
+"96 33 40.55",
+"34 06 36.07",
+"49 19 44.19"
+],
+"corrections_printed": [
+"+0.06",
+"+0.03",
+"-0.62"
+],
+"spherical_excess_printed": "0.28",
+"sides_m": {
+"Seguin West Base-Mission": 12294.2,
+"Seguin West Base-Tieken": 9090.0,
+"Mission-Tieken": 16103.2
+},
+"page": 257
+},
+{
+"no": "35",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Mission",
+"Tieken"
+],
+"angles_printed": [
+"69 15 46.49",
+"15 13 16.14",
+"95 30 58.07"
+],
+"corrections_printed": [
+"+0.06",
+"0.00",
+"-0.58"
+],
+"spherical_excess_printed": "0.18",
+"sides_m": {
+"Seguin East Base-Mission": 17139.0,
+"Seguin East Base-Tieken": 4520.7,
+"Mission-Tieken": 16103.2
+},
+"page": 257
+},
+{
+"no": "36",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Mission",
+"Seguin East Base"
+],
+"angles_printed": [
+"125 15 15.01",
+"18 53 19.93",
+"35 51 26.80"
+],
+"corrections_printed": [
+"-0.65",
+"+0.02",
+"-0.94"
+],
+"spherical_excess_printed": "0.17",
+"sides_m": {
+"Seguin West Base-Mission": 12294.2,
+"Seguin West Base-Seguin East Base": 6794.6,
+"Mission-Seguin East Base": 17139.0
+},
+"page": 258
+},
+{
+"no": "37",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Herndon",
+"Mission",
+"Seguin West Base"
+],
+"angles_printed": [
+"38 38 03.89",
+"42 29 17.02",
+"98 52 40.12"
+],
+"corrections_printed": [
+"-0.16",
+"-0.21",
+"-0.25"
+],
+"spherical_excess_printed": "0.41",
+"sides_m": {
+"Herndon-Mission": 19455.4,
+"Herndon-Seguin West Base": 13300.2,
+"Mission-Seguin West Base": 12294.2
+},
+"page": 258
+},
+{
+"no": "38",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Herndon",
+"Mission",
+"Seguin East Base"
+],
+"angles_printed": [
+"53 13 24.85",
+"61 22 36.95",
+"65 23 58.46"
+],
+"corrections_printed": [
+"+0.71",
+"-0.19",
+"-0.04"
+],
+"spherical_excess_printed": "0.74",
+"sides_m": {
+"Herndon-Mission": 19455.4,
+"Herndon-Seguin East Base": 18782.6,
+"Mission-Seguin East Base": 17139.0
+},
+"page": 258
+},
+{
+"no": "39",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Herndon",
+"Mission",
+"Tieken"
+],
+"angles_printed": [
+"44 53 37.72",
+"76 35 53.09",
+"58 30 30.22"
+],
+"corrections_printed": [
+"-0.07",
+"-0.18",
+"—"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Herndon-Mission": 19455.4,
+"Herndon-Tieken": 22194.4,
+"Mission-Tieken": 16103.2
+},
+"page": 258
+},
+{
+"no": "40",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Mission",
+"Tieken"
+],
+"angles_printed": [
+"42 36 07.51",
+"34 59 33.60",
+"102 24 20.72"
+],
+"corrections_printed": [
+"-0.40",
+"-0.07",
+"-0.81"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Mott-Mission": 23234.2,
+"Mott-Tieken": 13642.7,
+"Mission-Tieken": 16103.2
+},
+"page": 258
+},
+{
+"no": "41",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Seguin West Base",
+"Tieken"
+],
+"angles_printed": [
+"41 36 38.12",
+"85 18 47.02",
+"53 04 36.53"
+],
+"corrections_printed": [
+"-0.78",
+"-0.44",
+"-0.20"
+],
+"spherical_excess_printed": "0.25",
+"sides_m": {
+"Mott-Seguin West Base": 10943.1,
+"Mott-Tieken": 13642.7,
+"Seguin West Base-Tieken": 9090.0
+},
+"page": 258
+},
+{
+"no": "42",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Seguin West Base",
+"Seguin East Base"
+],
+"angles_printed": [
+"38 13 13.79",
+"56 37 12.56",
+"85 09 33.54"
+],
+"corrections_printed": [
+"-0.55",
+"+0.27",
+"+0.55"
+],
+"spherical_excess_printed": "0.16",
+"sides_m": {
+"Mott-Seguin West Base": 10943.1,
+"Mott-Seguin East Base": 9170.6,
+"Seguin West Base-Seguin East Base": 6794.6
+},
+"page": 258
+},
+{
+"no": "43",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Mission",
+"Seguin East Base"
+],
+"angles_printed": [
+"39 12 43.18",
+"19 46 17.46",
+"121 01 00.34"
+],
+"corrections_printed": [
+"-0.17",
+"-0.08",
+"-0.39"
+],
+"spherical_excess_printed": "0.34",
+"sides_m": {
+"Mott-Mission": 23234.2,
+"Mott-Seguin East Base": 9170.6,
+"Mission-Seguin East Base": 17139.0
+},
+"page": 258
+},
+{
+"no": "44",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Herndon",
+"Mission"
+],
+"angles_printed": [
+"56 04 54.37",
+"82 18 46.93",
+"41 36 19.49"
+],
+"corrections_printed": [
+"+0.17",
+"-0.09",
+"-0.11"
+],
+"spherical_excess_printed": "0.76",
+"sides_m": {
+"Mott-Herndon": 15567.3,
+"Mott-Mission": 23234.2,
+"Herndon-Mission": 19455.4
+},
+"page": 258
+},
+{
+"no": "45",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Herndon",
+"Seguin West Base"
+],
+"angles_printed": [
+"57 04 23.76",
+"43 40 43.04",
+"79 14 52.31"
+],
+"corrections_printed": [
+"+0.55",
+"+0.07",
+"+0.63"
+],
+"spherical_excess_printed": "0.36",
+"sides_m": {
+"Mott-Herndon": 15567.3,
+"Mott-Seguin West Base": 10943.1,
+"Herndon-Seguin West Base": 13300.2
+},
+"page": 258
+},
+{
+"no": "46",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Herndon",
+"Seguin East Base"
+],
+"angles_printed": [
+"95 17 37.55",
+"29 05 22.08",
+"55 37 01.88"
+],
+"corrections_printed": [
+"0.00",
+"-0.80",
+"-0.35"
+],
+"spherical_excess_printed": "0.36",
+"sides_m": {
+"Mott-Herndon": 15567.3,
+"Mott-Seguin East Base": 9170.6,
+"Herndon-Seguin East Base": 18782.6
+},
+"page": 258
+},
+{
+"no": "47",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Herndon",
+"Tieken"
+],
+"angles_printed": [
+"98 41 01.88",
+"37 25 09.21",
+"43 53 49.69"
+],
+"corrections_printed": [
+"-0.23",
+"-0.02",
+"—"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Mott-Herndon": 15567.3,
+"Mott-Tieken": 13642.7,
+"Herndon-Tieken": 22194.4
+},
+"page": 258
+},
+{
+"no": "48",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Herndon",
+"Tieken"
+],
+"angles_printed": [
+"134 39 44.95",
+"8 19 47.13",
+"37 00 27.27"
+],
+"corrections_printed": [
+"+0.02",
+"+0.78",
+"—"
+],
+"spherical_excess_printed": "0.15",
+"sides_m": {
+"Seguin East Base-Herndon": 18782.6,
+"Seguin East Base-Tieken": 4520.7,
+"Herndon-Tieken": 22194.4
+},
+"page": 258
+},
+{
+"no": "49",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Tieken",
+"Herndon"
+],
+"angles_printed": [
+"164 33 39.33",
+"9 10 46.64",
+"6 15 33.83"
+],
+"corrections_printed": [
+"+0.19",
+"—",
+"+0.09"
+],
+"spherical_excess_printed": "0.08",
+"sides_m": {
+"Seguin West Base-Tieken": 9090.0,
+"Seguin West Base-Herndon": 13300.2,
+"Tieken-Herndon": 22194.4
+},
+"page": 258
+},
+{
+"no": "50",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Mott",
+"Mission"
+],
+"angles_printed": [
+"178 07 32.43",
+"0 59 29.39",
+"0 52 57.53"
+],
+"corrections_printed": [
+"+0.38",
+"+0.38",
+"-0.10"
+],
+"spherical_excess_printed": "0.01",
+"sides_m": {
+"Seguin West Base-Mott": 10943.1,
+"Seguin West Base-Mission": 12294.2,
+"Mott-Mission": 23234.2
+},
+"page": 258
+},
+{
+"no": "51",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin East Base",
+"Tieken",
+"Mott"
+],
+"angles_printed": [
+"169 43 13.17",
+"6 53 22.65",
+"3 23 24.33"
+],
+"corrections_printed": [
+"+0.33",
+"-0.23",
+"-0.23"
+],
+"spherical_excess_printed": "0.02",
+"sides_m": {
+"Seguin East Base-Tieken": 4520.7,
+"Seguin East Base-Mott": 9170.6,
+"Tieken-Mott": 13642.7
+},
+"page": 258
+},
+{
+"no": "52",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Seguin West Base",
+"Seguin East Base",
+"Herndon"
+],
+"angles_printed": [
+"135 52 04.87",
+"29 32 31.66",
+"14 35 20.96"
+],
+"corrections_printed": [
+"+0.90",
+"+0.90",
+"+0.87"
+],
+"spherical_excess_printed": "0.16",
+"sides_m": {
+"Seguin West Base-Seguin East Base": 6794.6,
+"Seguin West Base-Herndon": 13300.2,
+"Seguin East Base-Herndon": 18782.6
+},
+"page": 259
+},
+{
+"no": "53",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Central",
+"Herndon",
+"Mott"
+],
+"angles_printed": [
+"111 07 35.81",
+"40 43 22.71",
+"28 09 02.15"
+],
+"corrections_printed": [
+"-0.22",
+"-0.08",
+"-0.17"
+],
+"spherical_excess_printed": "0.20",
+"sides_m": {
+"Central-Herndon": 7873.7,
+"Central-Mott": 10888.0,
+"Herndon-Mott": 15567.3
+},
+"page": 259
+},
+{
+"no": "54",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Central",
+"Herndon",
+"Seguin West Base"
+],
+"angles_printed": [
+"63 34 52.63",
+"84 24 05.75",
+"32 01 02.13"
+],
+"corrections_printed": [
+"-0.35",
+"-0.02",
+"+0.13"
+],
+"spherical_excess_printed": "0.27",
+"sides_m": {
+"Central-Herndon": 7873.7,
+"Central-Seguin West Base": 14780.3,
+"Herndon-Seguin West Base": 13300.2
+},
+"page": 259
+},
+{
+"no": "55",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Central",
+"Herndon",
+"Seguin East Base"
+],
+"angles_printed": [
+"85 29 08.72",
+"69 48 44.79",
+"24 42 08.59"
+],
+"corrections_printed": [
+"-0.46",
+"-0.89",
+"-0.40"
+],
+"spherical_excess_printed": "0.35",
+"sides_m": {
+"Central-Herndon": 7873.7,
+"Central-Seguin East Base": 17683.6,
+"Herndon-Seguin East Base": 18782.6
+},
+"page": 259
+},
+{
+"no": "56",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Central",
+"Seguin West Base",
+"Seguin East Base"
+],
+"angles_printed": [
+"21 54 16.09",
+"103 51 02.74",
+"54 14 40.25"
+],
+"corrections_printed": [
+"-0.10",
+"+0.77",
+"+0.50"
+],
+"spherical_excess_printed": "0.25",
+"sides_m": {
+"Central-Seguin West Base": 14780.3,
+"Central-Seguin East Base": 17683.6,
+"Seguin West Base-Seguin East Base": 6794.6
+},
+"page": 259
+},
+{
+"no": "57",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Central",
+"Seguin West Base",
+"Mott"
+],
+"angles_printed": [
+"47 32 43.18",
+"47 13 50.18",
+"85 13 25.91"
+],
+"corrections_printed": [
+"+0.14",
+"+0.50",
+"+0.39"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Central-Seguin West Base": 14780.3,
+"Central-Mott": 10888.0,
+"Seguin West Base-Mott": 10943.1
+},
+"page": 259
+},
+{
+"no": "58",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Mott",
+"Central",
+"Seguin East Base"
+],
+"angles_printed": [
+"123 26 39.70",
+"25 38 27.09",
+"30 54 53.29"
+],
+"corrections_printed": [
+"-0.17",
+"+0.24",
+"+0.06"
+],
+"spherical_excess_printed": "0.21",
+"sides_m": {
+"Mott-Central": 10888.0,
+"Mott-Seguin East Base": 9170.6,
+"Central-Seguin East Base": 17683.6
+},
+"page": 259
+},
+{
+"no": "59",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Thomas",
+"Central",
+"Mott"
+],
+"angles_printed": [
+"34 28 31.78",
+"97 59 25.23",
+"47 32 03.37"
+],
+"corrections_printed": [
+"-0.02",
+"-0.11",
+"+0.14"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"Thomas-Central": 14189.2,
+"Thomas-Mott": 19048.1,
+"Central-Mott": 10888.0
+},
+"page": 259
+},
+{
+"no": "60",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Lavernia",
+"Herndon",
+"Central"
+],
+"angles_printed": [
+"17 49 15.18",
+"76 48 25.01",
+"85 22 19.93"
+],
+"corrections_printed": [
+"-0.03",
+"+0.26",
+"+0.15"
+],
+"spherical_excess_printed": "0.50",
+"sides_m": {
+"Lavernia-Herndon": 25643.7,
+"Lavernia-Central": 25048.5,
+"Herndon-Central": 7873.7
+},
+"page": 259
+},
+{
+"no": "61",
+"section": "US ninety-eighth meridian, Lampasas base to Seguin base",
+"vertices": [
+"Lavernia",
+"Central",
+"Thomas"
+],
+"angles_printed": [
+"33 58 05.62",
+"65 30 39.03",
+"80 31 15.54"
+],
+"corrections_printed": [
+"+0.23",
+"+0.18",
+"+0.22"
+],
+"spherical_excess_printed": "0.82",
+"sides_m": {
+"Lavernia-Central": 25048.5,
+"Lavernia-Thomas": 23110.7,
+"Central-Thomas": 14189.2
+},
+"page": 259
+}
+]
+},
+"bases": [
+{
+"id": "seguin_base",
+"type": "base",
+"survey": "us_98th_lampasas_seguin_1905",
+"name": "Seguin base",
+"country": "USA",
+"ends": [
+{
+"name": "Seguin West Base",
+"lat": 29.654509,
+"lon": -98.058002
+},
+{
+"name": "Seguin East Base",
+"lat": 29.677338,
+"lon": -97.992866
+}
+],
+"length_printed": "6794.591 m",
+"length_m": 6794.591,
+"apparatus": "Steel tapes of 50 and 100 metres and duplex base bars",
+"dates": "December 1900 to January 1901",
+"reductions": "reduced to sea level",
+"pages": "p. 252"
+}
+]
+}

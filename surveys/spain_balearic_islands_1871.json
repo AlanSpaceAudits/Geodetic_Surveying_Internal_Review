@@ -1,0 +1,6581 @@
+{
+"id": "spain_balearic_islands_1871",
+"title": "Spain, Balearic Islands: Ibiza, Mallorca and Menorca",
+"years": "1865 to 1868 (published 1871)",
+"region": "Ibiza, Formentera, Mallorca, Cabrera and Menorca, 38.7 to 40.1 N",
+"summary": "Three island networks, each on its own measured base. The book prints every pointing at every station and the mean direction to each signal. Each angle here is a difference of two of those means. The table includes the 11 triangles of Ibiza and Formentera, the 35 of Mallorca and Cabrera, and 3 of the 15 of Menorca.",
+"angle_status": "Each angle is the difference of two printed mean directions, before any adjustment.",
+"excess_formula": "The spherical excess is computed from the triangle area and the radius that the book gives for each island (log R on pp. 134, 363 and 723).",
+"refs": [
+"Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra."
+],
+"rows": [
+{
+"id": "Ibiza 1",
+"v": [
+"Masiá",
+"Ibiza base, south end",
+"Ibiza base, north end"
+],
+"ang": [
+"31 21 57.89",
+"79 16 18.73",
+"69 21 41.29"
+],
+"raw": -2.09,
+"obs": -2.09,
+"se": 0.01,
+"area": 2447127.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.1531,
+0.9446,
+0.2066
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −2.10″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Ibiza base, south end 40 44 43.22, Ibiza base, north end 72 06 41.11",
+"Ibiza base, north end 0 00 00.00, Masiá 79 16 18.73",
+"Masiá 0 00 00.00, Ibiza base, south end 69 21 41.29"
+],
+"more": [
+[
+"Masiá, p. 126",
+"spain_balearic_islands_1871/p126.webp",
+[
+[
+0.6145,
+0.4989,
+0.7182,
+0.5203
+],
+[
+0.7227,
+0.4989,
+0.8291,
+0.5203
+]
+],
+"Marked: the mean directions from Masiá to the other two stations. Their difference is the measured angle.",
+"p. 126."
+],
+[
+"Ibiza base, south end, p. 119",
+"spain_balearic_islands_1871/p119.webp",
+[
+[
+0.7985,
+0.4433,
+0.9328,
+0.4647
+],
+[
+0.6689,
+0.4433,
+0.7937,
+0.4647
+]
+],
+"Marked: the mean directions from Ibiza base, south end to the other two stations. Their difference is the measured angle.",
+"p. 119."
+],
+[
+"Ibiza base, north end, p. 118",
+"spain_balearic_islands_1871/p118.webp",
+[
+[
+0.51,
+0.4438,
+0.6282,
+0.4652
+],
+[
+0.7873,
+0.4438,
+0.9364,
+0.4652
+]
+],
+"Marked: the mean directions from Ibiza base, north end to the other two stations. Their difference is the measured angle.",
+"p. 118."
+]
+]
+},
+{
+"id": "Ibiza 2",
+"v": [
+"Ibiza",
+"Ibiza base, north end",
+"Masiá"
+],
+"ang": [
+"75 11 28.42",
+"64 38 20.26",
+"40 10 10.04"
+],
+"raw": -1.28,
+"obs": -1.28,
+"se": 0.02,
+"area": 2975984.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.2104,
+0.9446,
+0.265
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.29″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Ibiza base, north end 187 17 54.80, Masiá 262 29 23.22",
+"Masiá 0 00 00.00, Ibiza 64 38 20.26",
+"Ibiza 31 56 31.07, Ibiza base, north end 72 06 41.11"
+],
+"more": [
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.4727,
+0.3126,
+0.5845,
+0.334
+],
+[
+0.8255,
+0.3126,
+0.9364,
+0.334
+]
+],
+"Marked: the mean directions from Ibiza to the other two stations. Their difference is the measured angle.",
+"p. 125."
+],
+[
+"Ibiza base, north end, p. 118",
+"spain_balearic_islands_1871/p118.webp",
+[
+[
+0.6327,
+0.4438,
+0.7836,
+0.4652
+],
+[
+0.51,
+0.4438,
+0.6282,
+0.4652
+]
+],
+"Marked: the mean directions from Ibiza base, north end to the other two stations. Their difference is the measured angle.",
+"p. 118."
+],
+[
+"Masiá, p. 126",
+"spain_balearic_islands_1871/p126.webp",
+[
+[
+0.5045,
+0.4989,
+0.6091,
+0.5203
+],
+[
+0.7227,
+0.4989,
+0.8291,
+0.5203
+]
+],
+"Marked: the mean directions from Masiá to the other two stations. Their difference is the measured angle.",
+"p. 126."
+]
+]
+},
+{
+"id": "Ibiza 3",
+"v": [
+"Paláu",
+"Masiá",
+"Ibiza"
+],
+"ang": [
+"34 55 30.78",
+"40 48 03.93",
+"104 16 23.78"
+],
+"raw": -1.51,
+"obs": -1.51,
+"se": 0.02,
+"area": 4769790.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.2682,
+0.9446,
+0.3223
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.53″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Masiá 0 00 00.00, Ibiza 34 55 30.78",
+"Ibiza 31 56 31.07, Paláu 72 44 35.00",
+"Paláu 158 12 59.44, Masiá 262 29 23.22"
+],
+"more": [
+[
+"Paláu, p. 128",
+"spain_balearic_islands_1871/p128.webp",
+[
+[
+0.5064,
+0.44,
+0.6245,
+0.4615
+],
+[
+0.6291,
+0.44,
+0.7782,
+0.4615
+]
+],
+"Marked: the mean directions from Paláu to the other two stations. Their difference is the measured angle.",
+"p. 128."
+],
+[
+"Masiá, p. 126",
+"spain_balearic_islands_1871/p126.webp",
+[
+[
+0.8336,
+0.4989,
+0.9364,
+0.5203
+],
+[
+0.5045,
+0.4989,
+0.6091,
+0.5203
+]
+],
+"Marked: the mean directions from Masiá to the other two stations. Their difference is the measured angle.",
+"p. 126."
+],
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.3545,
+0.3126,
+0.4682,
+0.334
+],
+[
+0.8255,
+0.3126,
+0.9364,
+0.334
+]
+],
+"Marked: the mean directions from Ibiza to the other two stations. Their difference is the measured angle.",
+"p. 125."
+]
+]
+},
+{
+"id": "Ibiza 4",
+"v": [
+"Corpmarí",
+"Paláu",
+"Ibiza"
+],
+"ang": [
+"29 39 50.52",
+"63 52 39.93",
+"86 27 30.09"
+],
+"raw": 0.54,
+"obs": 0.54,
+"se": 0.05,
+"area": 10171551.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.326,
+0.9446,
+0.3796
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.49″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Paláu 0 00 00.00, Ibiza 29 39 50.52",
+"Ibiza 34 55 30.78, Corpmarí 98 48 10.71",
+"Corpmarí 71 45 29.35, Paláu 158 12 59.44"
+],
+"more": [
+[
+"Corpmarí, p. 116",
+"spain_balearic_islands_1871/p116.webp",
+[
+[
+0.5118,
+0.4449,
+0.63,
+0.4663
+],
+[
+0.6345,
+0.4449,
+0.7836,
+0.4663
+]
+],
+"Marked: the mean directions from Corpmarí to the other two stations. Their difference is the measured angle.",
+"p. 116."
+],
+[
+"Paláu, p. 128",
+"spain_balearic_islands_1871/p128.webp",
+[
+[
+0.7827,
+0.44,
+0.9364,
+0.4615
+],
+[
+0.6291,
+0.44,
+0.7782,
+0.4615
+]
+],
+"Marked: the mean directions from Paláu to the other two stations. Their difference is the measured angle.",
+"p. 128."
+],
+[
+"Ibiza, p. 124",
+"spain_balearic_islands_1871/p124.webp",
+[
+[
+0.8064,
+0.3035,
+0.9364,
+0.3249
+]
+],
+"Marked: the mean direction from Ibiza to Corpmarí. The table runs over two pages.",
+"p. 124."
+],
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.3545,
+0.3126,
+0.4682,
+0.334
+]
+],
+"Marked: the mean direction from Ibiza to Paláu. The table runs over two pages.",
+"p. 125."
+]
+]
+},
+{
+"id": "Ibiza 5",
+"v": [
+"Espardell",
+"Corpmarí",
+"Ibiza"
+],
+"ang": [
+"28 04 16.57",
+"100 20 48.46",
+"51 34 54.97"
+],
+"raw": -0.0,
+"obs": -0.0,
+"se": 0.15,
+"area": 30282347.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.3828,
+0.9446,
+0.4363
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.15″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Corpmarí 153 54 31.92, Ibiza 181 58 48.49",
+"Ibiza 29 39 50.52, Espardell 130 00 38.98",
+"Espardell 20 10 34.38, Corpmarí 71 45 29.35"
+],
+"more": [
+[
+"Espardell, p. 117",
+"spain_balearic_islands_1871/p117.webp",
+[
+[
+0.7227,
+0.4475,
+0.8282,
+0.469
+],
+[
+0.8327,
+0.4475,
+0.9364,
+0.469
+]
+],
+"Marked: the mean directions from Espardell to the other two stations. Their difference is the measured angle.",
+"p. 117."
+],
+[
+"Corpmarí, p. 116",
+"spain_balearic_islands_1871/p116.webp",
+[
+[
+0.7882,
+0.4449,
+0.9364,
+0.4663
+],
+[
+0.6345,
+0.4449,
+0.7836,
+0.4663
+]
+],
+"Marked: the mean directions from Corpmarí to the other two stations. Their difference is the measured angle.",
+"p. 116."
+],
+[
+"Ibiza, p. 124",
+"spain_balearic_islands_1871/p124.webp",
+[
+[
+0.67,
+0.3035,
+0.8036,
+0.3249
+],
+[
+0.8064,
+0.3035,
+0.9364,
+0.3249
+]
+],
+"Marked: the mean directions from Ibiza to the other two stations. Their difference is the measured angle.",
+"p. 124."
+]
+]
+},
+{
+"id": "Ibiza 6",
+"v": [
+"Atalayasa",
+"Ibiza",
+"Espardell"
+],
+"ang": [
+"33 23 38.26",
+"109 02 53.67",
+"37 33 27.73"
+],
+"raw": -0.34,
+"obs": -0.34,
+"se": 0.43,
+"area": 84585475.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.4342,
+0.9446,
+0.4968
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.77″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Ibiza 129 32 20.83, Espardell 162 55 59.09",
+"Espardell 20 10 34.38, Atalayasa 129 13 28.05",
+"Atalayasa 144 25 20.76, Ibiza 181 58 48.49"
+],
+"more": [
+[
+"Atalayasa, p. 113",
+"spain_balearic_islands_1871/p113.webp",
+[
+[
+0.6127,
+0.4481,
+0.7173,
+0.4695
+],
+[
+0.7209,
+0.4481,
+0.8255,
+0.4695
+]
+],
+"Marked: the mean directions from Atalayasa to the other two stations. Their difference is the measured angle.",
+"p. 113."
+],
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.2364,
+0.3126,
+0.3491,
+0.334
+]
+],
+"Marked: the mean direction from Ibiza to Atalayasa. The table runs over two pages.",
+"p. 125."
+],
+[
+"Ibiza, p. 124",
+"spain_balearic_islands_1871/p124.webp",
+[
+[
+0.67,
+0.3035,
+0.8036,
+0.3249
+]
+],
+"Marked: the mean direction from Ibiza to Espardell. The table runs over two pages.",
+"p. 124."
+],
+[
+"Espardell, p. 117",
+"spain_balearic_islands_1871/p117.webp",
+[
+[
+0.6155,
+0.4475,
+0.7191,
+0.469
+],
+[
+0.8327,
+0.4475,
+0.9364,
+0.469
+]
+],
+"Marked: the mean directions from Espardell to the other two stations. Their difference is the measured angle.",
+"p. 117."
+]
+]
+},
+{
+"id": "Ibiza 7",
+"v": [
+"Camp-vey",
+"Ibiza",
+"Atalayasa"
+],
+"ang": [
+"45 31 02.22",
+"65 14 49.03",
+"69 14 09.78"
+],
+"raw": 1.03,
+"obs": 1.03,
+"se": 0.6,
+"area": 117951435.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.4979,
+0.9446,
+0.5509
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.43″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Ibiza 63 49 34.58, Atalayasa 109 20 36.80",
+"Atalayasa 129 13 28.05, Camp-vey 194 28 17.08",
+"Camp-vey 60 18 11.05, Ibiza 129 32 20.83"
+],
+"more": [
+[
+"Camp-vey, p. 115",
+"spain_balearic_islands_1871/p115.webp",
+[
+[
+0.5827,
+0.4491,
+0.6973,
+0.4706
+],
+[
+0.7018,
+0.4491,
+0.82,
+0.4706
+]
+],
+"Marked: the mean directions from Camp-vey to the other two stations. Their difference is the measured angle.",
+"p. 115."
+],
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.59,
+0.3126,
+0.7027,
+0.334
+],
+[
+0.2364,
+0.3126,
+0.3491,
+0.334
+]
+],
+"Marked: the mean directions from Ibiza to the other two stations. Their difference is the measured angle.",
+"p. 125."
+],
+[
+"Atalayasa, p. 113",
+"spain_balearic_islands_1871/p113.webp",
+[
+[
+0.5036,
+0.4481,
+0.6082,
+0.4695
+],
+[
+0.6127,
+0.4481,
+0.7173,
+0.4695
+]
+],
+"Marked: the mean directions from Atalayasa to the other two stations. Their difference is the measured angle.",
+"p. 113."
+]
+]
+},
+{
+"id": "Ibiza 8",
+"v": [
+"Bosque",
+"Camp-vey",
+"Atalayasa"
+],
+"ang": [
+"92 46 41.65",
+"26 55 08.92",
+"60 18 11.05"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 0.32,
+"area": 63218040.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.5546,
+0.9446,
+0.6081
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +1.30″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Camp-vey 0 00 00.00, Atalayasa 92 46 41.65",
+"Atalayasa 109 20 36.80, Bosque 136 15 45.72",
+"Bosque 0 00 00.00, Camp-vey 60 18 11.05"
+],
+"more": [
+[
+"Bosque, p. 114",
+"spain_balearic_islands_1871/p114.webp",
+[
+[
+0.6864,
+0.4625,
+0.8045,
+0.4839
+],
+[
+0.8091,
+0.4625,
+0.9364,
+0.4839
+]
+],
+"Marked: the mean directions from Bosque to the other two stations. Their difference is the measured angle.",
+"p. 114."
+],
+[
+"Camp-vey, p. 115",
+"spain_balearic_islands_1871/p115.webp",
+[
+[
+0.8245,
+0.4491,
+0.9364,
+0.4706
+],
+[
+0.7018,
+0.4491,
+0.82,
+0.4706
+]
+],
+"Marked: the mean directions from Camp-vey to the other two stations. Their difference is the measured angle.",
+"p. 115."
+],
+[
+"Atalayasa, p. 113",
+"spain_balearic_islands_1871/p113.webp",
+[
+[
+0.3945,
+0.4481,
+0.4991,
+0.4695
+],
+[
+0.5036,
+0.4481,
+0.6082,
+0.4695
+]
+],
+"Marked: the mean directions from Atalayasa to the other two stations. Their difference is the measured angle.",
+"p. 113."
+]
+]
+},
+{
+"id": "Ibiza 9",
+"v": [
+"Furnás",
+"Ibiza",
+"Camp-vey"
+],
+"ang": [
+"70 35 31.27",
+"45 34 51.89",
+"63 49 34.58"
+],
+"raw": -2.26,
+"obs": -2.26,
+"se": 0.59,
+"area": 115689308.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.6119,
+0.9446,
+0.6654
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −2.85″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Ibiza 25 24 04.98, Camp-vey 95 59 36.25",
+"Camp-vey 194 28 17.08, Furnás 240 03 08.97",
+"Furnás 0 00 00.00, Ibiza 63 49 34.58"
+],
+"more": [
+[
+"Furnás, p. 120",
+"spain_balearic_islands_1871/p120.webp",
+[
+[
+0.6355,
+0.4325,
+0.7845,
+0.454
+],
+[
+0.7891,
+0.4325,
+0.9364,
+0.454
+]
+],
+"Marked: the mean directions from Furnás to the other two stations. Their difference is the measured angle.",
+"p. 120."
+],
+[
+"Ibiza, p. 125",
+"spain_balearic_islands_1871/p125.webp",
+[
+[
+0.7073,
+0.3126,
+0.82,
+0.334
+],
+[
+0.59,
+0.3126,
+0.7027,
+0.334
+]
+],
+"Marked: the mean directions from Ibiza to the other two stations. Their difference is the measured angle.",
+"p. 125."
+],
+[
+"Camp-vey, p. 115",
+"spain_balearic_islands_1871/p115.webp",
+[
+[
+0.4636,
+0.4491,
+0.5782,
+0.4706
+],
+[
+0.5827,
+0.4491,
+0.6973,
+0.4706
+]
+],
+"Marked: the mean directions from Camp-vey to the other two stations. Their difference is the measured angle.",
+"p. 115."
+]
+]
+},
+{
+"id": "Ibiza 10",
+"v": [
+"Guillen",
+"Atalayasa",
+"Espardell"
+],
+"ang": [
+"48 50 26.86",
+"33 15 39.80",
+"97 53 51.21"
+],
+"raw": -2.13,
+"obs": -2.13,
+"se": 0.87,
+"area": 171958865.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.6686,
+0.9446,
+0.7264
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −3.00″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Atalayasa 0 00 00.00, Espardell 48 50 26.86",
+"Espardell 162 55 59.09, Guillen 196 11 38.89",
+"Guillen 46 31 29.55, Atalayasa 144 25 20.76"
+],
+"more": [
+[
+"Guillen, p. 121",
+"spain_balearic_islands_1871/p121.webp",
+[
+[
+0.5073,
+0.4459,
+0.6255,
+0.4673
+],
+[
+0.63,
+0.4459,
+0.7791,
+0.4673
+]
+],
+"Marked: the mean directions from Guillen to the other two stations. Their difference is the measured angle.",
+"p. 121."
+],
+[
+"Atalayasa, p. 113",
+"spain_balearic_islands_1871/p113.webp",
+[
+[
+0.8309,
+0.4481,
+0.9364,
+0.4695
+],
+[
+0.7209,
+0.4481,
+0.8255,
+0.4695
+]
+],
+"Marked: the mean directions from Atalayasa to the other two stations. Their difference is the measured angle.",
+"p. 113."
+],
+[
+"Espardell, p. 117",
+"spain_balearic_islands_1871/p117.webp",
+[
+[
+0.5055,
+0.4475,
+0.6109,
+0.469
+],
+[
+0.6155,
+0.4475,
+0.7191,
+0.469
+]
+],
+"Marked: the mean directions from Espardell to the other two stations. Their difference is the measured angle.",
+"p. 117."
+]
+]
+},
+{
+"id": "Ibiza 11",
+"v": [
+"Mola",
+"Guillen",
+"Espardell"
+],
+"ang": [
+"69 00 51.73",
+"64 27 38.75",
+"46 31 29.55"
+],
+"raw": 0.03,
+"obs": 0.03,
+"se": 0.45,
+"area": 88689258.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 136",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p136.webp",
+"box": [
+0.0554,
+0.7264,
+0.9446,
+0.7837
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.42″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Guillen 0 00 00.00, Espardell 69 00 51.73",
+"Espardell 48 50 26.86, Mola 113 18 05.61",
+"Mola 0 00 00.00, Guillen 46 31 29.55"
+],
+"more": [
+[
+"Mola, p. 127",
+"spain_balearic_islands_1871/p127.webp",
+[
+[
+0.6648,
+0.4368,
+0.7893,
+0.4582
+],
+[
+0.7941,
+0.4368,
+0.933,
+0.4582
+]
+],
+"Marked: the mean directions from Mola to the other two stations. Their difference is the measured angle.",
+"p. 127."
+],
+[
+"Guillen, p. 121",
+"spain_balearic_islands_1871/p121.webp",
+[
+[
+0.7845,
+0.4459,
+0.9364,
+0.4673
+],
+[
+0.63,
+0.4459,
+0.7791,
+0.4673
+]
+],
+"Marked: the mean directions from Guillen to the other two stations. Their difference is the measured angle.",
+"p. 121."
+],
+[
+"Espardell, p. 117",
+"spain_balearic_islands_1871/p117.webp",
+[
+[
+0.3955,
+0.4475,
+0.5009,
+0.469
+],
+[
+0.5055,
+0.4475,
+0.6109,
+0.469
+]
+],
+"Marked: the mean directions from Espardell to the other two stations. Their difference is the measured angle.",
+"p. 117."
+]
+]
+},
+{
+"id": "Mallorca 1",
+"v": [
+"San Jorge",
+"Prat base, east end",
+"Prat base, west end"
+],
+"ang": [
+"52 48 53.65",
+"94 16 54.54",
+"32 54 12.27"
+],
+"raw": 0.46,
+"obs": 0.46,
+"se": 0.01,
+"area": 1522942.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.1574,
+0.9399,
+0.2109
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.45″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Prat base, east end 99 18 11.95, Prat base, west end 152 07 05.60",
+"Prat base, west end 0 00 00.00, San Jorge 94 16 54.54",
+"San Jorge 44 24 39.84, Prat base, east end 77 18 52.11"
+],
+"more": [
+[
+"San Jorge, p. 341",
+"spain_balearic_islands_1871/p341.webp",
+[
+[
+0.6657,
+0.4433,
+0.7956,
+0.4647
+],
+[
+0.7996,
+0.4433,
+0.9295,
+0.4647
+]
+],
+"Marked: the mean directions from San Jorge to the other two stations. Their difference is the measured angle.",
+"p. 341."
+],
+[
+"Prat base, east end, p. 324",
+"spain_balearic_islands_1871/p324.webp",
+[
+[
+0.6691,
+0.4374,
+0.8018,
+0.4588
+],
+[
+0.5464,
+0.4374,
+0.6645,
+0.4588
+]
+],
+"Marked: the mean directions from Prat base, east end to the other two stations. Their difference is the measured angle.",
+"p. 324."
+],
+[
+"Prat base, west end, p. 325",
+"spain_balearic_islands_1871/p325.webp",
+[
+[
+0.5798,
+0.4518,
+0.6928,
+0.4732
+],
+[
+0.8186,
+0.4518,
+0.9362,
+0.4732
+]
+],
+"Marked: the mean directions from Prat base, west end to the other two stations. Their difference is the measured angle.",
+"p. 325."
+]
+]
+},
+{
+"id": "Mallorca 2",
+"v": [
+"Jasa",
+"Prat base, east end",
+"San Jorge"
+],
+"ang": [
+"40 16 06.01",
+"85 42 53.61",
+"54 01 04.88"
+],
+"raw": 4.5,
+"obs": 4.5,
+"se": 0.01,
+"area": 1300019.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.2147,
+0.9399,
+0.2677
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +4.49″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Prat base, east end 0 00 00.00, San Jorge 40 16 06.01",
+"San Jorge 94 16 54.54, Jasa 179 59 48.15",
+"Jasa 45 17 07.07, Prat base, east end 99 18 11.95"
+],
+"more": [
+[
+"Jasa, p. 330",
+"spain_balearic_islands_1871/p330.webp",
+[
+[
+0.4618,
+0.4368,
+0.5782,
+0.4582
+],
+[
+0.5827,
+0.4368,
+0.6991,
+0.4582
+]
+],
+"Marked: the mean directions from Jasa to the other two stations. Their difference is the measured angle.",
+"p. 330."
+],
+[
+"Prat base, east end, p. 324",
+"spain_balearic_islands_1871/p324.webp",
+[
+[
+0.8055,
+0.4374,
+0.9364,
+0.4588
+],
+[
+0.6691,
+0.4374,
+0.8018,
+0.4588
+]
+],
+"Marked: the mean directions from Prat base, east end to the other two stations. Their difference is the measured angle.",
+"p. 324."
+],
+[
+"San Jorge, p. 341",
+"spain_balearic_islands_1871/p341.webp",
+[
+[
+0.5358,
+0.4433,
+0.6616,
+0.4647
+],
+[
+0.6657,
+0.4433,
+0.7956,
+0.4647
+]
+],
+"Marked: the mean directions from San Jorge to the other two stations. Their difference is the measured angle.",
+"p. 341."
+]
+]
+},
+{
+"id": "Mallorca 3",
+"v": [
+"Ferrer",
+"Jasa",
+"San Jorge"
+],
+"ang": [
+"43 17 36.26",
+"91 25 13.74",
+"45 17 07.07"
+],
+"raw": -2.93,
+"obs": -2.93,
+"se": 0.01,
+"area": 2567734.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.2714,
+0.9399,
+0.3249
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −2.94″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Jasa 60 37 36.42, San Jorge 103 55 12.68",
+"San Jorge 40 16 06.01, Ferrer 131 41 19.75",
+"Ferrer 0 00 00.00, Jasa 45 17 07.07"
+],
+"more": [
+[
+"Ferrer, p. 326",
+"spain_balearic_islands_1871/p326.webp",
+[
+[
+0.67,
+0.4524,
+0.8036,
+0.4738
+],
+[
+0.8073,
+0.4524,
+0.9364,
+0.4738
+]
+],
+"Marked: the mean directions from Ferrer to the other two stations. Their difference is the measured angle.",
+"p. 326."
+],
+[
+"Jasa, p. 330",
+"spain_balearic_islands_1871/p330.webp",
+[
+[
+0.7045,
+0.4368,
+0.8173,
+0.4582
+],
+[
+0.5827,
+0.4368,
+0.6991,
+0.4582
+]
+],
+"Marked: the mean directions from Jasa to the other two stations. Their difference is the measured angle.",
+"p. 330."
+],
+[
+"San Jorge, p. 341",
+"spain_balearic_islands_1871/p341.webp",
+[
+[
+0.4048,
+0.4433,
+0.5307,
+0.4647
+],
+[
+0.5358,
+0.4433,
+0.6616,
+0.4647
+]
+],
+"Marked: the mean directions from San Jorge to the other two stations. Their difference is the measured angle.",
+"p. 341."
+]
+]
+},
+{
+"id": "Mallorca 4",
+"v": [
+"Saupeta",
+"Jasa",
+"Ferrer"
+],
+"ang": [
+"71 04 06.73",
+"48 18 13.13",
+"60 37 36.42"
+],
+"raw": -3.72,
+"obs": -3.72,
+"se": 0.01,
+"area": 1831011.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.3292,
+0.9399,
+0.3828
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −3.73″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Jasa 0 00 00.00, Ferrer 71 04 06.73",
+"Ferrer 131 41 19.75, Saupeta 179 59 32.88",
+"Saupeta 0 00 00.00, Jasa 60 37 36.42"
+],
+"more": [
+[
+"Saupeta, p. 348",
+"spain_balearic_islands_1871/p348.webp",
+[
+[
+0.3982,
+0.4433,
+0.5118,
+0.4647
+],
+[
+0.7382,
+0.4433,
+0.8327,
+0.4647
+]
+],
+"Marked: the mean directions from Saupeta to the other two stations. Their difference is the measured angle.",
+"p. 348."
+],
+[
+"Jasa, p. 330",
+"spain_balearic_islands_1871/p330.webp",
+[
+[
+0.8218,
+0.4368,
+0.9364,
+0.4582
+],
+[
+0.7045,
+0.4368,
+0.8173,
+0.4582
+]
+],
+"Marked: the mean directions from Jasa to the other two stations. Their difference is the measured angle.",
+"p. 330."
+],
+[
+"Ferrer, p. 326",
+"spain_balearic_islands_1871/p326.webp",
+[
+[
+0.5473,
+0.4524,
+0.6655,
+0.4738
+],
+[
+0.67,
+0.4524,
+0.8036,
+0.4738
+]
+],
+"Marked: the mean directions from Ferrer to the other two stations. Their difference is the measured angle.",
+"p. 326."
+]
+]
+},
+{
+"id": "Mallorca 5",
+"v": [
+"Seguí",
+"Saupeta",
+"Prat base, west end"
+],
+"ang": [
+"35 42 56.75",
+"66 58 28.46",
+"77 18 32.95"
+],
+"raw": -1.84,
+"obs": -1.84,
+"se": 0.14,
+"area": 28136927.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.3865,
+0.9399,
+0.44
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.98″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Saupeta 165 01 07.59, Prat base, west end 200 44 04.34",
+"Prat base, west end 0 00 25.12, Seguí 66 58 53.58",
+"Seguí 0 00 00.00, Saupeta 77 18 32.95"
+],
+"more": [
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.1637,
+0.4143,
+0.2728,
+0.4358
+],
+[
+0.3945,
+0.4143,
+0.5247,
+0.4358
+]
+],
+"Marked: the mean directions from Seguí to the other two stations. Their difference is the measured angle.",
+"p. 353."
+],
+[
+"Saupeta, p. 348",
+"spain_balearic_islands_1871/p348.webp",
+[
+[
+0.6355,
+0.4433,
+0.7327,
+0.4647
+],
+[
+0.5164,
+0.4433,
+0.63,
+0.4647
+]
+],
+"Marked: the mean directions from Saupeta to the other two stations. Their difference is the measured angle.",
+"p. 348."
+],
+[
+"Prat base, west end, p. 325",
+"spain_balearic_islands_1871/p325.webp",
+[
+[
+0.4622,
+0.4518,
+0.5752,
+0.4732
+],
+[
+0.6974,
+0.4518,
+0.814,
+0.4732
+]
+],
+"Marked: the mean directions from Prat base, west end to the other two stations. Their difference is the measured angle.",
+"p. 325."
+]
+]
+},
+{
+"id": "Mallorca 6",
+"v": [
+"Randa",
+"Saupeta",
+"Seguí"
+],
+"ang": [
+"46 22 40.61",
+"88 01 58.94",
+"45 35 21.36"
+],
+"raw": 0.91,
+"obs": 0.91,
+"se": 0.26,
+"area": 50386996.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.4438,
+0.9399,
+0.4968
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.65″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Saupeta 271 05 17.61, Seguí 317 27 58.22",
+"Seguí 66 58 53.58, Randa 155 00 52.52",
+"Randa 119 25 46.23, Saupeta 165 01 07.59"
+],
+"more": [
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.6216,
+0.6686,
+0.7727,
+0.69
+],
+[
+0.778,
+0.6686,
+0.926,
+0.69
+]
+],
+"Marked: the mean directions from Randa to the other two stations. Their difference is the measured angle.",
+"p. 337."
+],
+[
+"Saupeta, p. 348",
+"spain_balearic_islands_1871/p348.webp",
+[
+[
+0.8382,
+0.4433,
+0.9364,
+0.4647
+],
+[
+0.6355,
+0.4433,
+0.7327,
+0.4647
+]
+],
+"Marked: the mean directions from Saupeta to the other two stations. Their difference is the measured angle.",
+"p. 348."
+],
+[
+"Seguí, p. 352",
+"spain_balearic_islands_1871/p352.webp",
+[
+[
+0.8064,
+0.394,
+0.9364,
+0.4154
+]
+],
+"Marked: the mean direction from Seguí to Randa. The table runs over two pages.",
+"p. 352."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.1637,
+0.4143,
+0.2728,
+0.4358
+]
+],
+"Marked: the mean direction from Seguí to Saupeta. The table runs over two pages.",
+"p. 353."
+]
+]
+},
+{
+"id": "Mallorca 7",
+"v": [
+"Santa Magdalena",
+"Randa",
+"Seguí"
+],
+"ang": [
+"40 03 35.72",
+"50 18 14.06",
+"89 38 11.93"
+],
+"raw": 1.71,
+"obs": 1.71,
+"se": 0.59,
+"area": 116422078.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.5011,
+0.9399,
+0.5541
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +1.12″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Randa 207 31 13.50, Seguí 247 34 49.22",
+"Santa Magdalena 7 46 12.28, Seguí 317 27 58.22",
+"Santa Magdalena 29 47 34.30, Randa 119 25 46.23"
+],
+"more": [
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.5171,
+0.6071,
+0.6528,
+0.6285
+],
+[
+0.6565,
+0.6071,
+0.7922,
+0.6285
+]
+],
+"Marked: the mean directions from Santa Magdalena to the other two stations. Their difference is the measured angle.",
+"p. 345."
+],
+[
+"Randa, p. 336",
+"spain_balearic_islands_1871/p336.webp",
+[
+[
+0.64,
+0.6681,
+0.8009,
+0.6895
+]
+],
+"Marked: the mean direction from Randa to Santa Magdalena. The table runs over two pages.",
+"p. 336."
+],
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.778,
+0.6686,
+0.926,
+0.69
+]
+],
+"Marked: the mean direction from Randa to Seguí. The table runs over two pages.",
+"p. 337."
+],
+[
+"Seguí, p. 352",
+"spain_balearic_islands_1871/p352.webp",
+[
+[
+0.6409,
+0.394,
+0.8018,
+0.4154
+],
+[
+0.8064,
+0.394,
+0.9364,
+0.4154
+]
+],
+"Marked: the mean directions from Seguí to the other two stations. Their difference is the measured angle.",
+"p. 352."
+]
+]
+},
+{
+"id": "Mallorca 8",
+"v": [
+"Bon Any",
+"Randa",
+"Santa Magdalena"
+],
+"ang": [
+"80 27 27.90",
+"55 26 56.34",
+"44 05 36.00"
+],
+"raw": 0.24,
+"obs": 0.24,
+"se": 0.69,
+"area": 136623532.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.5578,
+0.9399,
+0.6108
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.45″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Magdalena 10 40 10.27, Randa 290 12 42.37",
+"Santa Magdalena 7 46 12.28, Bon Any 63 13 08.62",
+"Bon Any 163 25 37.50, Randa 207 31 13.50"
+],
+"more": [
+[
+"Bon Any, p. 317",
+"spain_balearic_islands_1871/p317.webp",
+[
+[
+0.8409,
+0.4507,
+0.9364,
+0.4722
+],
+[
+0.4209,
+0.4507,
+0.5336,
+0.4722
+]
+],
+"Marked: the mean directions from Bon Any to the other two stations. Their difference is the measured angle.",
+"p. 317."
+],
+[
+"Randa, p. 336",
+"spain_balearic_islands_1871/p336.webp",
+[
+[
+0.8055,
+0.6681,
+0.9364,
+0.6895
+],
+[
+0.64,
+0.6681,
+0.8009,
+0.6895
+]
+],
+"Marked: the mean directions from Randa to the other two stations. Their difference is the measured angle.",
+"p. 336."
+],
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.3738,
+0.6071,
+0.5133,
+0.6285
+],
+[
+0.5171,
+0.6071,
+0.6528,
+0.6285
+]
+],
+"Marked: the mean directions from Santa Magdalena to the other two stations. Their difference is the measured angle.",
+"p. 345."
+]
+]
+},
+{
+"id": "Mallorca 9",
+"v": [
+"Bauló",
+"Bon Any",
+"Santa Magdalena"
+],
+"ang": [
+"62 33 08.96",
+"55 57 11.25",
+"61 29 37.11"
+],
+"raw": -2.68,
+"obs": -2.68,
+"se": 0.68,
+"area": 134546917.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.6151,
+0.9399,
+0.6686
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −3.36″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bon Any 189 28 27.94, Santa Magdalena 252 01 36.90",
+"Santa Magdalena 10 40 10.27, Bauló 66 37 21.52",
+"Bauló 101 56 00.39, Bon Any 163 25 37.50"
+],
+"more": [
+[
+"Bauló, p. 315",
+"spain_balearic_islands_1871/p315.webp",
+[
+[
+0.2682,
+0.4893,
+0.4282,
+0.5107
+],
+[
+0.4336,
+0.4893,
+0.5973,
+0.5107
+]
+],
+"Marked: the mean directions from Bauló to the other two stations. Their difference is the measured angle.",
+"p. 315."
+],
+[
+"Bon Any, p. 317",
+"spain_balearic_islands_1871/p317.webp",
+[
+[
+0.5382,
+0.4507,
+0.6345,
+0.4722
+],
+[
+0.4209,
+0.4507,
+0.5336,
+0.4722
+]
+],
+"Marked: the mean directions from Bon Any to the other two stations. Their difference is the measured angle.",
+"p. 317."
+],
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.2438,
+0.6071,
+0.3691,
+0.6285
+],
+[
+0.3738,
+0.6071,
+0.5133,
+0.6285
+]
+],
+"Marked: the mean directions from Santa Magdalena to the other two stations. Their difference is the measured angle.",
+"p. 345."
+]
+]
+},
+{
+"id": "Mallorca 10",
+"v": [
+"Calicant",
+"Bon Any",
+"Bauló"
+],
+"ang": [
+"74 18 07.65",
+"48 28 41.00",
+"57 13 14.46"
+],
+"raw": 3.11,
+"obs": 3.11,
+"se": 0.53,
+"area": 105138607.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.6729,
+0.9399,
+0.7259
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +2.58″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bon Any 190 34 08.18, Bauló 264 52 15.83",
+"Bauló 66 37 21.52, Calicant 115 06 02.52",
+"Calicant 132 15 13.48, Bon Any 189 28 27.94"
+],
+"more": [
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.5391,
+0.5519,
+0.6673,
+0.5733
+],
+[
+0.6709,
+0.5519,
+0.8036,
+0.5733
+]
+],
+"Marked: the mean directions from Calicant to the other two stations. Their difference is the measured angle.",
+"p. 321."
+],
+[
+"Bon Any, p. 317",
+"spain_balearic_islands_1871/p317.webp",
+[
+[
+0.6391,
+0.4507,
+0.7355,
+0.4722
+],
+[
+0.5382,
+0.4507,
+0.6345,
+0.4722
+]
+],
+"Marked: the mean directions from Bon Any to the other two stations. Their difference is the measured angle.",
+"p. 317."
+],
+[
+"Bauló, p. 314",
+"spain_balearic_islands_1871/p314.webp",
+[
+[
+0.7764,
+0.4861,
+0.9364,
+0.5075
+]
+],
+"Marked: the mean direction from Bauló to Calicant. The table runs over two pages.",
+"p. 314."
+],
+[
+"Bauló, p. 315",
+"spain_balearic_islands_1871/p315.webp",
+[
+[
+0.2682,
+0.4893,
+0.4282,
+0.5107
+]
+],
+"Marked: the mean direction from Bauló to Bon Any. The table runs over two pages.",
+"p. 315."
+]
+]
+},
+{
+"id": "Mallorca 11",
+"v": [
+"Morey",
+"Calicant",
+"Bauló"
+],
+"ang": [
+"56 05 45.30",
+"68 27 54.09",
+"55 26 21.59"
+],
+"raw": 0.98,
+"obs": 0.98,
+"se": 0.46,
+"area": 89762103.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 364",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p364.webp",
+"box": [
+0.0601,
+0.7297,
+0.9399,
+0.7832
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.52″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Calicant 110 57 36.47, Bauló 167 03 21.77",
+"Bauló 264 52 15.83, Morey 333 20 09.92",
+"Morey 76 48 51.89, Calicant 132 15 13.48"
+],
+"more": [
+[
+"Morey, p. 335",
+"spain_balearic_islands_1871/p335.webp",
+[
+[
+0.6206,
+0.5471,
+0.7179,
+0.5685
+],
+[
+0.7225,
+0.5471,
+0.8198,
+0.5685
+]
+],
+"Marked: the mean directions from Morey to the other two stations. Their difference is the measured angle.",
+"p. 335."
+],
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.8082,
+0.5519,
+0.9364,
+0.5733
+],
+[
+0.6709,
+0.5519,
+0.8036,
+0.5733
+]
+],
+"Marked: the mean directions from Calicant to the other two stations. Their difference is the measured angle.",
+"p. 321."
+],
+[
+"Bauló, p. 314",
+"spain_balearic_islands_1871/p314.webp",
+[
+[
+0.6436,
+0.4861,
+0.7718,
+0.5075
+],
+[
+0.7764,
+0.4861,
+0.9364,
+0.5075
+]
+],
+"Marked: the mean directions from Bauló to the other two stations. Their difference is the measured angle.",
+"p. 314."
+]
+]
+},
+{
+"id": "Mallorca 12",
+"v": [
+"Atalaya de Alcúdia",
+"Morey",
+"Bauló"
+],
+"ang": [
+"55 36 13.92",
+"46 05 20.61",
+"78 18 25.87"
+],
+"raw": 0.4,
+"obs": 0.4,
+"se": 0.53,
+"area": 104440784.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.1435,
+0.9372,
+0.2061
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.11″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bauló 4 30 25.33, Morey 308 54 11.41",
+"Bauló 167 03 21.77, Atalaya de Alcúdia 213 08 42.38",
+"Morey 76 48 51.89, Atalaya de Alcúdia 358 30 26.02"
+],
+"more": [
+[
+"Atalaya de Alcúdia, p. 312",
+"spain_balearic_islands_1871/p312.webp",
+[
+[
+0.8327,
+0.4379,
+0.9364,
+0.4593
+],
+[
+0.4945,
+0.4379,
+0.5955,
+0.4593
+]
+],
+"Marked: the mean directions from Atalaya de Alcúdia to the other two stations. Their difference is the measured angle.",
+"p. 312."
+],
+[
+"Morey, p. 335",
+"spain_balearic_islands_1871/p335.webp",
+[
+[
+0.8235,
+0.5471,
+0.9363,
+0.5685
+],
+[
+0.7225,
+0.5471,
+0.8198,
+0.5685
+]
+],
+"Marked: the mean directions from Morey to the other two stations. Their difference is the measured angle.",
+"p. 335."
+],
+[
+"Bauló, p. 315",
+"spain_balearic_islands_1871/p315.webp",
+[
+[
+0.7727,
+0.4893,
+0.9364,
+0.5107
+]
+],
+"Marked: the mean direction from Bauló to Atalaya de Alcúdia. The table runs over two pages.",
+"p. 315."
+],
+[
+"Bauló, p. 314",
+"spain_balearic_islands_1871/p314.webp",
+[
+[
+0.6436,
+0.4861,
+0.7718,
+0.5075
+]
+],
+"Marked: the mean direction from Bauló to Morey. The table runs over two pages.",
+"p. 314."
+]
+]
+},
+{
+"id": "Mallorca 13",
+"v": [
+"Cornavacas",
+"Atalaya de Alcúdia",
+"Bauló"
+],
+"ang": [
+"35 41 37.08",
+"106 17 01.52",
+"38 01 20.40"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 0.48,
+"area": 94362920.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.2093,
+0.9372,
+0.2628
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.50″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Atalaya de Alcúdia 296 09 36.74, Bauló 331 51 13.82",
+"Bauló 4 30 25.33, Cornavacas 110 47 26.85",
+"Cornavacas 320 29 05.62, Atalaya de Alcúdia 358 30 26.02"
+],
+"more": [
+[
+"Cornavacas, p. 322",
+"spain_balearic_islands_1871/p322.webp",
+[
+[
+0.7209,
+0.5594,
+0.8336,
+0.5808
+],
+[
+0.8382,
+0.5594,
+0.9364,
+0.5808
+]
+],
+"Marked: the mean directions from Cornavacas to the other two stations. Their difference is the measured angle.",
+"p. 322."
+],
+[
+"Atalaya de Alcúdia, p. 312",
+"spain_balearic_islands_1871/p312.webp",
+[
+[
+0.5973,
+0.4379,
+0.7282,
+0.4593
+],
+[
+0.4945,
+0.4379,
+0.5955,
+0.4593
+]
+],
+"Marked: the mean directions from Atalaya de Alcúdia to the other two stations. Their difference is the measured angle.",
+"p. 312."
+],
+[
+"Bauló, p. 315",
+"spain_balearic_islands_1871/p315.webp",
+[
+[
+0.6027,
+0.4893,
+0.7673,
+0.5107
+],
+[
+0.7727,
+0.4893,
+0.9364,
+0.5107
+]
+],
+"Marked: the mean directions from Bauló to the other two stations. Their difference is the measured angle.",
+"p. 315."
+]
+]
+},
+{
+"id": "Mallorca 14",
+"v": [
+"Fumat",
+"Atalaya de Alcúdia",
+"Cornavacas"
+],
+"ang": [
+"75 12 55.54",
+"66 52 57.83",
+"37 54 07.62"
+],
+"raw": 0.99,
+"obs": 0.99,
+"se": 0.31,
+"area": 60645099.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.2671,
+0.9372,
+0.3212
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.68″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Atalaya de Alcúdia 0 00 00.00, Cornavacas 75 12 55.54",
+"Cornavacas 110 47 26.85, Fumat 177 40 24.68",
+"Fumat 258 15 29.12, Atalaya de Alcúdia 296 09 36.74"
+],
+"more": [
+[
+"Fumat, p. 327",
+"spain_balearic_islands_1871/p327.webp",
+[
+[
+0.6536,
+0.4299,
+0.7718,
+0.4513
+],
+[
+0.7764,
+0.4299,
+0.9364,
+0.4513
+]
+],
+"Marked: the mean directions from Fumat to the other two stations. Their difference is the measured angle.",
+"p. 327."
+],
+[
+"Atalaya de Alcúdia, p. 312",
+"spain_balearic_islands_1871/p312.webp",
+[
+[
+0.7309,
+0.4379,
+0.83,
+0.4593
+],
+[
+0.5973,
+0.4379,
+0.7282,
+0.4593
+]
+],
+"Marked: the mean directions from Atalaya de Alcúdia to the other two stations. Their difference is the measured angle.",
+"p. 312."
+],
+[
+"Cornavacas, p. 322",
+"spain_balearic_islands_1871/p322.webp",
+[
+[
+0.62,
+0.5594,
+0.7164,
+0.5808
+],
+[
+0.7209,
+0.5594,
+0.8336,
+0.5808
+]
+],
+"Marked: the mean directions from Cornavacas to the other two stations. Their difference is the measured angle.",
+"p. 322."
+]
+]
+},
+{
+"id": "Mallorca 15",
+"v": [
+"Cornavacas",
+"Bauló",
+"Santa Magdalena"
+],
+"ang": [
+"44 04 42.30",
+"68 27 28.72",
+"67 27 52.24"
+],
+"raw": 3.26,
+"obs": 3.26,
+"se": 0.9,
+"area": 176550913.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.3249,
+0.9372,
+0.3779
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +2.36″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Magdalena 15 55 56.12, Bauló 331 51 13.82",
+"Santa Magdalena 252 01 36.90, Cornavacas 320 29 05.62",
+"Cornavacas 34 28 08.15, Bauló 101 56 00.39"
+],
+"more": [
+[
+"Cornavacas, p. 322",
+"spain_balearic_islands_1871/p322.webp",
+[
+[
+0.8382,
+0.5594,
+0.9364,
+0.5808
+],
+[
+0.4182,
+0.5594,
+0.5145,
+0.5808
+]
+],
+"Marked: the mean directions from Cornavacas to the other two stations. Their difference is the measured angle.",
+"p. 322."
+],
+[
+"Bauló, p. 315",
+"spain_balearic_islands_1871/p315.webp",
+[
+[
+0.6027,
+0.4893,
+0.7673,
+0.5107
+],
+[
+0.4336,
+0.4893,
+0.5973,
+0.5107
+]
+],
+"Marked: the mean directions from Bauló to the other two stations. Their difference is the measured angle.",
+"p. 315."
+],
+[
+"Santa Magdalena, p. 344",
+"spain_balearic_islands_1871/p344.webp",
+[
+[
+0.7736,
+0.614,
+0.9364,
+0.6354
+]
+],
+"Marked: the mean direction from Santa Magdalena to Cornavacas. The table runs over two pages.",
+"p. 344."
+],
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.2438,
+0.6071,
+0.3691,
+0.6285
+]
+],
+"Marked: the mean direction from Santa Magdalena to Bauló. The table runs over two pages.",
+"p. 345."
+]
+]
+},
+{
+"id": "Mallorca 16",
+"v": [
+"Torrellas",
+"Santa Magdalena",
+"Seguí"
+],
+"ang": [
+"50 50 13.21",
+"77 27 49.16",
+"51 41 59.68"
+],
+"raw": 2.05,
+"obs": 2.05,
+"se": 0.7,
+"area": 137524206.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.3817,
+0.9372,
+0.4352
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +1.35″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Seguí 12 36 24.54, Santa Magdalena 321 46 11.33",
+"Seguí 247 34 49.22, Torrellas 325 02 38.38",
+"Santa Magdalena 29 47 34.30, Torrellas 338 05 34.62"
+],
+"more": [
+[
+"Torrellas, p. 356",
+"spain_balearic_islands_1871/p356.webp",
+[
+[
+0.8,
+0.4877,
+0.9364,
+0.5091
+],
+[
+0.4509,
+0.4877,
+0.5518,
+0.5091
+]
+],
+"Marked: the mean directions from Torrellas to the other two stations. Their difference is the measured angle.",
+"p. 356."
+],
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.796,
+0.6071,
+0.9336,
+0.6285
+],
+[
+0.6565,
+0.6071,
+0.7922,
+0.6285
+]
+],
+"Marked: the mean directions from Santa Magdalena to the other two stations. Their difference is the measured angle.",
+"p. 345."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.7985,
+0.4143,
+0.9265,
+0.4358
+]
+],
+"Marked: the mean direction from Seguí to Torrellas. The table runs over two pages.",
+"p. 353."
+],
+[
+"Seguí, p. 352",
+"spain_balearic_islands_1871/p352.webp",
+[
+[
+0.6409,
+0.394,
+0.8018,
+0.4154
+]
+],
+"Marked: the mean direction from Seguí to Santa Magdalena. The table runs over two pages.",
+"p. 352."
+]
+]
+},
+{
+"id": "Mallorca 17",
+"v": [
+"Cornavacas",
+"Santa Magdalena",
+"Torrellas"
+],
+"ang": [
+"43 28 38.44",
+"69 25 29.77",
+"67 05 55.74"
+],
+"raw": 3.95,
+"obs": 3.95,
+"se": 0.91,
+"area": 178727984.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.4384,
+0.9372,
+0.4914
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +3.04″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Magdalena 15 55 56.12, Torrellas 59 24 34.56",
+"Cornavacas 34 28 08.15, Torrellas 325 02 38.38",
+"Cornavacas 254 40 15.59, Santa Magdalena 321 46 11.33"
+],
+"more": [
+[
+"Cornavacas, p. 322",
+"spain_balearic_islands_1871/p322.webp",
+[
+[
+0.4182,
+0.5594,
+0.5145,
+0.5808
+],
+[
+0.5191,
+0.5594,
+0.6155,
+0.5808
+]
+],
+"Marked: the mean directions from Cornavacas to the other two stations. Their difference is the measured angle.",
+"p. 322."
+],
+[
+"Santa Magdalena, p. 344",
+"spain_balearic_islands_1871/p344.webp",
+[
+[
+0.7736,
+0.614,
+0.9364,
+0.6354
+]
+],
+"Marked: the mean direction from Santa Magdalena to Cornavacas. The table runs over two pages.",
+"p. 344."
+],
+[
+"Santa Magdalena, p. 345",
+"spain_balearic_islands_1871/p345.webp",
+[
+[
+0.796,
+0.6071,
+0.9336,
+0.6285
+]
+],
+"Marked: the mean direction from Santa Magdalena to Torrellas. The table runs over two pages.",
+"p. 345."
+],
+[
+"Torrellas, p. 356",
+"spain_balearic_islands_1871/p356.webp",
+[
+[
+0.6645,
+0.4877,
+0.7955,
+0.5091
+],
+[
+0.8,
+0.4877,
+0.9364,
+0.5091
+]
+],
+"Marked: the mean directions from Torrellas to the other two stations. Their difference is the measured angle.",
+"p. 356."
+]
+]
+},
+{
+"id": "Mallorca 18",
+"v": [
+"Tex",
+"Torrellas",
+"Seguí"
+],
+"ang": [
+"80 13 48.03",
+"58 08 36.43",
+"41 37 38.43"
+],
+"raw": 2.89,
+"obs": 2.89,
+"se": 0.64,
+"area": 126313438.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.4952,
+0.9372,
+0.5493
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +2.25″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrellas 272 58 01.36, Seguí 353 11 49.39",
+"Seguí 12 36 24.54, Tex 70 45 00.97",
+"Tex 296 27 56.19, Torrellas 338 05 34.62"
+],
+"more": [
+[
+"Tex, p. 354",
+"spain_balearic_islands_1871/p354.webp",
+[
+[
+0.6873,
+0.6767,
+0.8018,
+0.6981
+],
+[
+0.8064,
+0.6767,
+0.9364,
+0.6981
+]
+],
+"Marked: the mean directions from Tex to the other two stations. Their difference is the measured angle.",
+"p. 354."
+],
+[
+"Torrellas, p. 356",
+"spain_balearic_islands_1871/p356.webp",
+[
+[
+0.5564,
+0.4877,
+0.66,
+0.5091
+],
+[
+0.4509,
+0.4877,
+0.5518,
+0.5091
+]
+],
+"Marked: the mean directions from Torrellas to the other two stations. Their difference is the measured angle.",
+"p. 356."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.6642,
+0.4143,
+0.7933,
+0.4358
+],
+[
+0.7985,
+0.4143,
+0.9265,
+0.4358
+]
+],
+"Marked: the mean directions from Seguí to the other two stations. Their difference is the measured angle.",
+"p. 353."
+]
+]
+},
+{
+"id": "Mallorca 19",
+"v": [
+"Marsals",
+"Seguí",
+"Randa"
+],
+"ang": [
+"41 01 38.49",
+"56 37 14.74",
+"82 21 08.41"
+],
+"raw": 1.64,
+"obs": 1.64,
+"se": 0.62,
+"area": 122779301.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.553,
+0.9372,
+0.6076
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +1.02″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Seguí 312 06 20.27, Randa 353 07 58.76",
+"Randa 119 25 46.23, Marsals 176 03 00.97",
+"Marsals 235 06 49.81, Seguí 317 27 58.22"
+],
+"more": [
+[
+"Marsals, p. 334",
+"spain_balearic_islands_1871/p334.webp",
+[
+[
+0.6891,
+0.4764,
+0.7855,
+0.4979
+],
+[
+0.79,
+0.4764,
+0.8882,
+0.4979
+]
+],
+"Marked: the mean directions from Marsals to the other two stations. Their difference is the measured angle.",
+"p. 334."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.277,
+0.4143,
+0.3893,
+0.4358
+]
+],
+"Marked: the mean direction from Seguí to Marsals. The table runs over two pages.",
+"p. 353."
+],
+[
+"Seguí, p. 352",
+"spain_balearic_islands_1871/p352.webp",
+[
+[
+0.8064,
+0.394,
+0.9364,
+0.4154
+]
+],
+"Marked: the mean direction from Seguí to Randa. The table runs over two pages.",
+"p. 352."
+],
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.4672,
+0.6686,
+0.6163,
+0.69
+],
+[
+0.778,
+0.6686,
+0.926,
+0.69
+]
+],
+"Marked: the mean directions from Randa to the other two stations. Their difference is the measured angle.",
+"p. 337."
+]
+]
+},
+{
+"id": "Mallorca 20",
+"v": [
+"Bellver",
+"Seguí",
+"Marsals"
+],
+"ang": [
+"70 16 53.38",
+"56 55 32.63",
+"52 47 38.19"
+],
+"raw": 4.2,
+"obs": 4.2,
+"se": 0.8,
+"area": 157393680.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.6113,
+0.9372,
+0.6665
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +3.40″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Marsals 60 21 30.32, Seguí 350 04 36.94",
+"Marsals 176 03 00.97, Bellver 232 58 33.60",
+"Bellver 259 18 42.08, Seguí 312 06 20.27"
+],
+"more": [
+[
+"Bellver, p. 316",
+"spain_balearic_islands_1871/p316.webp",
+[
+[
+0.8327,
+0.4652,
+0.9364,
+0.4866
+],
+[
+0.4118,
+0.4652,
+0.5082,
+0.4866
+]
+],
+"Marked: the mean directions from Bellver to the other two stations. Their difference is the measured angle.",
+"p. 316."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.5289,
+0.4143,
+0.659,
+0.4358
+],
+[
+0.277,
+0.4143,
+0.3893,
+0.4358
+]
+],
+"Marked: the mean directions from Seguí to the other two stations. Their difference is the measured angle.",
+"p. 353."
+],
+[
+"Marsals, p. 334",
+"spain_balearic_islands_1871/p334.webp",
+[
+[
+0.5873,
+0.4764,
+0.6845,
+0.4979
+],
+[
+0.6891,
+0.4764,
+0.7855,
+0.4979
+]
+],
+"Marked: the mean directions from Marsals to the other two stations. Their difference is the measured angle.",
+"p. 334."
+]
+]
+},
+{
+"id": "Mallorca 21",
+"v": [
+"Tex",
+"Seguí",
+"Bellver"
+],
+"ang": [
+"57 32 34.01",
+"63 29 22.59",
+"58 58 06.88"
+],
+"raw": 3.48,
+"obs": 3.48,
+"se": 0.73,
+"area": 144414670.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.6697,
+0.9372,
+0.7238
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +2.75″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bellver 50 44 23.40, Seguí 353 11 49.39",
+"Bellver 232 58 33.60, Tex 296 27 56.19",
+"Tex 291 06 30.06, Seguí 350 04 36.94"
+],
+"more": [
+[
+"Tex, p. 354",
+"spain_balearic_islands_1871/p354.webp",
+[
+[
+0.8064,
+0.6767,
+0.9364,
+0.6981
+],
+[
+0.4527,
+0.6767,
+0.5673,
+0.6981
+]
+],
+"Marked: the mean directions from Tex to the other two stations. Their difference is the measured angle.",
+"p. 354."
+],
+[
+"Seguí, p. 353",
+"spain_balearic_islands_1871/p353.webp",
+[
+[
+0.6642,
+0.4143,
+0.7933,
+0.4358
+],
+[
+0.5289,
+0.4143,
+0.659,
+0.4358
+]
+],
+"Marked: the mean directions from Seguí to the other two stations. Their difference is the measured angle.",
+"p. 353."
+],
+[
+"Bellver, p. 316",
+"spain_balearic_islands_1871/p316.webp",
+[
+[
+0.7309,
+0.4652,
+0.8282,
+0.4866
+],
+[
+0.8327,
+0.4652,
+0.9364,
+0.4866
+]
+],
+"Marked: the mean directions from Bellver to the other two stations. Their difference is the measured angle.",
+"p. 316."
+]
+]
+},
+{
+"id": "Mallorca 22",
+"v": [
+"Galatzó",
+"Tex",
+"Bellver"
+],
+"ang": [
+"70 02 45.50",
+"43 13 32.85",
+"66 43 41.28"
+],
+"raw": -0.37,
+"obs": -0.37,
+"se": 0.61,
+"area": 119633179.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 365",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p365.webp",
+"box": [
+0.0628,
+0.727,
+0.9372,
+0.781
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.98″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Tex 192 30 31.20, Bellver 262 33 16.70",
+"Bellver 50 44 23.40, Galatzó 93 57 56.25",
+"Galatzó 224 22 48.78, Tex 291 06 30.06"
+],
+"more": [
+[
+"Galatzó, p. 328",
+"spain_balearic_islands_1871/p328.webp",
+[
+[
+0.5809,
+0.4379,
+0.6936,
+0.4593
+],
+[
+0.6991,
+0.4379,
+0.8118,
+0.4593
+]
+],
+"Marked: the mean directions from Galatzó to the other two stations. Their difference is the measured angle.",
+"p. 328."
+],
+[
+"Tex, p. 354",
+"spain_balearic_islands_1871/p354.webp",
+[
+[
+0.5709,
+0.6767,
+0.6836,
+0.6981
+],
+[
+0.4527,
+0.6767,
+0.5673,
+0.6981
+]
+],
+"Marked: the mean directions from Tex to the other two stations. Their difference is the measured angle.",
+"p. 354."
+],
+[
+"Bellver, p. 316",
+"spain_balearic_islands_1871/p316.webp",
+[
+[
+0.63,
+0.4652,
+0.7273,
+0.4866
+],
+[
+0.7309,
+0.4652,
+0.8282,
+0.4866
+]
+],
+"Marked: the mean directions from Bellver to the other two stations. Their difference is the measured angle.",
+"p. 316."
+]
+]
+},
+{
+"id": "Mallorca 23",
+"v": [
+"Refeubeitx",
+"Bellver",
+"Marsals"
+],
+"ang": [
+"55 00 59.84",
+"85 17 20.19",
+"39 41 38.88"
+],
+"raw": -1.09,
+"obs": -1.09,
+"se": 0.69,
+"area": 136665143.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.1563,
+0.9381,
+0.2088
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.78″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bellver 278 17 54.41, Marsals 333 18 54.25",
+"Marsals 60 21 30.32, Refeubeitx 145 38 50.51",
+"Refeubeitx 219 37 03.20, Bellver 259 18 42.08"
+],
+"more": [
+[
+"Refeubeitx, p. 340",
+"spain_balearic_islands_1871/p340.webp",
+[
+[
+0.7309,
+0.5546,
+0.8282,
+0.576
+],
+[
+0.8327,
+0.5546,
+0.9364,
+0.576
+]
+],
+"Marked: the mean directions from Refeubeitx to the other two stations. Their difference is the measured angle.",
+"p. 340."
+],
+[
+"Bellver, p. 316",
+"spain_balearic_islands_1871/p316.webp",
+[
+[
+0.5127,
+0.4652,
+0.6255,
+0.4866
+],
+[
+0.4118,
+0.4652,
+0.5082,
+0.4866
+]
+],
+"Marked: the mean directions from Bellver to the other two stations. Their difference is the measured angle.",
+"p. 316."
+],
+[
+"Marsals, p. 334",
+"spain_balearic_islands_1871/p334.webp",
+[
+[
+0.47,
+0.4764,
+0.5836,
+0.4979
+],
+[
+0.5873,
+0.4764,
+0.6845,
+0.4979
+]
+],
+"Marked: the mean directions from Marsals to the other two stations. Their difference is the measured angle.",
+"p. 334."
+]
+]
+},
+{
+"id": "Mallorca 24",
+"v": [
+"Galatzó",
+"Bellver",
+"Refeubeitx"
+],
+"ang": [
+"52 42 49.06",
+"78 43 58.27",
+"48 33 10.77"
+],
+"raw": -1.9,
+"obs": -1.9,
+"se": 0.5,
+"area": 98768847.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.2136,
+0.9381,
+0.2666
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −2.40″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bellver 262 33 16.70, Refeubeitx 315 16 05.76",
+"Refeubeitx 145 38 50.51, Galatzó 224 22 48.78",
+"Galatzó 229 44 43.64, Bellver 278 17 54.41"
+],
+"more": [
+[
+"Galatzó, p. 328",
+"spain_balearic_islands_1871/p328.webp",
+[
+[
+0.6991,
+0.4379,
+0.8118,
+0.4593
+],
+[
+0.8164,
+0.4379,
+0.9364,
+0.4593
+]
+],
+"Marked: the mean directions from Galatzó to the other two stations. Their difference is the measured angle.",
+"p. 328."
+],
+[
+"Bellver, p. 316",
+"spain_balearic_islands_1871/p316.webp",
+[
+[
+0.63,
+0.4652,
+0.7273,
+0.4866
+],
+[
+0.5127,
+0.4652,
+0.6255,
+0.4866
+]
+],
+"Marked: the mean directions from Bellver to the other two stations. Their difference is the measured angle.",
+"p. 316."
+],
+[
+"Refeubeitx, p. 340",
+"spain_balearic_islands_1871/p340.webp",
+[
+[
+0.5982,
+0.5546,
+0.7273,
+0.576
+],
+[
+0.7309,
+0.5546,
+0.8282,
+0.576
+]
+],
+"Marked: the mean directions from Refeubeitx to the other two stations. Their difference is the measured angle.",
+"p. 340."
+]
+]
+},
+{
+"id": "Mallorca 25",
+"v": [
+"Dragonera",
+"Galatzó",
+"Refeubeitx"
+],
+"ang": [
+"58 10 30.08",
+"72 38 34.20",
+"49 10 55.59"
+],
+"raw": -0.13,
+"obs": -0.13,
+"se": 0.7,
+"area": 138082721.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.2709,
+0.9381,
+0.3244
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −0.83″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Galatzó 0 00 00.00, Refeubeitx 58 10 30.08",
+"Dragonera 27 54 39.96, Refeubeitx 315 16 05.76",
+"Dragonera 180 33 48.05, Galatzó 229 44 43.64"
+],
+"more": [
+[
+"Dragonera, p. 323",
+"spain_balearic_islands_1871/p323.webp",
+[
+[
+0.6536,
+0.4202,
+0.7718,
+0.4416
+],
+[
+0.7764,
+0.4202,
+0.9364,
+0.4416
+]
+],
+"Marked: the mean directions from Dragonera to the other two stations. Their difference is the measured angle.",
+"p. 323."
+],
+[
+"Galatzó, p. 328",
+"spain_balearic_islands_1871/p328.webp",
+[
+[
+0.4645,
+0.4379,
+0.5773,
+0.4593
+],
+[
+0.8164,
+0.4379,
+0.9364,
+0.4593
+]
+],
+"Marked: the mean directions from Galatzó to the other two stations. Their difference is the measured angle.",
+"p. 328."
+],
+[
+"Refeubeitx, p. 340",
+"spain_balearic_islands_1871/p340.webp",
+[
+[
+0.4964,
+0.5546,
+0.5936,
+0.576
+],
+[
+0.5982,
+0.5546,
+0.7273,
+0.576
+]
+],
+"Marked: the mean directions from Refeubeitx to the other two stations. Their difference is the measured angle.",
+"p. 340."
+]
+]
+},
+{
+"id": "Mallorca 26",
+"v": [
+"Llobets",
+"Marsals",
+"Randa"
+],
+"ang": [
+"74 01 49.52",
+"50 53 43.41",
+"55 04 27.87"
+],
+"raw": 0.8,
+"obs": 0.8,
+"se": 0.53,
+"area": 104290771.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.3276,
+0.9381,
+0.3812
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.27″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Randa 16 56 47.37, Marsals 302 54 57.85",
+"Llobets 44 01 42.17, Randa 353 07 58.76",
+"Llobets 180 02 21.94, Marsals 235 06 49.81"
+],
+"more": [
+[
+"Llobets, p. 333",
+"spain_balearic_islands_1871/p333.webp",
+[
+[
+0.8373,
+0.4925,
+0.9364,
+0.5139
+],
+[
+0.4155,
+0.4925,
+0.5127,
+0.5139
+]
+],
+"Marked: the mean directions from Llobets to the other two stations. Their difference is the measured angle.",
+"p. 333."
+],
+[
+"Marsals, p. 334",
+"spain_balearic_islands_1871/p334.webp",
+[
+[
+0.3691,
+0.4764,
+0.4655,
+0.4979
+],
+[
+0.79,
+0.4764,
+0.8882,
+0.4979
+]
+],
+"Marked: the mean directions from Marsals to the other two stations. Their difference is the measured angle.",
+"p. 334."
+],
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.3108,
+0.6686,
+0.4609,
+0.69
+],
+[
+0.4672,
+0.6686,
+0.6163,
+0.69
+]
+],
+"Marked: the mean directions from Randa to the other two stations. Their difference is the measured angle.",
+"p. 337."
+]
+]
+},
+{
+"id": "Mallorca 27",
+"v": [
+"San Salvador",
+"Llobets",
+"Randa"
+],
+"ang": [
+"35 40 00.82",
+"74 47 40.45",
+"69 32 20.40"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 0.81,
+"area": 159198517.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.3854,
+0.9381,
+0.4379
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.86″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Llobets 315 03 59.24, Randa 350 44 00.06",
+"Randa 16 56 47.37, San Salvador 91 44 27.82",
+"San Salvador 110 30 01.54, Llobets 180 02 21.94"
+],
+"more": [
+[
+"San Salvador, p. 343",
+"spain_balearic_islands_1871/p343.webp",
+[
+[
+0.6469,
+0.485,
+0.7879,
+0.5064
+],
+[
+0.7909,
+0.485,
+0.9319,
+0.5064
+]
+],
+"Marked: the mean directions from San Salvador to the other two stations. Their difference is the measured angle.",
+"p. 343."
+],
+[
+"Llobets, p. 333",
+"spain_balearic_islands_1871/p333.webp",
+[
+[
+0.5173,
+0.4925,
+0.63,
+0.5139
+],
+[
+0.4155,
+0.4925,
+0.5127,
+0.5139
+]
+],
+"Marked: the mean directions from Llobets to the other two stations. Their difference is the measured angle.",
+"p. 333."
+],
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.1691,
+0.6686,
+0.3055,
+0.69
+],
+[
+0.3108,
+0.6686,
+0.4609,
+0.69
+]
+],
+"Marked: the mean directions from Randa to the other two stations. Their difference is the measured angle.",
+"p. 337."
+]
+]
+},
+{
+"id": "Mallorca 28",
+"v": [
+"Gosta",
+"Llobets",
+"San Salvador"
+],
+"ang": [
+"67 03 33.96",
+"66 07 31.53",
+"46 48 53.43"
+],
+"raw": -1.08,
+"obs": -1.08,
+"se": 0.98,
+"area": 191930067.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.4422,
+0.9381,
+0.4957
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −2.06″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Llobets 92 17 30.00, San Salvador 159 21 03.96",
+"San Salvador 91 44 27.82, Gosta 157 51 59.35",
+"Gosta 268 15 05.81, Llobets 315 03 59.24"
+],
+"more": [
+[
+"Gosta, p. 329",
+"spain_balearic_islands_1871/p329.webp",
+[
+[
+0.5882,
+0.4748,
+0.7009,
+0.4963
+],
+[
+0.7055,
+0.4748,
+0.8182,
+0.4963
+]
+],
+"Marked: the mean directions from Gosta to the other two stations. Their difference is the measured angle.",
+"p. 329."
+],
+[
+"Llobets, p. 333",
+"spain_balearic_islands_1871/p333.webp",
+[
+[
+0.6336,
+0.4925,
+0.7318,
+0.5139
+],
+[
+0.5173,
+0.4925,
+0.63,
+0.5139
+]
+],
+"Marked: the mean directions from Llobets to the other two stations. Their difference is the measured angle.",
+"p. 333."
+],
+[
+"San Salvador, p. 343",
+"spain_balearic_islands_1871/p343.webp",
+[
+[
+0.501,
+0.485,
+0.644,
+0.5064
+],
+[
+0.6469,
+0.485,
+0.7879,
+0.5064
+]
+],
+"Marked: the mean directions from San Salvador to the other two stations. Their difference is the measured angle.",
+"p. 343."
+]
+]
+},
+{
+"id": "Mallorca 29",
+"v": [
+"Cabrera",
+"Llobets",
+"Gosta"
+],
+"ang": [
+"39 31 39.17",
+"41 32 55.65",
+"98 55 24.86"
+],
+"raw": -0.32,
+"obs": -0.32,
+"se": 0.87,
+"area": 171087518.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.5,
+0.9381,
+0.5535
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.19″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Llobets 0 00 00.00, Gosta 39 31 39.17",
+"Gosta 157 51 59.35, Cabrera 199 24 55.00",
+"Llobets 92 17 30.00, Cabrera 353 22 05.14"
+],
+"more": [
+[
+"Cabrera, p. 318",
+"spain_balearic_islands_1871/p318.webp",
+[
+[
+0.6536,
+0.4363,
+0.7718,
+0.4577
+],
+[
+0.7764,
+0.4363,
+0.9364,
+0.4577
+]
+],
+"Marked: the mean directions from Cabrera to the other two stations. Their difference is the measured angle.",
+"p. 318."
+],
+[
+"Llobets, p. 333",
+"spain_balearic_islands_1871/p333.webp",
+[
+[
+0.7364,
+0.4925,
+0.8327,
+0.5139
+],
+[
+0.6336,
+0.4925,
+0.7318,
+0.5139
+]
+],
+"Marked: the mean directions from Llobets to the other two stations. Their difference is the measured angle.",
+"p. 333."
+],
+[
+"Gosta, p. 329",
+"spain_balearic_islands_1871/p329.webp",
+[
+[
+0.8227,
+0.4748,
+0.9364,
+0.4963
+],
+[
+0.5882,
+0.4748,
+0.7009,
+0.4963
+]
+],
+"Marked: the mean directions from Gosta to the other two stations. Their difference is the measured angle.",
+"p. 329."
+]
+]
+},
+{
+"id": "Mallorca 30",
+"v": [
+"San Salvador",
+"Randa",
+"Bon Any"
+],
+"ang": [
+"40 07 40.76",
+"47 16 52.92",
+"92 35 25.14"
+],
+"raw": -1.18,
+"obs": -1.18,
+"se": 0.68,
+"area": 133288423.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.5573,
+0.9381,
+0.6103
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.86″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Bon Any 30 51 40.82, Randa 350 44 00.06",
+"Bon Any 63 13 08.62, San Salvador 110 30 01.54",
+"San Salvador 197 37 17.23, Randa 290 12 42.37"
+],
+"more": [
+[
+"San Salvador, p. 343",
+"spain_balearic_islands_1871/p343.webp",
+[
+[
+0.7909,
+0.485,
+0.9319,
+0.5064
+]
+],
+"Marked: the mean direction from San Salvador to Randa. The table runs over two pages.",
+"p. 343."
+],
+[
+"San Salvador, p. 342",
+"spain_balearic_islands_1871/p342.webp",
+[
+[
+0.7727,
+0.4845,
+0.9364,
+0.5059
+]
+],
+"Marked: the mean direction from San Salvador to Bon Any. The table runs over two pages.",
+"p. 342."
+],
+[
+"Randa, p. 337",
+"spain_balearic_islands_1871/p337.webp",
+[
+[
+0.1691,
+0.6686,
+0.3055,
+0.69
+]
+],
+"Marked: the mean direction from Randa to San Salvador. The table runs over two pages.",
+"p. 337."
+],
+[
+"Randa, p. 336",
+"spain_balearic_islands_1871/p336.webp",
+[
+[
+0.8055,
+0.6681,
+0.9364,
+0.6895
+]
+],
+"Marked: the mean direction from Randa to Bon Any. The table runs over two pages.",
+"p. 336."
+],
+[
+"Bon Any, p. 317",
+"spain_balearic_islands_1871/p317.webp",
+[
+[
+0.74,
+0.4507,
+0.8364,
+0.4722
+],
+[
+0.8409,
+0.4507,
+0.9364,
+0.4722
+]
+],
+"Marked: the mean directions from Bon Any to the other two stations. Their difference is the measured angle.",
+"p. 317."
+]
+]
+},
+{
+"id": "Mallorca 31",
+"v": [
+"Calicant",
+"San Salvador",
+"Bon Any"
+],
+"ang": [
+"52 14 50.02",
+"45 13 52.40",
+"82 31 14.71"
+],
+"raw": -2.87,
+"obs": -2.87,
+"se": 0.69,
+"area": 135410595.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.614,
+0.9381,
+0.6676
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −3.56″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"San Salvador 138 19 18.16, Bon Any 190 34 08.18",
+"Bon Any 30 51 40.82, Calicant 76 05 33.22",
+"Calicant 115 06 02.52, San Salvador 197 37 17.23"
+],
+"more": [
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.4055,
+0.5519,
+0.5355,
+0.5733
+],
+[
+0.5391,
+0.5519,
+0.6673,
+0.5733
+]
+],
+"Marked: the mean directions from Calicant to the other two stations. Their difference is the measured angle.",
+"p. 321."
+],
+[
+"San Salvador, p. 343",
+"spain_balearic_islands_1871/p343.webp",
+[
+[
+0.2237,
+0.485,
+0.357,
+0.5064
+]
+],
+"Marked: the mean direction from San Salvador to Calicant. The table runs over two pages.",
+"p. 343."
+],
+[
+"San Salvador, p. 342",
+"spain_balearic_islands_1871/p342.webp",
+[
+[
+0.7727,
+0.4845,
+0.9364,
+0.5059
+]
+],
+"Marked: the mean direction from San Salvador to Bon Any. The table runs over two pages.",
+"p. 342."
+],
+[
+"Bon Any, p. 317",
+"spain_balearic_islands_1871/p317.webp",
+[
+[
+0.6391,
+0.4507,
+0.7355,
+0.4722
+],
+[
+0.74,
+0.4507,
+0.8364,
+0.4722
+]
+],
+"Marked: the mean directions from Bon Any to the other two stations. Their difference is the measured angle.",
+"p. 317."
+]
+]
+},
+{
+"id": "Mallorca 32",
+"v": [
+"Cala Manacor",
+"San Salvador",
+"Calicant"
+],
+"ang": [
+"93 10 51.86",
+"41 16 04.20",
+"45 33 05.05"
+],
+"raw": 1.11,
+"obs": 1.11,
+"se": 0.57,
+"area": 112791916.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.6718,
+0.9381,
+0.7254
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.54″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"San Salvador 262 20 28.90, Calicant 355 31 20.76",
+"Calicant 76 05 33.22, Cala Manacor 117 21 37.42",
+"Cala Manacor 92 46 13.11, San Salvador 138 19 18.16"
+],
+"more": [
+[
+"Cala Manacor, p. 319",
+"spain_balearic_islands_1871/p319.webp",
+[
+[
+0.7009,
+0.4984,
+0.8173,
+0.5198
+],
+[
+0.8218,
+0.4984,
+0.9364,
+0.5198
+]
+],
+"Marked: the mean directions from Cala Manacor to the other two stations. Their difference is the measured angle.",
+"p. 319."
+],
+[
+"San Salvador, p. 343",
+"spain_balearic_islands_1871/p343.webp",
+[
+[
+0.3589,
+0.485,
+0.499,
+0.5064
+],
+[
+0.2237,
+0.485,
+0.357,
+0.5064
+]
+],
+"Marked: the mean directions from San Salvador to the other two stations. Their difference is the measured angle.",
+"p. 343."
+],
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.2709,
+0.5519,
+0.4009,
+0.5733
+],
+[
+0.4055,
+0.5519,
+0.5355,
+0.5733
+]
+],
+"Marked: the mean directions from Calicant to the other two stations. Their difference is the measured angle.",
+"p. 321."
+]
+]
+},
+{
+"id": "Mallorca 33",
+"v": [
+"Jordi",
+"Cala Manacor",
+"Calicant"
+],
+"ang": [
+"60 12 57.71",
+"57 40 48.54",
+"62 06 18.30"
+],
+"raw": 4.55,
+"obs": 4.55,
+"se": 0.46,
+"area": 89819403.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 366",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p366.webp",
+"box": [
+0.0619,
+0.7297,
+0.9381,
+0.7843
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +4.09″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Calicant 1 27 28.52, Cala Manacor 301 14 30.81",
+"Jordi 53 12 09.30, Calicant 355 31 20.76",
+"Jordi 30 39 54.81, Cala Manacor 92 46 13.11"
+],
+"more": [
+[
+"Jordi, p. 332",
+"spain_balearic_islands_1871/p332.webp",
+[
+[
+0.8227,
+0.4952,
+0.9364,
+0.5166
+],
+[
+0.47,
+0.4952,
+0.5827,
+0.5166
+]
+],
+"Marked: the mean directions from Jordi to the other two stations. Their difference is the measured angle.",
+"p. 332."
+],
+[
+"Cala Manacor, p. 319",
+"spain_balearic_islands_1871/p319.webp",
+[
+[
+0.5827,
+0.4984,
+0.6955,
+0.5198
+],
+[
+0.8218,
+0.4984,
+0.9364,
+0.5198
+]
+],
+"Marked: the mean directions from Cala Manacor to the other two stations. Their difference is the measured angle.",
+"p. 319."
+],
+[
+"Calicant, p. 320",
+"spain_balearic_islands_1871/p320.webp",
+[
+[
+0.7745,
+0.5032,
+0.9364,
+0.5246
+]
+],
+"Marked: the mean direction from Calicant to Jordi. The table runs over two pages.",
+"p. 320."
+],
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.2709,
+0.5519,
+0.4009,
+0.5733
+]
+],
+"Marked: the mean direction from Calicant to Cala Manacor. The table runs over two pages.",
+"p. 321."
+]
+]
+},
+{
+"id": "Mallorca 34",
+"v": [
+"Jordi",
+"Calicant",
+"Morey"
+],
+"ang": [
+"60 28 12.54",
+"57 19 44.89",
+"62 12 01.86"
+],
+"raw": -0.71,
+"obs": -0.71,
+"se": 0.42,
+"area": 81941918.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 367",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p367.webp",
+"box": [
+0.0622,
+0.1483,
+0.9378,
+0.2104
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, −1.13″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Calicant 1 27 28.52, Morey 61 55 41.06",
+"Jordi 30 39 54.81, Morey 333 20 09.92",
+"Jordi 48 45 34.61, Calicant 110 57 36.47"
+],
+"more": [
+[
+"Jordi, p. 332",
+"spain_balearic_islands_1871/p332.webp",
+[
+[
+0.47,
+0.4952,
+0.5827,
+0.5166
+],
+[
+0.5873,
+0.4952,
+0.7009,
+0.5166
+]
+],
+"Marked: the mean directions from Jordi to the other two stations. Their difference is the measured angle.",
+"p. 332."
+],
+[
+"Calicant, p. 320",
+"spain_balearic_islands_1871/p320.webp",
+[
+[
+0.7745,
+0.5032,
+0.9364,
+0.5246
+]
+],
+"Marked: the mean direction from Calicant to Jordi. The table runs over two pages.",
+"p. 320."
+],
+[
+"Calicant, p. 321",
+"spain_balearic_islands_1871/p321.webp",
+[
+[
+0.8082,
+0.5519,
+0.9364,
+0.5733
+]
+],
+"Marked: the mean direction from Calicant to Morey. The table runs over two pages.",
+"p. 321."
+],
+[
+"Morey, p. 335",
+"spain_balearic_islands_1871/p335.webp",
+[
+[
+0.5196,
+0.5471,
+0.6151,
+0.5685
+],
+[
+0.6206,
+0.5471,
+0.7179,
+0.5685
+]
+],
+"Marked: the mean directions from Morey to the other two stations. Their difference is the measured angle.",
+"p. 335."
+]
+]
+},
+{
+"id": "Mallorca 35",
+"v": [
+"Jaumell",
+"Jordi",
+"Morey"
+],
+"ang": [
+"82 03 27.70",
+"49 14 19.44",
+"48 42 14.08"
+],
+"raw": 1.22,
+"obs": 1.22,
+"se": 0.26,
+"area": 51493031.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 367",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p367.webp",
+"box": [
+0.0622,
+0.2141,
+0.9378,
+0.2677
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°. The table prints the plane angles that add to 180° and the error of the triangle, +0.96″. The error = observed excess − spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"Jordi 0 00 00.00, Morey 82 03 27.70",
+"Morey 61 55 41.06, Jaumell 111 10 00.50",
+"Jaumell 0 03 20.53, Jordi 48 45 34.61"
+],
+"more": [
+[
+"Jaumell, p. 331",
+"spain_balearic_islands_1871/p331.webp",
+[
+[
+0.6545,
+0.4561,
+0.7727,
+0.4775
+],
+[
+0.7773,
+0.4561,
+0.9364,
+0.4775
+]
+],
+"Marked: the mean directions from Jaumell to the other two stations. Their difference is the measured angle.",
+"p. 331."
+],
+[
+"Jordi, p. 332",
+"spain_balearic_islands_1871/p332.webp",
+[
+[
+0.7055,
+0.4952,
+0.8182,
+0.5166
+],
+[
+0.5873,
+0.4952,
+0.7009,
+0.5166
+]
+],
+"Marked: the mean directions from Jordi to the other two stations. Their difference is the measured angle.",
+"p. 332."
+],
+[
+"Morey, p. 335",
+"spain_balearic_islands_1871/p335.webp",
+[
+[
+0.4195,
+0.5471,
+0.5159,
+0.5685
+],
+[
+0.5196,
+0.5471,
+0.6151,
+0.5685
+]
+],
+"Marked: the mean directions from Morey to the other two stations. Their difference is the measured angle.",
+"p. 335."
+]
+]
+},
+{
+"id": "Menorca 1",
+"v": [
+"Falconera",
+"Artúiz",
+"Bajolí"
+],
+"ang": [
+"59 07 23.21",
+"59 51 42.75",
+"61 00 57.83"
+],
+"raw": 3.79,
+"obs": 3.79,
+"se": 0.42,
+"area": 83415812.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 711",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p711.webp",
+"box": [
+0.7382,
+0.4454,
+0.9364,
+0.4668
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Artúiz 126 04 53.93, Bajolí 185 12 17.14",
+"Falconera 53 43 26.17, Bajolí 353 51 43.42",
+"Falconera 23 56 34.39, Artúiz 84 57 32.22"
+],
+"more": [
+[
+"Artúiz, p. 703",
+"spain_balearic_islands_1871/p703.webp",
+[
+[
+0.4018,
+0.4299,
+0.5164,
+0.4513
+],
+[
+0.8336,
+0.4299,
+0.9364,
+0.4513
+]
+],
+"Marked: the mean directions from Artúiz to the other two stations. Their difference is the measured angle.",
+"p. 703."
+],
+[
+"Bajolí, p. 705",
+"spain_balearic_islands_1871/p705.webp",
+[
+[
+0.5845,
+0.4609,
+0.7027,
+0.4823
+],
+[
+0.7073,
+0.4609,
+0.82,
+0.4823
+]
+],
+"Marked: the mean directions from Bajolí to the other two stations. Their difference is the measured angle.",
+"p. 705."
+]
+]
+},
+{
+"id": "Menorca 2",
+"v": [
+"Dartuch",
+"Artúiz",
+"Bajolí"
+],
+"ang": [
+"95 23 07.44",
+"52 26 01.11",
+"32 10 51.59"
+],
+"raw": 0.14,
+"obs": 0.14,
+"se": 0.2,
+"area": 40127528.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 708",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p708.webp",
+"box": [
+0.6855,
+0.4352,
+0.9364,
+0.4566
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Bajolí 0 00 00.00, Artúiz 95 23 07.44",
+"Dartuch 301 25 42.31, Bajolí 353 51 43.42",
+"Artúiz 84 57 32.22, Dartuch 117 08 23.81"
+],
+"more": [
+[
+"Artúiz, p. 703",
+"spain_balearic_islands_1871/p703.webp",
+[
+[
+0.7291,
+0.4299,
+0.83,
+0.4513
+],
+[
+0.8336,
+0.4299,
+0.9364,
+0.4513
+]
+],
+"Marked: the mean directions from Artúiz to the other two stations. Their difference is the measured angle.",
+"p. 703."
+],
+[
+"Bajolí, p. 705",
+"spain_balearic_islands_1871/p705.webp",
+[
+[
+0.8255,
+0.4609,
+0.9364,
+0.4823
+],
+[
+0.7073,
+0.4609,
+0.82,
+0.4823
+]
+],
+"Marked: the mean directions from Bajolí to the other two stations. Their difference is the measured angle.",
+"p. 705."
+]
+]
+},
+{
+"id": "Menorca 3",
+"v": [
+"La Mola",
+"Biniach",
+"Capifort"
+],
+"ang": [
+"30 28 29.39",
+"76 54 36.30",
+"72 36 58.47"
+],
+"raw": 4.16,
+"obs": 4.16,
+"se": 0.23,
+"area": 46108908.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 712",
+"apa": "Ibáñez é Ibáñez, C. (1871). Descripción geodésica de las Islas Baleares. Madrid: Imprenta y Estereotipia de M. Rivadeneyra.",
+"img": "spain_balearic_islands_1871/p712.webp",
+"box": [
+0.5055,
+0.4229,
+0.8318,
+0.4443
+],
+"src": "D",
+"how": "Each angle is the difference of two mean directions printed on the station pages. Observed excess = sum of the three angles − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Biniach 46 46 47.42, Capifort 77 15 16.81",
+"Capifort 37 48 15.47, La Mola 114 42 51.77",
+"Biniach 58 09 30.49, La Mola 345 32 32.02"
+],
+"more": [
+[
+"Biniach, p. 706",
+"spain_balearic_islands_1871/p706.webp",
+[
+[
+0.5,
+0.4663,
+0.6036,
+0.4877
+],
+[
+0.3909,
+0.4663,
+0.4955,
+0.4877
+]
+],
+"Marked: the mean directions from Biniach to the other two stations. Their difference is the measured angle.",
+"p. 706."
+],
+[
+"Capifort, p. 707",
+"spain_balearic_islands_1871/p707.webp",
+[
+[
+0.8409,
+0.4491,
+0.9364,
+0.4706
+],
+[
+0.5209,
+0.4491,
+0.6173,
+0.4706
+]
+],
+"Marked: the mean directions from Capifort to the other two stations. Their difference is the measured angle.",
+"p. 707."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Artúiz",
+"lat": 39.929081,
+"lon": 3.908225
+},
+{
+"name": "Atalaya de Alcúdia",
+"lat": 39.865219,
+"lon": 3.17205
+},
+{
+"name": "Atalayasa",
+"lat": 38.910072,
+"lon": 1.272594
+},
+{
+"name": "Bajolí",
+"lat": 40.018589,
+"lon": 3.796869
+},
+{
+"name": "Bauló",
+"lat": 39.7435,
+"lon": 3.149975
+},
+{
+"name": "Bellver",
+"lat": 39.563344,
+"lon": 2.6178
+},
+{
+"name": "Biniach",
+"lat": 39.926394,
+"lon": 4.180678
+},
+{
+"name": "Bon Any",
+"lat": 39.590694,
+"lon": 3.082278
+},
+{
+"name": "Bosque",
+"lat": 38.968122,
+"lon": 1.215572
+},
+{
+"name": "Cabrera",
+"lat": 39.143017,
+"lon": 2.917347
+},
+{
+"name": "Cala Manacor",
+"lat": 39.532539,
+"lon": 3.335542
+},
+{
+"name": "Calicant",
+"lat": 39.644878,
+"lon": 3.250669
+},
+{
+"name": "Camp-vey",
+"lat": 39.058819,
+"lon": 1.352903
+},
+{
+"name": "Capifort",
+"lat": 39.976419,
+"lon": 4.2323
+},
+{
+"name": "Cornavacas",
+"lat": 39.918417,
+"lon": 3.018419
+},
+{
+"name": "Corpmarí",
+"lat": 38.860361,
+"lon": 1.394911
+},
+{
+"name": "Dartuch",
+"lat": 39.921956,
+"lon": 3.822633
+},
+{
+"name": "Dragonera",
+"lat": 39.582472,
+"lon": 2.310131
+},
+{
+"name": "Espardell",
+"lat": 38.795817,
+"lon": 1.477289
+},
+{
+"name": "Prat base, east end",
+"lat": 39.54225,
+"lon": 2.767069
+},
+{
+"name": "Ibiza base, north end",
+"lat": 38.921789,
+"lon": 1.422789
+},
+{
+"name": "Prat base, west end",
+"lat": 39.550344,
+"lon": 2.744778
+},
+{
+"name": "Ibiza base, south end",
+"lat": 38.908206,
+"lon": 1.430911
+},
+{
+"name": "Falconera",
+"lat": 40.050369,
+"lon": 3.953933
+},
+{
+"name": "Ferrer",
+"lat": 39.543511,
+"lon": 2.810772
+},
+{
+"name": "Fumat",
+"lat": 39.947639,
+"lon": 3.174178
+},
+{
+"name": "Furnás",
+"lat": 39.050956,
+"lon": 1.514006
+},
+{
+"name": "Galatzó",
+"lat": 39.633139,
+"lon": 2.4852
+},
+{
+"name": "Gosta",
+"lat": 39.271767,
+"lon": 3.062322
+},
+{
+"name": "Guillen",
+"lat": 38.668931,
+"lon": 1.392383
+},
+{
+"name": "Ibiza",
+"lat": 38.9054,
+"lon": 1.434789
+},
+{
+"name": "Jasa",
+"lat": 39.535339,
+"lon": 2.786094
+},
+{
+"name": "Jaumell",
+"lat": 39.737444,
+"lon": 3.449806
+},
+{
+"name": "Jordi",
+"lat": 39.650156,
+"lon": 3.414428
+},
+{
+"name": "La Mola",
+"lat": 39.874839,
+"lon": 4.321675
+},
+{
+"name": "Llobets",
+"lat": 39.397825,
+"lon": 2.926836
+},
+{
+"name": "Marsals",
+"lat": 39.433369,
+"lon": 2.757111
+},
+{
+"name": "Masiá",
+"lat": 38.923956,
+"lon": 1.458911
+},
+{
+"name": "Mola",
+"lat": 38.664769,
+"lon": 1.534306
+},
+{
+"name": "Morey",
+"lat": 39.752533,
+"lon": 3.331967
+},
+{
+"name": "Paláu",
+"lat": 38.921017,
+"lon": 1.401714
+},
+{
+"name": "Randa",
+"lat": 39.526889,
+"lon": 2.924486
+},
+{
+"name": "Refeubeitx",
+"lat": 39.471042,
+"lon": 2.496528
+},
+{
+"name": "San Jorge",
+"lat": 39.553572,
+"lon": 2.775317
+},
+{
+"name": "San Salvador",
+"lat": 39.454781,
+"lon": 3.183978
+},
+{
+"name": "Saupeta",
+"lat": 39.527203,
+"lon": 2.808475
+},
+{
+"name": "Seguí",
+"lat": 39.618183,
+"lon": 2.812853
+},
+{
+"name": "Santa Magdalena",
+"lat": 39.720761,
+"lon": 2.954953
+},
+{
+"name": "Tex",
+"lat": 39.730494,
+"lon": 2.659878
+},
+{
+"name": "Torrellas",
+"lat": 39.806711,
+"lon": 2.792361
+}
+],
+"triangles": [
+{
+"no": "Ibiza 1",
+"section": "Ibiza",
+"vertices": [
+"Masiá",
+"Ibiza base, south end",
+"Ibiza base, north end"
+],
+"angles_printed": [
+"31 21 57.89",
+"79 16 18.73",
+"69 21 41.29"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Masiá-Ibiza base, south end": 2992.65,
+"Masiá-Ibiza base, north end": 3141.98,
+"Ibiza base, south end-Ibiza base, north end": 1664.52
+},
+"page": 136
+},
+{
+"no": "Ibiza 2",
+"section": "Ibiza",
+"vertices": [
+"Ibiza",
+"Ibiza base, north end",
+"Masiá"
+],
+"angles_printed": [
+"75 11 28.42",
+"64 38 20.26",
+"40 10 10.04"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Ibiza-Ibiza base, north end": 2096.37,
+"Ibiza-Masiá": 2936.72,
+"Ibiza base, north end-Masiá": 3141.98
+},
+"page": 136
+},
+{
+"no": "Ibiza 3",
+"section": "Ibiza",
+"vertices": [
+"Paláu",
+"Masiá",
+"Ibiza"
+],
+"angles_printed": [
+"34 55 30.78",
+"40 48 03.93",
+"104 16 23.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Paláu-Masiá": 4971.22,
+"Paláu-Ibiza": 3351.85,
+"Masiá-Ibiza": 2936.72
+},
+"page": 136
+},
+{
+"no": "Ibiza 4",
+"section": "Ibiza",
+"vertices": [
+"Corpmarí",
+"Paláu",
+"Ibiza"
+],
+"angles_printed": [
+"29 39 50.52",
+"63 52 39.93",
+"86 27 30.09"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Corpmarí-Paláu": 6759.68,
+"Corpmarí-Ibiza": 6080.83,
+"Paláu-Ibiza": 3351.85
+},
+"page": 136
+},
+{
+"no": "Ibiza 5",
+"section": "Ibiza",
+"vertices": [
+"Espardell",
+"Corpmarí",
+"Ibiza"
+],
+"angles_printed": [
+"28 04 16.57",
+"100 20 48.46",
+"51 34 54.97"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Espardell-Corpmarí": 10124.58,
+"Espardell-Ibiza": 12712.15,
+"Corpmarí-Ibiza": 6080.83
+},
+"page": 136
+},
+{
+"no": "Ibiza 6",
+"section": "Ibiza",
+"vertices": [
+"Atalayasa",
+"Ibiza",
+"Espardell"
+],
+"angles_printed": [
+"33 23 38.26",
+"109 02 53.67",
+"37 33 27.73"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Atalayasa-Ibiza": 14078.71,
+"Atalayasa-Espardell": 21831.82,
+"Ibiza-Espardell": 12712.15
+},
+"page": 136
+},
+{
+"no": "Ibiza 7",
+"section": "Ibiza",
+"vertices": [
+"Camp-vey",
+"Ibiza",
+"Atalayasa"
+],
+"angles_printed": [
+"45 31 02.22",
+"65 14 49.03",
+"69 14 09.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Camp-vey-Ibiza": 18451.3,
+"Camp-vey-Atalayasa": 17919.93,
+"Ibiza-Atalayasa": 14078.71
+},
+"page": 136
+},
+{
+"no": "Ibiza 8",
+"section": "Ibiza",
+"vertices": [
+"Bosque",
+"Camp-vey",
+"Atalayasa"
+],
+"angles_printed": [
+"92 46 41.65",
+"26 55 08.92",
+"60 18 11.05"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Bosque-Camp-vey": 15584.58,
+"Bosque-Atalayasa": 8122.44,
+"Camp-vey-Atalayasa": 17919.93
+},
+"page": 136
+},
+{
+"no": "Ibiza 9",
+"section": "Ibiza",
+"vertices": [
+"Furnás",
+"Ibiza",
+"Camp-vey"
+],
+"angles_printed": [
+"70 35 31.27",
+"45 34 51.89",
+"63 49 34.58"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Furnás-Ibiza": 17556.97,
+"Furnás-Camp-vey": 13972.69,
+"Ibiza-Camp-vey": 18451.3
+},
+"page": 136
+},
+{
+"no": "Ibiza 10",
+"section": "Ibiza",
+"vertices": [
+"Guillen",
+"Atalayasa",
+"Espardell"
+],
+"angles_printed": [
+"48 50 26.86",
+"33 15 39.80",
+"97 53 51.21"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Guillen-Atalayasa": 28722.47,
+"Guillen-Espardell": 15903.9,
+"Atalayasa-Espardell": 21831.82
+},
+"page": 136
+},
+{
+"no": "Ibiza 11",
+"section": "Ibiza",
+"vertices": [
+"Mola",
+"Guillen",
+"Espardell"
+],
+"angles_printed": [
+"69 00 51.73",
+"64 27 38.75",
+"46 31 29.55"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mola-Guillen": 12360.93,
+"Mola-Espardell": 15369.38,
+"Guillen-Espardell": 15903.9
+},
+"page": 136
+},
+{
+"no": "Mallorca 1",
+"section": "Mallorca",
+"vertices": [
+"San Jorge",
+"Prat base, east end",
+"Prat base, west end"
+],
+"angles_printed": [
+"52 48 53.65",
+"94 16 54.54",
+"32 54 12.27"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"San Jorge-Prat base, east end": 1443.14,
+"San Jorge-Prat base, west end": 2649.21,
+"Prat base, east end-Prat base, west end": 2116.5
+},
+"page": 364
+},
+{
+"no": "Mallorca 2",
+"section": "Mallorca",
+"vertices": [
+"Jasa",
+"Prat base, east end",
+"San Jorge"
+],
+"angles_printed": [
+"40 16 06.01",
+"85 42 53.61",
+"54 01 04.88"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Jasa-Prat base, east end": 1806.7,
+"Jasa-San Jorge": 2226.47,
+"Prat base, east end-San Jorge": 1443.14
+},
+"page": 364
+},
+{
+"no": "Mallorca 3",
+"section": "Mallorca",
+"vertices": [
+"Ferrer",
+"Jasa",
+"San Jorge"
+],
+"angles_printed": [
+"43 17 36.26",
+"91 25 13.74",
+"45 17 07.07"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Ferrer-Jasa": 2307.26,
+"Ferrer-San Jorge": 3245.82,
+"Jasa-San Jorge": 2226.47
+},
+"page": 364
+},
+{
+"no": "Mallorca 4",
+"section": "Mallorca",
+"vertices": [
+"Saupeta",
+"Jasa",
+"Ferrer"
+],
+"angles_printed": [
+"71 04 06.73",
+"48 18 13.13",
+"60 37 36.42"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saupeta-Jasa": 2125.63,
+"Saupeta-Ferrer": 1821.31,
+"Jasa-Ferrer": 2307.26
+},
+"page": 364
+},
+{
+"no": "Mallorca 5",
+"section": "Mallorca",
+"vertices": [
+"Seguí",
+"Saupeta",
+"Prat base, west end"
+],
+"angles_printed": [
+"35 42 56.75",
+"66 58 28.46",
+"77 18 32.95"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Seguí-Saupeta": 10108.59,
+"Seguí-Prat base, west end": 9536.23,
+"Saupeta-Prat base, west end": 6048.83
+},
+"page": 364
+},
+{
+"no": "Mallorca 6",
+"section": "Mallorca",
+"vertices": [
+"Randa",
+"Saupeta",
+"Seguí"
+],
+"angles_printed": [
+"46 22 40.61",
+"88 01 58.94",
+"45 35 21.36"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Randa-Saupeta": 9975.03,
+"Randa-Seguí": 13955.73,
+"Saupeta-Seguí": 10108.59
+},
+"page": 364
+},
+{
+"no": "Mallorca 7",
+"section": "Mallorca",
+"vertices": [
+"Santa Magdalena",
+"Randa",
+"Seguí"
+],
+"angles_printed": [
+"40 03 35.72",
+"50 18 14.06",
+"89 38 11.93"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Santa Magdalena-Randa": 21683.89,
+"Santa Magdalena-Seguí": 16684.82,
+"Randa-Seguí": 13955.73
+},
+"page": 364
+},
+{
+"no": "Mallorca 8",
+"section": "Mallorca",
+"vertices": [
+"Bon Any",
+"Randa",
+"Santa Magdalena"
+],
+"angles_printed": [
+"80 27 27.90",
+"55 26 56.34",
+"44 05 36.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Bon Any-Randa": 15299.97,
+"Bon Any-Santa Magdalena": 18109.89,
+"Randa-Santa Magdalena": 21683.89
+},
+"page": 364
+},
+{
+"no": "Mallorca 9",
+"section": "Mallorca",
+"vertices": [
+"Bauló",
+"Bon Any",
+"Santa Magdalena"
+],
+"angles_printed": [
+"62 33 08.96",
+"55 57 11.25",
+"61 29 37.11"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Bauló-Bon Any": 17932.98,
+"Bauló-Santa Magdalena": 16908.87,
+"Bon Any-Santa Magdalena": 18109.89
+},
+"page": 364
+},
+{
+"no": "Mallorca 10",
+"section": "Mallorca",
+"vertices": [
+"Calicant",
+"Bon Any",
+"Bauló"
+],
+"angles_printed": [
+"74 18 07.65",
+"48 28 41.00",
+"57 13 14.46"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Calicant-Bon Any": 15661.48,
+"Calicant-Bauló": 13946.59,
+"Bon Any-Bauló": 17932.98
+},
+"page": 364
+},
+{
+"no": "Mallorca 11",
+"section": "Mallorca",
+"vertices": [
+"Morey",
+"Calicant",
+"Bauló"
+],
+"angles_printed": [
+"56 05 45.30",
+"68 27 54.09",
+"55 26 21.59"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Morey-Calicant": 13838.27,
+"Morey-Bauló": 15630.69,
+"Calicant-Bauló": 13946.59
+},
+"page": 364
+},
+{
+"no": "Mallorca 12",
+"section": "Mallorca",
+"vertices": [
+"Atalaya de Alcúdia",
+"Morey",
+"Bauló"
+],
+"angles_printed": [
+"55 36 13.92",
+"46 05 20.61",
+"78 18 25.87"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Atalaya de Alcúdia-Morey": 18549.71,
+"Atalaya de Alcúdia-Bauló": 13646.75,
+"Morey-Bauló": 15630.69
+},
+"page": 365
+},
+{
+"no": "Mallorca 13",
+"section": "Mallorca",
+"vertices": [
+"Cornavacas",
+"Atalaya de Alcúdia",
+"Bauló"
+],
+"angles_printed": [
+"35 41 37.08",
+"106 17 01.52",
+"38 01 20.40"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Cornavacas-Atalaya de Alcúdia": 14407.32,
+"Cornavacas-Bauló": 22451.36,
+"Atalaya de Alcúdia-Bauló": 13646.75
+},
+"page": 365
+},
+{
+"no": "Mallorca 14",
+"section": "Mallorca",
+"vertices": [
+"Fumat",
+"Atalaya de Alcúdia",
+"Cornavacas"
+],
+"angles_printed": [
+"75 12 55.54",
+"66 52 57.83",
+"37 54 07.62"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Fumat-Atalaya de Alcúdia": 9153.67,
+"Fumat-Cornavacas": 13704.17,
+"Atalaya de Alcúdia-Cornavacas": 14407.32
+},
+"page": 365
+},
+{
+"no": "Mallorca 15",
+"section": "Mallorca",
+"vertices": [
+"Cornavacas",
+"Bauló",
+"Santa Magdalena"
+],
+"angles_printed": [
+"44 04 42.30",
+"68 27 28.72",
+"67 27 52.24"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Cornavacas-Bauló": 22450.91,
+"Cornavacas-Santa Magdalena": 22609.06,
+"Bauló-Santa Magdalena": 16908.87
+},
+"page": 365
+},
+{
+"no": "Mallorca 16",
+"section": "Mallorca",
+"vertices": [
+"Torrellas",
+"Santa Magdalena",
+"Seguí"
+],
+"angles_printed": [
+"50 50 13.21",
+"77 27 49.16",
+"51 41 59.68"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Torrellas-Santa Magdalena": 16887.59,
+"Torrellas-Seguí": 21006.0,
+"Santa Magdalena-Seguí": 16684.82
+},
+"page": 365
+},
+{
+"no": "Mallorca 17",
+"section": "Mallorca",
+"vertices": [
+"Cornavacas",
+"Santa Magdalena",
+"Torrellas"
+],
+"angles_printed": [
+"43 28 38.44",
+"69 25 29.77",
+"67 05 55.74"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Cornavacas-Santa Magdalena": 22609.01,
+"Cornavacas-Torrellas": 22978.03,
+"Santa Magdalena-Torrellas": 16887.59
+},
+"page": 365
+},
+{
+"no": "Mallorca 18",
+"section": "Mallorca",
+"vertices": [
+"Tex",
+"Torrellas",
+"Seguí"
+],
+"angles_printed": [
+"80 13 48.03",
+"58 08 36.43",
+"41 37 38.43"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Tex-Torrellas": 14159.22,
+"Tex-Seguí": 18104.45,
+"Torrellas-Seguí": 21006.0
+},
+"page": 365
+},
+{
+"no": "Mallorca 19",
+"section": "Mallorca",
+"vertices": [
+"Marsals",
+"Seguí",
+"Randa"
+],
+"angles_printed": [
+"41 01 38.49",
+"56 37 14.74",
+"82 21 08.41"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Marsals-Seguí": 21071.34,
+"Marsals-Randa": 17753.46,
+"Seguí-Randa": 13955.73
+},
+"page": 365
+},
+{
+"no": "Mallorca 20",
+"section": "Mallorca",
+"vertices": [
+"Bellver",
+"Seguí",
+"Marsals"
+],
+"angles_printed": [
+"70 16 53.38",
+"56 55 32.63",
+"52 47 38.19"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Bellver-Seguí": 17827.97,
+"Bellver-Marsals": 18756.86,
+"Seguí-Marsals": 21071.34
+},
+"page": 365
+},
+{
+"no": "Mallorca 21",
+"section": "Mallorca",
+"vertices": [
+"Tex",
+"Seguí",
+"Bellver"
+],
+"angles_printed": [
+"57 32 34.01",
+"63 29 22.59",
+"58 58 06.88"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Tex-Seguí": 18104.59,
+"Tex-Bellver": 18906.82,
+"Seguí-Bellver": 17827.97
+},
+"page": 365
+},
+{
+"no": "Mallorca 22",
+"section": "Mallorca",
+"vertices": [
+"Galatzó",
+"Tex",
+"Bellver"
+],
+"angles_printed": [
+"70 02 45.50",
+"43 13 32.85",
+"66 43 41.28"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Galatzó-Tex": 18477.86,
+"Galatzó-Bellver": 13775.82,
+"Tex-Bellver": 18906.82
+},
+"page": 365
+},
+{
+"no": "Mallorca 23",
+"section": "Mallorca",
+"vertices": [
+"Refeubeitx",
+"Bellver",
+"Marsals"
+],
+"angles_printed": [
+"55 00 59.84",
+"85 17 20.19",
+"39 41 38.88"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Refeubeitx-Bellver": 14621.68,
+"Refeubeitx-Marsals": 22815.88,
+"Bellver-Marsals": 18756.86
+},
+"page": 366
+},
+{
+"no": "Mallorca 24",
+"section": "Mallorca",
+"vertices": [
+"Galatzó",
+"Bellver",
+"Refeubeitx"
+],
+"angles_printed": [
+"52 42 49.06",
+"78 43 58.27",
+"48 33 10.77"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Galatzó-Bellver": 13775.4,
+"Galatzó-Refeubeitx": 18023.55,
+"Bellver-Refeubeitx": 14621.68
+},
+"page": 366
+},
+{
+"no": "Mallorca 25",
+"section": "Mallorca",
+"vertices": [
+"Dragonera",
+"Galatzó",
+"Refeubeitx"
+],
+"angles_printed": [
+"58 10 30.08",
+"72 38 34.20",
+"49 10 55.59"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Dragonera-Galatzó": 16053.5,
+"Dragonera-Refeubeitx": 20246.64,
+"Galatzó-Refeubeitx": 18023.55
+},
+"page": 366
+},
+{
+"no": "Mallorca 26",
+"section": "Mallorca",
+"vertices": [
+"Llobets",
+"Marsals",
+"Randa"
+],
+"angles_printed": [
+"74 01 49.52",
+"50 53 43.41",
+"55 04 27.87"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Llobets-Marsals": 15140.28,
+"Llobets-Randa": 14329.61,
+"Marsals-Randa": 17753.46
+},
+"page": 366
+},
+{
+"no": "Mallorca 27",
+"section": "Mallorca",
+"vertices": [
+"San Salvador",
+"Llobets",
+"Randa"
+],
+"angles_printed": [
+"35 40 00.82",
+"74 47 40.45",
+"69 32 20.40"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"San Salvador-Llobets": 23025.62,
+"San Salvador-Randa": 23715.76,
+"Llobets-Randa": 14329.61
+},
+"page": 366
+},
+{
+"no": "Mallorca 28",
+"section": "Mallorca",
+"vertices": [
+"Gosta",
+"Llobets",
+"San Salvador"
+],
+"angles_printed": [
+"67 03 33.96",
+"66 07 31.53",
+"46 48 53.43"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Gosta-Llobets": 18230.95,
+"Gosta-San Salvador": 22863.7,
+"Llobets-San Salvador": 23025.62
+},
+"page": 366
+},
+{
+"no": "Mallorca 29",
+"section": "Mallorca",
+"vertices": [
+"Cabrera",
+"Llobets",
+"Gosta"
+],
+"angles_printed": [
+"39 31 39.17",
+"41 32 55.65",
+"98 55 24.86"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Cabrera-Llobets": 28298.05,
+"Cabrera-Gosta": 18998.87,
+"Llobets-Gosta": 18230.95
+},
+"page": 366
+},
+{
+"no": "Mallorca 30",
+"section": "Mallorca",
+"vertices": [
+"San Salvador",
+"Randa",
+"Bon Any"
+],
+"angles_printed": [
+"40 07 40.76",
+"47 16 52.92",
+"92 35 25.14"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"San Salvador-Randa": 23715.08,
+"San Salvador-Bon Any": 17441.18,
+"Randa-Bon Any": 15299.97
+},
+"page": 366
+},
+{
+"no": "Mallorca 31",
+"section": "Mallorca",
+"vertices": [
+"Calicant",
+"San Salvador",
+"Bon Any"
+],
+"angles_printed": [
+"52 14 50.02",
+"45 13 52.40",
+"82 31 14.71"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Calicant-San Salvador": 21871.27,
+"Calicant-Bon Any": 15660.92,
+"San Salvador-Bon Any": 17441.18
+},
+"page": 366
+},
+{
+"no": "Mallorca 32",
+"section": "Mallorca",
+"vertices": [
+"Cala Manacor",
+"San Salvador",
+"Calicant"
+],
+"angles_printed": [
+"93 10 51.86",
+"41 16 04.20",
+"45 33 05.05"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Cala Manacor-San Salvador": 15637.51,
+"Cala Manacor-Calicant": 14448.08,
+"San Salvador-Calicant": 21871.27
+},
+"page": 366
+},
+{
+"no": "Mallorca 33",
+"section": "Mallorca",
+"vertices": [
+"Jordi",
+"Cala Manacor",
+"Calicant"
+],
+"angles_printed": [
+"60 12 57.71",
+"57 40 48.54",
+"62 06 18.30"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Jordi-Cala Manacor": 14712.82,
+"Jordi-Calicant": 14068.06,
+"Cala Manacor-Calicant": 14448.08
+},
+"page": 366
+},
+{
+"no": "Mallorca 34",
+"section": "Mallorca",
+"vertices": [
+"Jordi",
+"Calicant",
+"Morey"
+],
+"angles_printed": [
+"60 28 12.54",
+"57 19 44.89",
+"62 12 01.86"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Jordi-Calicant": 14068.66,
+"Jordi-Morey": 13387.96,
+"Calicant-Morey": 13838.27
+},
+"page": 367
+},
+{
+"no": "Mallorca 35",
+"section": "Mallorca",
+"vertices": [
+"Jaumell",
+"Jordi",
+"Morey"
+],
+"angles_printed": [
+"82 03 27.70",
+"49 14 19.44",
+"48 42 14.08"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Jaumell-Jordi": 10155.9,
+"Jaumell-Morey": 10238.73,
+"Jordi-Morey": 13387.96
+},
+"page": 367
+},
+{
+"no": "Menorca 1",
+"section": "Menorca",
+"vertices": [
+"Falconera",
+"Artúiz",
+"Bajolí"
+],
+"angles_printed": [
+"59 07 23.21",
+"59 51 42.75",
+"61 00 57.83"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Falconera-Artúiz": 14021.61,
+"Falconera-Bajolí": 13862.74,
+"Artúiz-Bajolí": 13757.59
+},
+"page": 711
+},
+{
+"no": "Menorca 2",
+"section": "Menorca",
+"vertices": [
+"Dartuch",
+"Artúiz",
+"Bajolí"
+],
+"angles_printed": [
+"95 23 07.44",
+"52 26 01.11",
+"32 10 51.59"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Dartuch-Artúiz": 7359.88,
+"Dartuch-Bajolí": 10952.98,
+"Artúiz-Bajolí": 13757.59
+},
+"page": 708
+},
+{
+"no": "Menorca 3",
+"section": "Menorca",
+"vertices": [
+"La Mola",
+"Biniach",
+"Capifort"
+],
+"angles_printed": [
+"30 28 29.39",
+"76 54 36.30",
+"72 36 58.47"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Mola-Biniach": 13347.99,
+"La Mola-Capifort": 13623.14,
+"Biniach-Capifort": 7093.18
+},
+"page": 712
+}
+]
+},
+"bases": [
+{
+"id": "ibiza_base",
+"type": "base",
+"survey": "spain_balearic_islands_1871",
+"name": "Ibiza base",
+"country": "Spain",
+"ends": [
+{
+"name": "Ibiza base, south end",
+"lat": 38.908206,
+"lon": 1.430911
+},
+{
+"name": "Ibiza base, north end",
+"lat": 38.921789,
+"lon": 1.422789
+}
+],
+"length_printed": "1664.516 m",
+"length_m": 1664.516,
+"apparatus": "Iron measuring bar of 4 metres with microscopes and four thermometers, designed by Ibáñez",
+"dates": "April 1868",
+"reductions": "measured twice, reduced to sea level",
+"pages": "p. 134"
+},
+{
+"id": "prat_base_mallorca",
+"type": "base",
+"survey": "spain_balearic_islands_1871",
+"name": "Prat base, Mallorca",
+"country": "Spain",
+"ends": [
+{
+"name": "Prat base, east end",
+"lat": 39.54225,
+"lon": 2.767069
+},
+{
+"name": "Prat base, west end",
+"lat": 39.550344,
+"lon": 2.744778
+}
+],
+"length_printed": "2116.496 m",
+"length_m": 2116.496,
+"apparatus": "Iron measuring bar of 4 metres with microscopes and four thermometers, designed by Ibáñez",
+"dates": "December 1865",
+"reductions": "measured twice, reduced to sea level",
+"pages": "p. 363"
+},
+{
+"id": "mahon_base_menorca",
+"type": "base",
+"survey": "spain_balearic_islands_1871",
+"name": "Mahon base, Menorca",
+"country": "Spain",
+"ends": [
+{
+"name": "Mahon base, south end",
+"lat": 39.852206,
+"lon": 4.256408
+},
+{
+"name": "Mahon base, north end",
+"lat": 39.873433,
+"lon": 4.257639
+}
+],
+"length_printed": "2359.281 m",
+"length_m": 2359.281,
+"apparatus": "Iron measuring bar of 4 metres with microscopes and four thermometers, designed by Ibáñez",
+"dates": "8 to 19 August 1867",
+"reductions": "measured twice, reduced to sea level",
+"pages": "pp. 686, 723"
+}
+]
+}

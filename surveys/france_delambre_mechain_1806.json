@@ -1,0 +1,8182 @@
+{
+"id": "france_delambre_mechain_1806",
+"title": "Delambre and Méchain, Dunkirk to Barcelona",
+"years": "1792 to 1798 (published 1806)",
+"region": "France and Spain, 41.4 to 51.0 N",
+"summary": "The survey that defined the metre. One chain of 115 triangles runs from Dunkirk to Montjuïc at Barcelona. Two bases were measured, at Melun and at Perpignan. The chain computed from the Melun base gives 6006.08 toises for the Perpignan base; the measured length is 6006.25 toises.",
+"angle_status": "The table prints the angles as the special commission fixed them after it examined the field registers (p. 511). A star marks a concluded angle (p. 513).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size (p. 511).",
+"refs": [
+"Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin."
+],
+"rows": [
+{
+"id": "No. 1",
+"v": [
+"Dunkerque",
+"Watten",
+"Cassel"
+],
+"ang": [
+"42 6 9.34",
+"74 28 44.88",
+"63 25 5.78"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 1.18,
+"area": 234588539.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 513",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p513.webp",
+"box": [
+[
+0.0291,
+0.216,
+0.9709,
+0.3487
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 6 9.34",
+"74 28 44.88",
+"63 25 5.78"
+]
+},
+{
+"id": "No. 2",
+"v": [
+"Dunkerque",
+"Watten",
+"Gravelines"
+],
+"ang": [
+"46 52 0.32",
+"45 33 44.65",
+"87 34 15.89"
+],
+"raw": null,
+"obs": null,
+"se": 0.86,
+"area": 169366687.9,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 513",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p513.webp",
+"box": [
+[
+0.0291,
+0.3733,
+0.9709,
+0.4833
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Gravelines is concluded from the other two.",
+"printed": [
+"46 52 0.32",
+"45 33 44.65",
+"87 34 15.89"
+]
+},
+{
+"id": "No. 3",
+"v": [
+"Watten",
+"Cassel",
+"Fiefs"
+],
+"ang": [
+"69 34 45.08",
+"79 48 35.05",
+"30 36 40.64"
+],
+"raw": 0.77,
+"obs": 0.77,
+"se": 1.67,
+"area": 330629377.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 513",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p513.webp",
+"box": [
+[
+0.0291,
+0.5353,
+0.9709,
+0.6587
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"69 34 45.08",
+"79 48 35.05",
+"30 36 40.64"
+]
+},
+{
+"id": "No. 4",
+"v": [
+"Watten",
+"Cassel",
+"Helfaut"
+],
+"ang": [
+"74 39 23.20",
+"43 37 35.73",
+"61 43 1.78"
+],
+"raw": null,
+"obs": null,
+"se": 0.71,
+"area": 137910832.3,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 513",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p513.webp",
+"box": [
+[
+0.0291,
+0.682,
+0.9709,
+0.7893
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Helfaut is concluded from the other two.",
+"printed": [
+"74 39 23.20",
+"43 37 35.73",
+"61 43 1.78"
+]
+},
+{
+"id": "No. 5",
+"v": [
+"Cassel",
+"Fiefs",
+"Helfaut"
+],
+"ang": [
+"36 10 59.00",
+"34 3 15.47",
+"109 45 46.64"
+],
+"raw": null,
+"obs": null,
+"se": 1.11,
+"area": 217178192.6,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 514",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p514.webp",
+"box": [
+[
+0.0275,
+0.1481,
+0.9725,
+0.2923
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Helfaut is concluded from the other two.",
+"printed": [
+"36 10 59.00",
+"34 3 15.47",
+"109 45 46.64"
+]
+},
+{
+"id": "No. 6",
+"v": [
+"Cassel",
+"Fiefs",
+"Mesnil"
+],
+"ang": [
+"29 50 27.59",
+"91 11 19.04",
+"58 58 14.09"
+],
+"raw": 0.72,
+"obs": 0.72,
+"se": 1.8,
+"area": 358931009.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 514",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p514.webp",
+"box": [
+[
+0.0275,
+0.3288,
+0.9725,
+0.4708
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"29 50 27.59",
+"91 11 19.04",
+"58 58 14.09"
+]
+},
+{
+"id": "No. 7",
+"v": [
+"Cassel",
+"Béthune",
+"Fiefs"
+],
+"ang": [
+"39 42 10.51",
+"78 39 44.58",
+"61 38 6.71"
+],
+"raw": null,
+"obs": null,
+"se": 1.8,
+"area": 354438502.9,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 514",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p514.webp",
+"box": [
+[
+0.0275,
+0.514,
+0.9725,
+0.6409
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Fiefs is concluded from the other two.",
+"printed": [
+"39 42 10.51",
+"78 39 44.58",
+"61 38 6.71"
+]
+},
+{
+"id": "No. 8",
+"v": [
+"Béthune",
+"Mesnil",
+"Fiefs"
+],
+"ang": [
+"62 55 40.04",
+"87 31 2.11",
+"29 33 18.44"
+],
+"raw": null,
+"obs": null,
+"se": 0.59,
+"area": 115375893.2,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 514",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p514.webp",
+"box": [
+[
+0.0275,
+0.6826,
+0.9725,
+0.8087
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Fiefs is marked as concluded.",
+"printed": [
+"62 55 40.04",
+"87 31 2.11",
+"29 33 18.44"
+]
+},
+{
+"id": "No. 9",
+"v": [
+"Cassel",
+"Béthune",
+"Helfaut"
+],
+"ang": [
+"75 53 9.51",
+"37 29 18.86",
+"66 37 33.27"
+],
+"raw": null,
+"obs": null,
+"se": 1.64,
+"area": 320179326.9,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 515",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p515.webp",
+"box": [
+[
+0.0294,
+0.1853,
+0.9706,
+0.2987
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Helfaut is concluded from the other two.",
+"printed": [
+"75 53 9.51",
+"37 29 18.86",
+"66 37 33.27"
+]
+},
+{
+"id": "No. 10",
+"v": [
+"Helfaut",
+"Béthune",
+"Fiefs"
+],
+"ang": [
+"43 8 13.37",
+"41 10 25.44",
+"95 41 22.48"
+],
+"raw": null,
+"obs": null,
+"se": 1.29,
+"area": 251436505.5,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 515",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p515.webp",
+"box": [
+[
+0.0294,
+0.33,
+0.9706,
+0.4407
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angles at Helfaut and Fiefs are marked as concluded.",
+"printed": [
+"43 8 13.37",
+"41 10 25.44",
+"95 41 22.48"
+]
+},
+{
+"id": "No. 11",
+"v": [
+"Fiefs",
+"Mesnil",
+"Sauti"
+],
+"ang": [
+"42 59 49.22",
+"102 38 9.22",
+"34 22 1.56"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 1.24,
+"area": 245753675.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 515",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p515.webp",
+"box": [
+[
+0.0294,
+0.474,
+0.9706,
+0.5967
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 59 49.22",
+"102 38 9.22",
+"34 22 1.56"
+]
+},
+{
+"id": "No. 12",
+"v": [
+"Fiefs",
+"Sauti",
+"Bonnières"
+],
+"ang": [
+"34 32 52.13",
+"54 45 9.38",
+"90 42 2.11"
+],
+"raw": 3.62,
+"obs": 3.62,
+"se": 1.47,
+"area": 288510410.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 515",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p515.webp",
+"box": [
+[
+0.0294,
+0.6253,
+0.9706,
+0.7493
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"34 32 52.13",
+"54 45 9.38",
+"90 42 2.11"
+]
+},
+{
+"id": "No. 13",
+"v": [
+"Bonnières",
+"Sauti",
+"Beauquêne"
+],
+"ang": [
+"51 56 48.69",
+"64 36 51.28",
+"63 26 18.71"
+],
+"raw": -1.32,
+"obs": -1.32,
+"se": 0.8,
+"area": 159353112.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 516",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p516.webp",
+"box": [
+[
+0.0271,
+0.167,
+0.9957,
+0.3077
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"51 56 48.69",
+"64 36 51.28",
+"63 26 18.71"
+]
+},
+{
+"id": "No. 14",
+"v": [
+"Sauti",
+"Beauquêne",
+"Mailli"
+],
+"ang": [
+"52 57 13.76",
+"59 3 28.53",
+"67 59 20.45"
+],
+"raw": 2.74,
+"obs": 2.74,
+"se": 0.58,
+"area": 114656759.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 516",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p516.webp",
+"box": [
+[
+0.0271,
+0.3542,
+0.9957,
+0.4896
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 57 13.76",
+"59 3 28.53",
+"67 59 20.45"
+]
+},
+{
+"id": "No. 15",
+"v": [
+"Mailli",
+"Villersbretonneux",
+"Beauquêne"
+],
+"ang": [
+"78 53 28.70",
+"35 10 33.65",
+"65 55 58.56"
+],
+"raw": null,
+"obs": null,
+"se": 0.91,
+"area": 178987244.1,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 516",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p516.webp",
+"box": [
+[
+0.0271,
+0.5407,
+0.9957,
+0.6552
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Beauquêne is concluded from the other two.",
+"printed": [
+"78 53 28.70",
+"35 10 33.65",
+"65 55 58.56"
+]
+},
+{
+"id": "No. 16",
+"v": [
+"Villersbretonneux",
+"Vignacourt",
+"Beauquêne"
+],
+"ang": [
+"35 4 56.87",
+"65 14 50.05",
+"79 40 14.14"
+],
+"raw": null,
+"obs": null,
+"se": 1.06,
+"area": 207900517.1,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 517",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p517.webp",
+"box": [
+[
+0.0277,
+0.1532,
+0.9723,
+0.2744
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Beauquêne is concluded from the other two.",
+"printed": [
+"35 4 56.87",
+"65 14 50.05",
+"79 40 14.14"
+]
+},
+{
+"id": "No. 17",
+"v": [
+"Villersbretonneux",
+"Vignacourt",
+"Sourdon"
+],
+"ang": [
+"99 5 50.45",
+"31 49 57.91",
+"49 4 12.98"
+],
+"raw": 1.34,
+"obs": 1.34,
+"se": 1.36,
+"area": 270143535.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 517",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p517.webp",
+"box": [
+[
+0.0277,
+0.3021,
+0.9723,
+0.4428
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"99 5 50.45",
+"31 49 57.91",
+"49 4 12.98"
+]
+},
+{
+"id": "No. 18",
+"v": [
+"Villersbretonneux",
+"Sourdon",
+"Arvillers"
+],
+"ang": [
+"60 20 43.62",
+"52 0 56.06",
+"67 38 21.22"
+],
+"raw": 0.9,
+"obs": 0.9,
+"se": 0.72,
+"area": 141457977.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 517",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p517.webp",
+"box": [
+[
+0.0277,
+0.4692,
+0.9723,
+0.6098
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"60 20 43.62",
+"52 0 56.06",
+"67 38 21.22"
+]
+},
+{
+"id": "No. 19",
+"v": [
+"Beauquêne",
+"Mailli",
+"Bayonvillers"
+],
+"ang": [
+"52 5 16.65",
+"98 8 54.40",
+"29 45 47.51"
+],
+"raw": -1.44,
+"obs": -1.44,
+"se": 0.91,
+"area": 181081574.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 517",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p517.webp",
+"box": [
+[
+0.0277,
+0.6403,
+0.9723,
+0.7755
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 5 16.65",
+"98 8 54.40",
+"29 45 47.51"
+]
+},
+{
+"id": "No. 20",
+"v": [
+"Mailli",
+"Bayonvillers",
+"Villersbretonneux"
+],
+"ang": [
+"19 15 25.70",
+"79 54 17.65",
+"80 50 21.83"
+],
+"raw": 5.18,
+"obs": 5.18,
+"se": 0.49,
+"area": 95617660.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 518",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p518.webp",
+"box": [
+[
+0.0269,
+0.1449,
+0.9731,
+0.2912
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"19 15 25.70",
+"79 54 17.65",
+"80 50 21.83"
+]
+},
+{
+"id": "No. 21",
+"v": [
+"Bayonvillers",
+"Villersbretonneux",
+"Arvillers"
+],
+"ang": [
+"102 20 59.12",
+"49 27 36.45",
+"28 11 28.35"
+],
+"raw": 3.92,
+"obs": 3.92,
+"se": 0.26,
+"area": 50985273.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 518",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p518.webp",
+"box": [
+[
+0.0269,
+0.3161,
+0.9731,
+0.4574
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"102 20 59.12",
+"49 27 36.45",
+"28 11 28.35"
+]
+},
+{
+"id": "No. 22",
+"v": [
+"Villersbretonneux",
+"Sourdon",
+"Amiens"
+],
+"ang": [
+"75 1 3.02",
+"44 27 3.75",
+"60 31 54.00"
+],
+"raw": null,
+"obs": null,
+"se": 0.77,
+"area": 148406558.8,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 518",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p518.webp",
+"box": [
+[
+0.0269,
+0.4844,
+0.9731,
+0.6044
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Amiens is concluded from the other two.",
+"printed": [
+"75 1 3.02",
+"44 27 3.75",
+"60 31 54.00"
+]
+},
+{
+"id": "No. 23",
+"v": [
+"Villersbretonneux",
+"Vignacourt",
+"Amiens"
+],
+"ang": [
+"24 4 47.59",
+"25 10 54.43",
+"130 44 14.98"
+],
+"raw": -3.0,
+"obs": -3.0,
+"se": 0.45,
+"area": 89785515.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 519",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p519.webp",
+"box": [
+[
+0.027,
+0.1606,
+0.973,
+0.3043
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"24 4 47.59",
+"25 10 54.43",
+"130 44 14.98"
+]
+},
+{
+"id": "No. 24",
+"v": [
+"Arvillers",
+"Sourdon",
+"Coivrel"
+],
+"ang": [
+"60 29 18.51",
+"69 17 27.78",
+"50 13 13.48"
+],
+"raw": -0.23,
+"obs": -0.23,
+"se": 0.91,
+"area": 178637726.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 519",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p519.webp",
+"box": [
+[
+0.027,
+0.3421,
+0.973,
+0.4757
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"60 29 18.51",
+"69 17 27.78",
+"50 13 13.48"
+]
+},
+{
+"id": "No. 25",
+"v": [
+"Sourdon",
+"Coivrel",
+"Noyers"
+],
+"ang": [
+"62 33 20.65",
+"57 10 38.17",
+"60 16 0.18"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 0.94,
+"area": 185735994.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 519",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p519.webp",
+"box": [
+[
+0.027,
+0.5094,
+0.973,
+0.641
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 33 20.65",
+"57 10 38.17",
+"60 16 0.18"
+]
+},
+{
+"id": "No. 26",
+"v": [
+"Coivrel",
+"Noyers",
+"Clermont"
+],
+"ang": [
+"62 21 39.67",
+"59 57 16.30",
+"57 41 8.02"
+],
+"raw": 3.99,
+"obs": 3.99,
+"se": 1.03,
+"area": 204965471.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 520",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p520.webp",
+"box": [
+[
+0.0276,
+0.1551,
+0.9834,
+0.3072
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 21 39.67",
+"59 57 16.30",
+"57 41 8.02"
+]
+},
+{
+"id": "No. 27",
+"v": [
+"Coivrel",
+"Clermont",
+"Jonquières"
+],
+"ang": [
+"62 59 9.84",
+"58 32 27.67",
+"58 28 24.65"
+],
+"raw": 2.16,
+"obs": 2.16,
+"se": 1.06,
+"area": 211276762.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 520",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p520.webp",
+"box": [
+[
+0.0276,
+0.3307,
+0.9834,
+0.4755
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 59 9.84",
+"58 32 27.67",
+"58 28 24.65"
+]
+},
+{
+"id": "No. 28",
+"v": [
+"Clermont",
+"Jonquières",
+"St.-Christophe"
+],
+"ang": [
+"49 18 59.11",
+"53 5 26.10",
+"77 35 36.19"
+],
+"raw": 1.4,
+"obs": 1.4,
+"se": 0.84,
+"area": 160716121.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 520",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p520.webp",
+"box": [
+[
+0.0276,
+0.496,
+0.9834,
+0.6408
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"49 18 59.11",
+"53 5 26.10",
+"77 35 36.19"
+]
+},
+{
+"id": "No. 29",
+"v": [
+"Coivrel",
+"Clermont",
+"St.-Christophe"
+],
+"ang": [
+"32 49 40.18",
+"107 51 26.78",
+"39 18 55.21"
+],
+"raw": 2.17,
+"obs": 2.17,
+"se": 0.99,
+"area": 193022029.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 520",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p520.webp",
+"box": [
+[
+0.0276,
+0.6686,
+0.9834,
+0.8083
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"32 49 40.18",
+"107 51 26.78",
+"39 18 55.21"
+]
+},
+{
+"id": "No. 30",
+"v": [
+"Clermont",
+"St.-Christophe",
+"St.-Martin"
+],
+"ang": [
+"54 39 58.89",
+"87 43 29.69",
+"37 36 36.30"
+],
+"raw": 4.88,
+"obs": 4.88,
+"se": 1.19,
+"area": 231755122.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p521.webp",
+"box": [
+[
+0.0291,
+0.1913,
+0.9709,
+0.322
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"54 39 58.89",
+"87 43 29.69",
+"37 36 36.30"
+]
+},
+{
+"id": "No. 31",
+"v": [
+"St.-Christophe",
+"St.-Martin",
+"Dammartin"
+],
+"ang": [
+"62 36 58.79",
+"56 20 9.41",
+"61 2 54.37"
+],
+"raw": 2.57,
+"obs": 2.57,
+"se": 1.33,
+"area": 261857434.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p521.webp",
+"box": [
+[
+0.0291,
+0.3467,
+0.9709,
+0.468
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 36 58.79",
+"56 20 9.41",
+"61 2 54.37"
+]
+},
+{
+"id": "No. 32",
+"v": [
+"Clermont",
+"Dammartin",
+"St.-Martin"
+],
+"ang": [
+"38 1 22.80",
+"48 1 54.53",
+"93 56 45.71"
+],
+"raw": 3.04,
+"obs": 3.04,
+"se": 1.92,
+"area": 384453567.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p521.webp",
+"box": [
+[
+0.0291,
+0.4933,
+0.9709,
+0.6333
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The angle at St.-Martin is the sum of two angles that were observed separately (p. 521).",
+"printed": [
+"38 1 22.80",
+"48 1 54.53",
+"93 56 45.71"
+]
+},
+{
+"id": "No. 33",
+"v": [
+"Clermont",
+"Jonquières",
+"Dammartin"
+],
+"ang": [
+"65 57 33.39",
+"80 45 32.25",
+"33 16 56.78"
+],
+"raw": 2.42,
+"obs": 2.42,
+"se": 2.17,
+"area": 425222010.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p521.webp",
+"box": [
+[
+0.0291,
+0.6367,
+0.9709,
+0.7627
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"65 57 33.39",
+"80 45 32.25",
+"33 16 56.78"
+]
+},
+{
+"id": "No. 34",
+"v": [
+"Jonquières",
+"Dammartin",
+"St.-Martin"
+],
+"ang": [
+"36 15 48.57",
+"81 18 52.89",
+"62 25 20.94"
+],
+"raw": null,
+"obs": null,
+"se": 2.4,
+"area": 472943920.4,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 522",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p522.webp",
+"box": [
+[
+0.0288,
+0.1968,
+0.9712,
+0.3109
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at St.-Martin is concluded from the other two.",
+"printed": [
+"36 15 48.57",
+"81 18 52.89",
+"62 25 20.94"
+]
+},
+{
+"id": "No. 35",
+"v": [
+"St.-Martin",
+"Dammartin",
+"Panthéon"
+],
+"ang": [
+"76 2 30.83",
+"57 20 17.99",
+"46 37 11.69"
+],
+"raw": 0.51,
+"obs": 0.51,
+"se": 1.79,
+"area": 358884834.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p522.webp",
+"box": [
+[
+0.0288,
+0.3596,
+0.9712,
+0.479
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"76 2 30.83",
+"57 20 17.99",
+"46 37 11.69"
+]
+},
+{
+"id": "No. 36",
+"v": [
+"Dammartin",
+"Panthéon",
+"Bellassise"
+],
+"ang": [
+"59 52 3.15",
+"48 17 35.44",
+"71 50 24.25"
+],
+"raw": 2.84,
+"obs": 2.84,
+"se": 1.97,
+"area": 386785995.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p522.webp",
+"box": [
+[
+0.0288,
+0.531,
+0.9712,
+0.6478
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"59 52 3.15",
+"48 17 35.44",
+"71 50 24.25"
+]
+},
+{
+"id": "No. 37",
+"v": [
+"Dammartin",
+"Bellassise",
+"Les Invalides"
+],
+"ang": [
+"63 49 26.66",
+"70 30 24.54",
+"45 40 10.71"
+],
+"raw": null,
+"obs": null,
+"se": 1.91,
+"area": 415571646.1,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 522",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p522.webp",
+"box": [
+[
+0.0288,
+0.6978,
+0.9712,
+0.8032
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Les Invalides is concluded from the other two.",
+"printed": [
+"63 49 26.66",
+"70 30 24.54",
+"45 40 10.71"
+]
+},
+{
+"id": "No. 38",
+"v": [
+"Panthéon",
+"Bellassise",
+"Brie"
+],
+"ang": [
+"37 1 41.04",
+"57 21 2.32",
+"85 37 18.00"
+],
+"raw": 1.36,
+"obs": 1.36,
+"se": 1.23,
+"area": 239808572.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p523.webp",
+"box": [
+[
+0.0289,
+0.1948,
+0.9711,
+0.3229
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"37 1 41.04",
+"57 21 2.32",
+"85 37 18.00"
+]
+},
+{
+"id": "No. 39",
+"v": [
+"Panthéon",
+"Brie",
+"Montlhéri"
+],
+"ang": [
+"61 13 48.60",
+"55 51 49.40",
+"62 54 23.97"
+],
+"raw": 1.97,
+"obs": 1.97,
+"se": 1.39,
+"area": 274051886.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p523.webp",
+"box": [
+[
+0.0289,
+0.3556,
+0.9711,
+0.4783
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 13 48.60",
+"55 51 49.40",
+"62 54 23.97"
+]
+},
+{
+"id": "No. 40",
+"v": [
+"Brie",
+"Montlhéri",
+"Tour de Croy"
+],
+"ang": [
+"39 42 39.00",
+"74 38 4.00",
+"65 39 17.00"
+],
+"raw": null,
+"obs": null,
+"se": 1.12,
+"area": 220443695.9,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 523",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p523.webp",
+"box": [
+[
+0.0289,
+0.511,
+0.9711,
+0.6197
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Tour de Croy is concluded from the other two.",
+"printed": [
+"39 42 39.00",
+"74 38 4.00",
+"65 39 17.00"
+]
+},
+{
+"id": "No. 41",
+"v": [
+"Brie",
+"Montlhéri",
+"Malvoisine"
+],
+"ang": [
+"40 32 37.96",
+"65 18 40.77",
+"74 8 42.36"
+],
+"raw": 1.08,
+"obs": 1.08,
+"se": 1.01,
+"area": 200154295.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p523.webp",
+"box": [
+[
+0.0289,
+0.6511,
+0.9711,
+0.7745
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 32 37.96",
+"65 18 40.77",
+"74 8 42.36"
+]
+},
+{
+"id": "No. 42",
+"v": [
+"Montlhéri",
+"Malvoisine",
+"Lieursaint"
+],
+"ang": [
+"49 34 22.62",
+"76 47 43.28",
+"53 37 55.00"
+],
+"raw": 0.9,
+"obs": 0.9,
+"se": 0.7,
+"area": 137005311.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p524.webp",
+"box": [
+[
+0.0288,
+0.1961,
+0.9712,
+0.3229
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"49 34 22.62",
+"76 47 43.28",
+"53 37 55.00"
+]
+},
+{
+"id": "No. 43",
+"v": [
+"Malvoisine",
+"Lieursaint",
+"Melun"
+],
+"ang": [
+"40 36 56.81",
+"75 39 29.81",
+"63 43 33.79"
+],
+"raw": 0.41,
+"obs": 0.41,
+"se": 0.49,
+"area": 93573497.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p524.webp",
+"box": [
+[
+0.0288,
+0.3589,
+0.9712,
+0.4797
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 36 56.81",
+"75 39 29.81",
+"63 43 33.79"
+]
+},
+{
+"id": "No. 44",
+"v": [
+"Montlhéri",
+"Malvoisine",
+"Torfou"
+],
+"ang": [
+"55 10 0.10",
+"43 52 2.31",
+"80 57 54.79"
+],
+"raw": -2.8,
+"obs": -2.8,
+"se": 0.43,
+"area": 85737857.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p524.webp",
+"box": [
+[
+0.0288,
+0.5183,
+0.9712,
+0.6578
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"55 10 0.10",
+"43 52 2.31",
+"80 57 54.79"
+]
+},
+{
+"id": "No. 45",
+"v": [
+"Malvoisine",
+"Torfou",
+"Bruyère"
+],
+"ang": [
+"21 15 12.46",
+"114 54 56.52",
+"43 49 51.32"
+],
+"raw": null,
+"obs": null,
+"se": 0.3,
+"area": 48814308.2,
+"ab": "angles and measured base",
+"use": 0,
+"why": "angles printed already closed",
+"page": "p. 524",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p524.webp",
+"box": [
+[
+0.0288,
+0.6978,
+0.9712,
+0.8032
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The table prints these angles already closed: their sum equals 180° plus the spherical excess, so it shows no observed sum.",
+"printed": [
+"21 15 12.46",
+"114 54 56.52",
+"43 49 51.32"
+]
+},
+{
+"id": "No. 46",
+"v": [
+"Montlhéri",
+"Torfou",
+"St.-Yon"
+],
+"ang": [
+"19 37 23.00",
+"58 19 54.00",
+"102 2 43.00"
+],
+"raw": null,
+"obs": null,
+"se": 0.11,
+"area": 21421325.2,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 525",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p525.webp",
+"box": [
+[
+0.0291,
+0.2128,
+0.9709,
+0.3169
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at St.-Yon is concluded from the other two.",
+"printed": [
+"19 37 23.00",
+"58 19 54.00",
+"102 2 43.00"
+]
+},
+{
+"id": "No. 47",
+"v": [
+"Malvoisine",
+"Torfou",
+"Forêt"
+],
+"ang": [
+"53 22 24.25",
+"81 36 49.23",
+"45 0 44.49"
+],
+"raw": -2.03,
+"obs": -2.03,
+"se": 0.55,
+"area": 115433265.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p525.webp",
+"box": [
+[
+0.0291,
+0.3589,
+0.9709,
+0.4743
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"53 22 24.25",
+"81 36 49.23",
+"45 0 44.49"
+]
+},
+{
+"id": "No. 48",
+"v": [
+"Malvoisine",
+"Forêt",
+"Chapelle"
+],
+"ang": [
+"70 51 38.40",
+"62 47 30.17",
+"46 20 53.32"
+],
+"raw": 1.89,
+"obs": 1.89,
+"se": 1.18,
+"area": 233629568.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p525.webp",
+"box": [
+[
+0.0291,
+0.5137,
+0.9709,
+0.6291
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"70 51 38.40",
+"62 47 30.17",
+"46 20 53.32"
+]
+},
+{
+"id": "No. 49",
+"v": [
+"Forêt",
+"Chapelle",
+"Pithiviers"
+],
+"ang": [
+"68 36 0.17",
+"51 5 14.27",
+"60 18 48.59"
+],
+"raw": 3.03,
+"obs": 3.03,
+"se": 1.45,
+"area": 286030649.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p525.webp",
+"box": [
+[
+0.0291,
+0.6704,
+0.9709,
+0.7859
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"68 36 0.17",
+"51 5 14.27",
+"60 18 48.59"
+]
+},
+{
+"id": "No. 50",
+"v": [
+"Chapelle",
+"Pithiviers",
+"Bromeille"
+],
+"ang": [
+"35 31 38.00",
+"29 55 18.00",
+"114 33 4.00"
+],
+"raw": null,
+"obs": null,
+"se": 0.64,
+"area": 125543659.8,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 526",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p526.webp",
+"box": [
+[
+0.0286,
+0.1941,
+0.9714,
+0.3029
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Bromeille is concluded from the other two.",
+"printed": [
+"35 31 38.00",
+"29 55 18.00",
+"114 33 4.00"
+]
+},
+{
+"id": "No. 51",
+"v": [
+"Forêt",
+"Pithiviers",
+"Méréville"
+],
+"ang": [
+"57 11 18.00",
+"30 40 20.00",
+"92 8 22.00"
+],
+"raw": null,
+"obs": null,
+"se": 0.6,
+"area": 118052428.2,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 526",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p526.webp",
+"box": [
+[
+0.0286,
+0.3382,
+0.9714,
+0.4463
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Méréville is concluded from the other two.",
+"printed": [
+"57 11 18.00",
+"30 40 20.00",
+"92 8 22.00"
+]
+},
+{
+"id": "No. 52",
+"v": [
+"Chapelle",
+"Pithiviers",
+"Boiscommun"
+],
+"ang": [
+"31 58 53.92",
+"91 55 6.75",
+"56 6 2.48"
+],
+"raw": 3.15,
+"obs": 3.15,
+"se": 1.31,
+"area": 251253848.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p526.webp",
+"box": [
+[
+0.0286,
+0.4797,
+0.9714,
+0.6017
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"31 58 53.92",
+"91 55 6.75",
+"56 6 2.48"
+]
+},
+{
+"id": "No. 53",
+"v": [
+"Pithiviers",
+"Boiscommun",
+"Châtillon"
+],
+"ang": [
+"31 53 1.65",
+"52 33 4.73",
+"95 33 51.37"
+],
+"raw": -2.25,
+"obs": -2.25,
+"se": 0.34,
+"area": 67587835.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p526.webp",
+"box": [
+[
+0.0286,
+0.6378,
+0.9714,
+0.7605
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"31 53 1.65",
+"52 33 4.73",
+"95 33 51.37"
+]
+},
+{
+"id": "No. 54",
+"v": [
+"Boiscommun",
+"Châtillon",
+"Châteauneuf"
+],
+"ang": [
+"62 31 29.63",
+"93 0 16.56",
+"24 28 11.67"
+],
+"raw": -2.14,
+"obs": -2.14,
+"se": 0.48,
+"area": 96638636.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 527",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p527.webp",
+"box": [
+[
+0.0292,
+0.1975,
+0.9708,
+0.3229
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 31 29.63",
+"93 0 16.56",
+"24 28 11.67"
+]
+},
+{
+"id": "No. 55",
+"v": [
+"Châtillon",
+"Châteauneuf",
+"Orléans"
+],
+"ang": [
+"50 28 6.71",
+"87 35 9.23",
+"41 56 44.94"
+],
+"raw": 0.88,
+"obs": 0.88,
+"se": 1.21,
+"area": 238957292.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 527",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p527.webp",
+"box": [
+[
+0.0292,
+0.3636,
+0.9708,
+0.4817
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"50 28 6.71",
+"87 35 9.23",
+"41 56 44.94"
+]
+},
+{
+"id": "No. 56",
+"v": [
+"Châteauneuf",
+"Orléans",
+"Vouzon"
+],
+"ang": [
+"73 48 14.28",
+"58 27 25.75",
+"47 44 21.94"
+],
+"raw": 1.97,
+"obs": 1.97,
+"se": 1.55,
+"area": 305178654.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 527",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p527.webp",
+"box": [
+[
+0.0292,
+0.5223,
+0.9708,
+0.6398
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"73 48 14.28",
+"58 27 25.75",
+"47 44 21.94"
+]
+},
+{
+"id": "No. 57",
+"v": [
+"Orléans",
+"Vouzon",
+"Chaumont"
+],
+"ang": [
+"22 7 35.05",
+"87 38 40.00",
+"70 13 45.89"
+],
+"raw": null,
+"obs": null,
+"se": 0.94,
+"area": 185810449.5,
+"ab": "angles and measured base",
+"use": 0,
+"why": "angles printed already closed",
+"page": "p. 527",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p527.webp",
+"box": [
+[
+0.0292,
+0.6831,
+0.9708,
+0.7879
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The commission did not divide the error equally here. The angle at Vouzon was less certain than the other two, so the table prints the angles already closed (pp. 527-528).",
+"printed": [
+"22 7 35.05",
+"87 38 40.00",
+"70 13 45.89"
+]
+},
+{
+"id": "No. 58",
+"v": [
+"Vouzon",
+"Chaumont",
+"Soême"
+],
+"ang": [
+"94 40 25.41",
+"58 19 4.89",
+"27 0 34.61"
+],
+"raw": 4.91,
+"obs": 4.91,
+"se": 0.71,
+"area": 139012270.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 528",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p528.webp",
+"box": [
+[
+0.0289,
+0.2028,
+0.9711,
+0.3282
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The table prints the sum of errors as +1.20″. The printed sum and the printed excess give +4.20″.",
+"printed": [
+"94 40 25.41",
+"58 19 4.89",
+"27 0 34.61"
+]
+},
+{
+"id": "No. 59",
+"v": [
+"Vouzon",
+"Oison",
+"Châteauneuf"
+],
+"ang": [
+"89 3 17.20",
+"34 37 43.60",
+"56 18 59.20"
+],
+"raw": null,
+"obs": null,
+"se": 2.72,
+"area": 535795530.1,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 528",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p528.webp",
+"box": [
+[
+0.0289,
+0.3736,
+0.9711,
+0.4797
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Châteauneuf is concluded from the other two.",
+"printed": [
+"89 3 17.20",
+"34 37 43.60",
+"56 18 59.20"
+]
+},
+{
+"id": "No. 60",
+"v": [
+"Vouzon",
+"Oison",
+"Soême"
+],
+"ang": [
+"40 53 7.50",
+"33 49 51.90",
+"105 17 0.60"
+],
+"raw": null,
+"obs": null,
+"se": 1.5,
+"area": 296395529.3,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 528",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p528.webp",
+"box": [
+[
+0.0289,
+0.5264,
+0.9711,
+0.6298
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Soême is concluded from the other two.",
+"printed": [
+"40 53 7.50",
+"33 49 51.90",
+"105 17 0.60"
+]
+},
+{
+"id": "No. 61",
+"v": [
+"Vouzon",
+"Soême",
+"Ste.-Montaine"
+],
+"ang": [
+"25 3 47.37",
+"94 42 18.86",
+"60 13 54.40"
+],
+"raw": null,
+"obs": null,
+"se": 0.63,
+"area": 127113504.2,
+"ab": "angles and measured base",
+"use": 0,
+"why": "angles printed already closed",
+"page": "p. 529",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p529.webp",
+"box": [
+[
+0.0292,
+0.2021,
+0.9708,
+0.3135
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The table prints these angles already closed: their sum equals 180° plus the spherical excess, so it shows no observed sum.",
+"printed": [
+"25 3 47.37",
+"94 42 18.86",
+"60 13 54.40"
+]
+},
+{
+"id": "No. 62",
+"v": [
+"Soême",
+"Ste.-Montaine",
+"Ennordre"
+],
+"ang": [
+"34 34 51.33",
+"95 54 58.12",
+"49 30 10.78"
+],
+"raw": null,
+"obs": null,
+"se": 0.23,
+"area": 46208837.0,
+"ab": "angles and measured base",
+"use": 0,
+"why": "angles printed already closed",
+"page": "p. 529",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p529.webp",
+"box": [
+[
+0.0292,
+0.3636,
+0.9708,
+0.4696
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The table prints these angles already closed: their sum equals 180° plus the spherical excess, so it shows no observed sum.",
+"printed": [
+"34 34 51.33",
+"95 54 58.12",
+"49 30 10.78"
+]
+},
+{
+"id": "No. 63",
+"v": [
+"Vouzon",
+"Soême",
+"Ennordre"
+],
+"ang": [
+"19 23 8.03",
+"129 17 7.95",
+"31 19 45.74"
+],
+"raw": 1.72,
+"obs": 1.72,
+"se": 0.6,
+"area": 129120979.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 529",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p529.webp",
+"box": [
+[
+0.0292,
+0.5163,
+0.9708,
+0.6364
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The book calls this triangle not needed and very doubtful (p. 529).",
+"printed": [
+"19 23 8.03",
+"129 17 7.95",
+"31 19 45.74"
+]
+},
+{
+"id": "No. 64",
+"v": [
+"Soême",
+"Ennordre",
+"Méri"
+],
+"ang": [
+"35 7 26.45",
+"108 17 52.34",
+"36 34 40.09"
+],
+"raw": -1.12,
+"obs": -1.12,
+"se": 0.5,
+"area": 97618939.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 529",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p529.webp",
+"box": [
+[
+0.0292,
+0.6831,
+0.9708,
+0.8025
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 7 26.45",
+"108 17 52.34",
+"36 34 40.09"
+]
+},
+{
+"id": "No. 65",
+"v": [
+"Ennordre",
+"Méri",
+"Morogues"
+],
+"ang": [
+"47 23 37.64",
+"99 42 6.96",
+"32 54 16.27"
+],
+"raw": 0.87,
+"obs": 0.87,
+"se": 0.67,
+"area": 132574872.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 530",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p530.webp",
+"box": [
+[
+0.0289,
+0.1961,
+0.9711,
+0.3209
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"47 23 37.64",
+"99 42 6.96",
+"32 54 16.27"
+]
+},
+{
+"id": "No. 66",
+"v": [
+"Méri",
+"Morogues",
+"Bourges"
+],
+"ang": [
+"77 55 22.78",
+"58 39 22.23",
+"43 25 17.61"
+],
+"raw": 2.62,
+"obs": 2.62,
+"se": 1.11,
+"area": 221412832.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 530",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p530.webp",
+"box": [
+[
+0.0289,
+0.3702,
+0.9711,
+0.487
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"77 55 22.78",
+"58 39 22.23",
+"43 25 17.61"
+]
+},
+{
+"id": "No. 67",
+"v": [
+"Morogues",
+"Bourges",
+"Vasselai"
+],
+"ang": [
+"15 21 24.50",
+"43 50 47.80",
+"120 47 47.70"
+],
+"raw": null,
+"obs": null,
+"se": 0.4,
+"area": 78768267.7,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 530",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p530.webp",
+"box": [
+[
+0.0289,
+0.5337,
+0.9711,
+0.6331
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Vasselai is concluded from the other two.",
+"printed": [
+"15 21 24.50",
+"43 50 47.80",
+"120 47 47.70"
+]
+},
+{
+"id": "No. 68",
+"v": [
+"Les Ais",
+"Bourges",
+"Vasselai"
+],
+"ang": [
+"26 23 16.00",
+"50 28 8.00",
+"103 8 36.00"
+],
+"raw": null,
+"obs": null,
+"se": 0.3,
+"area": 59242162.1,
+"ab": "angles and measured base",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 530",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p530.webp",
+"box": [
+[
+0.0289,
+0.6811,
+0.9711,
+0.7825
+]
+],
+"src": "P",
+"how": "",
+"pc": null,
+"note": "The angle at Vasselai is concluded from the other two.",
+"printed": [
+"26 23 16.00",
+"50 28 8.00",
+"103 8 36.00"
+]
+},
+{
+"id": "No. 69",
+"v": [
+"Morogues",
+"Bourges",
+"Dun"
+],
+"ang": [
+"33 36 18.27",
+"110 27 12.64",
+"35 56 33.49"
+],
+"raw": 4.4,
+"obs": 4.4,
+"se": 1.65,
+"area": 325840233.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 531",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p531.webp",
+"box": [
+[
+0.0299,
+0.2055,
+0.9701,
+0.3369
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"33 36 18.27",
+"110 27 12.64",
+"35 56 33.49"
+]
+},
+{
+"id": "No. 70",
+"v": [
+"Bourges",
+"Dun",
+"Morlac"
+],
+"ang": [
+"40 27 27.32",
+"101 48 17.34",
+"37 44 19.53"
+],
+"raw": 4.19,
+"obs": 4.19,
+"se": 1.72,
+"area": 340285740.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 531",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p531.webp",
+"box": [
+[
+0.0299,
+0.3556,
+0.9701,
+0.4823
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 27 27.32",
+"101 48 17.34",
+"37 44 19.53"
+]
+},
+{
+"id": "No. 71",
+"v": [
+"Dun",
+"Morlac",
+"Belvédère"
+],
+"ang": [
+"41 17 14.39",
+"35 21 27.64",
+"103 21 21.61"
+],
+"raw": 3.64,
+"obs": 3.64,
+"se": 0.74,
+"area": 144633604.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 531",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p531.webp",
+"box": [
+[
+0.0299,
+0.5003,
+0.9701,
+0.6258
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"41 17 14.39",
+"35 21 27.64",
+"103 21 21.61"
+]
+},
+{
+"id": "No. 72",
+"v": [
+"Morlac",
+"Belvédère",
+"Cullan"
+],
+"ang": [
+"74 5 49.75",
+"55 25 2.31",
+"50 29 13.49"
+],
+"raw": 5.55,
+"obs": 5.55,
+"se": 0.86,
+"area": 173967267.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 531",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p531.webp",
+"box": [
+[
+0.0299,
+0.6458,
+0.9701,
+0.7712
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"74 5 49.75",
+"55 25 2.31",
+"50 29 13.49"
+]
+},
+{
+"id": "No. 73",
+"v": [
+"Morlac",
+"Cullan",
+"St.-Saturnin"
+],
+"ang": [
+"37 28 27.33",
+"92 36 35.19",
+"49 54 58.06"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 0.77,
+"area": 153346298.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 532",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p532.webp",
+"box": [
+[
+0.0256,
+0.1355,
+0.9744,
+0.295
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"37 28 27.33",
+"92 36 35.19",
+"49 54 58.06"
+]
+},
+{
+"id": "No. 74",
+"v": [
+"Cullan",
+"St.-Saturnin",
+"Laage"
+],
+"ang": [
+"60 16 9.44",
+"80 51 29.37",
+"38 52 23.51"
+],
+"raw": 2.32,
+"obs": 2.32,
+"se": 0.84,
+"area": 166750858.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 532",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p532.webp",
+"box": [
+[
+0.0256,
+0.3343,
+0.9744,
+0.488
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"60 16 9.44",
+"80 51 29.37",
+"38 52 23.51"
+]
+},
+{
+"id": "No. 75",
+"v": [
+"Cullan",
+"Laage",
+"Arpheuille"
+],
+"ang": [
+"33 18 3.72",
+"114 54 55.29",
+"31 47 6.83"
+],
+"raw": 5.84,
+"obs": 5.84,
+"se": 1.49,
+"area": 285577540.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 532",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p532.webp",
+"box": [
+[
+0.0256,
+0.5259,
+0.9744,
+0.6773
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"33 18 3.72",
+"114 54 55.29",
+"31 47 6.83"
+]
+},
+{
+"id": "No. 76",
+"v": [
+"Laage",
+"Arpheuille",
+"Sermur"
+],
+"ang": [
+"56 19 32.67",
+"84 11 25.85",
+"39 29 2.94"
+],
+"raw": 1.46,
+"obs": 1.46,
+"se": 2.15,
+"area": 427346788.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 532",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p532.webp",
+"box": [
+[
+0.0256,
+0.7138,
+0.9744,
+0.8667
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 19 32.67",
+"84 11 25.85",
+"39 29 2.94"
+]
+},
+{
+"id": "No. 77",
+"v": [
+"Laage",
+"Sermur",
+"Orgnat"
+],
+"ang": [
+"42 53 42.05",
+"50 27 50.45",
+"86 38 31.98"
+],
+"raw": 4.48,
+"obs": 4.48,
+"se": 2.14,
+"area": 422474586.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 533",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p533.webp",
+"box": [
+[
+0.03,
+0.1855,
+0.97,
+0.3202
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 53 42.05",
+"50 27 50.45",
+"86 38 31.98"
+]
+},
+{
+"id": "No. 78",
+"v": [
+"Laage",
+"Orgnat",
+"Évaux"
+],
+"ang": [
+"61 12 38.73",
+"38 0 40.10",
+"80 46 45.06"
+],
+"raw": 3.89,
+"obs": 3.89,
+"se": 1.32,
+"area": 262177608.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 533",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p533.webp",
+"box": [
+[
+0.03,
+0.3602,
+0.97,
+0.485
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 12 38.73",
+"38 0 40.10",
+"80 46 45.06"
+]
+},
+{
+"id": "No. 79",
+"v": [
+"Sermur",
+"Orgnat",
+"Bordes"
+],
+"ang": [
+"62 7 48.09",
+"59 1 41.35",
+"58 50 32.33"
+],
+"raw": 1.77,
+"obs": 1.77,
+"se": 1.65,
+"area": 330825929.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 533",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p533.webp",
+"box": [
+[
+0.03,
+0.5217,
+0.97,
+0.6424
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"62 7 48.09",
+"59 1 41.35",
+"58 50 32.33"
+]
+},
+{
+"id": "No. 80",
+"v": [
+"Sermur",
+"Bordes",
+"Lafagitière"
+],
+"ang": [
+"33 45 51.80",
+"80 3 30.62",
+"66 10 37.49"
+],
+"raw": -0.09,
+"obs": -0.09,
+"se": 1.14,
+"area": 224386549.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 533",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p533.webp",
+"box": [
+[
+0.03,
+0.6785,
+0.97,
+0.8025
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"33 45 51.80",
+"80 3 30.62",
+"66 10 37.49"
+]
+},
+{
+"id": "No. 81",
+"v": [
+"Sermur",
+"Lafagitière",
+"Hermant"
+],
+"ang": [
+"52 5 48.37",
+"58 48 46.96",
+"69 5 28.23"
+],
+"raw": 3.56,
+"obs": 3.56,
+"se": 1.59,
+"area": 314120269.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 534",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p534.webp",
+"box": [
+[
+0.0271,
+0.1823,
+0.9729,
+0.331
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 5 48.37",
+"58 48 46.96",
+"69 5 28.23"
+]
+},
+{
+"id": "No. 82",
+"v": [
+"Lafagitière",
+"Hermant",
+"Bort"
+],
+"ang": [
+"69 20 48.51",
+"75 18 46.00",
+"35 20 29.07"
+],
+"raw": 3.58,
+"obs": 3.58,
+"se": 2.46,
+"area": 485330836.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 534",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p534.webp",
+"box": [
+[
+0.0271,
+0.3717,
+0.9729,
+0.5111
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"69 20 48.51",
+"75 18 46.00",
+"35 20 29.07"
+]
+},
+{
+"id": "No. 83",
+"v": [
+"Lafagitière",
+"Bort",
+"Meimac"
+],
+"ang": [
+"49 57 51.44",
+"30 56 10.12",
+"99 5 59.45"
+],
+"raw": 1.01,
+"obs": 1.01,
+"se": 1.75,
+"area": 345742566.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 534",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p534.webp",
+"box": [
+[
+0.0271,
+0.5554,
+0.9729,
+0.6905
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"49 57 51.44",
+"30 56 10.12",
+"99 5 59.45"
+]
+},
+{
+"id": "No. 84",
+"v": [
+"Bort",
+"Meimac",
+"Aubassin"
+],
+"ang": [
+"80 5 59.13",
+"52 5 36.17",
+"47 48 27.99"
+],
+"raw": 3.29,
+"obs": 3.29,
+"se": 2.76,
+"area": 547093035.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 534",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p534.webp",
+"box": [
+[
+0.0271,
+0.7377,
+0.9729,
+0.8742
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"80 5 59.13",
+"52 5 36.17",
+"47 48 27.99"
+]
+},
+{
+"id": "No. 85",
+"v": [
+"Bort",
+"Aubassin",
+"Violan"
+],
+"ang": [
+"65 4 1.92",
+"53 45 12.53",
+"61 10 49.16"
+],
+"raw": 3.61,
+"obs": 3.61,
+"se": 2.49,
+"area": 493668273.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 535",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p535.webp",
+"box": [
+[
+0.0289,
+0.1908,
+0.9711,
+0.3229
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"65 4 1.92",
+"53 45 12.53",
+"61 10 49.16"
+]
+},
+{
+"id": "No. 86",
+"v": [
+"Violan",
+"Aubassin",
+"Bastide"
+],
+"ang": [
+"51 10 11.31",
+"83 15 22.17",
+"45 34 29.57"
+],
+"raw": 3.05,
+"obs": 3.05,
+"se": 3.48,
+"area": 686294261.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 535",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p535.webp",
+"box": [
+[
+0.0289,
+0.3569,
+0.9711,
+0.4803
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"51 10 11.31",
+"83 15 22.17",
+"45 34 29.57"
+]
+},
+{
+"id": "No. 87",
+"v": [
+"Violan",
+"Bastide",
+"Montsalvy"
+],
+"ang": [
+"40 19 25.95",
+"65 18 18.38",
+"74 22 20.50"
+],
+"raw": 4.83,
+"obs": 4.83,
+"se": 3.79,
+"area": 747883769.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 535",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p535.webp",
+"box": [
+[
+0.0289,
+0.521,
+0.9711,
+0.6418
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 19 25.95",
+"65 18 18.38",
+"74 22 20.50"
+]
+},
+{
+"id": "No. 88",
+"v": [
+"Bastide",
+"Montsalvy",
+"Rieupeiroux"
+],
+"ang": [
+"57 30 3.40",
+"87 43 24.06",
+"34 46 35.03"
+],
+"raw": 2.49,
+"obs": 2.49,
+"se": 4.15,
+"area": 817249060.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 535",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p535.webp",
+"box": [
+[
+0.0289,
+0.6825,
+0.9711,
+0.8045
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"57 30 3.40",
+"87 43 24.06",
+"34 46 35.03"
+]
+},
+{
+"id": "No. 89",
+"v": [
+"Montsalvy",
+"Rieupeiroux",
+"Rodez"
+],
+"ang": [
+"34 12 36.00",
+"56 0 3.72",
+"89 47 22.81"
+],
+"raw": 2.53,
+"obs": 2.53,
+"se": 2.86,
+"area": 563715902.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 536",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p536.webp",
+"box": [
+[
+0.0258,
+0.1631,
+0.9793,
+0.3066
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"34 12 36.00",
+"56 0 3.72",
+"89 47 22.81"
+]
+},
+{
+"id": "No. 90",
+"v": [
+"Rieupeiroux",
+"Rodez",
+"Lagaste"
+],
+"ang": [
+"40 1 11.85",
+"94 21 13.77",
+"45 37 38.52"
+],
+"raw": 4.14,
+"obs": 4.14,
+"se": 1.74,
+"area": 342926453.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 536",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p536.webp",
+"box": [
+[
+0.0258,
+0.3575,
+0.9793,
+0.4927
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 1 11.85",
+"94 21 13.77",
+"45 37 38.52"
+]
+},
+{
+"id": "No. 91",
+"v": [
+"Rieupeiroux",
+"Lagaste",
+"St.-Georges"
+],
+"ang": [
+"52 4 11.20",
+"56 49 38.53",
+"71 6 15.16"
+],
+"raw": 4.89,
+"obs": 4.89,
+"se": 2.63,
+"area": 519102447.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 536",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p536.webp",
+"box": [
+[
+0.0258,
+0.5415,
+0.9793,
+0.6864
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 4 11.20",
+"56 49 38.53",
+"71 6 15.16"
+]
+},
+{
+"id": "No. 92",
+"v": [
+"Lagaste",
+"St.-Georges",
+"Cambatjou"
+],
+"ang": [
+"53 18 31.18",
+"60 3 57.64",
+"66 37 34.07"
+],
+"raw": 2.89,
+"obs": 2.89,
+"se": 2.0,
+"area": 391403912.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 536",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p536.webp",
+"box": [
+[
+0.0258,
+0.7261,
+0.9793,
+0.8676
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"53 18 31.18",
+"60 3 57.64",
+"66 37 34.07"
+]
+},
+{
+"id": "No. 93",
+"v": [
+"St.-Georges",
+"Cambatjou",
+"Montredon"
+],
+"ang": [
+"49 43 15.94",
+"71 15 30.57",
+"59 1 16.87"
+],
+"raw": 3.38,
+"obs": 3.38,
+"se": 1.69,
+"area": 332463143.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 537",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p537.webp",
+"box": [
+[
+0.029,
+0.2008,
+0.971,
+0.3276
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"49 43 15.94",
+"71 15 30.57",
+"59 1 16.87"
+]
+},
+{
+"id": "No. 94",
+"v": [
+"Cambatjou",
+"Montredon",
+"Montalet"
+],
+"ang": [
+"90 17 12.18",
+"44 49 48.17",
+"44 53 3.97"
+],
+"raw": 4.32,
+"obs": 4.32,
+"se": 1.58,
+"area": 312100363.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 537",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p537.webp",
+"box": [
+[
+0.029,
+0.3889,
+0.971,
+0.5097
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"90 17 12.18",
+"44 49 48.17",
+"44 53 3.97"
+]
+},
+{
+"id": "No. 95",
+"v": [
+"Montredon",
+"Montalet",
+"St.-Pons"
+],
+"ang": [
+"24 58 28.09",
+"96 19 49.63",
+"58 41 45.70"
+],
+"raw": 3.42,
+"obs": 3.42,
+"se": 1.57,
+"area": 308101397.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 537",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p537.webp",
+"box": [
+[
+0.029,
+0.5684,
+0.971,
+0.6885
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"24 58 28.09",
+"96 19 49.63",
+"58 41 45.70"
+]
+},
+{
+"id": "No. 96",
+"v": [
+"Montredon",
+"St.-Pons",
+"Nore"
+],
+"ang": [
+"36 8 25.28",
+"61 23 36.56",
+"82 28 0.91"
+],
+"raw": 2.75,
+"obs": 2.75,
+"se": 2.24,
+"area": 443339835.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 537",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p537.webp",
+"box": [
+[
+0.029,
+0.7498,
+0.971,
+0.8706
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"36 8 25.28",
+"61 23 36.56",
+"82 28 0.91"
+]
+},
+{
+"id": "No. 97",
+"v": [
+"St.-Pons",
+"Nore",
+"Alaric"
+],
+"ang": [
+"51 22 12.48",
+"93 47 2.47",
+"34 50 49.42"
+],
+"raw": 4.37,
+"obs": 4.37,
+"se": 2.06,
+"area": 409833069.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 538",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p538.webp",
+"box": [
+[
+0.0267,
+0.138,
+0.9861,
+0.2897
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"51 22 12.48",
+"93 47 2.47",
+"34 50 49.42"
+]
+},
+{
+"id": "No. 98",
+"v": [
+"Nore",
+"Alaric",
+"Carcassonne"
+],
+"ang": [
+"45 2 10.79",
+"48 8 53.59",
+"86 48 57.80"
+],
+"raw": 2.18,
+"obs": 2.18,
+"se": 1.5,
+"area": 296409099.3,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 538",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p538.webp",
+"box": [
+[
+0.0267,
+0.3163,
+0.9861,
+0.4637
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 2 10.79",
+"48 8 53.59",
+"86 48 57.80"
+]
+},
+{
+"id": "No. 99",
+"v": [
+"Alaric",
+"Carcassonne",
+"Bugarach"
+],
+"ang": [
+"75 30 28.68",
+"68 25 46.89",
+"36 3 46.07"
+],
+"raw": 1.64,
+"obs": 1.64,
+"se": 2.19,
+"area": 431314641.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 538",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p538.webp",
+"box": [
+[
+0.0267,
+0.4946,
+0.9861,
+0.6398
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"75 30 28.68",
+"68 25 46.89",
+"36 3 46.07"
+]
+},
+{
+"id": "No. 100",
+"v": [
+"Alaric",
+"Bugarach",
+"Tauch"
+],
+"ang": [
+"41 53 53.48",
+"45 21 2.69",
+"92 45 6.05"
+],
+"raw": 2.22,
+"obs": 2.22,
+"se": 1.7,
+"area": 334740813.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 538",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p538.webp",
+"box": [
+[
+0.0267,
+0.6722,
+0.9861,
+0.8167
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"41 53 53.48",
+"45 21 2.69",
+"92 45 6.05"
+]
+},
+{
+"id": "No. 101",
+"v": [
+"Bugarach",
+"Tauch",
+"Forceral"
+],
+"ang": [
+"41 57 27.18",
+"82 52 31.98",
+"55 10 3.33"
+],
+"raw": 2.49,
+"obs": 2.49,
+"se": 1.27,
+"area": 254255599.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 539",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p539.webp",
+"box": [
+[
+0.029,
+0.1861,
+0.971,
+0.3135
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"41 57 27.18",
+"82 52 31.98",
+"55 10 3.33"
+]
+},
+{
+"id": "No. 102",
+"v": [
+"Tauch",
+"Forceral",
+"Espira"
+],
+"ang": [
+"41 53 40.46",
+"41 29 48.41",
+"96 36 31.27"
+],
+"raw": 0.14,
+"obs": 0.14,
+"se": 0.48,
+"area": 92958868.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 539",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p539.webp",
+"box": [
+[
+0.029,
+0.3709,
+0.971,
+0.4917
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"41 53 40.46",
+"41 29 48.41",
+"96 36 31.27"
+]
+},
+{
+"id": "No. 103",
+"v": [
+"Forceral",
+"Espira",
+"Vernet"
+],
+"ang": [
+"55 32 44.55",
+"67 56 9.44",
+"56 31 6.51"
+],
+"raw": 0.5,
+"obs": 0.5,
+"se": 0.44,
+"area": 86411754.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 539",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p539.webp",
+"box": [
+[
+0.029,
+0.557,
+0.971,
+0.6771
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"55 32 44.55",
+"67 56 9.44",
+"56 31 6.51"
+]
+},
+{
+"id": "No. 104",
+"v": [
+"Espira",
+"Vernet",
+"Salces"
+],
+"ang": [
+"57 45 19.01",
+"43 25 33.74",
+"78 49 7.53"
+],
+"raw": 0.28,
+"obs": 0.28,
+"se": 0.28,
+"area": 54630440.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 539",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p539.webp",
+"box": [
+[
+0.029,
+0.7412,
+0.971,
+0.8606
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"57 45 19.01",
+"43 25 33.74",
+"78 49 7.53"
+]
+},
+{
+"id": "No. 105",
+"v": [
+"Bugarach",
+"Forceral",
+"Estella"
+],
+"ang": [
+"39 44 57.61",
+"93 8 41.22",
+"47 6 23.33"
+],
+"raw": 2.16,
+"obs": 2.16,
+"se": 2.01,
+"area": 400647583.1,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 540",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p540.webp",
+"box": [
+[
+0.0268,
+0.1459,
+0.9732,
+0.3047
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"39 44 57.61",
+"93 8 41.22",
+"47 6 23.33"
+]
+},
+{
+"id": "No. 106",
+"v": [
+"Forceral",
+"Estella",
+"Camellas"
+],
+"ang": [
+"45 24 18.30",
+"82 59 3.83",
+"51 36 41.61"
+],
+"raw": 3.74,
+"obs": 3.74,
+"se": 1.59,
+"area": 315780374.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 540",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p540.webp",
+"box": [
+[
+0.0268,
+0.3784,
+0.9732,
+0.5281
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 24 18.30",
+"82 59 3.83",
+"51 36 41.61"
+]
+},
+{
+"id": "No. 107",
+"v": [
+"Estella",
+"Camellas",
+"N.-D.-du-Mont"
+],
+"ang": [
+"46 9 21.64",
+"83 36 45.72",
+"50 13 53.39"
+],
+"raw": 0.75,
+"obs": 0.75,
+"se": 1.36,
+"area": 269534043.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 540",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p540.webp",
+"box": [
+[
+0.0268,
+0.5995,
+0.9732,
+0.747
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 9 21.64",
+"83 36 45.72",
+"50 13 53.39"
+]
+},
+{
+"id": "No. 108",
+"v": [
+"Estella",
+"N.-D.-du-Mont",
+"Secalm"
+],
+"ang": [
+"41 30 28.82",
+"95 29 6.37",
+"43 0 31.14"
+],
+"raw": 6.33,
+"obs": 6.33,
+"se": 2.37,
+"area": 467312980.0,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 540",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p540.webp",
+"box": [
+[
+0.0268,
+0.8191,
+0.9732,
+0.9635
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"41 30 28.82",
+"95 29 6.37",
+"43 0 31.14"
+]
+},
+{
+"id": "No. 109",
+"v": [
+"N.-D.-du-Mont",
+"Secalm",
+"Roca"
+],
+"ang": [
+"56 4 9.74",
+"42 47 36.53",
+"81 8 14.90"
+],
+"raw": 1.17,
+"obs": 1.17,
+"se": 1.32,
+"area": 260205944.6,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 541",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p541.webp",
+"box": [
+[
+0.029,
+0.2101,
+0.971,
+0.3376
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 4 9.74",
+"42 47 36.53",
+"81 8 14.90"
+]
+},
+{
+"id": "No. 110",
+"v": [
+"Secalm",
+"Roca",
+"Matagalls"
+],
+"ang": [
+"77 26 11.49",
+"62 40 53.12",
+"39 52 58.20"
+],
+"raw": 2.81,
+"obs": 2.81,
+"se": 2.2,
+"area": 434987403.4,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 541",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p541.webp",
+"box": [
+[
+0.029,
+0.3969,
+0.971,
+0.5177
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"77 26 11.49",
+"62 40 53.12",
+"39 52 58.20"
+]
+},
+{
+"id": "No. 111",
+"v": [
+"Secalm",
+"Matagalls",
+"Rodos"
+],
+"ang": [
+"34 53 7.75",
+"78 42 53.73",
+"66 24 1.00"
+],
+"raw": 2.48,
+"obs": 2.48,
+"se": 1.92,
+"area": 377952308.2,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 541",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p541.webp",
+"box": [
+[
+0.029,
+0.5791,
+0.971,
+0.7011
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"34 53 7.75",
+"78 42 53.73",
+"66 24 1.00"
+]
+},
+{
+"id": "No. 112",
+"v": [
+"Matagalls",
+"Rodos",
+"Matas"
+],
+"ang": [
+"85 56 48.53",
+"60 34 7.56",
+"33 29 6.66"
+],
+"raw": 2.74,
+"obs": 2.74,
+"se": 1.92,
+"area": 378776540.8,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 541",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p541.webp",
+"box": [
+[
+0.029,
+0.7672,
+0.971,
+0.8853
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"85 56 48.53",
+"60 34 7.56",
+"33 29 6.66"
+]
+},
+{
+"id": "No. 113",
+"v": [
+"Rodos",
+"Matas",
+"Mont-Serrat"
+],
+"ang": [
+"61 32 53.81",
+"56 38 54.78",
+"61 48 18.38"
+],
+"raw": 6.97,
+"obs": 6.97,
+"se": 3.32,
+"area": 655217254.7,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 542",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p542.webp",
+"box": [
+[
+0.0288,
+0.2121,
+0.9712,
+0.3422
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 32 53.81",
+"56 38 54.78",
+"61 48 18.38"
+]
+},
+{
+"id": "No. 114",
+"v": [
+"Matas",
+"Mont-Serrat",
+"Valvidrera"
+],
+"ang": [
+"49 35 51.64",
+"27 25 5.38",
+"102 59 3.04"
+],
+"raw": 0.06,
+"obs": 0.06,
+"se": 1.43,
+"area": 281594276.9,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 542",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p542.webp",
+"box": [
+[
+0.0288,
+0.3763,
+0.9712,
+0.4977
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"49 35 51.64",
+"27 25 5.38",
+"102 59 3.04"
+]
+},
+{
+"id": "No. 115",
+"v": [
+"Matas",
+"Valvidrera",
+"Montjouy"
+],
+"ang": [
+"28 30 5.60",
+"73 5 1.38",
+"78 24 55.39"
+],
+"raw": 2.37,
+"obs": 2.37,
+"se": 0.41,
+"area": 81436124.5,
+"ab": "angles and measured base",
+"use": 1,
+"why": "",
+"page": "p. 542",
+"apa": "Méchain, P. F. A., & Delambre, J. B. J. (1806). Base du système métrique décimal, ou mesure de l’arc du méridien compris entre les parallèles de Dunkerque et Barcelone (Vol. 1). Paris: Baudouin.",
+"img": "france_delambre_mechain_1806/p542.webp",
+"box": [
+[
+0.0288,
+0.531,
+0.9712,
+0.6498
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"28 30 5.60",
+"73 5 1.38",
+"78 24 55.39"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Alaric",
+"lat": 43.148226,
+"lon": 2.625674
+},
+{
+"name": "Amiens",
+"lat": 49.89459,
+"lon": 2.302332
+},
+{
+"name": "Arpheuille",
+"lat": 46.224716,
+"lon": 2.677986
+},
+{
+"name": "Arvillers",
+"lat": 49.745051,
+"lon": 2.648516
+},
+{
+"name": "Aubassin",
+"lat": 45.184316,
+"lon": 2.141353
+},
+{
+"name": "Bastide",
+"lat": 44.835341,
+"lon": 2.117372
+},
+{
+"name": "Bayonvillers",
+"lat": 49.86085,
+"lon": 2.628709
+},
+{
+"name": "Beauquêne",
+"lat": 50.086545,
+"lon": 2.393334
+},
+{
+"name": "Bellassise",
+"lat": 48.822324,
+"lon": 2.762881
+},
+{
+"name": "Belvédère",
+"lat": 46.740306,
+"lon": 2.547238
+},
+{
+"name": "Boiscommun",
+"lat": 48.037861,
+"lon": 2.38428
+},
+{
+"name": "Bonnières",
+"lat": 50.24606,
+"lon": 2.257648
+},
+{
+"name": "Bordes",
+"lat": 45.863337,
+"lon": 2.117272
+},
+{
+"name": "Bort",
+"lat": 45.399668,
+"lon": 2.45621
+},
+{
+"name": "Bourges",
+"lat": 47.082691,
+"lon": 2.398104
+},
+{
+"name": "Brie",
+"lat": 48.690375,
+"lon": 2.608574
+},
+{
+"name": "Bromeille",
+"lat": 48.186061,
+"lon": 2.496023
+},
+{
+"name": "Bruyère",
+"lat": 48.594873,
+"lon": 2.195155
+},
+{
+"name": "Bugarach",
+"lat": 42.864192,
+"lon": 2.376759
+},
+{
+"name": "Béthune",
+"lat": 50.531908,
+"lon": 2.638408
+},
+{
+"name": "Cambatjou",
+"lat": 43.865185,
+"lon": 2.558403
+},
+{
+"name": "Camellas",
+"lat": 42.440986,
+"lon": 2.825787
+},
+{
+"name": "Carcassonne",
+"lat": 43.215155,
+"lon": 2.348253
+},
+{
+"name": "Cassel",
+"lat": 50.799239,
+"lon": 2.48904
+},
+{
+"name": "Chapelle",
+"lat": 48.315851,
+"lon": 2.568135
+},
+{
+"name": "Chaumont",
+"lat": 47.610928,
+"lon": 1.904208
+},
+{
+"name": "Châteauneuf",
+"lat": 47.864136,
+"lon": 2.219183
+},
+{
+"name": "Châtillon",
+"lat": 48.045453,
+"lon": 2.257299
+},
+{
+"name": "Clermont",
+"lat": 49.379555,
+"lon": 2.417645
+},
+{
+"name": "Coivrel",
+"lat": 49.553199,
+"lon": 2.55628
+},
+{
+"name": "Cullan",
+"lat": 46.556978,
+"lon": 2.409304
+},
+{
+"name": "Dammartin",
+"lat": 49.054526,
+"lon": 2.681052
+},
+{
+"name": "Dun",
+"lat": 46.884704,
+"lon": 2.570166
+},
+{
+"name": "Dunkerque",
+"lat": 51.035626,
+"lon": 2.376699
+},
+{
+"name": "Ennordre",
+"lat": 47.421975,
+"lon": 2.364952
+},
+{
+"name": "Espira",
+"lat": 42.826264,
+"lon": 2.798223
+},
+{
+"name": "Estella",
+"lat": 42.515094,
+"lon": 2.551058
+},
+{
+"name": "Fiefs",
+"lat": 50.502253,
+"lon": 2.318754
+},
+{
+"name": "Forceral",
+"lat": 42.727381,
+"lon": 2.697486
+},
+{
+"name": "Forêt",
+"lat": 48.384217,
+"lon": 2.229976
+},
+{
+"name": "Gravelines",
+"lat": 50.985331,
+"lon": 2.129734
+},
+{
+"name": "Helfaut",
+"lat": 50.694559,
+"lon": 2.242744
+},
+{
+"name": "Hermant",
+"lat": 45.753672,
+"lon": 2.567321
+},
+{
+"name": "Jonquières",
+"lat": 49.393482,
+"lon": 2.730315
+},
+{
+"name": "Laage",
+"lat": 46.336385,
+"lon": 2.387176
+},
+{
+"name": "Lafagitière",
+"lat": 45.744555,
+"lon": 2.247511
+},
+{
+"name": "Lagaste",
+"lat": 44.132277,
+"lon": 2.638137
+},
+{
+"name": "Les Ais",
+"lat": 47.198508,
+"lon": 2.570395
+},
+{
+"name": "Les Invalides",
+"lat": 48.855062,
+"lon": 2.312532
+},
+{
+"name": "Lieursaint",
+"lat": 48.629226,
+"lon": 2.555071
+},
+{
+"name": "Mailli",
+"lat": 50.077082,
+"lon": 2.604792
+},
+{
+"name": "Malvoisine",
+"lat": 48.513926,
+"lon": 2.41843
+},
+{
+"name": "Matagalls",
+"lat": 41.809297,
+"lon": 2.379916
+},
+{
+"name": "Matas",
+"lat": 41.509652,
+"lon": 2.265217
+},
+{
+"name": "Meimac",
+"lat": 45.570442,
+"lon": 2.121983
+},
+{
+"name": "Melun",
+"lat": 48.544612,
+"lon": 2.652536
+},
+{
+"name": "Mesnil",
+"lat": 50.435708,
+"lon": 2.586801
+},
+{
+"name": "Mont-Serrat",
+"lat": 41.605999,
+"lon": 1.808676
+},
+{
+"name": "Montalet",
+"lat": 43.683294,
+"lon": 2.740608
+},
+{
+"name": "Montjouy",
+"lat": 41.364117,
+"lon": 2.163629
+},
+{
+"name": "Montlhéri",
+"lat": 48.634991,
+"lon": 2.272179
+},
+{
+"name": "Montredon",
+"lat": 43.733465,
+"lon": 2.306606
+},
+{
+"name": "Montsalvy",
+"lat": 44.714571,
+"lon": 2.501838
+},
+{
+"name": "Morlac",
+"lat": 46.719462,
+"lon": 2.308279
+},
+{
+"name": "Morogues",
+"lat": 47.273015,
+"lon": 2.622728
+},
+{
+"name": "Méri",
+"lat": 47.295342,
+"lon": 2.37252
+},
+{
+"name": "Méréville",
+"lat": 48.318638,
+"lon": 2.101814
+},
+{
+"name": "N.-D.-du-Mont",
+"lat": 42.259161,
+"lon": 2.70378
+},
+{
+"name": "Nore",
+"lat": 43.424712,
+"lon": 2.46058
+},
+{
+"name": "Noyers",
+"lat": 49.552504,
+"lon": 2.262536
+},
+{
+"name": "Oison",
+"lat": 47.491755,
+"lon": 2.531996
+},
+{
+"name": "Orgnat",
+"lat": 46.116858,
+"lon": 2.140011
+},
+{
+"name": "Orléans",
+"lat": 47.902,
+"lon": 1.910159
+},
+{
+"name": "Panthéon",
+"lat": 48.84622,
+"lon": 2.34613
+},
+{
+"name": "Pithiviers",
+"lat": 48.173942,
+"lon": 2.255565
+},
+{
+"name": "Rieupeiroux",
+"lat": 44.317163,
+"lon": 2.229568
+},
+{
+"name": "Roca",
+"lat": 42.072813,
+"lon": 2.683505
+},
+{
+"name": "Rodez",
+"lat": 44.351195,
+"lon": 2.573013
+},
+{
+"name": "Rodos",
+"lat": 41.850069,
+"lon": 2.12157
+},
+{
+"name": "Salces",
+"lat": 42.824366,
+"lon": 2.914547
+},
+{
+"name": "Sauti",
+"lat": 50.216494,
+"lon": 2.534389
+},
+{
+"name": "Secalm",
+"lat": 42.125665,
+"lon": 2.385228
+},
+{
+"name": "Sermur",
+"lat": 45.97701,
+"lon": 2.430467
+},
+{
+"name": "Sourdon",
+"lat": 49.710058,
+"lon": 2.399577
+},
+{
+"name": "Soême",
+"lat": 47.45794,
+"lon": 2.178876
+},
+{
+"name": "St.-Christophe",
+"lat": 49.26036,
+"lon": 2.597675
+},
+{
+"name": "St.-Georges",
+"lat": 44.011667,
+"lon": 2.273244
+},
+{
+"name": "St.-Martin",
+"lat": 49.109411,
+"lon": 2.345388
+},
+{
+"name": "St.-Pons",
+"lat": 43.525954,
+"lon": 2.729752
+},
+{
+"name": "St.-Saturnin",
+"lat": 46.495751,
+"lon": 2.225994
+},
+{
+"name": "St.-Yon",
+"lat": 48.558321,
+"lon": 2.188242
+},
+{
+"name": "Ste.-Montaine",
+"lat": 47.490109,
+"lon": 2.319079
+},
+{
+"name": "Tauch",
+"lat": 42.910689,
+"lon": 2.677232
+},
+{
+"name": "Torfou",
+"lat": 48.53053,
+"lon": 2.225909
+},
+{
+"name": "Tour de Croy",
+"lat": 48.795974,
+"lon": 2.27763
+},
+{
+"name": "Valvidrera",
+"lat": 41.415978,
+"lon": 2.079298
+},
+{
+"name": "Vasselai",
+"lat": 47.15771,
+"lon": 2.38828
+},
+{
+"name": "Vernet",
+"lat": 42.721479,
+"lon": 2.883636
+},
+{
+"name": "Vignacourt",
+"lat": 50.011751,
+"lon": 2.196729
+},
+{
+"name": "Villersbretonneux",
+"lat": 49.868397,
+"lon": 2.517278
+},
+{
+"name": "Violan",
+"lat": 45.130342,
+"lon": 2.587583
+},
+{
+"name": "Vouzon",
+"lat": 47.646521,
+"lon": 2.057767
+},
+{
+"name": "Watten",
+"lat": 50.828475,
+"lon": 2.221898
+},
+{
+"name": "Évaux",
+"lat": 46.176488,
+"lon": 2.485408
+}
+],
+"triangles": [
+{
+"no": "No. 1",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Dunkerque",
+"Watten",
+"Cassel"
+],
+"angles_printed": [
+"42 6 9.34",
+"74 28 44.88",
+"63 25 5.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.18",
+"sides_m": {
+"Dunkerque-Watten": 25485.28,
+"Dunkerque-Cassel": 27458.34,
+"Watten-Cassel": 19106.48
+},
+"page": "p. 513"
+},
+{
+"no": "No. 2",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Dunkerque",
+"Watten",
+"Gravelines"
+],
+"angles_printed": [
+"46 52 0.32",
+"45 33 44.65",
+"87 34 15.89"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.86",
+"sides_m": {
+"Dunkerque-Watten": 25485.28,
+"Dunkerque-Gravelines": 18213.17,
+"Watten-Gravelines": 18614.99
+},
+"page": "p. 513"
+},
+{
+"no": "No. 3",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Watten",
+"Cassel",
+"Fiefs"
+],
+"angles_printed": [
+"69 34 45.08",
+"79 48 35.05",
+"30 36 40.64"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.67",
+"sides_m": {
+"Watten-Cassel": 19106.48,
+"Watten-Fiefs": 36929.93,
+"Cassel-Fiefs": 35163.75
+},
+"page": "p. 513"
+},
+{
+"no": "No. 4",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Watten",
+"Cassel",
+"Helfaut"
+],
+"angles_printed": [
+"74 39 23.20",
+"43 37 35.73",
+"61 43 1.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.71",
+"sides_m": {
+"Watten-Cassel": 19106.4,
+"Watten-Helfaut": 14969.65,
+"Cassel-Helfaut": 20923.22
+},
+"page": "p. 513"
+},
+{
+"no": "No. 5",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Cassel",
+"Fiefs",
+"Helfaut"
+],
+"angles_printed": [
+"36 10 59.00",
+"34 3 15.47",
+"109 45 46.64"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.11",
+"sides_m": {
+"Cassel-Fiefs": 35163.79,
+"Cassel-Helfaut": 20923.28,
+"Fiefs-Helfaut": 22058.74
+},
+"page": "p. 514"
+},
+{
+"no": "No. 6",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Cassel",
+"Fiefs",
+"Mesnil"
+],
+"angles_printed": [
+"29 50 27.59",
+"91 11 19.04",
+"58 58 14.09"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.8",
+"sides_m": {
+"Cassel-Fiefs": 35163.75,
+"Cassel-Mesnil": 41027.07,
+"Fiefs-Mesnil": 20419.21
+},
+"page": "p. 514"
+},
+{
+"no": "No. 7",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Cassel",
+"Béthune",
+"Fiefs"
+],
+"angles_printed": [
+"39 42 10.51",
+"78 39 44.58",
+"61 38 6.71"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.8",
+"sides_m": {
+"Cassel-Béthune": 31557.81,
+"Cassel-Fiefs": 35163.75,
+"Béthune-Fiefs": 22909.85
+},
+"page": "p. 514"
+},
+{
+"no": "No. 8",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Béthune",
+"Mesnil",
+"Fiefs"
+],
+"angles_printed": [
+"62 55 40.04",
+"87 31 2.11",
+"29 33 18.44"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.59",
+"sides_m": {
+"Béthune-Mesnil": 11311.32,
+"Béthune-Fiefs": 22910.24,
+"Mesnil-Fiefs": 20419.21
+},
+"page": "p. 514"
+},
+{
+"no": "No. 9",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Cassel",
+"Béthune",
+"Helfaut"
+],
+"angles_printed": [
+"75 53 9.51",
+"37 29 18.86",
+"66 37 33.27"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.64",
+"sides_m": {
+"Cassel-Béthune": 31557.81,
+"Cassel-Helfaut": 20923.22,
+"Béthune-Helfaut": 33341.35
+},
+"page": "p. 515"
+},
+{
+"no": "No. 10",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Helfaut",
+"Béthune",
+"Fiefs"
+],
+"angles_printed": [
+"43 8 13.37",
+"41 10 25.44",
+"95 41 22.48"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"Helfaut-Béthune": 33341.41,
+"Helfaut-Fiefs": 22058.74,
+"Béthune-Fiefs": 22909.85
+},
+"page": "p. 515"
+},
+{
+"no": "No. 11",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Fiefs",
+"Mesnil",
+"Sauti"
+],
+"angles_printed": [
+"42 59 49.22",
+"102 38 9.22",
+"34 22 1.56"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.24",
+"sides_m": {
+"Fiefs-Mesnil": 20419.21,
+"Fiefs-Sauti": 35296.54,
+"Mesnil-Sauti": 24668.3
+},
+"page": "p. 515"
+},
+{
+"no": "No. 12",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Fiefs",
+"Sauti",
+"Bonnières"
+],
+"angles_printed": [
+"34 32 52.13",
+"54 45 9.38",
+"90 42 2.11"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.47",
+"sides_m": {
+"Fiefs-Sauti": 35296.54,
+"Fiefs-Bonnières": 28827.58,
+"Sauti-Bonnières": 20017.77
+},
+"page": "p. 515"
+},
+{
+"no": "No. 13",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Bonnières",
+"Sauti",
+"Beauquêne"
+],
+"angles_printed": [
+"51 56 48.69",
+"64 36 51.28",
+"63 26 18.71"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.8",
+"sides_m": {
+"Bonnières-Sauti": 20017.77,
+"Bonnières-Beauquêne": 20218.89,
+"Sauti-Beauquêne": 17622.79
+},
+"page": "p. 516"
+},
+{
+"no": "No. 14",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Sauti",
+"Beauquêne",
+"Mailli"
+],
+"angles_printed": [
+"52 57 13.76",
+"59 3 28.53",
+"67 59 20.45"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Sauti-Beauquêne": 17622.79,
+"Sauti-Mailli": 16303.13,
+"Beauquêne-Mailli": 15171.42
+},
+"page": "p. 516"
+},
+{
+"no": "No. 15",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Mailli",
+"Villersbretonneux",
+"Beauquêne"
+],
+"angles_printed": [
+"78 53 28.70",
+"35 10 33.65",
+"65 55 58.56"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.91",
+"sides_m": {
+"Mailli-Villersbretonneux": 24045.84,
+"Mailli-Beauquêne": 15171.42,
+"Villersbretonneux-Beauquêne": 25841.77
+},
+"page": "p. 516"
+},
+{
+"no": "No. 16",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Villersbretonneux",
+"Vignacourt",
+"Beauquêne"
+],
+"angles_printed": [
+"35 4 56.87",
+"65 14 50.05",
+"79 40 14.14"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.06",
+"sides_m": {
+"Villersbretonneux-Vignacourt": 27995.07,
+"Villersbretonneux-Beauquêne": 25841.77,
+"Vignacourt-Beauquêne": 16355.34
+},
+"page": "p. 517"
+},
+{
+"no": "No. 17",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Villersbretonneux",
+"Vignacourt",
+"Sourdon"
+],
+"angles_printed": [
+"99 5 50.45",
+"31 49 57.91",
+"49 4 12.98"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.36",
+"sides_m": {
+"Villersbretonneux-Vignacourt": 27995.93,
+"Villersbretonneux-Sourdon": 19544.58,
+"Vignacourt-Sourdon": 36589.46
+},
+"page": "p. 517"
+},
+{
+"no": "No. 18",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Villersbretonneux",
+"Sourdon",
+"Arvillers"
+],
+"angles_printed": [
+"60 20 43.62",
+"52 0 56.06",
+"67 38 21.22"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.72",
+"sides_m": {
+"Villersbretonneux-Sourdon": 19544.58,
+"Villersbretonneux-Arvillers": 16657.1,
+"Sourdon-Arvillers": 18365.68
+},
+"page": "p. 517"
+},
+{
+"no": "No. 19",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Beauquêne",
+"Mailli",
+"Bayonvillers"
+],
+"angles_printed": [
+"52 5 16.65",
+"98 8 54.40",
+"29 45 47.51"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.91",
+"sides_m": {
+"Beauquêne-Mailli": 15172.39,
+"Beauquêne-Bayonvillers": 30255.13,
+"Mailli-Bayonvillers": 24113.43
+},
+"page": "p. 517"
+},
+{
+"no": "No. 20",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Mailli",
+"Bayonvillers",
+"Villersbretonneux"
+],
+"angles_printed": [
+"19 15 25.70",
+"79 54 17.65",
+"80 50 21.83"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Mailli-Bayonvillers": 24113.43,
+"Mailli-Villersbretonneux": 24046.8,
+"Bayonvillers-Villersbretonneux": 8055.37
+},
+"page": "p. 518"
+},
+{
+"no": "No. 21",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Bayonvillers",
+"Villersbretonneux",
+"Arvillers"
+],
+"angles_printed": [
+"102 20 59.12",
+"49 27 36.45",
+"28 11 28.35"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.26",
+"sides_m": {
+"Bayonvillers-Villersbretonneux": 8055.37,
+"Bayonvillers-Arvillers": 12958.39,
+"Villersbretonneux-Arvillers": 16657.1
+},
+"page": "p. 518"
+},
+{
+"no": "No. 22",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Villersbretonneux",
+"Sourdon",
+"Amiens"
+],
+"angles_printed": [
+"75 1 3.02",
+"44 27 3.75",
+"60 31 54.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.77",
+"sides_m": {
+"Villersbretonneux-Sourdon": 19544.58,
+"Villersbretonneux-Amiens": 15720.9,
+"Sourdon-Amiens": 21685.69
+},
+"page": "p. 518"
+},
+{
+"no": "No. 23",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Villersbretonneux",
+"Vignacourt",
+"Amiens"
+],
+"angles_printed": [
+"24 4 47.59",
+"25 10 54.43",
+"130 44 14.98"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.45",
+"sides_m": {
+"Villersbretonneux-Vignacourt": 27995.07,
+"Villersbretonneux-Amiens": 15720.9,
+"Vignacourt-Amiens": 15075.0
+},
+"page": "p. 519"
+},
+{
+"no": "No. 24",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Arvillers",
+"Sourdon",
+"Coivrel"
+],
+"angles_printed": [
+"60 29 18.51",
+"69 17 27.78",
+"50 13 13.48"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.91",
+"sides_m": {
+"Arvillers-Sourdon": 18365.68,
+"Arvillers-Coivrel": 22353.67,
+"Sourdon-Coivrel": 20797.16
+},
+"page": "p. 519"
+},
+{
+"no": "No. 25",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Sourdon",
+"Coivrel",
+"Noyers"
+],
+"angles_printed": [
+"62 33 20.65",
+"57 10 38.17",
+"60 16 0.18"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Sourdon-Coivrel": 20797.16,
+"Sourdon-Noyers": 20126.74,
+"Coivrel-Noyers": 21254.99
+},
+"page": "p. 519"
+},
+{
+"no": "No. 26",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Coivrel",
+"Noyers",
+"Clermont"
+],
+"angles_printed": [
+"62 21 39.67",
+"59 57 16.30",
+"57 41 8.02"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.03",
+"sides_m": {
+"Coivrel-Noyers": 21254.99,
+"Coivrel-Clermont": 21770.61,
+"Noyers-Clermont": 22280.15
+},
+"page": "p. 520"
+},
+{
+"no": "No. 27",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Coivrel",
+"Clermont",
+"Jonquières"
+],
+"angles_printed": [
+"62 59 9.84",
+"58 32 27.67",
+"58 28 24.65"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.06",
+"sides_m": {
+"Coivrel-Clermont": 21770.61,
+"Coivrel-Jonquières": 21786.33,
+"Clermont-Jonquières": 22753.86
+},
+"page": "p. 520"
+},
+{
+"no": "No. 28",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Clermont",
+"Jonquières",
+"St.-Christophe"
+],
+"angles_printed": [
+"49 18 59.11",
+"53 5 26.10",
+"77 35 36.19"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.84",
+"sides_m": {
+"Clermont-Jonquières": 22753.86,
+"Clermont-St.-Christophe": 18628.67,
+"Jonquières-St.-Christophe": 17667.28
+},
+"page": "p. 520"
+},
+{
+"no": "No. 29",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Coivrel",
+"Clermont",
+"St.-Christophe"
+],
+"angles_printed": [
+"32 49 40.18",
+"107 51 26.78",
+"39 18 55.21"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.99",
+"sides_m": {
+"Coivrel-Clermont": 21771.92,
+"Coivrel-St.-Christophe": 32707.56,
+"Clermont-St.-Christophe": 18628.67
+},
+"page": "p. 520"
+},
+{
+"no": "No. 30",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Clermont",
+"St.-Christophe",
+"St.-Martin"
+],
+"angles_printed": [
+"54 39 58.89",
+"87 43 29.69",
+"37 36 36.30"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.19",
+"sides_m": {
+"Clermont-St.-Christophe": 18628.27,
+"Clermont-St.-Martin": 30500.15,
+"St.-Christophe-St.-Martin": 24901.47
+},
+"page": "p. 521"
+},
+{
+"no": "No. 31",
+"section": "Dunkirk to Paris",
+"vertices": [
+"St.-Christophe",
+"St.-Martin",
+"Dammartin"
+],
+"angles_printed": [
+"62 36 58.79",
+"56 20 9.41",
+"61 2 54.37"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"St.-Christophe-St.-Martin": 24901.47,
+"St.-Christophe-Dammartin": 23685.53,
+"St.-Martin-Dammartin": 25269.07
+},
+"page": "p. 521"
+},
+{
+"no": "No. 32",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Clermont",
+"Dammartin",
+"St.-Martin"
+],
+"angles_printed": [
+"38 1 22.80",
+"48 1 54.53",
+"93 56 45.71"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.92",
+"sides_m": {
+"Clermont-Dammartin": 40925.71,
+"Clermont-St.-Martin": 30501.1,
+"Dammartin-St.-Martin": 25269.07
+},
+"page": "p. 521"
+},
+{
+"no": "No. 33",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Clermont",
+"Jonquières",
+"Dammartin"
+],
+"angles_printed": [
+"65 57 33.39",
+"80 45 32.25",
+"33 16 56.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.17",
+"sides_m": {
+"Clermont-Jonquières": 22753.86,
+"Clermont-Dammartin": 40925.71,
+"Jonquières-Dammartin": 37867.08
+},
+"page": "p. 521"
+},
+{
+"no": "No. 34",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Jonquières",
+"Dammartin",
+"St.-Martin"
+],
+"angles_printed": [
+"36 15 48.57",
+"81 18 52.89",
+"62 25 20.94"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.4",
+"sides_m": {
+"Jonquières-Dammartin": 37866.82,
+"Jonquières-St.-Martin": 42230.66,
+"Dammartin-St.-Martin": 25269.07
+},
+"page": "p. 522"
+},
+{
+"no": "No. 35",
+"section": "Dunkirk to Paris",
+"vertices": [
+"St.-Martin",
+"Dammartin",
+"Panthéon"
+],
+"angles_printed": [
+"76 2 30.83",
+"57 20 17.99",
+"46 37 11.69"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.79",
+"sides_m": {
+"St.-Martin-Dammartin": 25269.07,
+"St.-Martin-Panthéon": 29269.31,
+"Dammartin-Panthéon": 33740.36
+},
+"page": "p. 522"
+},
+{
+"no": "No. 36",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Dammartin",
+"Panthéon",
+"Bellassise"
+],
+"angles_printed": [
+"59 52 3.15",
+"48 17 35.44",
+"71 50 24.25"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.97",
+"sides_m": {
+"Dammartin-Panthéon": 33740.36,
+"Dammartin-Bellassise": 26509.54,
+"Panthéon-Bellassise": 30710.58
+},
+"page": "p. 522"
+},
+{
+"no": "No. 37",
+"section": "Dunkirk to Paris",
+"vertices": [
+"Dammartin",
+"Bellassise",
+"Les Invalides"
+],
+"angles_printed": [
+"63 49 26.66",
+"70 30 24.54",
+"45 40 10.71"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.91",
+"sides_m": {
+"Dammartin-Bellassise": 26509.54,
+"Dammartin-Les Invalides": 34935.41,
+"Bellassise-Les Invalides": 33258.92
+},
+"page": "p. 522"
+},
+{
+"no": "No. 38",
+"section": "Paris to Bourges",
+"vertices": [
+"Panthéon",
+"Bellassise",
+"Brie"
+],
+"angles_printed": [
+"37 1 41.04",
+"57 21 2.32",
+"85 37 18.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.23",
+"sides_m": {
+"Panthéon-Bellassise": 30710.58,
+"Panthéon-Brie": 25933.59,
+"Bellassise-Brie": 18548.18
+},
+"page": "p. 523"
+},
+{
+"no": "No. 39",
+"section": "Paris to Bourges",
+"vertices": [
+"Panthéon",
+"Brie",
+"Montlhéri"
+],
+"angles_printed": [
+"61 13 48.60",
+"55 51 49.40",
+"62 54 23.97"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"Panthéon-Brie": 25933.59,
+"Panthéon-Montlhéri": 24111.18,
+"Brie-Montlhéri": 25534.34
+},
+"page": "p. 523"
+},
+{
+"no": "No. 40",
+"section": "Paris to Bourges",
+"vertices": [
+"Brie",
+"Montlhéri",
+"Tour de Croy"
+],
+"angles_printed": [
+"39 42 39.00",
+"74 38 4.00",
+"65 39 17.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Brie-Montlhéri": 25534.34,
+"Brie-Tour de Croy": 27024.71,
+"Montlhéri-Tour de Croy": 17906.52
+},
+"page": "p. 523"
+},
+{
+"no": "No. 41",
+"section": "Paris to Bourges",
+"vertices": [
+"Brie",
+"Montlhéri",
+"Malvoisine"
+],
+"angles_printed": [
+"40 32 37.96",
+"65 18 40.77",
+"74 8 42.36"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.01",
+"sides_m": {
+"Brie-Montlhéri": 25534.34,
+"Brie-Malvoisine": 24117.78,
+"Montlhéri-Malvoisine": 17254.49
+},
+"page": "p. 523"
+},
+{
+"no": "No. 42",
+"section": "Paris to Bourges",
+"vertices": [
+"Montlhéri",
+"Malvoisine",
+"Lieursaint"
+],
+"angles_printed": [
+"49 34 22.62",
+"76 47 43.28",
+"53 37 55.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.7",
+"sides_m": {
+"Montlhéri-Malvoisine": 17254.49,
+"Montlhéri-Lieursaint": 20861.63,
+"Malvoisine-Lieursaint": 16311.81
+},
+"page": "p. 524"
+},
+{
+"no": "No. 43",
+"section": "Paris to Bourges",
+"vertices": [
+"Malvoisine",
+"Lieursaint",
+"Melun"
+],
+"angles_printed": [
+"40 36 56.81",
+"75 39 29.81",
+"63 43 33.79"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Malvoisine-Lieursaint": 16311.81,
+"Malvoisine-Melun": 17624.27,
+"Lieursaint-Melun": 11842.15
+},
+"page": "p. 524"
+},
+{
+"no": "No. 44",
+"section": "Paris to Bourges",
+"vertices": [
+"Montlhéri",
+"Malvoisine",
+"Torfou"
+],
+"angles_printed": [
+"55 10 0.10",
+"43 52 2.31",
+"80 57 54.79"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.43",
+"sides_m": {
+"Montlhéri-Malvoisine": 17254.49,
+"Montlhéri-Torfou": 12107.46,
+"Malvoisine-Torfou": 14340.74
+},
+"page": "p. 524"
+},
+{
+"no": "No. 45",
+"section": "Paris to Bourges",
+"vertices": [
+"Malvoisine",
+"Torfou",
+"Bruyère"
+],
+"angles_printed": [
+"21 15 12.46",
+"114 54 56.52",
+"43 49 51.32"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.3",
+"sides_m": {
+"Malvoisine-Torfou": 14340.74,
+"Malvoisine-Bruyère": 18780.39,
+"Torfou-Bruyère": 7506.41
+},
+"page": "p. 524"
+},
+{
+"no": "No. 46",
+"section": "Paris to Bourges",
+"vertices": [
+"Montlhéri",
+"Torfou",
+"St.-Yon"
+],
+"angles_printed": [
+"19 37 23.00",
+"58 19 54.00",
+"102 2 43.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Montlhéri-Torfou": 12107.46,
+"Montlhéri-St.-Yon": 10536.66,
+"Torfou-St.-Yon": 4157.59
+},
+"page": "p. 525"
+},
+{
+"no": "No. 47",
+"section": "Paris to Bourges",
+"vertices": [
+"Malvoisine",
+"Torfou",
+"Forêt"
+],
+"angles_printed": [
+"53 22 24.25",
+"81 36 49.23",
+"45 0 44.49"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Malvoisine-Torfou": 14340.74,
+"Malvoisine-Forêt": 20059.62,
+"Torfou-Forêt": 16272.7
+},
+"page": "p. 525"
+},
+{
+"no": "No. 48",
+"section": "Paris to Bourges",
+"vertices": [
+"Malvoisine",
+"Forêt",
+"Chapelle"
+],
+"angles_printed": [
+"70 51 38.40",
+"62 47 30.17",
+"46 20 53.32"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.18",
+"sides_m": {
+"Malvoisine-Forêt": 20059.62,
+"Malvoisine-Chapelle": 24656.37,
+"Forêt-Chapelle": 26191.57
+},
+"page": "p. 525"
+},
+{
+"no": "No. 49",
+"section": "Paris to Bourges",
+"vertices": [
+"Forêt",
+"Chapelle",
+"Pithiviers"
+],
+"angles_printed": [
+"68 36 0.17",
+"51 5 14.27",
+"60 18 48.59"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.45",
+"sides_m": {
+"Forêt-Chapelle": 26191.57,
+"Forêt-Pithiviers": 23458.74,
+"Chapelle-Pithiviers": 28070.1
+},
+"page": "p. 525"
+},
+{
+"no": "No. 50",
+"section": "Paris to Bourges",
+"vertices": [
+"Chapelle",
+"Pithiviers",
+"Bromeille"
+],
+"angles_printed": [
+"35 31 38.00",
+"29 55 18.00",
+"114 33 4.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Chapelle-Pithiviers": 28070.1,
+"Chapelle-Bromeille": 15393.51,
+"Pithiviers-Bromeille": 17932.5
+},
+"page": "p. 526"
+},
+{
+"no": "No. 51",
+"section": "Paris to Bourges",
+"vertices": [
+"Forêt",
+"Pithiviers",
+"Méréville"
+],
+"angles_printed": [
+"57 11 18.00",
+"30 40 20.00",
+"92 8 22.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Forêt-Pithiviers": 23458.74,
+"Forêt-Méréville": 11975.26,
+"Pithiviers-Méréville": 19729.8
+},
+"page": "p. 526"
+},
+{
+"no": "No. 52",
+"section": "Paris to Bourges",
+"vertices": [
+"Chapelle",
+"Pithiviers",
+"Boiscommun"
+],
+"angles_printed": [
+"31 58 53.92",
+"91 55 6.75",
+"56 6 2.48"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.31",
+"sides_m": {
+"Chapelle-Pithiviers": 28070.1,
+"Chapelle-Boiscommun": 33799.78,
+"Pithiviers-Boiscommun": 17911.86
+},
+"page": "p. 526"
+},
+{
+"no": "No. 53",
+"section": "Paris to Bourges",
+"vertices": [
+"Pithiviers",
+"Boiscommun",
+"Châtillon"
+],
+"angles_printed": [
+"31 53 1.65",
+"52 33 4.73",
+"95 33 51.37"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.34",
+"sides_m": {
+"Pithiviers-Boiscommun": 17911.86,
+"Pithiviers-Châtillon": 14287.56,
+"Boiscommun-Châtillon": 9505.86
+},
+"page": "p. 526"
+},
+{
+"no": "No. 54",
+"section": "Paris to Bourges",
+"vertices": [
+"Boiscommun",
+"Châtillon",
+"Châteauneuf"
+],
+"angles_printed": [
+"62 31 29.63",
+"93 0 16.56",
+"24 28 11.67"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.48",
+"sides_m": {
+"Boiscommun-Châtillon": 9505.86,
+"Boiscommun-Châteauneuf": 22917.36,
+"Châtillon-Châteauneuf": 20360.57
+},
+"page": "p. 527"
+},
+{
+"no": "No. 55",
+"section": "Paris to Bourges",
+"vertices": [
+"Châtillon",
+"Châteauneuf",
+"Orléans"
+],
+"angles_printed": [
+"50 28 6.71",
+"87 35 9.23",
+"41 56 44.94"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.21",
+"sides_m": {
+"Châtillon-Châteauneuf": 20360.57,
+"Châtillon-Orléans": 30433.42,
+"Châteauneuf-Orléans": 23493.36
+},
+"page": "p. 527"
+},
+{
+"no": "No. 56",
+"section": "Paris to Bourges",
+"vertices": [
+"Châteauneuf",
+"Orléans",
+"Vouzon"
+],
+"angles_printed": [
+"73 48 14.28",
+"58 27 25.75",
+"47 44 21.94"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.55",
+"sides_m": {
+"Châteauneuf-Orléans": 23493.36,
+"Châteauneuf-Vouzon": 27053.61,
+"Orléans-Vouzon": 30484.0
+},
+"page": "p. 527"
+},
+{
+"no": "No. 57",
+"section": "Paris to Bourges",
+"vertices": [
+"Orléans",
+"Vouzon",
+"Chaumont"
+],
+"angles_printed": [
+"22 7 35.05",
+"87 38 40.00",
+"70 13 45.89"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Orléans-Vouzon": 30484.0,
+"Orléans-Chaumont": 32366.09,
+"Vouzon-Chaumont": 12200.99
+},
+"page": "p. 527"
+},
+{
+"no": "No. 58",
+"section": "Paris to Bourges",
+"vertices": [
+"Vouzon",
+"Chaumont",
+"Soême"
+],
+"angles_printed": [
+"94 40 25.41",
+"58 19 4.89",
+"27 0 34.61"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.71",
+"sides_m": {
+"Vouzon-Chaumont": 12200.99,
+"Vouzon-Soême": 22862.7,
+"Chaumont-Soême": 26777.24
+},
+"page": "p. 528"
+},
+{
+"no": "No. 59",
+"section": "Paris to Bourges",
+"vertices": [
+"Vouzon",
+"Oison",
+"Châteauneuf"
+],
+"angles_printed": [
+"89 3 17.20",
+"34 37 43.60",
+"56 18 59.20"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Vouzon-Oison": 39615.29,
+"Vouzon-Châteauneuf": 27053.61,
+"Oison-Châteauneuf": 47601.57
+},
+"page": "p. 528"
+},
+{
+"no": "No. 60",
+"section": "Paris to Bourges",
+"vertices": [
+"Vouzon",
+"Oison",
+"Soême"
+],
+"angles_printed": [
+"40 53 7.50",
+"33 49 51.90",
+"105 17 0.60"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Vouzon-Oison": 39612.51,
+"Vouzon-Soême": 22862.7,
+"Oison-Soême": 26878.92
+},
+"page": "p. 528"
+},
+{
+"no": "No. 61",
+"section": "Paris to Bourges",
+"vertices": [
+"Vouzon",
+"Soême",
+"Ste.-Montaine"
+],
+"angles_printed": [
+"25 3 47.37",
+"94 42 18.86",
+"60 13 54.40"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.63",
+"sides_m": {
+"Vouzon-Soême": 22862.7,
+"Vouzon-Ste.-Montaine": 26249.53,
+"Soême-Ste.-Montaine": 11157.32
+},
+"page": "p. 529"
+},
+{
+"no": "No. 62",
+"section": "Paris to Bourges",
+"vertices": [
+"Soême",
+"Ste.-Montaine",
+"Ennordre"
+],
+"angles_printed": [
+"34 34 51.33",
+"95 54 58.12",
+"49 30 10.78"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Soême-Ste.-Montaine": 11157.32,
+"Soême-Ennordre": 14594.05,
+"Ste.-Montaine-Ennordre": 8327.49
+},
+"page": "p. 529"
+},
+{
+"no": "No. 63",
+"section": "Paris to Bourges",
+"vertices": [
+"Vouzon",
+"Soême",
+"Ennordre"
+],
+"angles_printed": [
+"19 23 8.03",
+"129 17 7.95",
+"31 19 45.74"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.6",
+"sides_m": {
+"Vouzon-Soême": 22861.62,
+"Vouzon-Ennordre": 34031.68,
+"Soême-Ennordre": 14594.05
+},
+"page": "p. 529"
+},
+{
+"no": "No. 64",
+"section": "Paris to Bourges",
+"vertices": [
+"Soême",
+"Ennordre",
+"Méri"
+],
+"angles_printed": [
+"35 7 26.45",
+"108 17 52.34",
+"36 34 40.09"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.5",
+"sides_m": {
+"Soême-Ennordre": 14594.05,
+"Soême-Méri": 23251.84,
+"Ennordre-Méri": 14090.4
+},
+"page": "p. 529"
+},
+{
+"no": "No. 65",
+"section": "Paris to Bourges",
+"vertices": [
+"Ennordre",
+"Méri",
+"Morogues"
+],
+"angles_printed": [
+"47 23 37.64",
+"99 42 6.96",
+"32 54 16.27"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Ennordre-Méri": 14090.4,
+"Ennordre-Morogues": 25566.77,
+"Méri-Morogues": 19090.76
+},
+"page": "p. 530"
+},
+{
+"no": "No. 66",
+"section": "Paris to Bourges",
+"vertices": [
+"Méri",
+"Morogues",
+"Bourges"
+],
+"angles_printed": [
+"77 55 22.78",
+"58 39 22.23",
+"43 25 17.61"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.11",
+"sides_m": {
+"Méri-Morogues": 19090.76,
+"Méri-Bourges": 23720.74,
+"Morogues-Bourges": 27159.38
+},
+"page": "p. 530"
+},
+{
+"no": "No. 67",
+"section": "Paris to Bourges",
+"vertices": [
+"Morogues",
+"Bourges",
+"Vasselai"
+],
+"angles_printed": [
+"15 21 24.50",
+"43 50 47.80",
+"120 47 47.70"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Morogues-Bourges": 27159.38,
+"Morogues-Vasselai": 21902.59,
+"Bourges-Vasselai": 8373.31
+},
+"page": "p. 530"
+},
+{
+"no": "No. 68",
+"section": "Paris to Bourges",
+"vertices": [
+"Les Ais",
+"Bourges",
+"Vasselai"
+],
+"angles_printed": [
+"26 23 16.00",
+"50 28 8.00",
+"103 8 36.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "—",
+"sides_m": {
+"Les Ais-Bourges": 18346.45,
+"Les Ais-Vasselai": 14530.88,
+"Bourges-Vasselai": 8373.31
+},
+"page": "p. 530"
+},
+{
+"no": "No. 69",
+"section": "Bourges to Rodez",
+"vertices": [
+"Morogues",
+"Bourges",
+"Dun"
+],
+"angles_printed": [
+"33 36 18.27",
+"110 27 12.64",
+"35 56 33.49"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.65",
+"sides_m": {
+"Morogues-Bourges": 27159.38,
+"Morogues-Dun": 43353.57,
+"Bourges-Dun": 25608.86
+},
+"page": "p. 531"
+},
+{
+"no": "No. 70",
+"section": "Bourges to Rodez",
+"vertices": [
+"Bourges",
+"Dun",
+"Morlac"
+],
+"angles_printed": [
+"40 27 27.32",
+"101 48 17.34",
+"37 44 19.53"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.72",
+"sides_m": {
+"Bourges-Dun": 25608.86,
+"Bourges-Morlac": 40955.8,
+"Dun-Morlac": 27149.56
+},
+"page": "p. 531"
+},
+{
+"no": "No. 71",
+"section": "Bourges to Rodez",
+"vertices": [
+"Dun",
+"Morlac",
+"Belvédère"
+],
+"angles_printed": [
+"41 17 14.39",
+"35 21 27.64",
+"103 21 21.61"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.74",
+"sides_m": {
+"Dun-Morlac": 27149.56,
+"Dun-Belvédère": 16147.46,
+"Morlac-Belvédère": 18412.08
+},
+"page": "p. 531"
+},
+{
+"no": "No. 72",
+"section": "Bourges to Rodez",
+"vertices": [
+"Morlac",
+"Belvédère",
+"Cullan"
+],
+"angles_printed": [
+"74 5 49.75",
+"55 25 2.31",
+"50 29 13.49"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.86",
+"sides_m": {
+"Morlac-Belvédère": 18412.08,
+"Morlac-Cullan": 19649.0,
+"Belvédère-Cullan": 22952.6
+},
+"page": "p. 531"
+},
+{
+"no": "No. 73",
+"section": "Bourges to Rodez",
+"vertices": [
+"Morlac",
+"Cullan",
+"St.-Saturnin"
+],
+"angles_printed": [
+"37 28 27.33",
+"92 36 35.19",
+"49 54 58.06"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.77",
+"sides_m": {
+"Morlac-Cullan": 19649.0,
+"Morlac-St.-Saturnin": 25654.9,
+"Cullan-St.-Saturnin": 15624.75
+},
+"page": "p. 532"
+},
+{
+"no": "No. 74",
+"section": "Bourges to Rodez",
+"vertices": [
+"Cullan",
+"St.-Saturnin",
+"Laage"
+],
+"angles_printed": [
+"60 16 9.44",
+"80 51 29.37",
+"38 52 23.51"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.84",
+"sides_m": {
+"Cullan-St.-Saturnin": 15624.75,
+"Cullan-Laage": 24579.95,
+"St.-Saturnin-Laage": 21618.96
+},
+"page": "p. 532"
+},
+{
+"no": "No. 75",
+"section": "Bourges to Rodez",
+"vertices": [
+"Cullan",
+"Laage",
+"Arpheuille"
+],
+"angles_printed": [
+"33 18 3.72",
+"114 54 55.29",
+"31 47 6.83"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.49",
+"sides_m": {
+"Cullan-Laage": 24579.95,
+"Cullan-Arpheuille": 42322.4,
+"Laage-Arpheuille": 25620.65
+},
+"page": "p. 532"
+},
+{
+"no": "No. 76",
+"section": "Bourges to Rodez",
+"vertices": [
+"Laage",
+"Arpheuille",
+"Sermur"
+],
+"angles_printed": [
+"56 19 32.67",
+"84 11 25.85",
+"39 29 2.94"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.15",
+"sides_m": {
+"Laage-Arpheuille": 25620.65,
+"Laage-Sermur": 40085.77,
+"Arpheuille-Sermur": 33531.69
+},
+"page": "p. 532"
+},
+{
+"no": "No. 77",
+"section": "Bourges to Rodez",
+"vertices": [
+"Laage",
+"Sermur",
+"Orgnat"
+],
+"angles_printed": [
+"42 53 42.05",
+"50 27 50.45",
+"86 38 31.98"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.14",
+"sides_m": {
+"Laage-Sermur": 40085.77,
+"Laage-Orgnat": 30968.14,
+"Sermur-Orgnat": 27331.39
+},
+"page": "p. 533"
+},
+{
+"no": "No. 78",
+"section": "Bourges to Rodez",
+"vertices": [
+"Laage",
+"Orgnat",
+"Évaux"
+],
+"angles_printed": [
+"61 12 38.73",
+"38 0 40.10",
+"80 46 45.06"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.32",
+"sides_m": {
+"Laage-Orgnat": 30968.14,
+"Laage-Évaux": 19320.15,
+"Orgnat-Évaux": 27495.62
+},
+"page": "p. 533"
+},
+{
+"no": "No. 79",
+"section": "Bourges to Rodez",
+"vertices": [
+"Sermur",
+"Orgnat",
+"Bordes"
+],
+"angles_printed": [
+"62 7 48.09",
+"59 1 41.35",
+"58 50 32.33"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.65",
+"sides_m": {
+"Sermur-Orgnat": 27331.39,
+"Sermur-Bordes": 27384.84,
+"Orgnat-Bordes": 28234.11
+},
+"page": "p. 533"
+},
+{
+"no": "No. 80",
+"section": "Bourges to Rodez",
+"vertices": [
+"Sermur",
+"Bordes",
+"Lafagitière"
+],
+"angles_printed": [
+"33 45 51.80",
+"80 3 30.62",
+"66 10 37.49"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.14",
+"sides_m": {
+"Sermur-Bordes": 27384.84,
+"Sermur-Lafagitière": 29485.9,
+"Bordes-Lafagitière": 16637.47
+},
+"page": "p. 533"
+},
+{
+"no": "No. 81",
+"section": "Bourges to Rodez",
+"vertices": [
+"Sermur",
+"Lafagitière",
+"Hermant"
+],
+"angles_printed": [
+"52 5 48.37",
+"58 48 46.96",
+"69 5 28.23"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.59",
+"sides_m": {
+"Sermur-Lafagitière": 29485.9,
+"Sermur-Hermant": 27002.77,
+"Lafagitière-Hermant": 24905.84
+},
+"page": "p. 534"
+},
+{
+"no": "No. 82",
+"section": "Bourges to Rodez",
+"vertices": [
+"Lafagitière",
+"Hermant",
+"Bort"
+],
+"angles_printed": [
+"69 20 48.51",
+"75 18 46.00",
+"35 20 29.07"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.46",
+"sides_m": {
+"Lafagitière-Hermant": 24905.84,
+"Lafagitière-Bort": 41649.75,
+"Hermant-Bort": 40289.48
+},
+"page": "p. 534"
+},
+{
+"no": "No. 83",
+"section": "Bourges to Rodez",
+"vertices": [
+"Lafagitière",
+"Bort",
+"Meimac"
+],
+"angles_printed": [
+"49 57 51.44",
+"30 56 10.12",
+"99 5 59.45"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.75",
+"sides_m": {
+"Lafagitière-Bort": 41649.75,
+"Lafagitière-Meimac": 21684.25,
+"Bort-Meimac": 32295.27
+},
+"page": "p. 534"
+},
+{
+"no": "No. 84",
+"section": "Bourges to Rodez",
+"vertices": [
+"Bort",
+"Meimac",
+"Aubassin"
+],
+"angles_printed": [
+"80 5 59.13",
+"52 5 36.17",
+"47 48 27.99"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.76",
+"sides_m": {
+"Bort-Meimac": 32295.27,
+"Bort-Aubassin": 34392.71,
+"Meimac-Aubassin": 42940.56
+},
+"page": "p. 534"
+},
+{
+"no": "No. 85",
+"section": "Bourges to Rodez",
+"vertices": [
+"Bort",
+"Aubassin",
+"Violan"
+],
+"angles_printed": [
+"65 4 1.92",
+"53 45 12.53",
+"61 10 49.16"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.49",
+"sides_m": {
+"Bort-Aubassin": 34392.71,
+"Bort-Violan": 31658.16,
+"Aubassin-Violan": 35596.34
+},
+"page": "p. 535"
+},
+{
+"no": "No. 86",
+"section": "Bourges to Rodez",
+"vertices": [
+"Violan",
+"Aubassin",
+"Bastide"
+],
+"angles_printed": [
+"51 10 11.31",
+"83 15 22.17",
+"45 34 29.57"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.48",
+"sides_m": {
+"Violan-Aubassin": 35596.34,
+"Violan-Bastide": 49498.59,
+"Aubassin-Bastide": 38828.3
+},
+"page": "p. 535"
+},
+{
+"no": "No. 87",
+"section": "Bourges to Rodez",
+"vertices": [
+"Violan",
+"Bastide",
+"Montsalvy"
+],
+"angles_printed": [
+"40 19 25.95",
+"65 18 18.38",
+"74 22 20.50"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.79",
+"sides_m": {
+"Violan-Bastide": 49498.59,
+"Violan-Montsalvy": 46697.95,
+"Bastide-Montsalvy": 33260.23
+},
+"page": "p. 535"
+},
+{
+"no": "No. 88",
+"section": "Bourges to Rodez",
+"vertices": [
+"Bastide",
+"Montsalvy",
+"Rieupeiroux"
+],
+"angles_printed": [
+"57 30 3.40",
+"87 43 24.06",
+"34 46 35.03"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.15",
+"sides_m": {
+"Bastide-Montsalvy": 33260.23,
+"Bastide-Rieupeiroux": 58267.19,
+"Montsalvy-Rieupeiroux": 49181.27
+},
+"page": "p. 535"
+},
+{
+"no": "No. 89",
+"section": "Bourges to Rodez",
+"vertices": [
+"Montsalvy",
+"Rieupeiroux",
+"Rodez"
+],
+"angles_printed": [
+"34 12 36.00",
+"56 0 3.72",
+"89 47 22.81"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.86",
+"sides_m": {
+"Montsalvy-Rieupeiroux": 49181.27,
+"Montsalvy-Rodez": 40773.78,
+"Rieupeiroux-Rodez": 27651.09
+},
+"page": "p. 536"
+},
+{
+"no": "No. 90",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Rieupeiroux",
+"Rodez",
+"Lagaste"
+],
+"angles_printed": [
+"40 1 11.85",
+"94 21 13.77",
+"45 37 38.52"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.74",
+"sides_m": {
+"Rieupeiroux-Rodez": 27651.09,
+"Rieupeiroux-Lagaste": 38571.95,
+"Rodez-Lagaste": 24875.44
+},
+"page": "p. 536"
+},
+{
+"no": "No. 91",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Rieupeiroux",
+"Lagaste",
+"St.-Georges"
+],
+"angles_printed": [
+"52 4 11.20",
+"56 49 38.53",
+"71 6 15.16"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.63",
+"sides_m": {
+"Rieupeiroux-Lagaste": 38571.95,
+"Rieupeiroux-St.-Georges": 34124.64,
+"Lagaste-St.-Georges": 32156.87
+},
+"page": "p. 536"
+},
+{
+"no": "No. 92",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Lagaste",
+"St.-Georges",
+"Cambatjou"
+],
+"angles_printed": [
+"53 18 31.18",
+"60 3 57.64",
+"66 37 34.07"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.0",
+"sides_m": {
+"Lagaste-St.-Georges": 32156.87,
+"Lagaste-Cambatjou": 30358.5,
+"St.-Georges-Cambatjou": 28090.7
+},
+"page": "p. 536"
+},
+{
+"no": "No. 93",
+"section": "Rodez to Perpignan",
+"vertices": [
+"St.-Georges",
+"Cambatjou",
+"Montredon"
+],
+"angles_printed": [
+"49 43 15.94",
+"71 15 30.57",
+"59 1 16.87"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"St.-Georges-Cambatjou": 28090.7,
+"St.-Georges-Montredon": 31027.03,
+"Cambatjou-Montredon": 24996.0
+},
+"page": "p. 537"
+},
+{
+"no": "No. 94",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Cambatjou",
+"Montredon",
+"Montalet"
+],
+"angles_printed": [
+"90 17 12.18",
+"44 49 48.17",
+"44 53 3.97"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.58",
+"sides_m": {
+"Cambatjou-Montredon": 24996.0,
+"Cambatjou-Montalet": 24972.16,
+"Montredon-Montalet": 35421.0
+},
+"page": "p. 537"
+},
+{
+"no": "No. 95",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Montredon",
+"Montalet",
+"St.-Pons"
+],
+"angles_printed": [
+"24 58 28.09",
+"96 19 49.63",
+"58 41 45.70"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.57",
+"sides_m": {
+"Montredon-Montalet": 35421.0,
+"Montredon-St.-Pons": 41203.44,
+"Montalet-St.-Pons": 17503.19
+},
+"page": "p. 537"
+},
+{
+"no": "No. 96",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Montredon",
+"St.-Pons",
+"Nore"
+],
+"angles_printed": [
+"36 8 25.28",
+"61 23 36.56",
+"82 28 0.91"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.24",
+"sides_m": {
+"Montredon-St.-Pons": 41203.44,
+"Montredon-Nore": 36488.53,
+"St.-Pons-Nore": 24511.78
+},
+"page": "p. 537"
+},
+{
+"no": "No. 97",
+"section": "Rodez to Perpignan",
+"vertices": [
+"St.-Pons",
+"Nore",
+"Alaric"
+],
+"angles_printed": [
+"51 22 12.48",
+"93 47 2.47",
+"34 50 49.42"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.06",
+"sides_m": {
+"St.-Pons-Nore": 24511.78,
+"St.-Pons-Alaric": 42805.6,
+"Nore-Alaric": 33512.39
+},
+"page": "p. 538"
+},
+{
+"no": "No. 98",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Nore",
+"Alaric",
+"Carcassonne"
+],
+"angles_printed": [
+"45 2 10.79",
+"48 8 53.59",
+"86 48 57.80"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.5",
+"sides_m": {
+"Nore-Alaric": 33512.39,
+"Nore-Carcassonne": 25001.0,
+"Alaric-Carcassonne": 23748.44
+},
+"page": "p. 538"
+},
+{
+"no": "No. 99",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Alaric",
+"Carcassonne",
+"Bugarach"
+],
+"angles_printed": [
+"75 30 28.68",
+"68 25 46.89",
+"36 3 46.07"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.19",
+"sides_m": {
+"Alaric-Carcassonne": 23748.44,
+"Alaric-Bugarach": 37517.22,
+"Carcassonne-Bugarach": 39058.94
+},
+"page": "p. 538"
+},
+{
+"no": "No. 100",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Alaric",
+"Bugarach",
+"Tauch"
+],
+"angles_printed": [
+"41 53 53.48",
+"45 21 2.69",
+"92 45 6.05"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.7",
+"sides_m": {
+"Alaric-Bugarach": 37517.22,
+"Alaric-Tauch": 26721.3,
+"Bugarach-Tauch": 25083.16
+},
+"page": "p. 538"
+},
+{
+"no": "No. 101",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Bugarach",
+"Tauch",
+"Forceral"
+],
+"angles_printed": [
+"41 57 27.18",
+"82 52 31.98",
+"55 10 3.33"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.27",
+"sides_m": {
+"Bugarach-Tauch": 25083.16,
+"Bugarach-Forceral": 30322.55,
+"Tauch-Forceral": 20430.71
+},
+"page": "p. 539"
+},
+{
+"no": "No. 102",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Tauch",
+"Forceral",
+"Espira"
+],
+"angles_printed": [
+"41 53 40.46",
+"41 29 48.41",
+"96 36 31.27"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.48",
+"sides_m": {
+"Tauch-Forceral": 20430.71,
+"Tauch-Espira": 13627.49,
+"Forceral-Espira": 13734.11
+},
+"page": "p. 539"
+},
+{
+"no": "No. 103",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Forceral",
+"Espira",
+"Vernet"
+],
+"angles_printed": [
+"55 32 44.55",
+"67 56 9.44",
+"56 31 6.51"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Forceral-Espira": 13734.11,
+"Forceral-Vernet": 15260.57,
+"Espira-Vernet": 13577.91
+},
+"page": "p. 539"
+},
+{
+"no": "No. 104",
+"section": "Rodez to Perpignan",
+"vertices": [
+"Espira",
+"Vernet",
+"Salces"
+],
+"angles_printed": [
+"57 45 19.01",
+"43 25 33.74",
+"78 49 7.53"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.28",
+"sides_m": {
+"Espira-Vernet": 13577.91,
+"Espira-Salces": 9514.28,
+"Vernet-Salces": 11706.08
+},
+"page": "p. 539"
+},
+{
+"no": "No. 105",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Bugarach",
+"Forceral",
+"Estella"
+],
+"angles_printed": [
+"39 44 57.61",
+"93 8 41.22",
+"47 6 23.33"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.01",
+"sides_m": {
+"Bugarach-Forceral": 30322.55,
+"Bugarach-Estella": 41327.02,
+"Forceral-Estella": 26465.48
+},
+"page": "p. 540"
+},
+{
+"no": "No. 106",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Forceral",
+"Estella",
+"Camellas"
+],
+"angles_printed": [
+"45 24 18.30",
+"82 59 3.83",
+"51 36 41.61"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.59",
+"sides_m": {
+"Forceral-Estella": 26465.48,
+"Forceral-Camellas": 33512.13,
+"Estella-Camellas": 24043.49
+},
+"page": "p. 540"
+},
+{
+"no": "No. 107",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Estella",
+"Camellas",
+"N.-D.-du-Mont"
+],
+"angles_printed": [
+"46 9 21.64",
+"83 36 45.72",
+"50 13 53.39"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.36",
+"sides_m": {
+"Estella-Camellas": 24043.49,
+"Estella-N.-D.-du-Mont": 31086.6,
+"Camellas-N.-D.-du-Mont": 22560.57
+},
+"page": "p. 540"
+},
+{
+"no": "No. 108",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Estella",
+"N.-D.-du-Mont",
+"Secalm"
+],
+"angles_printed": [
+"41 30 28.82",
+"95 29 6.37",
+"43 0 31.14"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.37",
+"sides_m": {
+"Estella-N.-D.-du-Mont": 31086.6,
+"Estella-Secalm": 45366.12,
+"N.-D.-du-Mont-Secalm": 30203.17
+},
+"page": "p. 540"
+},
+{
+"no": "No. 109",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"N.-D.-du-Mont",
+"Secalm",
+"Roca"
+],
+"angles_printed": [
+"56 4 9.74",
+"42 47 36.53",
+"81 8 14.90"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.32",
+"sides_m": {
+"N.-D.-du-Mont-Secalm": 30203.17,
+"N.-D.-du-Mont-Roca": 20766.66,
+"Secalm-Roca": 25362.78
+},
+"page": "p. 541"
+},
+{
+"no": "No. 110",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Secalm",
+"Roca",
+"Matagalls"
+],
+"angles_printed": [
+"77 26 11.49",
+"62 40 53.12",
+"39 52 58.20"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.2",
+"sides_m": {
+"Secalm-Roca": 25362.78,
+"Secalm-Matagalls": 35142.55,
+"Roca-Matagalls": 38607.04
+},
+"page": "p. 541"
+},
+{
+"no": "No. 111",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Secalm",
+"Matagalls",
+"Rodos"
+],
+"angles_printed": [
+"34 53 7.75",
+"78 42 53.73",
+"66 24 1.00"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.92",
+"sides_m": {
+"Secalm-Matagalls": 35142.55,
+"Secalm-Rodos": 37608.53,
+"Matagalls-Rodos": 21933.72
+},
+"page": "p. 541"
+},
+{
+"no": "No. 112",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Matagalls",
+"Rodos",
+"Matas"
+],
+"angles_printed": [
+"85 56 48.53",
+"60 34 7.56",
+"33 29 6.66"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.92",
+"sides_m": {
+"Matagalls-Rodos": 21933.72,
+"Matagalls-Matas": 34624.67,
+"Rodos-Matas": 39655.89
+},
+"page": "p. 541"
+},
+{
+"no": "No. 113",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Rodos",
+"Matas",
+"Mont-Serrat"
+],
+"angles_printed": [
+"61 32 53.81",
+"56 38 54.78",
+"61 48 18.38"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.32",
+"sides_m": {
+"Rodos-Matas": 39655.89,
+"Rodos-Mont-Serrat": 37584.66,
+"Matas-Mont-Serrat": 39560.2
+},
+"page": "p. 542"
+},
+{
+"no": "No. 114",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Matas",
+"Mont-Serrat",
+"Valvidrera"
+],
+"angles_printed": [
+"49 35 51.64",
+"27 25 5.38",
+"102 59 3.04"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"Matas-Mont-Serrat": 39560.2,
+"Matas-Valvidrera": 18694.71,
+"Mont-Serrat-Valvidrera": 30916.02
+},
+"page": "p. 542"
+},
+{
+"no": "No. 115",
+"section": "Perpignan to Barcelona",
+"vertices": [
+"Matas",
+"Valvidrera",
+"Montjouy"
+],
+"angles_printed": [
+"28 30 5.60",
+"73 5 1.38",
+"78 24 55.39"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.41",
+"sides_m": {
+"Matas-Valvidrera": 18694.71,
+"Matas-Montjouy": 18257.72,
+"Valvidrera-Montjouy": 9106.23
+},
+"page": "p. 542"
+}
+]
+},
+"bases": [
+{
+"id": "melun_base",
+"type": "base",
+"survey": "france_delambre_mechain_1806",
+"name": "Melun base",
+"country": "France",
+"ends": [
+{
+"name": "Lieursaint",
+"lat": 48.629226,
+"lon": 2.555071
+},
+{
+"name": "Melun",
+"lat": 48.544612,
+"lon": 2.652536
+}
+],
+"length_printed": "6075.900069 toises",
+"length_m": 11842.15,
+"apparatus": "Platinum rulers",
+"dates": "",
+"reductions": "reduced to sea level and to one temperature",
+"pages": "Discours préliminaire, p. 93"
+},
+{
+"id": "perpignan_base",
+"type": "base",
+"survey": "france_delambre_mechain_1806",
+"name": "Perpignan base",
+"country": "France",
+"ends": [
+{
+"name": "Vernet",
+"lat": 42.721479,
+"lon": 2.883636
+},
+{
+"name": "Salces",
+"lat": 42.824366,
+"lon": 2.914547
+}
+],
+"length_printed": "6006.247848 toises",
+"length_m": 11706.395,
+"apparatus": "Platinum rulers",
+"dates": "",
+"reductions": "reduced to sea level and to one temperature",
+"pages": "Discours préliminaire, p. 93"
+}
+]
+}

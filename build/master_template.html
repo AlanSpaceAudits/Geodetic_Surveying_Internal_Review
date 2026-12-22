@@ -90,7 +90,7 @@ html{font-size:clamp(16px,calc(8px + .5vw),30px)}
  <label>Tiers<span><label class="chk"><input autocomplete="off" type="checkbox" class="ti" value="A" checked>A</label><label class="chk"><input autocomplete="off" type="checkbox" class="ti" value="B" checked>B</label><label class="chk"><input autocomplete="off" type="checkbox" class="ti" value="C" checked>C</label></span></label>
  <label class="ph w">Sort the triangles by<select autocomplete="off" id="so"></select></label>
  <label class="chk w"><input autocomplete="off" type="checkbox" id="uo" checked> only triangles with an observed sum</label>
- <label>Angles from<select autocomplete="off" id="as"><option value="">any</option><option value="P">printed</option><option value="L">printed, sea-level reduced</option><option value="D">difference of directions</option><option value="R">printed correction removed</option><option value="S">only the sum recovered</option></select></label>
+ <label>Angles from<select autocomplete="off" id="as"><option value="">any</option><option value="P">printed</option><option value="L">printed, sea-level reduced</option><option value="H">reduced to the horizon</option><option value="D">difference of directions</option><option value="R">printed correction removed</option><option value="S">only the sum recovered</option></select></label>
  <div style="display:flex;flex-direction:column;gap:0.25rem" class="w"><button data-sort="area">Largest area first</button><button data-sort="afa">Largest change first</button></div>
  <label class="w">Search<input autocomplete="off" type="text" id="q" placeholder="station or survey"></label>
 </div></details>
@@ -121,7 +121,7 @@ html{font-size:clamp(16px,calc(8px + .5vw),30px)}
 <script>
 const D=%DATA%,S=D.s;
 // rows: [si,id,v,ang,area,tier,raw,sl,fa,se,diff,use,why,page]
-const T=D.r.map(r=>({si:r[0],id:r[1],v:r[2],ang:r[3],area:r[4],tier:r[5],raw:r[6],sl:r[7],fa:r[8],se:r[9],diff:r[10],use:r[11],why:r[12],page:r[13],src:r[14],how:r[15],pc:r[16],nt:r[17],pr:r[18],img:r[19],box:r[20],apa:r[21],cp:r[22]}));
+const T=D.r.map(r=>({si:r[0],id:r[1],v:r[2],ang:r[3],area:r[4],tier:r[5],raw:r[6],sl:r[7],fa:r[8],se:r[9],diff:r[10],use:r[11],why:r[12],page:r[13],src:r[14],how:r[15],pc:r[16],nt:r[17],pr:r[18],img:r[19],box:r[20],apa:r[21],cp:r[22],more:r[23]||[]}));
 const K0=206264.806/6371**2, TW={A:1,B:.5,C:.25};
 // sigma per survey: 1.4826 MAD of residuals from the survey's own one-parameter fit
 const SIG=S.map((s,si)=>{const u=T.filter(t=>t.si==si&&t.use&&t.area>0);if(u.length<3)return null;
@@ -147,7 +147,7 @@ const pfmt=p=>p==null?"":p<1e-12?"< 10⁻¹²":p<0.001?p.toExponential(1):p.toFi
 let SORT={k:"area",d:-1},PIN=null;
 const W={st:170,id:70,vs:210,ang:150,src:110,pc:80,area:80,tier:44,raw:90,sl:80,fa:80,se:90,diff:100,z:70,snr:56,page:120,why:180};
 const PH=matchMedia("(max-width:760px)");let LIM=0;
-const SRC={P:"printed",L:"printed, sea-level reduced",D:"difference of directions",R:"printed correction removed",S:"only the sum recovered","":""};
+const SRC={P:"printed",L:"printed, sea-level reduced",H:"reduced to the horizon",D:"difference of directions",R:"printed correction removed",S:"only the sum recovered","":""};
 const COLS=[["st","Survey",1],["id","No.",1],["vs","Triangle",1],["ang","Measured angles",1],["src","Angles from",1],["area","Area km²"],["tier","Tier"],["raw","Observed excess ″"],["sl","Sea-level red. ″"],["fa","Change needed ″"],["pc","Change printed ″"],["se","Computed excess ″"],["diff","Observed − computed ″"],["z","z = obs ÷ σ"],["snr","SNR"],["page","Page",1],["why","Not used because",1]];
 let CO=false;function filt(){const sel=new Set([...sv.selectedOptions].map(o=>+o.value)),fa=num("fa")||0,dd=num("dd")||0,sg=document.getElementById("sg").value,ox=num("ox"),cx=num("cx"),snr=num("snr")||0,
  ti=new Set([...document.querySelectorAll(".ti:checked")].map(x=>x.value)),uo=document.getElementById("uo").checked,q=document.getElementById("q").value.toLowerCase(),as=document.getElementById("as").value;
@@ -223,7 +223,8 @@ const EV={sp4:{tab:"Closing errors, p. 613",img:"us39n/schott1900_p613_closing_e
  sp7:{tab:"Statistics, p. 235",img:"us_eastern_oblique_arc/schott1902_p235_statistics.webp",box:[[.18,.19,.83,.22],[.18,.42,.83,.434]],cap:"The count includes triangles with two measured angles. The mean error of the northeastern boundary section, ±0.74″, follows from its 10 triangles with three measured angles.",apa:A7+" p. 235."},
  d513:{tab:"Asterisk, p. 513",img:"france_meridian_delambre/1806_Delambre_v1_p513_tableau_triangles.webp",box:[[.1,.453,.475,.475],[.08,.765,.78,.82]],cap:"The asterisk marks a computed angle. A triangle with one has no “sum of errors” line. Triangle 2 serves only to find one distance.",apa:AD+" p. 513."},
  d516:{tab:"Computed angles, p. 516",img:"france_meridian_delambre/1806_Delambre_v1_p516_tableau_triangles.webp",box:[[.235,.805,.925,.842]],cap:"Except for two angles at Beauquêne, no computed angle enters into the calculation of the meridian.",apa:AD+" p. 516."}};
-const EVS={us39n:["sp4"],us_eastern_oblique_arc:["sp7"],france_meridian_delambre:["d513","d516"]};
+EV.j79={tab:"Italic names, p. 79",img:"java_oudemans_1895/p079.webp",box:[[.1,.93,.74,.965]],cap:"“Where the name of the triangle point is in italics, the angle is derived.” (translated from German)",apa:"Oudemans, J.A.C. (1895) Die Triangulation von Java, Vierte Abtheilung: Das primäre Dreiecknetz. Haag: Martinus Nijhoff. p. 79."};
+const EVS={java_oudemans_1895:["j79"],us39n:["sp4"],us_eastern_oblique_arc:["sp7"],france_delambre_mechain_1806:["d513","d516"]};
 const pgs=document.getElementById("pgs"),pgi=document.getElementById("pgi");let PZ=1,PB=null,RESEL=null;
 function pz(z){const cx=(pgs.scrollLeft+pgs.clientWidth/2)/(pgi.offsetWidth||1),cy=(pgs.scrollTop+pgs.clientHeight/2)/(pgi.offsetHeight||1);PZ=Math.max(.5,Math.min(4,z));pgi.style.width=100*PZ+"%";pgs.scrollLeft=cx*pgi.offsetWidth-pgs.clientWidth/2;pgs.scrollTop=cy*pgi.offsetHeight-pgs.clientHeight/2}
 function center(){if(!PB)return;pgs.scrollTop=(PB[1]+PB[3])/2*pgi.offsetHeight-pgs.clientHeight/2;pgs.scrollLeft=(PB[0]+PB[2])/2*pgi.offsetWidth-pgs.clientWidth/2}
@@ -235,7 +236,8 @@ function page(L,i){const p=L[i],t=document.getElementById("pgt");PB=p.box[0]||nu
  pgi.innerHTML=p.img?`<img alt="${E(p.tab)}" src="sim/img/${encodeURI(p.img)}">`+p.box.map(b=>`<div class="hl" style="left:${100*b[0]}%;top:${100*b[1]}%;width:${100*(b[2]-b[0])}%;height:${100*(b[3]-b[1])}%"></div>`).join(""):"";
  const im=pgi.querySelector("img");if(im)im.complete?center():im.onload=center}
 function pages(t){const cl=t.cp&&S[t.si].id=="us39n"?D.cl[+t.id.split("-")[0]-1]:null;
- page([{tab:"Triangle table",img:t.img,box:t.box?[t.box]:[],apa:(D.apa[t.apa]||"")+" "+(/^(p\.|T\.)/.test(t.page)?t.page+".":(t.page.match(/pp?\. .*/)||[""])[0]+"."),cap:(t.box?`Marked: triangle ${t.id}, ${t.vs}.`:`Triangle ${t.id}, ${t.vs}, is on this page.`)+(t.cp?" One angle is computed, not measured.":"")},
+ page([{tab:t.box&&t.box[0].length?t.v[0]:"Triangle table",img:t.img,box:t.box?(t.box[0].length?t.box:[t.box]):[],apa:(D.apa[t.apa]||"")+" "+(/^(p\.|T\.)/.test(t.page)?t.page+".":(t.page.match(/pp?\. .*/)||[""])[0]+"."),cap:(t.box?`Marked: triangle ${t.id}, ${t.vs}.`:`Triangle ${t.id}, ${t.vs}, is on this page.`)+(t.cp?" "+t.why[0].toUpperCase()+t.why.slice(1)+".":"")},
+  ...t.more.map(m=>({tab:m[0],img:m[1],box:m[2],cap:m[3],apa:(D.apa[t.apa]||"")+" "+m[4]})),
   ...(t.cp?EVS[S[t.si].id]||[]:[]).map(k=>k=="sp4"&&cl?{...EV.sp4,cap:`${cl[0]}: ${cl[1]} triangles in the triangle table, ${cl[2]} of them with a computed angle. The closing-error table counts ${cl[3]}.`}:EV[k])],0)}
 pgi.onclick=e=>{const b=pgi.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;pz(PZ>=2?1:2.2);pgs.scrollLeft=x*pgi.offsetWidth-pgs.clientWidth/2;pgs.scrollTop=y*pgi.offsetHeight-pgs.clientHeight/2};
 document.querySelectorAll("[data-ev]").forEach(b=>b.onclick=()=>{const v=EV[b.dataset.ev],f=document.getElementById("mf");f.classList.remove("vp");f.classList.add("nomap");document.getElementById("mt").textContent=b.textContent.startsWith("p.")?"Delambre & Méchain (1806), p. 516":b.textContent;document.getElementById("mw").classList.add("on");page([v],0)});
@@ -281,13 +283,13 @@ function openMap(t){const sid=S[t.si].id,ch=D.ch[sid]||[];const me=ch.find(c=>c.
    const nm=mk("text",{class:"mlab","data-fs":13,x:x+dx/L*0.0001,y:y+dy/L*0.0001,"text-anchor":dx<0?"end":"start","dominant-baseline":dy<0?"auto":"hanging"});nm.textContent=n;nm.dataset.off=JSON.stringify([dx/L,dy/L]);gx.appendChild(nm);
    const ri=row&&row.use?row.v.indexOf(n):-1,av=ri<0?c.a[i]:row.ang[ri],comp=String(av||"").includes("..");
    const an=mk("text",{class:"mlab "+(comp?"mcomp":"mang"),"data-fs":comp?12.5:11.5,x:x-dx*0.22,y:y-dy*0.22,"text-anchor":"middle"});
-   an.textContent=comp?"computed: "+String(av).replace(/\s*\.+\s*$/,"").replace(/^\s*(\d+)\s+(\d+)\s*$/,"$1° $2′ (not measured)"):String(av||"").replace(/^\s*(\d+)\s+(\d+)\s+([\d.,]+)\s*$/,"$1° $2′ $3″");gx.appendChild(an);
+   an.textContent=comp?"computed: "+String(av).replace(/\s*\.+\s*$/,"").replace(/^\s*(\d+)\s+(\d+)\s*$/,"$1° $2′")+" (not measured)":String(av||"").replace(/^\s*(\d+)\s+(\d+)\s+([\d.,]+)\s*$/,"$1° $2′ $3″");gx.appendChild(an);
    if(comp)gx.appendChild(mk("circle",{class:"ccirc",cx:x,cy:y,r:.0001,"data-rp":14}))});
   for(const [a,b,m,fa,fb] of c.s){const ia=c.n.indexOf(a),ib=c.n.indexOf(b);if(ia<0||ib<0)continue;const [x1,y1]=MP(c.ll[ia]),[x2,y2]=MP(c.ll[ib]),[cx,cy]=MP(cen);
    const mx=(x1+x2)/2,my=(y1+y2)/2,ox=mx-cx,oy=my-cy,L=Math.hypot(ox,oy)||1;const tx=mk("text",{class:"mlab mside","data-fs":12,x:mx+ox*0.12,y:my+oy*0.12,"text-anchor":"middle"});
    tx.textContent=(m/1000).toLocaleString("en",{maximumFractionDigits:3})+" km";gx.appendChild(tx);
    if(fa===false||fb===false){const t2=mk("text",{class:"mlab mone","data-fs":11,x:mx+ox*0.12,y:my+oy*0.12,"text-anchor":"middle","data-dy":14});t2.textContent="sighted from "+(fa===false?b:a)+" only";gx.appendChild(t2)}}
-  if(row)pages(row);const r=row||{};document.getElementById("mi").innerHTML=`<b>Triangle ${E(c.id)}</b>: ${c.n.map(E).join(", ")} · area ${r.area!=null?r.area.toLocaleString("en"):"–"} km² · ${r.raw==null||!r.use?`<b>no observed excess</b>${r.why?": "+E(r.why):""} · computed ${f3(r.se)}″`:`observed excess <b>${f3(r.raw)}″</b> · computed ${f3(r.se)}″ · observed − computed ${fs(r.diff)}″ · change needed ${fs(r.fa)}″`}${r.pc!=null?` · change printed ${fs(r.pc)}″`:""}${r.z!=null?" · z = "+r.z.toFixed(2):""} · ${E(r.page||"")}${r.how?`<br><b>Angles:</b> ${E(r.how)}`:""}${r.pr?` <b>As printed:</b> ${r.pr.map(E).join(" · ")}.`:""}${r.nt?` <span class="nt">† ${E(r.nt)}</span>`:""}<span class="sub"> · sides measured between stations on the map: ${c.s.map(([a,b,m])=>{const ia=c.n.indexOf(a),ib=c.n.indexOf(b);return ia<0||ib<0?"":(hv(c.ll[ia],c.ll[ib])).toFixed(2)+" km"}).filter(Boolean).join(", ")}</span>`;
+  if(row)pages(row);const r=row||{};document.getElementById("mi").innerHTML=`<b>Triangle ${E(c.id)}</b>: ${c.n.map(E).join(", ")} · area ${r.area!=null?r.area.toLocaleString("en"):"–"} km² · ${r.raw==null||!r.use?`<b>no observed excess</b>${r.why?": "+E(r.why):""}${r.se==null?"":` · computed ${f3(r.se)}″`}`:`observed excess <b>${f3(r.raw)}″</b> · computed ${f3(r.se)}″ · observed − computed ${fs(r.diff)}″ · change needed ${fs(r.fa)}″`}${r.pc!=null?` · change printed ${fs(r.pc)}″`:""}${r.z!=null?" · z = "+r.z.toFixed(2):""} · ${E(r.page||"")}${r.how?`<br><b>Angles:</b> ${E(r.how)}`:""}${r.pr?` <b>As printed:</b> ${r.pr.map(E).join(" · ")}.`:""}${r.nt?` <span class="nt">† ${E(r.nt)}</span>`:""}<span class="sub"> · sides measured between stations on the map: ${c.s.map(([a,b,m])=>{const ia=c.n.indexOf(a),ib=c.n.indexOf(b);return ia<0||ib<0?"":(hv(c.ll[ia],c.ll[ib])).toFixed(2)+" km"}).filter(Boolean).join(", ")}</span>`;
   fit(c.ll,PH.matches?1.7:3.2);
   // push names outward by a few pixels at the current scale
   const rr=ms.getBoundingClientRect(),u=Math.max(MVB[2]/rr.width,MVB[3]/rr.height);gx.querySelectorAll("text[data-off]").forEach(tn=>{const [ox,oy]=JSON.parse(tn.dataset.off);tn.setAttribute("x",+tn.getAttribute("x")+ox*8*u);tn.setAttribute("y",+tn.getAttribute("y")+oy*8*u)})}

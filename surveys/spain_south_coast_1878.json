@@ -1,0 +1,2551 @@
+{
+"id": "spain_south_coast_1878",
+"title": "Spain, chain of the south coast",
+"years": "1863 to 1872 (published 1878)",
+"region": "Spain and Portugal, from the Algarve to Almería, 36.5 to 37.5 N",
+"summary": "The first-order chain along the south coast. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Ahillo",
+"Parapanda",
+"Sierra-Gorda"
+],
+"ang": [
+"29 58 39.053",
+"122 53 55.677",
+"27 7 28.056"
+],
+"raw": 2.786,
+"obs": 2.786,
+"se": 2.717,
+"area": 534453315.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 382-383 (Ahillo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_south_coast_1878/v1p382_383.webp",
+"box": [
+[
+0.04,
+0.5888,
+0.6389,
+0.6044
+],
+[
+0.04,
+0.6202,
+0.6389,
+0.6357
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Parapanda 167 3 12.128, Sierra-Gorda 197 1 51.181",
+"Ahillo 0 0 0.000, Sierra-Gorda 237 6 4.323",
+"Ahillo 0 0 0.000, Parapanda 27 7 28.056"
+],
+"more": [
+[
+"Parapanda, p. 389",
+"spain_south_coast_1878/v1p389.webp",
+[
+[
+0.12,
+0.1501,
+0.6986,
+0.1657
+],
+[
+0.12,
+0.2294,
+0.6986,
+0.245
+]
+],
+"Marked: the measured directions from Parapanda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 389."
+],
+[
+"Sierra-Gorda, p. 44",
+"spain_south_coast_1878/v2p44.webp",
+[
+[
+0.12,
+0.1715,
+0.7222,
+0.1872
+],
+[
+0.12,
+0.1897,
+0.7222,
+0.2053
+]
+],
+"Marked: the measured directions from Sierra-Gorda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Parapanda",
+"Nava-Chica",
+"Sierra-Gorda"
+],
+"ang": [
+"52 26 16.438",
+"45 1 46.146",
+"82 32 3.364"
+],
+"raw": 5.948,
+"obs": 5.948,
+"se": 3.942,
+"area": 775423078.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 389 (Parapanda)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_south_coast_1878/v1p389.webp",
+"box": [
+[
+0.12,
+0.2135,
+0.6986,
+0.2292
+],
+[
+0.12,
+0.2294,
+0.6986,
+0.245
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Nava-Chica 184 39 47.885, Sierra-Gorda 237 6 4.323",
+"Parapanda 84 33 45.931, Sierra-Gorda 39 31 59.785",
+"Parapanda 27 7 28.056, Nava-Chica 109 39 31.420"
+],
+"more": [
+[
+"Nava-Chica, p. 394",
+"spain_south_coast_1878/v1p394.webp",
+[
+[
+0.12,
+0.581,
+0.6905,
+0.5966
+],
+[
+0.12,
+0.6126,
+0.6905,
+0.6282
+]
+],
+"Marked: the measured directions from Nava-Chica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 394."
+],
+[
+"Sierra-Gorda, p. 44",
+"spain_south_coast_1878/v2p44.webp",
+[
+[
+0.12,
+0.1897,
+0.7222,
+0.2053
+],
+[
+0.12,
+0.2079,
+0.7222,
+0.2235
+]
+],
+"Marked: the measured directions from Sierra-Gorda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Nava-Chica",
+"Santopitar",
+"Sierra-Gorda"
+],
+"ang": [
+"39 31 59.785",
+"68 24 13.957",
+"72 3 49.467"
+],
+"raw": 3.209,
+"obs": 3.209,
+"se": 2.902,
+"area": 570794138.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 394 (Nava-Chica)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_south_coast_1878/v1p394.webp",
+"box": [
+[
+0.12,
+0.5653,
+0.6905,
+0.5809
+],
+[
+0.12,
+0.581,
+0.6905,
+0.5966
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santopitar 0 0 0.000, Sierra-Gorda 39 31 59.785",
+"Nava-Chica 206 45 35.010, Sierra-Gorda 138 21 21.053",
+"Nava-Chica 109 39 31.420, Santopitar 181 43 20.887"
+],
+"more": [
+[
+"Santopitar, p. 41",
+"spain_south_coast_1878/v2p41.webp",
+[
+[
+0.12,
+0.5936,
+0.7516,
+0.6094
+],
+[
+0.12,
+0.612,
+0.7516,
+0.6277
+]
+],
+"Marked: the measured directions from Santopitar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 41."
+],
+[
+"Sierra-Gorda, p. 44",
+"spain_south_coast_1878/v2p44.webp",
+[
+[
+0.12,
+0.2079,
+0.7222,
+0.2235
+],
+[
+0.12,
+0.2261,
+0.7222,
+0.2417
+]
+],
+"Marked: the measured directions from Sierra-Gorda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Mulhacen",
+"Conjuros",
+"Cerron"
+],
+"ang": [
+"50 59 16.394",
+"55 43 9.192",
+"73 17 37.219"
+],
+"raw": 2.805,
+"obs": 2.805,
+"se": 2.169,
+"area": 426649477.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 400-401 (Mulhacen)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_south_coast_1878/v1p400_401.webp",
+"box": [
+[
+0.0397,
+0.4146,
+0.6772,
+0.4301
+],
+[
+0.0397,
+0.5244,
+0.6772,
+0.54
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Conjuros 0 0 0.000, Cerron 309 0 43.606",
+"Mulhacen 88 0 47.721, Cerron 143 43 56.913",
+"Mulhacen 73 17 37.219, Conjuros 0 0 0.000"
+],
+"more": [
+[
+"Conjuros, p. 403",
+"spain_south_coast_1878/v1p403.webp",
+[
+[
+0.12,
+0.7515,
+0.6347,
+0.7672
+],
+[
+0.12,
+0.7672,
+0.6347,
+0.7829
+]
+],
+"Marked: the measured directions from Conjuros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 403."
+],
+[
+"Cerron, p. 46",
+"spain_south_coast_1878/v2p46.webp",
+[
+[
+0.12,
+0.3855,
+0.7109,
+0.4012
+],
+[
+0.12,
+0.4039,
+0.7109,
+0.4196
+]
+],
+"Marked: the measured directions from Cerron to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 46."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Mulhacen",
+"Cerron",
+"Chullo"
+],
+"ang": [
+"63 52 56.646",
+"53 51 27.093",
+"62 15 35.665"
+],
+"raw": -0.596,
+"obs": -0.596,
+"se": 1.972,
+"area": 388006948.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 400-401 (Mulhacen)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_south_coast_1878/v1p400_401.webp",
+"box": [
+[
+0.0397,
+0.5087,
+0.6772,
+0.5243
+],
+[
+0.0397,
+0.5244,
+0.6772,
+0.54
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cerron 309 0 43.606, Chullo 245 7 46.960",
+"Mulhacen 73 17 37.219, Chullo 127 9 4.312",
+"Mulhacen 0 0 0.000, Cerron 297 44 24.335"
+],
+"more": [
+[
+"Cerron, p. 46",
+"spain_south_coast_1878/v2p46.webp",
+[
+[
+0.12,
+0.4039,
+0.7109,
+0.4196
+],
+[
+0.12,
+0.4222,
+0.7109,
+0.4379
+]
+],
+"Marked: the measured directions from Cerron to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 46."
+],
+[
+"Chullo, p. 51",
+"spain_south_coast_1878/v2p51.webp",
+[
+[
+0.12,
+0.1742,
+0.6411,
+0.1899
+],
+[
+0.12,
+0.2653,
+0.6411,
+0.281
+]
+],
+"Marked: the measured directions from Chullo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Cabeça",
+"Monte Gordo",
+"Catalan"
+],
+"ang": [
+"59 2 28.795",
+"79 12 45.078",
+"41 44 46.909"
+],
+"raw": 0.782,
+"obs": 0.782,
+"se": 0.994,
+"area": 195483994.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9 (Cabeça)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p9.webp",
+"box": [
+[
+0.12,
+0.1221,
+0.7194,
+0.1378
+],
+[
+0.12,
+0.1404,
+0.7194,
+0.156
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Monte Gordo 0 0 0.000, Catalan 59 2 28.795",
+"Cabeça 123 28 43.566, Catalan 44 15 58.488",
+"Cabeça 234 56 22.045, Monte Gordo 276 41 8.954"
+],
+"more": [
+[
+"Monte Gordo, p. 10",
+"spain_south_coast_1878/v2p10.webp",
+[
+[
+0.12,
+0.5869,
+0.6416,
+0.6024
+],
+[
+0.12,
+0.6054,
+0.6416,
+0.621
+]
+],
+"Marked: the measured directions from Monte Gordo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 10."
+],
+[
+"Catalan, p. 13",
+"spain_south_coast_1878/v2p13.webp",
+[
+[
+0.12,
+0.5432,
+0.6418,
+0.5589
+],
+[
+0.12,
+0.5616,
+0.6418,
+0.5773
+]
+],
+"Marked: the measured directions from Catalan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 13."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Monte Gordo",
+"Catalan",
+"Cebollar"
+],
+"ang": [
+"44 15 58.488",
+"83 18 51.046",
+"52 25 12.031"
+],
+"raw": 1.565,
+"obs": 1.565,
+"se": 1.139,
+"area": 224113054.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Monte Gordo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p10.webp",
+"box": [
+[
+0.12,
+0.5683,
+0.6416,
+0.5839
+],
+[
+0.12,
+0.5869,
+0.6416,
+0.6024
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Catalan 44 15 58.488, Cebollar 0 0 0.000",
+"Monte Gordo 276 41 8.954, Cebollar 0 0 0.000",
+"Monte Gordo 52 25 12.031, Catalan 0 0 0.000"
+],
+"more": [
+[
+"Catalan, p. 13",
+"spain_south_coast_1878/v2p13.webp",
+[
+[
+0.12,
+0.5064,
+0.6418,
+0.5222
+],
+[
+0.12,
+0.5616,
+0.6418,
+0.5773
+]
+],
+"Marked: the measured directions from Catalan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 13."
+],
+[
+"Cebollar, p. 16",
+"spain_south_coast_1878/v2p16.webp",
+[
+[
+0.12,
+0.5422,
+0.711,
+0.5578
+],
+[
+0.12,
+0.5603,
+0.711,
+0.5758
+]
+],
+"Marked: the measured directions from Cebollar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 16."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Catalan",
+"Cebollar",
+"Umbría"
+],
+"ang": [
+"73 30 1.071",
+"56 36 56.353",
+"49 53 3.317"
+],
+"raw": 0.741,
+"obs": 0.741,
+"se": 1.057,
+"area": 207942014.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 13 (Catalan)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p13.webp",
+"box": [
+[
+0.12,
+0.5064,
+0.6418,
+0.5222
+],
+[
+0.12,
+0.5248,
+0.6418,
+0.5405
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cebollar 0 0 0.000, Umbría 73 30 1.071",
+"Catalan 0 0 0.000, Umbría 303 23 3.647",
+"Catalan 310 6 56.683, Cebollar 0 0 0.000"
+],
+"more": [
+[
+"Cebollar, p. 16",
+"spain_south_coast_1878/v2p16.webp",
+[
+[
+0.12,
+0.5422,
+0.711,
+0.5578
+],
+[
+0.12,
+0.6145,
+0.711,
+0.63
+]
+],
+"Marked: the measured directions from Cebollar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 16."
+],
+[
+"Umbría, p. 19",
+"spain_south_coast_1878/v2p19.webp",
+[
+[
+0.12,
+0.1631,
+0.6529,
+0.1788
+],
+[
+0.12,
+0.2179,
+0.6529,
+0.2336
+]
+],
+"Marked: the measured directions from Umbría to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Cebollar",
+"Umbría",
+"Alcornocosa"
+],
+"ang": [
+"81 38 16.460",
+"52 24 31.883",
+"45 57 12.564"
+],
+"raw": 0.907,
+"obs": 0.907,
+"se": 1.731,
+"area": 340528032.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Cebollar)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p16.webp",
+"box": [
+[
+0.12,
+0.5783,
+0.711,
+0.5939
+],
+[
+0.12,
+0.6145,
+0.711,
+0.63
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Umbría 303 23 3.647, Alcornocosa 221 44 47.187",
+"Cebollar 0 0 0.000, Alcornocosa 52 24 31.883",
+"Cebollar 0 0 0.000, Umbría 314 2 47.436"
+],
+"more": [
+[
+"Umbría, p. 19",
+"spain_south_coast_1878/v2p19.webp",
+[
+[
+0.12,
+0.1631,
+0.6529,
+0.1788
+],
+[
+0.12,
+0.1813,
+0.6529,
+0.197
+]
+],
+"Marked: the measured directions from Umbría to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+],
+[
+"Alcornocosa, p. 21",
+"spain_south_coast_1878/v2p21.webp",
+[
+[
+0.12,
+0.6779,
+0.6091,
+0.6936
+],
+[
+0.12,
+0.7332,
+0.6091,
+0.7489
+]
+],
+"Marked: the measured directions from Alcornocosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Cebollar",
+"Umbría",
+"Asperillo"
+],
+"ang": [
+"19 11 24.197",
+"144 39 40.581",
+"16 8 57.219"
+],
+"raw": 1.997,
+"obs": 1.997,
+"se": 1.085,
+"area": 213451210.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Cebollar)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p16.webp",
+"box": [
+[
+0.12,
+0.5964,
+0.711,
+0.612
+],
+[
+0.12,
+0.6145,
+0.711,
+0.63
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Umbría 303 23 3.647, Asperillo 284 11 39.450",
+"Cebollar 0 0 0.000, Asperillo 144 39 40.581",
+"Cebollar 16 8 57.219, Umbría 0 0 0.000"
+],
+"more": [
+[
+"Umbría, p. 19",
+"spain_south_coast_1878/v2p19.webp",
+[
+[
+0.12,
+0.1631,
+0.6529,
+0.1788
+],
+[
+0.12,
+0.1996,
+0.6529,
+0.2153
+]
+],
+"Marked: the measured directions from Umbría to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+],
+[
+"Asperillo, p. 26",
+"spain_south_coast_1878/v2p26.webp",
+[
+[
+0.12,
+0.5916,
+0.6912,
+0.6072
+],
+[
+0.12,
+0.6097,
+0.6912,
+0.6254
+]
+],
+"Marked: the measured directions from Asperillo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Umbría",
+"Alcornocosa",
+"Asperillo"
+],
+"ang": [
+"92 15 8.698",
+"39 41 20.034",
+"48 3 33.687"
+],
+"raw": 2.419,
+"obs": 2.419,
+"se": 2.582,
+"area": 507892034.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19 (Umbría)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p19.webp",
+"box": [
+[
+0.12,
+0.1813,
+0.6529,
+0.197
+],
+[
+0.12,
+0.1996,
+0.6529,
+0.2153
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Alcornocosa 52 24 31.883, Asperillo 144 39 40.581",
+"Umbría 314 2 47.436, Asperillo 274 21 27.402",
+"Umbría 0 0 0.000, Alcornocosa 48 3 33.687"
+],
+"more": [
+[
+"Alcornocosa, p. 21",
+"spain_south_coast_1878/v2p21.webp",
+[
+[
+0.12,
+0.7147,
+0.6091,
+0.7305
+],
+[
+0.12,
+0.7332,
+0.6091,
+0.7489
+]
+],
+"Marked: the measured directions from Alcornocosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Asperillo, p. 26",
+"spain_south_coast_1878/v2p26.webp",
+[
+[
+0.12,
+0.5916,
+0.6912,
+0.6072
+],
+[
+0.12,
+0.6279,
+0.6912,
+0.6435
+]
+],
+"Marked: the measured directions from Asperillo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Reales",
+"Torrecilla",
+"Duque"
+],
+"ang": [
+"47 38 43.711",
+"51 31 58.154",
+"80 49 20.399"
+],
+"raw": 2.264,
+"obs": 2.264,
+"se": 1.209,
+"area": 237913611.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p29.webp",
+"box": [
+[
+0.12,
+0.5224,
+0.646,
+0.5381
+],
+[
+0.12,
+0.5594,
+0.646,
+0.5751
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrecilla 185 10 47.378, Duque 232 49 31.089",
+"Reales 173 51 44.947, Duque 122 19 46.793",
+"Reales 0 0 0.000, Torrecilla 80 49 20.399"
+],
+"more": [
+[
+"Torrecilla, p. 32",
+"spain_south_coast_1878/v2p32.webp",
+[
+[
+0.12,
+0.4718,
+0.7384,
+0.4875
+],
+[
+0.12,
+0.4901,
+0.7384,
+0.5057
+]
+],
+"Marked: the measured directions from Torrecilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 32."
+],
+[
+"Duque, p. 34",
+"spain_south_coast_1878/v2p34.webp",
+[
+[
+0.12,
+0.4668,
+0.7224,
+0.4825
+],
+[
+0.12,
+0.485,
+0.7224,
+0.5006
+]
+],
+"Marked: the measured directions from Duque to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Reales",
+"Duque",
+"Mijas"
+],
+"ang": [
+"15 44 33.289",
+"152 29 17.869",
+"11 46 6.640"
+],
+"raw": -2.202,
+"obs": -2.202,
+"se": 0.797,
+"area": 156738571.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p29.webp",
+"box": [
+[
+0.12,
+0.5409,
+0.646,
+0.5566
+],
+[
+0.12,
+0.5594,
+0.646,
+0.5751
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Duque 232 49 31.089, Mijas 217 4 57.800",
+"Reales 0 0 0.000, Mijas 152 29 17.869",
+"Reales 11 46 6.640, Duque 0 0 0.000"
+],
+"more": [
+[
+"Duque, p. 34",
+"spain_south_coast_1878/v2p34.webp",
+[
+[
+0.12,
+0.4668,
+0.7224,
+0.4825
+],
+[
+0.12,
+0.5031,
+0.7224,
+0.5188
+]
+],
+"Marked: the measured directions from Duque to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+],
+[
+"Mijas, p. 37",
+"spain_south_coast_1878/v2p37.webp",
+[
+[
+0.12,
+0.1777,
+0.6506,
+0.1934
+],
+[
+0.12,
+0.1957,
+0.6506,
+0.2114
+]
+],
+"Marked: the measured directions from Mijas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 37."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Torrecilla",
+"Duque",
+"Mijas"
+],
+"ang": [
+"67 24 36.610",
+"71 39 57.470",
+"40 55 25.811"
+],
+"raw": -0.109,
+"obs": -0.109,
+"se": 1.548,
+"area": 304428972.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 32 (Torrecilla)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p32.webp",
+"box": [
+[
+0.12,
+0.4536,
+0.7384,
+0.4693
+],
+[
+0.12,
+0.4718,
+0.7384,
+0.4875
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Duque 122 19 46.793, Mijas 54 55 10.183",
+"Torrecilla 80 49 20.399, Mijas 152 29 17.869",
+"Torrecilla 40 55 25.811, Duque 0 0 0.000"
+],
+"more": [
+[
+"Duque, p. 34",
+"spain_south_coast_1878/v2p34.webp",
+[
+[
+0.12,
+0.485,
+0.7224,
+0.5006
+],
+[
+0.12,
+0.5031,
+0.7224,
+0.5188
+]
+],
+"Marked: the measured directions from Duque to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+],
+[
+"Mijas, p. 37",
+"spain_south_coast_1878/v2p37.webp",
+[
+[
+0.12,
+0.1777,
+0.6506,
+0.1934
+],
+[
+0.12,
+0.2136,
+0.6506,
+0.2293
+]
+],
+"Marked: the measured directions from Mijas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 37."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Torrecilla",
+"Mijas",
+"Camorro-Alto"
+],
+"ang": [
+"54 55 10.183",
+"86 7 37.186",
+"38 57 15.242"
+],
+"raw": 2.611,
+"obs": 2.611,
+"se": 3.153,
+"area": 620288066.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 32 (Torrecilla)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p32.webp",
+"box": [
+[
+0.12,
+0.4354,
+0.7384,
+0.451
+],
+[
+0.12,
+0.4536,
+0.7384,
+0.4693
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mijas 54 55 10.183, Camorro-Alto 0 0 0.000",
+"Torrecilla 40 55 25.811, Camorro-Alto 127 3 2.997",
+"Torrecilla 153 3 15.472, Mijas 114 6 0.230"
+],
+"more": [
+[
+"Mijas, p. 37",
+"spain_south_coast_1878/v2p37.webp",
+[
+[
+0.12,
+0.2136,
+0.6506,
+0.2293
+],
+[
+0.12,
+0.2316,
+0.6506,
+0.2473
+]
+],
+"Marked: the measured directions from Mijas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 37."
+],
+[
+"Camorro-Alto, p. 39",
+"spain_south_coast_1878/v2p39.webp",
+[
+[
+0.12,
+0.5951,
+0.7824,
+0.6109
+],
+[
+0.12,
+0.6131,
+0.7824,
+0.6288
+]
+],
+"Marked: the measured directions from Camorro-Alto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Mijas",
+"Camorro-Alto",
+"Santopitar"
+],
+"ang": [
+"47 55 27.012",
+"63 56 12.270",
+"68 8 25.369"
+],
+"raw": 4.651,
+"obs": 4.651,
+"se": 2.954,
+"area": 581103251.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 37 (Mijas)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p37.webp",
+"box": [
+[
+0.12,
+0.2316,
+0.6506,
+0.2473
+],
+[
+0.12,
+0.2495,
+0.6506,
+0.2652
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Camorro-Alto 127 3 2.997, Santopitar 174 58 30.009",
+"Mijas 114 6 0.230, Santopitar 50 9 47.960",
+"Mijas 0 0 0.000, Camorro-Alto 68 8 25.369"
+],
+"more": [
+[
+"Camorro-Alto, p. 39",
+"spain_south_coast_1878/v2p39.webp",
+[
+[
+0.12,
+0.5771,
+0.7824,
+0.5929
+],
+[
+0.12,
+0.5951,
+0.7824,
+0.6109
+]
+],
+"Marked: the measured directions from Camorro-Alto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"Santopitar, p. 41",
+"spain_south_coast_1878/v2p41.webp",
+[
+[
+0.12,
+0.5569,
+0.7516,
+0.5727
+],
+[
+0.12,
+0.5753,
+0.7516,
+0.591
+]
+],
+"Marked: the measured directions from Santopitar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 41."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Camorro-Alto",
+"Santopitar",
+"Sierra-Gorda"
+],
+"ang": [
+"50 9 47.960",
+"70 12 55.684",
+"59 37 17.858"
+],
+"raw": 1.502,
+"obs": 1.502,
+"se": 2.205,
+"area": 433802001.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 39 (Camorro-Alto)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p39.webp",
+"box": [
+[
+0.12,
+0.5592,
+0.7824,
+0.5749
+],
+[
+0.12,
+0.5771,
+0.7824,
+0.5929
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santopitar 50 9 47.960, Sierra-Gorda 0 0 0.000",
+"Camorro-Alto 68 8 25.369, Sierra-Gorda 138 21 21.053",
+"Camorro-Alto 241 20 38.745, Santopitar 181 43 20.887"
+],
+"more": [
+[
+"Santopitar, p. 41",
+"spain_south_coast_1878/v2p41.webp",
+[
+[
+0.12,
+0.5753,
+0.7516,
+0.591
+],
+[
+0.12,
+0.5936,
+0.7516,
+0.6094
+]
+],
+"Marked: the measured directions from Santopitar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 41."
+],
+[
+"Sierra-Gorda, p. 44",
+"spain_south_coast_1878/v2p44.webp",
+[
+[
+0.12,
+0.2261,
+0.7222,
+0.2417
+],
+[
+0.12,
+0.2442,
+0.7222,
+0.2599
+]
+],
+"Marked: the measured directions from Sierra-Gorda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Cerron",
+"Chullo",
+"Baños"
+],
+"ang": [
+"101 46 9.876",
+"36 26 32.719",
+"41 47 20.704"
+],
+"raw": 3.299,
+"obs": 3.299,
+"se": 2.164,
+"area": 425633746.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46 (Cerron)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p46.webp",
+"box": [
+[
+0.12,
+0.4222,
+0.7109,
+0.4379
+],
+[
+0.12,
+0.4406,
+0.7109,
+0.4563
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Chullo 127 9 4.312, Baños 228 55 14.188",
+"Cerron 297 44 24.335, Baños 261 17 51.616",
+"Cerron 0 0 0.000, Chullo 41 47 20.704"
+],
+"more": [
+[
+"Chullo, p. 51",
+"spain_south_coast_1878/v2p51.webp",
+[
+[
+0.12,
+0.2471,
+0.6411,
+0.2628
+],
+[
+0.12,
+0.2653,
+0.6411,
+0.281
+]
+],
+"Marked: the measured directions from Chullo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+],
+[
+"Baños, p. 53",
+"spain_south_coast_1878/v2p53.webp",
+[
+[
+0.12,
+0.5516,
+0.6345,
+0.5674
+],
+[
+0.12,
+0.5704,
+0.6345,
+0.5862
+]
+],
+"Marked: the measured directions from Baños to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 53."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Chullo",
+"Baños",
+"Piorno"
+],
+"ang": [
+"38 1 25.081",
+"52 56 55.804",
+"89 1 38.786"
+],
+"raw": -0.329,
+"obs": -0.329,
+"se": 2.629,
+"area": 517252715.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Chullo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p51.webp",
+"box": [
+[
+0.12,
+0.2289,
+0.6411,
+0.2446
+],
+[
+0.12,
+0.2471,
+0.6411,
+0.2628
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Baños 261 17 51.616, Piorno 223 16 26.535",
+"Chullo 41 47 20.704, Piorno 94 44 16.508",
+"Chullo 89 1 38.786, Baños 0 0 0.000"
+],
+"more": [
+[
+"Baños, p. 53",
+"spain_south_coast_1878/v2p53.webp",
+[
+[
+0.12,
+0.5704,
+0.6345,
+0.5862
+],
+[
+0.12,
+0.5892,
+0.6345,
+0.605
+]
+],
+"Marked: the measured directions from Baños to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 53."
+],
+[
+"Piorno, p. 55",
+"spain_south_coast_1878/v2p55.webp",
+[
+[
+0.12,
+0.5031,
+0.6562,
+0.5188
+],
+[
+0.12,
+0.5211,
+0.6562,
+0.5368
+]
+],
+"Marked: the measured directions from Piorno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 55."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Chullo",
+"Piorno",
+"Tetica"
+],
+"ang": [
+"52 37 4.717",
+"85 46 31.350",
+"41 36 26.838"
+],
+"raw": 2.905,
+"obs": 2.905,
+"se": 4.065,
+"area": 799707285.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Chullo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p51.webp",
+"box": [
+[
+0.12,
+0.2106,
+0.6411,
+0.2263
+],
+[
+0.12,
+0.2289,
+0.6411,
+0.2446
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Piorno 223 16 26.535, Tetica 170 39 21.818",
+"Chullo 89 1 38.786, Tetica 174 48 10.136",
+"Chullo 41 36 26.838, Piorno 0 0 0.000"
+],
+"more": [
+[
+"Piorno, p. 55",
+"spain_south_coast_1878/v2p55.webp",
+[
+[
+0.12,
+0.5211,
+0.6562,
+0.5368
+],
+[
+0.12,
+0.5391,
+0.6562,
+0.5548
+]
+],
+"Marked: the measured directions from Piorno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 55."
+],
+[
+"Tetica, p. 59",
+"spain_south_coast_1878/v2p59.webp",
+[
+[
+0.12,
+0.3747,
+0.7605,
+0.3904
+],
+[
+0.12,
+0.3929,
+0.7605,
+0.4086
+]
+],
+"Marked: the measured directions from Tetica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 59."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Piorno",
+"Tetica",
+"Roldan"
+],
+"ang": [
+"56 36 21.718",
+"82 45 23.791",
+"40 38 23.070"
+],
+"raw": 8.579,
+"obs": 8.579,
+"se": 6.201,
+"area": 1219933955.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 55 (Piorno)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p55.webp",
+"box": [
+[
+0.12,
+0.5391,
+0.6562,
+0.5548
+],
+[
+0.12,
+0.5571,
+0.6562,
+0.5728
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tetica 174 48 10.136, Roldan 231 24 31.854",
+"Piorno 0 0 0.000, Roldan 277 14 36.209",
+"Piorno 0 0 0.000, Tetica 40 38 23.070"
+],
+"more": [
+[
+"Tetica, p. 59",
+"spain_south_coast_1878/v2p59.webp",
+[
+[
+0.12,
+0.3747,
+0.7605,
+0.3904
+],
+[
+0.12,
+0.4477,
+0.7605,
+0.4634
+]
+],
+"Marked: the measured directions from Tetica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 59."
+],
+[
+"Roldan, p. 61",
+"spain_south_coast_1878/v2p61.webp",
+[
+[
+0.12,
+0.4577,
+0.6583,
+0.4734
+],
+[
+0.12,
+0.4753,
+0.6583,
+0.4911
+]
+],
+"Marked: the measured directions from Roldan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Tetica",
+"Roldan",
+"Tenerife"
+],
+"ang": [
+"41 12 26.216",
+"73 4 18.488",
+"65 43 19.740"
+],
+"raw": 4.444,
+"obs": 4.444,
+"se": 5.542,
+"area": 1090231285.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 59 (Tetica)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_south_coast_1878/v2p59.webp",
+"box": [
+[
+0.12,
+0.4295,
+0.7605,
+0.4452
+],
+[
+0.12,
+0.4477,
+0.7605,
+0.4634
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Roldan 277 14 36.209, Tenerife 236 2 9.993",
+"Tetica 40 38 23.070, Tenerife 113 42 41.558",
+"Tetica 65 43 19.740, Roldan 0 0 0.000"
+],
+"more": [
+[
+"Roldan, p. 61",
+"spain_south_coast_1878/v2p61.webp",
+[
+[
+0.12,
+0.4753,
+0.6583,
+0.4911
+],
+[
+0.12,
+0.493,
+0.6583,
+0.5087
+]
+],
+"Marked: the measured directions from Roldan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+],
+[
+"Tenerife, p. 63",
+"spain_south_coast_1878/v2p63.webp",
+[
+[
+0.12,
+0.5383,
+0.6752,
+0.554
+],
+[
+0.12,
+0.5565,
+0.6752,
+0.5722
+]
+],
+"Marked: the measured directions from Tenerife to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 63."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Ahillo",
+"lat": 37.6,
+"lon": -4.02333
+},
+{
+"name": "Parapanda",
+"lat": 37.30472,
+"lon": -3.91833
+},
+{
+"name": "Nava-Chica",
+"lat": 36.84167,
+"lon": -3.80528
+},
+{
+"name": "Mulhacen",
+"lat": 37.05333,
+"lon": -3.30167
+},
+{
+"name": "Conjuros",
+"lat": 36.74306,
+"lon": -3.40722
+},
+{
+"name": "Cabeça",
+"lat": 37.18639,
+"lon": -7.4775
+},
+{
+"name": "Monte Gordo",
+"lat": 37.33167,
+"lon": -7.39833
+},
+{
+"name": "Catalan",
+"lat": 37.21639,
+"lon": -7.18778
+},
+{
+"name": "Cebollar",
+"lat": 37.37528,
+"lon": -7.08278
+},
+{
+"name": "Umbría",
+"lat": 37.17778,
+"lon": -6.9475
+},
+{
+"name": "Alcornocosa",
+"lat": 37.46139,
+"lon": -6.79083
+},
+{
+"name": "Asperillo",
+"lat": 37.06056,
+"lon": -6.64889
+},
+{
+"name": "Reales",
+"lat": 36.48417,
+"lon": -5.19861
+},
+{
+"name": "Torrecilla",
+"lat": 36.67583,
+"lon": -4.98639
+},
+{
+"name": "Duque",
+"lat": 36.48639,
+"lon": -4.94639
+},
+{
+"name": "Mijas",
+"lat": 36.61333,
+"lon": -4.64944
+},
+{
+"name": "Camorro-Alto",
+"lat": 36.97111,
+"lon": -4.57722
+},
+{
+"name": "Santopitar",
+"lat": 36.80306,
+"lon": -4.28306
+},
+{
+"name": "Sierra-Gorda",
+"lat": 37.05167,
+"lon": -4.19583
+},
+{
+"name": "Cerron",
+"lat": 36.82778,
+"lon": -3.10056
+},
+{
+"name": "Chullo",
+"lat": 37.095,
+"lon": -2.99028
+},
+{
+"name": "Baños",
+"lat": 36.70194,
+"lon": -2.83083
+},
+{
+"name": "Piorno",
+"lat": 36.91056,
+"lon": -2.64917
+},
+{
+"name": "Tetica",
+"lat": 37.2525,
+"lon": -2.40306
+},
+{
+"name": "Roldan",
+"lat": 36.945,
+"lon": -1.90139
+},
+{
+"name": "Tenerife",
+"lat": 37.28722,
+"lon": -1.74
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Ahillo",
+"Parapanda",
+"Sierra-Gorda"
+],
+"angles_printed": [
+"Parapanda 167 3 12.128, Sierra-Gorda 197 1 51.181",
+"Ahillo 0 0 0.000, Sierra-Gorda 237 6 4.323",
+"Ahillo 0 0 0.000, Parapanda 27 7 28.056"
+],
+"sum_minus_180_printed": 2.786,
+"corrections_printed": null,
+"sides_m": {
+"Ahillo-Parapanda": 34060,
+"Parapanda-Sierra-Gorda": 37359,
+"Ahillo-Sierra-Gorda": 62740
+},
+"page": "Ahillo pp. 382-383; Parapanda p. 389; Sierra-Gorda p. 44"
+},
+{
+"no": "2",
+"vertices": [
+"Parapanda",
+"Nava-Chica",
+"Sierra-Gorda"
+],
+"angles_printed": [
+"Nava-Chica 184 39 47.885, Sierra-Gorda 237 6 4.323",
+"Parapanda 84 33 45.931, Sierra-Gorda 39 31 59.785",
+"Parapanda 27 7 28.056, Nava-Chica 109 39 31.420"
+],
+"sum_minus_180_printed": 5.948,
+"corrections_printed": null,
+"sides_m": {
+"Parapanda-Nava-Chica": 52358,
+"Nava-Chica-Sierra-Gorda": 41868,
+"Parapanda-Sierra-Gorda": 37359
+},
+"page": "Parapanda p. 389; Nava-Chica p. 394; Sierra-Gorda p. 44"
+},
+{
+"no": "3",
+"vertices": [
+"Nava-Chica",
+"Santopitar",
+"Sierra-Gorda"
+],
+"angles_printed": [
+"Santopitar 0 0 0.000, Sierra-Gorda 39 31 59.785",
+"Nava-Chica 206 45 35.010, Sierra-Gorda 138 21 21.053",
+"Nava-Chica 109 39 31.420, Santopitar 181 43 20.887"
+],
+"sum_minus_180_printed": 3.209,
+"corrections_printed": null,
+"sides_m": {
+"Nava-Chica-Santopitar": 42836,
+"Santopitar-Sierra-Gorda": 28660,
+"Nava-Chica-Sierra-Gorda": 41868
+},
+"page": "Nava-Chica p. 394; Santopitar p. 41; Sierra-Gorda p. 44"
+},
+{
+"no": "4",
+"vertices": [
+"Mulhacen",
+"Conjuros",
+"Cerron"
+],
+"angles_printed": [
+"Conjuros 0 0 0.000, Cerron 309 0 43.606",
+"Mulhacen 88 0 47.721, Cerron 143 43 56.913",
+"Mulhacen 73 17 37.219, Conjuros 0 0 0.000"
+],
+"sum_minus_180_printed": 2.805,
+"corrections_printed": null,
+"sides_m": {
+"Mulhacen-Conjuros": 35692,
+"Conjuros-Cerron": 28940,
+"Mulhacen-Cerron": 30778
+},
+"page": "Mulhacen pp. 400-401; Conjuros p. 403; Cerron p. 46"
+},
+{
+"no": "5",
+"vertices": [
+"Mulhacen",
+"Cerron",
+"Chullo"
+],
+"angles_printed": [
+"Cerron 309 0 43.606, Chullo 245 7 46.960",
+"Mulhacen 73 17 37.219, Chullo 127 9 4.312",
+"Mulhacen 0 0 0.000, Cerron 297 44 24.335"
+],
+"sum_minus_180_printed": -0.596,
+"corrections_printed": null,
+"sides_m": {
+"Mulhacen-Cerron": 30778,
+"Cerron-Chullo": 31236,
+"Mulhacen-Chullo": 28070
+},
+"page": "Mulhacen pp. 400-401; Cerron p. 46; Chullo p. 51"
+},
+{
+"no": "6",
+"vertices": [
+"Cabeça",
+"Monte Gordo",
+"Catalan"
+],
+"angles_printed": [
+"Monte Gordo 0 0 0.000, Catalan 59 2 28.795",
+"Cabeça 123 28 43.566, Catalan 44 15 58.488",
+"Cabeça 234 56 22.045, Monte Gordo 276 41 8.954"
+],
+"sum_minus_180_printed": 0.782,
+"corrections_printed": null,
+"sides_m": {
+"Cabeça-Monte Gordo": 17584,
+"Monte Gordo-Catalan": 22634,
+"Cabeça-Catalan": 25932
+},
+"page": "Cabeça p. 9; Monte Gordo p. 10; Catalan p. 13"
+},
+{
+"no": "7",
+"vertices": [
+"Monte Gordo",
+"Catalan",
+"Cebollar"
+],
+"angles_printed": [
+"Catalan 44 15 58.488, Cebollar 0 0 0.000",
+"Monte Gordo 276 41 8.954, Cebollar 0 0 0.000",
+"Monte Gordo 52 25 12.031, Catalan 0 0 0.000"
+],
+"sum_minus_180_printed": 1.565,
+"corrections_printed": null,
+"sides_m": {
+"Monte Gordo-Catalan": 22634,
+"Catalan-Cebollar": 19939,
+"Monte Gordo-Cebollar": 28370
+},
+"page": "Monte Gordo p. 10; Catalan p. 13; Cebollar p. 16"
+},
+{
+"no": "8",
+"vertices": [
+"Catalan",
+"Cebollar",
+"Umbría"
+],
+"angles_printed": [
+"Cebollar 0 0 0.000, Umbría 73 30 1.071",
+"Catalan 0 0 0.000, Umbría 303 23 3.647",
+"Catalan 310 6 56.683, Cebollar 0 0 0.000"
+],
+"sum_minus_180_printed": 0.741,
+"corrections_printed": null,
+"sides_m": {
+"Catalan-Cebollar": 19939,
+"Cebollar-Umbría": 24985,
+"Catalan-Umbría": 21756
+},
+"page": "Catalan p. 13; Cebollar p. 16; Umbría p. 19"
+},
+{
+"no": "9",
+"vertices": [
+"Cebollar",
+"Umbría",
+"Alcornocosa"
+],
+"angles_printed": [
+"Umbría 303 23 3.647, Alcornocosa 221 44 47.187",
+"Cebollar 0 0 0.000, Alcornocosa 52 24 31.883",
+"Cebollar 0 0 0.000, Umbría 314 2 47.436"
+],
+"sum_minus_180_printed": 0.907,
+"corrections_printed": null,
+"sides_m": {
+"Cebollar-Umbría": 24985,
+"Umbría-Alcornocosa": 34400,
+"Cebollar-Alcornocosa": 27551
+},
+"page": "Cebollar p. 16; Umbría p. 19; Alcornocosa p. 21"
+},
+{
+"no": "10",
+"vertices": [
+"Cebollar",
+"Umbría",
+"Asperillo"
+],
+"angles_printed": [
+"Umbría 303 23 3.647, Asperillo 284 11 39.450",
+"Cebollar 0 0 0.000, Asperillo 144 39 40.581",
+"Cebollar 16 8 57.219, Umbría 0 0 0.000"
+],
+"sum_minus_180_printed": 1.997,
+"corrections_printed": null,
+"sides_m": {
+"Cebollar-Umbría": 24985,
+"Umbría-Asperillo": 29552,
+"Cebollar-Asperillo": 51985
+},
+"page": "Cebollar p. 16; Umbría p. 19; Asperillo p. 26"
+},
+{
+"no": "11",
+"vertices": [
+"Umbría",
+"Alcornocosa",
+"Asperillo"
+],
+"angles_printed": [
+"Alcornocosa 52 24 31.883, Asperillo 144 39 40.581",
+"Umbría 314 2 47.436, Asperillo 274 21 27.402",
+"Umbría 0 0 0.000, Alcornocosa 48 3 33.687"
+],
+"sum_minus_180_printed": 2.419,
+"corrections_printed": null,
+"sides_m": {
+"Umbría-Alcornocosa": 34400,
+"Alcornocosa-Asperillo": 46228,
+"Umbría-Asperillo": 29552
+},
+"page": "Umbría p. 19; Alcornocosa p. 21; Asperillo p. 26"
+},
+{
+"no": "12",
+"vertices": [
+"Reales",
+"Torrecilla",
+"Duque"
+],
+"angles_printed": [
+"Torrecilla 185 10 47.378, Duque 232 49 31.089",
+"Reales 173 51 44.947, Duque 122 19 46.793",
+"Reales 0 0 0.000, Torrecilla 80 49 20.399"
+],
+"sum_minus_180_printed": 2.264,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Torrecilla": 28512,
+"Torrecilla-Duque": 21323,
+"Reales-Duque": 22600
+},
+"page": "Reales p. 29; Torrecilla p. 32; Duque p. 34"
+},
+{
+"no": "13",
+"vertices": [
+"Reales",
+"Duque",
+"Mijas"
+],
+"angles_printed": [
+"Duque 232 49 31.089, Mijas 217 4 57.800",
+"Reales 0 0 0.000, Mijas 152 29 17.869",
+"Reales 11 46 6.640, Duque 0 0 0.000"
+],
+"sum_minus_180_printed": -2.202,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Duque": 22600,
+"Duque-Mijas": 30084,
+"Reales-Mijas": 51210
+},
+"page": "Reales p. 29; Duque p. 34; Mijas p. 37"
+},
+{
+"no": "14",
+"vertices": [
+"Torrecilla",
+"Duque",
+"Mijas"
+],
+"angles_printed": [
+"Duque 122 19 46.793, Mijas 54 55 10.183",
+"Torrecilla 80 49 20.399, Mijas 152 29 17.869",
+"Torrecilla 40 55 25.811, Duque 0 0 0.000"
+],
+"sum_minus_180_printed": -0.109,
+"corrections_printed": null,
+"sides_m": {
+"Torrecilla-Duque": 21323,
+"Duque-Mijas": 30084,
+"Torrecilla-Mijas": 30915
+},
+"page": "Torrecilla p. 32; Duque p. 34; Mijas p. 37"
+},
+{
+"no": "15",
+"vertices": [
+"Torrecilla",
+"Mijas",
+"Camorro-Alto"
+],
+"angles_printed": [
+"Mijas 54 55 10.183, Camorro-Alto 0 0 0.000",
+"Torrecilla 40 55 25.811, Camorro-Alto 127 3 2.997",
+"Torrecilla 153 3 15.472, Mijas 114 6 0.230"
+],
+"sum_minus_180_printed": 2.611,
+"corrections_printed": null,
+"sides_m": {
+"Torrecilla-Mijas": 30915,
+"Mijas-Camorro-Alto": 40220,
+"Torrecilla-Camorro-Alto": 49049
+},
+"page": "Torrecilla p. 32; Mijas p. 37; Camorro-Alto p. 39"
+},
+{
+"no": "16",
+"vertices": [
+"Mijas",
+"Camorro-Alto",
+"Santopitar"
+],
+"angles_printed": [
+"Camorro-Alto 127 3 2.997, Santopitar 174 58 30.009",
+"Mijas 114 6 0.230, Santopitar 50 9 47.960",
+"Mijas 0 0 0.000, Camorro-Alto 68 8 25.369"
+],
+"sum_minus_180_printed": 4.651,
+"corrections_printed": null,
+"sides_m": {
+"Mijas-Camorro-Alto": 40220,
+"Camorro-Alto-Santopitar": 32175,
+"Mijas-Santopitar": 38918
+},
+"page": "Mijas p. 37; Camorro-Alto p. 39; Santopitar p. 41"
+},
+{
+"no": "17",
+"vertices": [
+"Camorro-Alto",
+"Santopitar",
+"Sierra-Gorda"
+],
+"angles_printed": [
+"Santopitar 50 9 47.960, Sierra-Gorda 0 0 0.000",
+"Camorro-Alto 68 8 25.369, Sierra-Gorda 138 21 21.053",
+"Camorro-Alto 241 20 38.745, Santopitar 181 43 20.887"
+],
+"sum_minus_180_printed": 1.502,
+"corrections_printed": null,
+"sides_m": {
+"Camorro-Alto-Santopitar": 32175,
+"Santopitar-Sierra-Gorda": 28660,
+"Camorro-Alto-Sierra-Gorda": 35096
+},
+"page": "Camorro-Alto p. 39; Santopitar p. 41; Sierra-Gorda p. 44"
+},
+{
+"no": "18",
+"vertices": [
+"Cerron",
+"Chullo",
+"Baños"
+],
+"angles_printed": [
+"Chullo 127 9 4.312, Baños 228 55 14.188",
+"Cerron 297 44 24.335, Baños 261 17 51.616",
+"Cerron 0 0 0.000, Chullo 41 47 20.704"
+],
+"sum_minus_180_printed": 3.299,
+"corrections_printed": null,
+"sides_m": {
+"Cerron-Chullo": 31236,
+"Chullo-Baños": 45871,
+"Cerron-Baños": 27835
+},
+"page": "Cerron p. 46; Chullo p. 51; Baños p. 53"
+},
+{
+"no": "19",
+"vertices": [
+"Chullo",
+"Baños",
+"Piorno"
+],
+"angles_printed": [
+"Baños 261 17 51.616, Piorno 223 16 26.535",
+"Chullo 41 47 20.704, Piorno 94 44 16.508",
+"Chullo 89 1 38.786, Baños 0 0 0.000"
+],
+"sum_minus_180_printed": -0.329,
+"corrections_printed": null,
+"sides_m": {
+"Chullo-Baños": 45871,
+"Baños-Piorno": 28259,
+"Chullo-Piorno": 36613
+},
+"page": "Chullo p. 51; Baños p. 53; Piorno p. 55"
+},
+{
+"no": "20",
+"vertices": [
+"Chullo",
+"Piorno",
+"Tetica"
+],
+"angles_printed": [
+"Piorno 223 16 26.535, Tetica 170 39 21.818",
+"Chullo 89 1 38.786, Tetica 174 48 10.136",
+"Chullo 41 36 26.838, Piorno 0 0 0.000"
+],
+"sum_minus_180_printed": 2.905,
+"corrections_printed": null,
+"sides_m": {
+"Chullo-Piorno": 36613,
+"Piorno-Tetica": 43801,
+"Chullo-Tetica": 54995
+},
+"page": "Chullo p. 51; Piorno p. 55; Tetica p. 59"
+},
+{
+"no": "21",
+"vertices": [
+"Piorno",
+"Tetica",
+"Roldan"
+],
+"angles_printed": [
+"Tetica 174 48 10.136, Roldan 231 24 31.854",
+"Piorno 0 0 0.000, Roldan 277 14 36.209",
+"Piorno 0 0 0.000, Tetica 40 38 23.070"
+],
+"sum_minus_180_printed": 8.579,
+"corrections_printed": null,
+"sides_m": {
+"Piorno-Tetica": 43801,
+"Tetica-Roldan": 56149,
+"Piorno-Roldan": 66725
+},
+"page": "Piorno p. 55; Tetica p. 59; Roldan p. 61"
+},
+{
+"no": "22",
+"vertices": [
+"Tetica",
+"Roldan",
+"Tenerife"
+],
+"angles_printed": [
+"Roldan 277 14 36.209, Tenerife 236 2 9.993",
+"Tetica 40 38 23.070, Tenerife 113 42 41.558",
+"Tetica 65 43 19.740, Roldan 0 0 0.000"
+],
+"sum_minus_180_printed": 4.444,
+"corrections_printed": null,
+"sides_m": {
+"Tetica-Roldan": 56149,
+"Roldan-Tenerife": 40594,
+"Tetica-Tenerife": 58929
+},
+"page": "Tetica p. 59; Roldan p. 61; Tenerife p. 63"
+}
+]
+},
+"bases": []
+}

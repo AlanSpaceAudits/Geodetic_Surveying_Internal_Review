@@ -1,0 +1,1477 @@
+{
+"id": "spain_arcos_base_net_1881",
+"title": "Spain, base net of Arcos de la Frontera",
+"years": "published 1881",
+"region": "Andalusia, near 36.7 N",
+"summary": "The net that joins the measured base of Arcos de la Frontera to the first-order side Gibalbin to Aljibe: 10 stations and 23 triangles. The angles are printed before the net adjustment, with their sum and with 180° plus the spherical excess.",
+"angle_status": "Printed measured angles, before the net adjustment.",
+"excess_formula": "Printed for each triangle as 180 + ε.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Extremo Norte",
+"Extremo Sur",
+"Berlanga"
+],
+"ang": [
+"62 54 54.811",
+"47 20 17.378",
+"69 44 49.264"
+],
+"raw": 1.453,
+"obs": 1.453,
+"se": 0.011,
+"area": 2150754.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 312",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p312.webp",
+"box": [
+0.1,
+0.0794,
+0.9,
+0.1636
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.442,
+"note": "",
+"printed": [
+"62 54 54.811",
+"47 20 17.378",
+"69 44 49.264"
+]
+},
+{
+"id": "IV",
+"v": [
+"Extremo Norte",
+"Extremo Sur",
+"Alcornocalejo"
+],
+"ang": [
+"82 12 21.433",
+"70 16 23.852",
+"27 31 13.395"
+],
+"raw": -1.32,
+"obs": -1.32,
+"se": 0.032,
+"area": 6220310.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 312",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p312.webp",
+"box": [
+0.1,
+0.7836,
+0.9,
+0.8684
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.352,
+"note": "",
+"printed": [
+"82 12 21.433",
+"70 16 23.852",
+"27 31 13.395"
+]
+},
+{
+"id": "V",
+"v": [
+"Extremo Sur",
+"Berlanga",
+"Alcornocalejo"
+],
+"ang": [
+"117 36 41.230",
+"44 21 40.961",
+"18 1 35.609"
+],
+"raw": -2.2,
+"obs": -2.2,
+"se": 0.028,
+"area": 5556951.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 313",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p313.webp",
+"box": [
+0.1,
+0.0798,
+0.9,
+0.1619
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 2.228,
+"note": "",
+"printed": [
+"117 36 41.230",
+"44 21 40.961",
+"18 1 35.609"
+]
+},
+{
+"id": "VIII",
+"v": [
+"Extremo Sur",
+"Alcornocalejo",
+"Aviones"
+],
+"ang": [
+"76 17 52.921",
+"65 5 6.062",
+"38 36 59.750"
+],
+"raw": -1.267,
+"obs": -1.267,
+"se": 0.102,
+"area": 20003894.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 313",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p313.webp",
+"box": [
+0.1,
+0.7861,
+0.9,
+0.8711
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.369,
+"note": "",
+"printed": [
+"76 17 52.921",
+"65 5 6.062",
+"38 36 59.750"
+]
+},
+{
+"id": "IX",
+"v": [
+"Berlanga",
+"Alcornocalejo",
+"Aviones"
+],
+"ang": [
+"79 42 46.489",
+"47 3 30.453",
+"53 13 44.878"
+],
+"raw": 1.82,
+"obs": 1.82,
+"se": 0.104,
+"area": 20463164.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p314.webp",
+"box": [
+0.1,
+0.0793,
+0.9,
+0.1608
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.716,
+"note": "",
+"printed": [
+"79 42 46.489",
+"47 3 30.453",
+"53 13 44.878"
+]
+},
+{
+"id": "XII",
+"v": [
+"Alcornocalejo",
+"Aviones",
+"Rancho"
+],
+"ang": [
+"117 19 26.331",
+"30 13 20.603",
+"32 27 13.861"
+],
+"raw": 0.795,
+"obs": 0.795,
+"se": 0.146,
+"area": 28613519.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p314.webp",
+"box": [
+0.1,
+0.7907,
+0.9,
+0.8741
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.649,
+"note": "",
+"printed": [
+"117 19 26.331",
+"30 13 20.603",
+"32 27 13.861"
+]
+},
+{
+"id": "XIII",
+"v": [
+"Berlanga",
+"Alcornocalejo",
+"Rancho"
+],
+"ang": [
+"60 36 21.428",
+"70 15 55.878",
+"49 7 43.250"
+],
+"raw": 0.556,
+"obs": 0.556,
+"se": 0.126,
+"area": 24680758.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p315.webp",
+"box": [
+0.1,
+0.0819,
+0.9,
+0.1631
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"60 36 21.428",
+"70 15 55.878",
+"49 7 43.250"
+]
+},
+{
+"id": "XV",
+"v": [
+"Aviones",
+"Rancho",
+"Torre-Cera"
+],
+"ang": [
+"38 46 26.136",
+"84 21 28.511",
+"56 52 5.484"
+],
+"raw": 0.131,
+"obs": 0.131,
+"se": 0.356,
+"area": 70040379.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p315.webp",
+"box": [
+0.1,
+0.5007,
+0.9,
+0.5822
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.225,
+"note": "",
+"printed": [
+"38 46 26.136",
+"84 21 28.511",
+"56 52 5.484"
+]
+},
+{
+"id": "XVI",
+"v": [
+"Berlanga",
+"Rancho",
+"Torre-Cera"
+],
+"ang": [
+"64 37 31.242",
+"67 40 59.122",
+"47 41 29.247"
+],
+"raw": -0.389,
+"obs": -0.389,
+"se": 0.203,
+"area": 39853374.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p315.webp",
+"box": [
+0.1,
+0.6137,
+0.9,
+0.6956
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.592,
+"note": "",
+"printed": [
+"64 37 31.242",
+"67 40 59.122",
+"47 41 29.247"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Extremo Sur",
+"Aviones",
+"Torre-Cera"
+],
+"ang": [
+"127 30 43.851",
+"30 22 46.989",
+"22 6 29.956"
+],
+"raw": 0.796,
+"obs": 0.796,
+"se": 0.162,
+"area": 31891269.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p315.webp",
+"box": [
+0.1,
+0.7245,
+0.9,
+0.8049
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.634,
+"note": "",
+"printed": [
+"127 30 43.851",
+"30 22 46.989",
+"22 6 29.956"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Aviones",
+"Rancho",
+"Rávita"
+],
+"ang": [
+"88 54 14.661",
+"35 45 23.603",
+"55 20 21.545"
+],
+"raw": -0.191,
+"obs": -0.191,
+"se": 0.34,
+"area": 66847585.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 317",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p317.webp",
+"box": [
+0.1,
+0.7865,
+0.9,
+0.8743
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.531,
+"note": "",
+"printed": [
+"88 54 14.661",
+"35 45 23.603",
+"55 20 21.545"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Rancho",
+"Torre-Cera",
+"Rávita"
+],
+"ang": [
+"120 6 52.114",
+"37 45 21.431",
+"22 7 47.383"
+],
+"raw": 0.928,
+"obs": 0.928,
+"se": 0.376,
+"area": 74003302.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 318",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p318.webp",
+"box": [
+0.1,
+0.0936,
+0.9,
+0.182
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.552,
+"note": "",
+"printed": [
+"120 6 52.114",
+"37 45 21.431",
+"22 7 47.383"
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Torre-Cera",
+"Rávita",
+"Gibalbin"
+],
+"ang": [
+"52 13 9.288",
+"70 25 23.456",
+"57 21 27.285"
+],
+"raw": 0.029,
+"obs": 0.029,
+"se": 1.248,
+"area": 245439125.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p319.webp",
+"box": [
+0.1,
+0.0846,
+0.9,
+0.1658
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.219,
+"note": "",
+"printed": [
+"52 13 9.288",
+"70 25 23.456",
+"57 21 27.285"
+]
+},
+{
+"id": "XXVIII",
+"v": [
+"Extremo Sur",
+"Torre-Cera",
+"Gibalbin"
+],
+"ang": [
+"102 6 27.142",
+"55 12 55.191",
+"22 40 37.917"
+],
+"raw": 0.25,
+"obs": 0.25,
+"se": 0.572,
+"area": 112526528.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p319.webp",
+"box": [
+0.1,
+0.1988,
+0.9,
+0.2796
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.322,
+"note": "",
+"printed": [
+"102 6 27.142",
+"55 12 55.191",
+"22 40 37.917"
+]
+},
+{
+"id": "XXIX",
+"v": [
+"Berlanga",
+"Torre-Cera",
+"Gibalbin"
+],
+"ang": [
+"116 53 59.353",
+"42 17 1.472",
+"20 48 58.714"
+],
+"raw": -0.461,
+"obs": -0.461,
+"se": 0.474,
+"area": 93157611.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p319.webp",
+"box": [
+0.1,
+0.3149,
+0.9,
+0.3957
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.935,
+"note": "",
+"printed": [
+"116 53 59.353",
+"42 17 1.472",
+"20 48 58.714"
+]
+},
+{
+"id": "XXX",
+"v": [
+"Aviones",
+"Torre-Cera",
+"Gibalbin"
+],
+"ang": [
+"111 51 53.303",
+"33 6 25.235",
+"35 1 41.483"
+],
+"raw": 0.021,
+"obs": 0.021,
+"se": 0.597,
+"area": 117378581.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p319.webp",
+"box": [
+0.1,
+0.4276,
+0.9,
+0.5097
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.576,
+"note": "",
+"printed": [
+"111 51 53.303",
+"33 6 25.235",
+"35 1 41.483"
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Extremo Sur",
+"Alcornocalejo",
+"Gibalbin"
+],
+"ang": [
+"101 42 9.630",
+"65 38 46.217",
+"12 39 4.219"
+],
+"raw": 0.066,
+"obs": 0.066,
+"se": 0.293,
+"area": 57713695.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p319.webp",
+"box": [
+0.1,
+0.539,
+0.9,
+0.6194
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.227,
+"note": "",
+"printed": [
+"101 42 9.630",
+"65 38 46.217",
+"12 39 4.219"
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Torre-Cera",
+"Rávita",
+"Aljibe"
+],
+"ang": [
+"55 2 41.864",
+"79 6 49.844",
+"45 50 29.095"
+],
+"raw": 0.803,
+"obs": 0.803,
+"se": 1.583,
+"area": 311361954.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.1147,
+0.9,
+0.1989
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.78,
+"note": "",
+"printed": [
+"55 2 41.864",
+"79 6 49.844",
+"45 50 29.095"
+]
+},
+{
+"id": "XXXIV",
+"v": [
+"Torre-Cera",
+"Gibalbin",
+"Aljibe"
+],
+"ang": [
+"107 15 51.152",
+"40 35 53.607",
+"32 8 17.106"
+],
+"raw": 1.865,
+"obs": 1.865,
+"se": 2.064,
+"area": 405921663.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.2355,
+0.9,
+0.3192
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.199,
+"note": "",
+"printed": [
+"107 15 51.152",
+"40 35 53.607",
+"32 8 17.106"
+]
+},
+{
+"id": "XXXV",
+"v": [
+"Aviones",
+"Torre-Cera",
+"Aljibe"
+],
+"ang": [
+"76 24 34.755",
+"74 9 25.917",
+"29 25 59.003"
+],
+"raw": -0.325,
+"obs": -0.325,
+"se": 1.286,
+"area": 252907792.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.3534,
+0.9,
+0.4414
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.611,
+"note": "",
+"printed": [
+"76 24 34.755",
+"74 9 25.917",
+"29 25 59.003"
+]
+},
+{
+"id": "XXXVI",
+"v": [
+"Extremo Norte",
+"Extremo Sur",
+"Aljibe"
+],
+"ang": [
+"59 22 52.020",
+"116 6 4.610",
+"4 31 2.822"
+],
+"raw": -0.548,
+"obs": -0.548,
+"se": 0.154,
+"area": 30237444.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.4739,
+0.9,
+0.558
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.702,
+"note": "",
+"printed": [
+"59 22 52.020",
+"116 6 4.610",
+"4 31 2.822"
+]
+},
+{
+"id": "XXXVII",
+"v": [
+"Extremo Sur",
+"Torre-Cera",
+"Aljibe"
+],
+"ang": [
+"110 21 42.470",
+"52 2 55.961",
+"17 35 20.654"
+],
+"raw": -0.915,
+"obs": -0.915,
+"se": 0.672,
+"area": 132166232.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.5939,
+0.9,
+0.6784
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.587,
+"note": "",
+"printed": [
+"110 21 42.470",
+"52 2 55.961",
+"17 35 20.654"
+]
+},
+{
+"id": "XXXVIII",
+"v": [
+"Berlanga",
+"Torre-Cera",
+"Aljibe"
+],
+"ang": [
+"96 7 16.022",
+"64 58 49.680",
+"18 53 54.249"
+],
+"raw": -0.049,
+"obs": -0.049,
+"se": 0.781,
+"area": 153492851.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_arcos_base_net_1881/p320.webp",
+"box": [
+0.1,
+0.7128,
+0.9,
+0.7972
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.83,
+"note": "",
+"printed": [
+"96 7 16.022",
+"64 58 49.680",
+"18 53 54.249"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Extremo Norte",
+"lat": 36.670463,
+"lon": -5.84425
+},
+{
+"name": "Extremo Sur",
+"lat": 36.648317,
+"lon": -5.848214
+},
+{
+"name": "Berlanga",
+"lat": 36.664787,
+"lon": -5.864849
+},
+{
+"name": "Alcornocalejo",
+"lat": 36.657886,
+"lon": -5.789867
+},
+{
+"name": "Aviones",
+"lat": 36.717983,
+"lon": -5.844921
+},
+{
+"name": "Rancho",
+"lat": 36.595063,
+"lon": -5.828325
+},
+{
+"name": "Torre-Cera",
+"lat": 36.594102,
+"lon": -5.942992
+},
+{
+"name": "Rávita",
+"lat": 36.725768,
+"lon": -5.736235
+},
+{
+"name": "Gibalbin",
+"lat": 36.831667,
+"lon": -5.946111
+},
+{
+"name": "Aljibe",
+"lat": 36.510278,
+"lon": -5.598056
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Extremo Norte",
+"Extremo Sur",
+"Berlanga"
+],
+"angles_printed": [
+"62 54 54.811",
+"47 20 17.378",
+"69 44 49.264"
+],
+"sum_minus_180_printed": 1.453,
+"spherical_excess_printed": 0.011,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Extremo Sur": 2482.7,
+"Extremo Sur-Berlanga": 2356.1,
+"Extremo Norte-Berlanga": 1946.0
+},
+"page": "p. 312"
+},
+{
+"no": "IV",
+"vertices": [
+"Extremo Norte",
+"Extremo Sur",
+"Alcornocalejo"
+],
+"angles_printed": [
+"82 12 21.433",
+"70 16 23.852",
+"27 31 13.395"
+],
+"sum_minus_180_printed": -1.32,
+"spherical_excess_printed": 0.032,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Extremo Sur": 2482.7,
+"Extremo Sur-Alcornocalejo": 5323.3,
+"Extremo Norte-Alcornocalejo": 5057.7
+},
+"page": "p. 312"
+},
+{
+"no": "V",
+"vertices": [
+"Extremo Sur",
+"Berlanga",
+"Alcornocalejo"
+],
+"angles_printed": [
+"117 36 41.230",
+"44 21 40.961",
+"18 1 35.609"
+],
+"sum_minus_180_printed": -2.2,
+"spherical_excess_printed": 0.028,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Berlanga": 2356.1,
+"Berlanga-Alcornocalejo": 6746.5,
+"Extremo Sur-Alcornocalejo": 5323.3
+},
+"page": "p. 313"
+},
+{
+"no": "VIII",
+"vertices": [
+"Extremo Sur",
+"Alcornocalejo",
+"Aviones"
+],
+"angles_printed": [
+"76 17 52.921",
+"65 5 6.062",
+"38 36 59.750"
+],
+"sum_minus_180_printed": -1.267,
+"spherical_excess_printed": 0.102,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Alcornocalejo": 5323.3,
+"Alcornocalejo-Aviones": 8286.8,
+"Extremo Sur-Aviones": 7735.7
+},
+"page": "p. 313"
+},
+{
+"no": "IX",
+"vertices": [
+"Berlanga",
+"Alcornocalejo",
+"Aviones"
+],
+"angles_printed": [
+"79 42 46.489",
+"47 3 30.453",
+"53 13 44.878"
+],
+"sum_minus_180_printed": 1.82,
+"spherical_excess_printed": 0.104,
+"corrections_printed": null,
+"sides_m": {
+"Berlanga-Alcornocalejo": 6746.5,
+"Alcornocalejo-Aviones": 8286.8,
+"Berlanga-Aviones": 6165.4
+},
+"page": "p. 314"
+},
+{
+"no": "XII",
+"vertices": [
+"Alcornocalejo",
+"Aviones",
+"Rancho"
+],
+"angles_printed": [
+"117 19 26.331",
+"30 13 20.603",
+"32 27 13.861"
+],
+"sum_minus_180_printed": 0.795,
+"spherical_excess_printed": 0.146,
+"corrections_printed": null,
+"sides_m": {
+"Alcornocalejo-Aviones": 8286.8,
+"Aviones-Rancho": 13719.6,
+"Alcornocalejo-Rancho": 7773.1
+},
+"page": "p. 314"
+},
+{
+"no": "XIII",
+"vertices": [
+"Berlanga",
+"Alcornocalejo",
+"Rancho"
+],
+"angles_printed": [
+"60 36 21.428",
+"70 15 55.878",
+"49 7 43.250"
+],
+"sum_minus_180_printed": 0.556,
+"spherical_excess_printed": 0.126,
+"corrections_printed": null,
+"sides_m": {
+"Berlanga-Alcornocalejo": 6746.5,
+"Alcornocalejo-Rancho": 7773.1,
+"Berlanga-Rancho": 8397.8
+},
+"page": "p. 315"
+},
+{
+"no": "XV",
+"vertices": [
+"Aviones",
+"Rancho",
+"Torre-Cera"
+],
+"angles_printed": [
+"38 46 26.136",
+"84 21 28.511",
+"56 52 5.484"
+],
+"sum_minus_180_printed": 0.131,
+"spherical_excess_printed": 0.356,
+"corrections_printed": null,
+"sides_m": {
+"Aviones-Rancho": 13719.6,
+"Rancho-Torre-Cera": 10260.0,
+"Aviones-Torre-Cera": 16303.9
+},
+"page": "p. 315"
+},
+{
+"no": "XVI",
+"vertices": [
+"Berlanga",
+"Rancho",
+"Torre-Cera"
+],
+"angles_printed": [
+"64 37 31.242",
+"67 40 59.122",
+"47 41 29.247"
+],
+"sum_minus_180_printed": -0.389,
+"spherical_excess_printed": 0.203,
+"corrections_printed": null,
+"sides_m": {
+"Berlanga-Rancho": 8397.8,
+"Rancho-Torre-Cera": 10260.0,
+"Berlanga-Torre-Cera": 10504.9
+},
+"page": "p. 315"
+},
+{
+"no": "XVII",
+"vertices": [
+"Extremo Sur",
+"Aviones",
+"Torre-Cera"
+],
+"angles_printed": [
+"127 30 43.851",
+"30 22 46.989",
+"22 6 29.956"
+],
+"sum_minus_180_printed": 0.796,
+"spherical_excess_printed": 0.162,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Aviones": 7735.7,
+"Aviones-Torre-Cera": 16303.9,
+"Extremo Sur-Torre-Cera": 10394.6
+},
+"page": "p. 315"
+},
+{
+"no": "XXIII",
+"vertices": [
+"Aviones",
+"Rancho",
+"Rávita"
+],
+"angles_printed": [
+"88 54 14.661",
+"35 45 23.603",
+"55 20 21.545"
+],
+"sum_minus_180_printed": -0.191,
+"spherical_excess_printed": 0.34,
+"corrections_printed": null,
+"sides_m": {
+"Aviones-Rancho": 13719.6,
+"Rancho-Rávita": 16676.6,
+"Aviones-Rávita": 9746.6
+},
+"page": "p. 317"
+},
+{
+"no": "XXIV",
+"vertices": [
+"Rancho",
+"Torre-Cera",
+"Rávita"
+],
+"angles_printed": [
+"120 6 52.114",
+"37 45 21.431",
+"22 7 47.383"
+],
+"sum_minus_180_printed": 0.928,
+"spherical_excess_printed": 0.376,
+"corrections_printed": null,
+"sides_m": {
+"Rancho-Torre-Cera": 10260.0,
+"Torre-Cera-Rávita": 23559.9,
+"Rancho-Rávita": 16676.6
+},
+"page": "p. 318"
+},
+{
+"no": "XXVII",
+"vertices": [
+"Torre-Cera",
+"Rávita",
+"Gibalbin"
+],
+"angles_printed": [
+"52 13 9.288",
+"70 25 23.456",
+"57 21 27.285"
+],
+"sum_minus_180_printed": 0.029,
+"spherical_excess_printed": 1.248,
+"corrections_printed": null,
+"sides_m": {
+"Torre-Cera-Rávita": 23559.9,
+"Rávita-Gibalbin": 22113.6,
+"Torre-Cera-Gibalbin": 26361.8
+},
+"page": "p. 319"
+},
+{
+"no": "XXVIII",
+"vertices": [
+"Extremo Sur",
+"Torre-Cera",
+"Gibalbin"
+],
+"angles_printed": [
+"102 6 27.142",
+"55 12 55.191",
+"22 40 37.917"
+],
+"sum_minus_180_printed": 0.25,
+"spherical_excess_printed": 0.572,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Torre-Cera": 10394.6,
+"Torre-Cera-Gibalbin": 26361.8,
+"Extremo Sur-Gibalbin": 22143.5
+},
+"page": "p. 319"
+},
+{
+"no": "XXIX",
+"vertices": [
+"Berlanga",
+"Torre-Cera",
+"Gibalbin"
+],
+"angles_printed": [
+"116 53 59.353",
+"42 17 1.472",
+"20 48 58.714"
+],
+"sum_minus_180_printed": -0.461,
+"spherical_excess_printed": 0.474,
+"corrections_printed": null,
+"sides_m": {
+"Berlanga-Torre-Cera": 10504.9,
+"Torre-Cera-Gibalbin": 26361.8,
+"Berlanga-Gibalbin": 19888.1
+},
+"page": "p. 319"
+},
+{
+"no": "XXX",
+"vertices": [
+"Aviones",
+"Torre-Cera",
+"Gibalbin"
+],
+"angles_printed": [
+"111 51 53.303",
+"33 6 25.235",
+"35 1 41.483"
+],
+"sum_minus_180_printed": 0.021,
+"spherical_excess_printed": 0.597,
+"corrections_printed": null,
+"sides_m": {
+"Aviones-Torre-Cera": 16303.9,
+"Torre-Cera-Gibalbin": 26361.8,
+"Aviones-Gibalbin": 15514.9
+},
+"page": "p. 319"
+},
+{
+"no": "XXXI",
+"vertices": [
+"Extremo Sur",
+"Alcornocalejo",
+"Gibalbin"
+],
+"angles_printed": [
+"101 42 9.630",
+"65 38 46.217",
+"12 39 4.219"
+],
+"sum_minus_180_printed": 0.066,
+"spherical_excess_printed": 0.293,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Alcornocalejo": 5323.3,
+"Alcornocalejo-Gibalbin": 23801.1,
+"Extremo Sur-Gibalbin": 22143.5
+},
+"page": "p. 319"
+},
+{
+"no": "XXXIII",
+"vertices": [
+"Torre-Cera",
+"Rávita",
+"Aljibe"
+],
+"angles_printed": [
+"55 2 41.864",
+"79 6 49.844",
+"45 50 29.095"
+],
+"sum_minus_180_printed": 0.803,
+"spherical_excess_printed": 1.583,
+"corrections_printed": null,
+"sides_m": {
+"Torre-Cera-Rávita": 23559.9,
+"Rávita-Aljibe": 26915.9,
+"Torre-Cera-Aljibe": 32249.1
+},
+"page": "p. 320"
+},
+{
+"no": "XXXIV",
+"vertices": [
+"Torre-Cera",
+"Gibalbin",
+"Aljibe"
+],
+"angles_printed": [
+"107 15 51.152",
+"40 35 53.607",
+"32 8 17.106"
+],
+"sum_minus_180_printed": 1.865,
+"spherical_excess_printed": 2.064,
+"corrections_printed": null,
+"sides_m": {
+"Torre-Cera-Gibalbin": 26361.8,
+"Gibalbin-Aljibe": 47324.0,
+"Torre-Cera-Aljibe": 32249.1
+},
+"page": "p. 320"
+},
+{
+"no": "XXXV",
+"vertices": [
+"Aviones",
+"Torre-Cera",
+"Aljibe"
+],
+"angles_printed": [
+"76 24 34.755",
+"74 9 25.917",
+"29 25 59.003"
+],
+"sum_minus_180_printed": -0.325,
+"spherical_excess_printed": 1.286,
+"corrections_printed": null,
+"sides_m": {
+"Aviones-Torre-Cera": 16303.9,
+"Torre-Cera-Aljibe": 32249.1,
+"Aviones-Aljibe": 31917.9
+},
+"page": "p. 320"
+},
+{
+"no": "XXXVI",
+"vertices": [
+"Extremo Norte",
+"Extremo Sur",
+"Aljibe"
+],
+"angles_printed": [
+"59 22 52.020",
+"116 6 4.610",
+"4 31 2.822"
+],
+"sum_minus_180_printed": -0.548,
+"spherical_excess_printed": 0.154,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Extremo Sur": 2482.7,
+"Extremo Sur-Aljibe": 27124.7,
+"Extremo Norte-Aljibe": 28304.9
+},
+"page": "p. 320"
+},
+{
+"no": "XXXVII",
+"vertices": [
+"Extremo Sur",
+"Torre-Cera",
+"Aljibe"
+],
+"angles_printed": [
+"110 21 42.470",
+"52 2 55.961",
+"17 35 20.654"
+],
+"sum_minus_180_printed": -0.915,
+"spherical_excess_printed": 0.672,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Torre-Cera": 10394.6,
+"Torre-Cera-Aljibe": 32249.1,
+"Extremo Sur-Aljibe": 27124.7
+},
+"page": "p. 320"
+},
+{
+"no": "XXXVIII",
+"vertices": [
+"Berlanga",
+"Torre-Cera",
+"Aljibe"
+],
+"angles_printed": [
+"96 7 16.022",
+"64 58 49.680",
+"18 53 54.249"
+],
+"sum_minus_180_printed": -0.049,
+"spherical_excess_printed": 0.781,
+"corrections_printed": null,
+"sides_m": {
+"Berlanga-Torre-Cera": 10504.9,
+"Torre-Cera-Aljibe": 32249.1,
+"Berlanga-Aljibe": 29390.7
+},
+"page": "p. 320"
+}
+]
+},
+"bases": [
+{
+"id": "arcos_base",
+"name": "Arcos de la Frontera base",
+"length_printed": "2483.7345 m ± 1.653 mm",
+"length_m": 2483.7345,
+"apparatus": "Ibáñez base apparatus",
+"dates": "January to February 1876",
+"reductions": "reduced to mean sea level at Alicante",
+"pages": "IGE (1881), p. 310",
+"type": "base",
+"survey": "spain_arcos_base_net_1881",
+"country": "Spain",
+"ends": [
+{
+"name": "Extremo Norte",
+"lat": 36.670463,
+"lon": -5.84425
+},
+{
+"name": "Extremo Sur",
+"lat": 36.648317,
+"lon": -5.848214
+}
+]
+}
+]
+}

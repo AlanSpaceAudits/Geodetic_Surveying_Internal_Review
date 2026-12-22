@@ -1,0 +1,5741 @@
+{
+"id": "us_california_coast_1904",
+"title": "US California coast, Mount Tamalpais to the Mexican boundary",
+"years": "1873 to 1899",
+"region": "California, from the San Francisco area south to San Diego and the Mexican boundary",
+"summary": "The chain joins the Yolo base net to the Los Angeles base and ends at Boundary Monument 258. Each triangle in the table on pp. 521-526 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Mocho",
+"Mount Tamalpais",
+"Mount Diablo"
+],
+"ang": [
+"26 16 13.174",
+"23 47 55.965",
+"129 55 57.021"
+],
+"raw": 6.16,
+"obs": 6.16,
+"se": 6.435,
+"area": 1267012906.9,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.3566,
+0.9098,
+0.4046
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.275,
+"note": "",
+"printed": [
+"26 16 13.008",
+"23 47 56.387",
+"129 55 57.040"
+]
+},
+{
+"id": "2",
+"v": [
+"Sierra Morena",
+"Mount Tamalpais",
+"Mount Diablo"
+],
+"ang": [
+"57 27 09.664",
+"61 37 29.646",
+"60 55 29.176"
+],
+"raw": 8.486,
+"obs": 8.486,
+"se": 8.397,
+"area": 1653283336.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.4113,
+0.9098,
+0.4588
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.089,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"57 27 09.013",
+"61 37 29.974",
+"60 55 29.410"
+]
+},
+{
+"id": "3",
+"v": [
+"Sierra Morena",
+"Mount Diablo",
+"Mocho"
+],
+"ang": [
+"49 53 06.524",
+"69 00 27.864",
+"61 06 33.452"
+],
+"raw": 7.84,
+"obs": 7.84,
+"se": 8.178,
+"area": 1610182181.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.4671,
+0.9098,
+0.5134
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.338,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"49 53 07.162",
+"69 00 27.630",
+"61 06 33.386"
+]
+},
+{
+"id": "4",
+"v": [
+"Sierra Morena",
+"Mount Tamalpais",
+"Mocho"
+],
+"ang": [
+"107 20 16.188",
+"37 49 33.259",
+"34 50 20.444"
+],
+"raw": 9.891,
+"obs": 9.891,
+"se": 10.14,
+"area": 1996452610.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.5225,
+0.9098,
+0.5685
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.249,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"107 20 16.175",
+"37 49 33.587",
+"34 50 20.378"
+]
+},
+{
+"id": "5",
+"v": [
+"Loma Prieta",
+"Mount Diablo",
+"Mocho"
+],
+"ang": [
+"36 11 03.965",
+"31 05 54.353",
+"112 43 07.570"
+],
+"raw": 5.888,
+"obs": 5.888,
+"se": 6.175,
+"area": 1215664480.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.5772,
+0.9098,
+0.6239
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.287,
+"note": "",
+"printed": [
+"36 11 04.456",
+"31 05 54.364",
+"112 43 07.355"
+]
+},
+{
+"id": "6",
+"v": [
+"Loma Prieta",
+"Sierra Morena",
+"Mount Diablo"
+],
+"ang": [
+"46 51 47.029",
+"95 13 49.163",
+"37 54 33.511"
+],
+"raw": 9.703,
+"obs": 9.703,
+"se": 8.409,
+"area": 1655584092.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.6326,
+0.9098,
+0.6789
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.294,
+"note": "",
+"printed": [
+"46 51 45.970",
+"95 13 49.174",
+"37 54 33.265"
+]
+},
+{
+"id": "7",
+"v": [
+"Loma Prieta",
+"Sierra Morena",
+"Mocho"
+],
+"ang": [
+"83 02 50.994",
+"45 20 42.639",
+"51 36 34.118"
+],
+"raw": 7.751,
+"obs": 7.751,
+"se": 6.406,
+"area": 1261066391.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.6872,
+0.9098,
+0.734
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.345,
+"note": "",
+"printed": [
+"83 02 50.426",
+"45 20 42.012",
+"51 36 33.968"
+]
+},
+{
+"id": "8",
+"v": [
+"Santa Ana",
+"Loma Prieta",
+"Mocho"
+],
+"ang": [
+"42 50 14.609",
+"80 33 21.913",
+"56 36 30.208"
+],
+"raw": 6.73,
+"obs": 6.73,
+"se": 7.095,
+"area": 1396671380.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.7414,
+0.9098,
+0.7898
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.365,
+"note": "",
+"printed": [
+"42 50 14.583",
+"80 33 21.932",
+"56 36 30.580"
+]
+},
+{
+"id": "9",
+"v": [
+"Mount Toro",
+"Loma Prieta",
+"Mocho"
+],
+"ang": [
+"20 22 10.950",
+"130 00 01.514",
+"29 37 54.060"
+],
+"raw": 6.524,
+"obs": 6.524,
+"se": 6.373,
+"area": 1254643442.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.7977,
+0.9098,
+0.8444
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.151,
+"note": "",
+"printed": [
+"20 22 10.805",
+"130 00 01.482",
+"29 37 54.086"
+]
+},
+{
+"id": "10",
+"v": [
+"Mount Toro",
+"Loma Prieta",
+"Santa Ana"
+],
+"ang": [
+"56 18 32.864",
+"49 26 39.601",
+"74 14 55.409"
+],
+"raw": 7.874,
+"obs": 7.874,
+"se": 7.762,
+"area": 1528070488.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.8527,
+0.9098,
+0.8995
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.112,
+"note": "",
+"printed": [
+"56 18 32.776",
+"49 26 39.550",
+"74 14 55.436"
+]
+},
+{
+"id": "11",
+"v": [
+"Mount Toro",
+"Mocho",
+"Santa Ana"
+],
+"ang": [
+"35 56 21.914",
+"26 58 36.148",
+"117 05 10.018"
+],
+"raw": 8.08,
+"obs": 8.08,
+"se": 8.484,
+"area": 1670098427.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 521",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p521.webp",
+"box": [
+0.0902,
+0.9077,
+0.9098,
+0.9549
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.404,
+"note": "",
+"printed": [
+"35 56 21.971",
+"26 58 36.494",
+"117 05 10.019"
+]
+},
+{
+"id": "12",
+"v": [
+"Hepsedam",
+"Mount Toro",
+"Santa Ana"
+],
+"ang": [
+"42 17 43.218",
+"69 40 43.700",
+"68 01 42.361"
+],
+"raw": 9.279,
+"obs": 9.279,
+"se": 9.518,
+"area": 1873603545.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.1277,
+0.9076,
+0.1734
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.239,
+"note": "",
+"printed": [
+"42 17 43.327",
+"69 40 43.759",
+"68 01 42.432"
+]
+},
+{
+"id": "13",
+"v": [
+"Santa Lucia",
+"Mount Toro",
+"Santa Ana"
+],
+"ang": [
+"33 07 17.673",
+"119 21 05.540",
+"27 31 42.396"
+],
+"raw": 5.609,
+"obs": 5.609,
+"se": 5.43,
+"area": 1068918040.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.1797,
+0.9076,
+0.225
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.179,
+"note": "",
+"printed": [
+"33 07 17.480",
+"119 21 05.520",
+"27 31 42.430"
+]
+},
+{
+"id": "14",
+"v": [
+"Santa Lucia",
+"Mount Toro",
+"Hepsedam"
+],
+"ang": [
+"92 30 25.559",
+"49 40 21.840",
+"37 49 20.537"
+],
+"raw": 7.936,
+"obs": 7.936,
+"se": 6.545,
+"area": 1288362213.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.2325,
+0.9076,
+0.2774
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.391,
+"note": "",
+"printed": [
+"92 30 24.831",
+"49 40 21.761",
+"37 49 19.953"
+]
+},
+{
+"id": "15",
+"v": [
+"Santa Lucia",
+"Santa Ana",
+"Hepsedam"
+],
+"ang": [
+"59 23 07.886",
+"40 29 59.965",
+"80 07 03.755"
+],
+"raw": 11.606,
+"obs": 11.606,
+"se": 10.633,
+"area": 2093047718.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.2845,
+0.9076,
+0.3294
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.973,
+"note": "Hepsedam: minutes printed 06. The printed excess and the two neighbouring angles at Hepsedam need 07.",
+"printed": [
+"59 23 07.351",
+"40 30 00.002",
+"80 06 03.280"
+]
+},
+{
+"id": "16",
+"v": [
+"Rocky Butte",
+"Santa Lucia",
+"Hepsedam"
+],
+"ang": [
+"47 32 28.998",
+"78 04 27.543",
+"54 23 09.800"
+],
+"raw": 6.341,
+"obs": 6.341,
+"se": 8.782,
+"area": 1728538719.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.3369,
+0.9076,
+0.3818
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.441,
+"note": "",
+"printed": [
+"47 32 29.783",
+"78 04 28.396",
+"54 23 10.603"
+]
+},
+{
+"id": "17",
+"v": [
+"Castle Mount",
+"Santa Lucia",
+"Hepsedam"
+],
+"ang": [
+"30 15 49.895",
+"32 28 00.028",
+"117 16 16.406"
+],
+"raw": 6.329,
+"obs": 6.329,
+"se": 7.712,
+"area": 1517898949.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.3885,
+0.9076,
+0.4342
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.383,
+"note": "",
+"printed": [
+"30 15 49.770",
+"32 28 00.954",
+"117 16 16.988"
+]
+},
+{
+"id": "18",
+"v": [
+"Castle Mount",
+"Rocky Butte",
+"Santa Lucia"
+],
+"ang": [
+"38 25 05.580",
+"95 58 36.561",
+"45 36 27.515"
+],
+"raw": 9.656,
+"obs": 9.656,
+"se": 11.312,
+"area": 2226463790.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.4417,
+0.9076,
+0.4866
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.656,
+"note": "",
+"printed": [
+"38 25 06.514",
+"95 58 37.355",
+"45 36 27.443"
+]
+},
+{
+"id": "19",
+"v": [
+"Castle Mount",
+"Rocky Butte",
+"Hepsedam"
+],
+"ang": [
+"68 40 55.475",
+"48 26 07.563",
+"62 53 06.606"
+],
+"raw": 9.644,
+"obs": 9.644,
+"se": 10.242,
+"area": 2015824021.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.4937,
+0.9076,
+0.5386
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.598,
+"note": "",
+"printed": [
+"68 40 56.284",
+"48 26 07.573",
+"62 53 06.385"
+]
+},
+{
+"id": "20",
+"v": [
+"San Luis",
+"Rocky Butte",
+"Castle Mount"
+],
+"ang": [
+"61 30 43.098",
+"68 40 53.004",
+"49 48 40.004"
+],
+"raw": 16.106,
+"obs": 16.106,
+"se": 10.591,
+"area": 2084292293.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.5457,
+0.9076,
+0.5906
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -5.515,
+"note": "",
+"printed": [
+"61 30 41.479",
+"68 40 51.354",
+"49 48 37.758"
+]
+},
+{
+"id": "21",
+"v": [
+"San Jose",
+"Rocky Butte",
+"Castle Mount"
+],
+"ang": [
+"56 02 57.733",
+"53 28 15.454",
+"70 29 00.353"
+],
+"raw": 13.54,
+"obs": 13.54,
+"se": 11.943,
+"area": 2350386435.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.5985,
+0.9076,
+0.6438
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.597,
+"note": "",
+"printed": [
+"56 02 56.990",
+"53 28 15.135",
+"70 28 59.818"
+]
+},
+{
+"id": "22",
+"v": [
+"San Jose",
+"San Luis",
+"Castle Mount"
+],
+"ang": [
+"93 30 49.212",
+"65 48 53.573",
+"20 40 20.349"
+],
+"raw": 3.134,
+"obs": 3.134,
+"se": 4.741,
+"area": 933066337.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.6501,
+0.9076,
+0.6942
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.607,
+"note": "",
+"printed": [
+"93 30 48.745",
+"65 48 53.935",
+"20 40 22.061"
+]
+},
+{
+"id": "23",
+"v": [
+"San Jose",
+"San Luis",
+"Rocky Butte"
+],
+"ang": [
+"37 27 51.479",
+"127 19 36.671",
+"15 12 37.550"
+],
+"raw": 5.7,
+"obs": 5.7,
+"se": 3.389,
+"area": 666972194.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.7025,
+0.9076,
+0.7486
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.311,
+"note": "",
+"printed": [
+"37 27 51.755",
+"127 19 35.415",
+"15 12 36.219"
+]
+},
+{
+"id": "24",
+"v": [
+"Lospe",
+"Rocky Butte",
+"San Jose"
+],
+"ang": [
+"58 46 48.643",
+"35 55 05.858",
+"85 18 14.734"
+],
+"raw": 9.235,
+"obs": 9.235,
+"se": 11.546,
+"area": 2272187099.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.7545,
+0.9076,
+0.801
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.311,
+"note": "",
+"printed": [
+"58 46 49.621",
+"35 55 05.998",
+"85 18 15.927"
+]
+},
+{
+"id": "25",
+"v": [
+"Lospe",
+"Rocky Butte",
+"San Luis"
+],
+"ang": [
+"31 00 47.703",
+"20 42 28.308",
+"128 16 44.665"
+],
+"raw": 0.676,
+"obs": 0.676,
+"se": 5.324,
+"area": 1047659474.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.8093,
+0.9076,
+0.853
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 4.648,
+"note": "",
+"printed": [
+"31 00 49.427",
+"20 42 29.780",
+"128 16 46.117"
+]
+},
+{
+"id": "26",
+"v": [
+"Lospe",
+"San Luis",
+"San Jose"
+],
+"ang": [
+"27 46 00.940",
+"104 23 38.664",
+"47 50 23.255"
+],
+"raw": 2.859,
+"obs": 2.859,
+"se": 2.833,
+"area": 557555429.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.8613,
+0.9076,
+0.9054
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.026,
+"note": "",
+"printed": [
+"27 46 00.193",
+"104 23 38.468",
+"47 50 24.172"
+]
+},
+{
+"id": "27",
+"v": [
+"Tepusquet",
+"San Luis",
+"San Jose"
+],
+"ang": [
+"30 20 50.663",
+"58 51 44.620",
+"90 47 29.399"
+],
+"raw": 4.682,
+"obs": 4.682,
+"se": 3.114,
+"area": 612811311.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 522",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p522.webp",
+"box": [
+0.0924,
+0.9125,
+0.9076,
+0.9586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.568,
+"note": "",
+"printed": [
+"30 20 49.947",
+"58 51 44.308",
+"90 47 28.859"
+]
+},
+{
+"id": "28",
+"v": [
+"Tepusquet",
+"Lospe",
+"San Jose"
+],
+"ang": [
+"83 03 57.323",
+"53 59 03.171",
+"42 57 06.144"
+],
+"raw": 6.638,
+"obs": 6.638,
+"se": 4.412,
+"area": 868236664.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.1258,
+0.904,
+0.1717
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.226,
+"note": "",
+"printed": [
+"83 03 56.706",
+"53 59 03.019",
+"42 57 04.687"
+]
+},
+{
+"id": "29",
+"v": [
+"Tepusquet",
+"Lospe",
+"San Luis"
+],
+"ang": [
+"52 43 06.660",
+"81 45 04.111",
+"45 31 54.044"
+],
+"raw": 4.815,
+"obs": 4.815,
+"se": 4.131,
+"area": 812980783.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.1774,
+0.904,
+0.2224
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.684,
+"note": "",
+"printed": [
+"52 43 06.758",
+"81 45 03.213",
+"45 31 54.160"
+]
+},
+{
+"id": "30",
+"v": [
+"Arguello",
+"Lospe",
+"Tepusquet"
+],
+"ang": [
+"50 02 00.444",
+"86 03 08.393",
+"43 54 55.683"
+],
+"raw": 4.52,
+"obs": 4.52,
+"se": 3.381,
+"area": 665196911.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.2303,
+0.904,
+0.2754
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.139,
+"note": "",
+"printed": [
+"50 01 59.843",
+"86 03 08.111",
+"43 54 55.427"
+]
+},
+{
+"id": "31",
+"v": [
+"Gaviota",
+"Lospe",
+"Tepusquet"
+],
+"ang": [
+"41 56 00.541",
+"52 04 21.835",
+"85 59 42.305"
+],
+"raw": 4.681,
+"obs": 4.681,
+"se": 4.409,
+"area": 867548937.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.2825,
+0.904,
+0.3279
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.272,
+"note": "",
+"printed": [
+"41 56 00.352",
+"52 04 21.721",
+"85 59 42.336"
+]
+},
+{
+"id": "32",
+"v": [
+"Gaviota",
+"Arguello",
+"Tepusquet"
+],
+"ang": [
+"76 12 10.478",
+"61 43 06.997",
+"42 04 46.622"
+],
+"raw": 4.097,
+"obs": 4.097,
+"se": 3.855,
+"area": 758646339.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.335,
+0.904,
+0.3805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.242,
+"note": "",
+"printed": [
+"76 12 10.052",
+"61 43 06.894",
+"42 04 46.909"
+]
+},
+{
+"id": "33",
+"v": [
+"Gaviota",
+"Arguello",
+"Lospe"
+],
+"ang": [
+"34 16 09.937",
+"111 45 07.441",
+"33 58 46.558"
+],
+"raw": 3.936,
+"obs": 3.936,
+"se": 2.827,
+"area": 556294313.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.3876,
+0.904,
+0.4326
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.109,
+"note": "",
+"printed": [
+"34 16 09.700",
+"111 45 06.737",
+"33 58 46.390"
+]
+},
+{
+"id": "34",
+"v": [
+"New San Miguel",
+"Arguello",
+"Gaviota"
+],
+"ang": [
+"33 29 59.541",
+"59 59 39.478",
+"86 30 24.556"
+],
+"raw": 3.575,
+"obs": 3.575,
+"se": 4.732,
+"area": 931012141.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.4394,
+0.904,
+0.4852
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.157,
+"note": "",
+"printed": [
+"33 29 59.743",
+"59 59 40.129",
+"86 30 24.860"
+]
+},
+{
+"id": "35",
+"v": [
+"Santa Cruz West",
+"New San Miguel",
+"Gaviota"
+],
+"ang": [
+"66 19 05.263",
+"66 22 57.619",
+"47 18 02.555"
+],
+"raw": 5.437,
+"obs": 5.437,
+"se": 5.469,
+"area": 1076060220.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.4923,
+0.904,
+0.5373
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.032,
+"note": "",
+"printed": [
+"66 19 05.178",
+"66 22 57.919",
+"47 18 02.372"
+]
+},
+{
+"id": "36",
+"v": [
+"Santa Cruz West",
+"New San Miguel",
+"Arguello"
+],
+"ang": [
+"48 37 22.270",
+"99 52 57.160",
+"31 29 46.401"
+],
+"raw": 5.831,
+"obs": 5.831,
+"se": 6.778,
+"area": 1333602309.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.5448,
+0.904,
+0.5903
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.947,
+"note": "",
+"printed": [
+"48 37 22.617",
+"99 52 57.662",
+"31 29 46.499"
+]
+},
+{
+"id": "37",
+"v": [
+"Santa Cruz West",
+"Arguello",
+"Gaviota"
+],
+"ang": [
+"17 41 42.993",
+"28 29 53.077",
+"133 48 27.111"
+],
+"raw": 3.181,
+"obs": 3.181,
+"se": 3.423,
+"area": 673470052.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.5974,
+0.904,
+0.6428
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.242,
+"note": "",
+"printed": [
+"17 41 42.560",
+"28 29 53.631",
+"133 48 27.232"
+]
+},
+{
+"id": "38",
+"v": [
+"Santa Barbara",
+"Santa Cruz West",
+"Gaviota"
+],
+"ang": [
+"76 48 02.332",
+"55 18 30.731",
+"47 53 29.565"
+],
+"raw": 2.628,
+"obs": 2.628,
+"se": 4.665,
+"area": 917817453.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.6495,
+0.904,
+0.695
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.037,
+"note": "",
+"printed": [
+"76 48 03.022",
+"55 18 31.563",
+"47 53 30.080"
+]
+},
+{
+"id": "39",
+"v": [
+"Santa Cruz East",
+"Santa Cruz West",
+"Gaviota"
+],
+"ang": [
+"36 50 59.460",
+"121 55 21.942",
+"21 13 41.286"
+],
+"raw": 2.688,
+"obs": 2.688,
+"se": 3.815,
+"area": 750672008.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.7017,
+0.904,
+0.7475
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.127,
+"note": "",
+"printed": [
+"36 50 59.785",
+"121 55 22.325",
+"21 13 41.705"
+]
+},
+{
+"id": "40",
+"v": [
+"Santa Cruz East",
+"Santa Cruz West",
+"Santa Barbara"
+],
+"ang": [
+"66 41 41.759",
+"66 36 51.211",
+"46 41 30.918"
+],
+"raw": 3.888,
+"obs": 3.888,
+"se": 3.144,
+"area": 618578871.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.7542,
+0.904,
+0.8005
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.744,
+"note": "",
+"printed": [
+"66 41 41.847",
+"66 36 50.762",
+"46 41 30.535"
+]
+},
+{
+"id": "41",
+"v": [
+"Santa Cruz East",
+"Gaviota",
+"Santa Barbara"
+],
+"ang": [
+"29 50 42.299",
+"26 39 48.279",
+"123 29 33.250"
+],
+"raw": 3.828,
+"obs": 3.828,
+"se": 3.994,
+"area": 785724316.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.8076,
+0.904,
+0.853
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.166,
+"note": "",
+"printed": [
+"29 50 42.062",
+"26 39 48.376",
+"123 29 33.556"
+]
+},
+{
+"id": "42",
+"v": [
+"Chaffee",
+"Santa Cruz East",
+"Santa Barbara"
+],
+"ang": [
+"69 47 58.13",
+"57 52 57.40",
+"52 19 07.00"
+],
+"raw": 2.53,
+"obs": 2.53,
+"se": 3.08,
+"area": 606784701.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.8593,
+0.904,
+0.9052
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.55,
+"note": "",
+"printed": [
+"69 47 58.70",
+"57 52 57.14",
+"52 19 07.24"
+]
+},
+{
+"id": "43",
+"v": [
+"Laguna",
+"Santa Cruz East",
+"Santa Barbara"
+],
+"ang": [
+"36 09 09.63",
+"102 06 58.02",
+"41 43 59.24"
+],
+"raw": 6.89,
+"obs": 6.89,
+"se": 4.76,
+"area": 937277169.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 523",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p523.webp",
+"box": [
+0.096,
+0.9119,
+0.904,
+0.9585
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.13,
+"note": "",
+"printed": [
+"36 09 08.79",
+"102 06 57.47",
+"41 43 58.50"
+]
+},
+{
+"id": "44",
+"v": [
+"Laguna",
+"Santa Barbara",
+"Chaffee"
+],
+"ang": [
+"12 08 48.85",
+"10 35 07.76",
+"157 16 03.10"
+],
+"raw": -0.29,
+"obs": -0.29,
+"se": 1.19,
+"area": 233439801.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.125,
+0.9037,
+0.1711
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.48,
+"note": "",
+"printed": [
+"12 08 49.51",
+"10 35 08.75",
+"157 16 02.93"
+]
+},
+{
+"id": "45",
+"v": [
+"Laguna",
+"Santa Cruz East",
+"Chaffee"
+],
+"ang": [
+"48 17 58.48",
+"44 14 00.62",
+"87 28 04.97"
+],
+"raw": 4.07,
+"obs": 4.07,
+"se": 2.87,
+"area": 563932270.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.1778,
+0.9037,
+0.2231
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.2,
+"note": "",
+"printed": [
+"48 17 58.29",
+"44 14 00.34",
+"87 28 04.24"
+]
+},
+{
+"id": "46",
+"v": [
+"Santa Clara",
+"Santa Cruz East",
+"Chaffee"
+],
+"ang": [
+"25 50 24.99",
+"19 47 13.42",
+"134 22 23.51"
+],
+"raw": 1.92,
+"obs": 1.92,
+"se": 1.71,
+"area": 335428834.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.2306,
+0.9037,
+0.2759
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.21,
+"note": "",
+"printed": [
+"25 50 24.10",
+"19 47 13.89",
+"134 22 23.72"
+]
+},
+{
+"id": "47",
+"v": [
+"Santa Clara",
+"Laguna",
+"Santa Cruz East"
+],
+"ang": [
+"52 41 43.48",
+"102 51 31.16",
+"24 26 47.20"
+],
+"raw": 1.84,
+"obs": 1.84,
+"se": 2.79,
+"area": 548649840.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.283,
+0.9037,
+0.3279
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.95,
+"note": "",
+"printed": [
+"52 41 44.90",
+"102 51 31.44",
+"24 26 46.45"
+]
+},
+{
+"id": "48",
+"v": [
+"Santa Clara",
+"Laguna",
+"Chaffee"
+],
+"ang": [
+"78 32 08.47",
+"54 33 32.68",
+"46 54 18.54"
+],
+"raw": -0.31,
+"obs": -0.31,
+"se": 1.63,
+"area": 320146404.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.3358,
+0.9037,
+0.3811
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.94,
+"note": "",
+"printed": [
+"78 32 09.01",
+"54 33 33.14",
+"46 54 19.48"
+]
+},
+{
+"id": "49",
+"v": [
+"Castro",
+"Laguna",
+"Santa Clara"
+],
+"ang": [
+"43 05 43.68",
+"89 55 35.22",
+"46 58 44.74"
+],
+"raw": 3.64,
+"obs": 3.64,
+"se": 1.59,
+"area": 313305374.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.389,
+0.9037,
+0.4335
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.05,
+"note": "",
+"printed": [
+"43 05 43.11",
+"89 55 34.27",
+"46 58 44.21"
+]
+},
+{
+"id": "50",
+"v": [
+"San Fernando",
+"Castro",
+"Santa Clara"
+],
+"ang": [
+"57 15 59.27",
+"73 18 20.96",
+"49 25 42.73"
+],
+"raw": 2.96,
+"obs": 2.96,
+"se": 2.76,
+"area": 542523789.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.441,
+0.9037,
+0.4867
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.2,
+"note": "",
+"printed": [
+"57 15 59.27",
+"73 18 20.51",
+"49 25 42.98"
+]
+},
+{
+"id": "51",
+"v": [
+"San Pedro",
+"Laguna",
+"Castro"
+],
+"ang": [
+"11 16 24.96",
+"25 03 49.78",
+"143 39 45.59"
+],
+"raw": 0.33,
+"obs": 0.33,
+"se": 2.19,
+"area": 430499036.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.4938,
+0.9037,
+0.5383
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.86,
+"note": "",
+"printed": [
+"11 16 24.82",
+"25 03 51.09",
+"143 39 46.28"
+]
+},
+{
+"id": "52",
+"v": [
+"San Pedro",
+"Castro",
+"San Fernando"
+],
+"ang": [
+"27 04 25.84",
+"99 56 09.77",
+"52 59 27.74"
+],
+"raw": 3.35,
+"obs": 3.35,
+"se": 4.49,
+"area": 883895236.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.5459,
+0.9037,
+0.5915
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.14,
+"note": "",
+"printed": [
+"27 04 26.68",
+"99 56 10.10",
+"52 59 27.71"
+]
+},
+{
+"id": "53",
+"v": [
+"Wilson Peak",
+"Castro",
+"San Fernando"
+],
+"ang": [
+"26 11 24.69",
+"44 46 21.58",
+"109 02 15.24"
+],
+"raw": 1.51,
+"obs": 1.51,
+"se": 3.92,
+"area": 771532752.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.5987,
+0.9037,
+0.6447
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.41,
+"note": "",
+"printed": [
+"26 11 24.97",
+"44 46 22.56",
+"109 02 16.39"
+]
+},
+{
+"id": "54",
+"v": [
+"Wilson Peak",
+"San Pedro",
+"Castro"
+],
+"ang": [
+"51 38 38.66",
+"73 11 41.16",
+"55 09 48.19"
+],
+"raw": 8.01,
+"obs": 8.01,
+"se": 8.02,
+"area": 1577538844.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.6518,
+0.9037,
+0.6975
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.01,
+"note": "",
+"printed": [
+"51 38 38.84",
+"73 11 41.63",
+"55 09 47.55"
+]
+},
+{
+"id": "55",
+"v": [
+"Wilson Peak",
+"San Pedro",
+"San Fernando"
+],
+"ang": [
+"77 50 03.35",
+"46 07 15.32",
+"56 02 47.50"
+],
+"raw": 6.17,
+"obs": 6.17,
+"se": 7.45,
+"area": 1465176360.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.7046,
+0.9037,
+0.7503
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.28,
+"note": "",
+"printed": [
+"77 50 03.81",
+"46 07 14.95",
+"56 02 48.69"
+]
+},
+{
+"id": "56",
+"v": [
+"San Juan",
+"Los Angeles Southeast Base",
+"Los Angeles Northwest Base"
+],
+"ang": [
+"36 20 16.82",
+"91 56 42.11",
+"51 43 01.07"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 1.03,
+"area": 202598829.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.8059,
+0.9037,
+0.8519
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.03,
+"note": "",
+"printed": [
+"36 20 16.93",
+"91 56 42.93",
+"51 43 01.17"
+]
+},
+{
+"id": "57",
+"v": [
+"San Pedro",
+"Los Angeles Northwest Base",
+"Los Angeles Southeast Base"
+],
+"ang": [
+"28 21 13.93",
+"91 03 15.00",
+"60 35 32.60"
+],
+"raw": 1.53,
+"obs": 1.53,
+"se": 1.43,
+"area": 280649532.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.8591,
+0.9037,
+0.9063
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.1,
+"note": "",
+"printed": [
+"28 21 14.25",
+"91 03 14.55",
+"60 35 32.63"
+]
+},
+{
+"id": "58",
+"v": [
+"San Juan",
+"San Pedro",
+"Los Angeles Northwest Base"
+],
+"ang": [
+"19 25 26.53",
+"17 48 21.02",
+"142 46 16.07"
+],
+"raw": 3.62,
+"obs": 3.62,
+"se": 1.46,
+"area": 286432526.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 524",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p524.webp",
+"box": [
+0.0963,
+0.9123,
+0.9037,
+0.9591
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.16,
+"note": "",
+"printed": [
+"19 25 26.31",
+"17 48 19.42",
+"142 46 15.73"
+]
+},
+{
+"id": "59",
+"v": [
+"Los Angeles Southeast Base",
+"San Pedro",
+"San Juan"
+],
+"ang": [
+"152 32 14.71",
+"10 32 52.91",
+"16 54 50.29"
+],
+"raw": -2.09,
+"obs": -2.09,
+"se": 1.0,
+"area": 196815835.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.1342,
+0.9037,
+0.182
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.09,
+"note": "",
+"printed": [
+"152 32 15.55",
+"10 32 54.82",
+"16 54 50.63"
+]
+},
+{
+"id": "60",
+"v": [
+"Wilson Peak",
+"San Juan",
+"Los Angeles Northwest Base"
+],
+"ang": [
+"40 21 45.85",
+"48 06 04.21",
+"91 32 10.77"
+],
+"raw": 0.83,
+"obs": 0.83,
+"se": 2.54,
+"area": 500149643.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.1876,
+0.9037,
+0.2362
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.71,
+"note": "",
+"printed": [
+"40 21 46.61",
+"48 06 04.58",
+"91 32 11.35"
+]
+},
+{
+"id": "61",
+"v": [
+"Wilson Peak",
+"San Juan",
+"Los Angeles Southeast Base"
+],
+"ang": [
+"28 02 41.54",
+"84 26 21.03",
+"67 30 59.26"
+],
+"raw": 1.83,
+"obs": 1.83,
+"se": 2.67,
+"area": 525278834.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.242,
+0.9037,
+0.2906
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.84,
+"note": "",
+"printed": [
+"28 02 41.16",
+"84 26 21.52",
+"67 30 59.99"
+]
+},
+{
+"id": "62",
+"v": [
+"Los Angeles Northwest Base",
+"Wilson Peak",
+"Los Angeles Southeast Base"
+],
+"ang": [
+"143 15 11.84",
+"12 19 04.31",
+"24 25 42.85"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 0.9,
+"area": 177469638.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.2968,
+0.9037,
+0.345
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.9,
+"note": "",
+"printed": [
+"143 15 12.52",
+"12 19 05.44",
+"24 25 42.94"
+]
+},
+{
+"id": "63",
+"v": [
+"Wilson Peak",
+"San Juan",
+"San Pedro"
+],
+"ang": [
+"66 42 20.22",
+"67 31 30.74",
+"45 46 16.54"
+],
+"raw": 7.5,
+"obs": 7.5,
+"se": 6.24,
+"area": 1228510753.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.3516,
+0.9037,
+0.3998
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.26,
+"note": "",
+"printed": [
+"66 42 20.16",
+"67 31 30.89",
+"45 46 15.19"
+]
+},
+{
+"id": "64",
+"v": [
+"Wilson Peak",
+"Los Angeles Southeast Base",
+"San Pedro"
+],
+"ang": [
+"38 39 38.68",
+"85 01 15.45",
+"56 19 09.45"
+],
+"raw": 3.58,
+"obs": 3.58,
+"se": 4.58,
+"area": 900047753.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.406,
+0.9037,
+0.4542
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.0,
+"note": "",
+"printed": [
+"38 39 39.00",
+"85 01 15.57",
+"56 19 10.01"
+]
+},
+{
+"id": "65",
+"v": [
+"Los Angeles Northwest Base",
+"San Pedro",
+"Wilson Peak"
+],
+"ang": [
+"125 41 33.16",
+"27 57 55.52",
+"26 20 34.37"
+],
+"raw": 3.05,
+"obs": 3.05,
+"se": 2.25,
+"area": 441928583.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.4613,
+0.9037,
+0.5091
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.8,
+"note": "",
+"printed": [
+"125 41 32.93",
+"27 57 55.77",
+"26 20 33.55"
+]
+},
+{
+"id": "66",
+"v": [
+"Niguel",
+"San Pedro",
+"Wilson Peak"
+],
+"ang": [
+"44 01 11.53",
+"89 14 29.33",
+"46 44 28.08"
+],
+"raw": 8.94,
+"obs": 8.94,
+"se": 9.19,
+"area": 1807515803.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.5802,
+0.9037,
+0.628
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.25,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"44 01 11.54",
+"89 14 28.42",
+"46 44 29.23"
+]
+},
+{
+"id": "67",
+"v": [
+"Niguel",
+"San Pedro",
+"San Juan"
+],
+"ang": [
+"64 28 07.38",
+"43 28 14.14",
+"72 03 47.05"
+],
+"raw": 8.57,
+"obs": 8.57,
+"se": 6.28,
+"area": 1236131489.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.6344,
+0.9037,
+0.6822
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.29,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"64 28 06.47",
+"43 28 13.22",
+"72 03 46.59"
+]
+},
+{
+"id": "68",
+"v": [
+"San Juan",
+"Niguel",
+"Wilson Peak"
+],
+"ang": [
+"139 35 17.94",
+"20 26 55.85",
+"19 57 52.08"
+],
+"raw": 5.87,
+"obs": 5.87,
+"se": 3.34,
+"area": 657126438.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.6896,
+0.9037,
+0.737
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.53,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"139 35 17.48",
+"20 26 54.93",
+"19 57 50.93"
+]
+},
+{
+"id": "69",
+"v": [
+"Santiago",
+"San Pedro",
+"Wilson Peak"
+],
+"ang": [
+"46 18 48.50",
+"67 19 40.08",
+"66 21 42.54"
+],
+"raw": 11.12,
+"obs": 11.12,
+"se": 10.25,
+"area": 2016304890.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.744,
+0.9037,
+0.7918
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.87,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"46 18 47.25",
+"67 19 39.87",
+"66 21 43.13"
+]
+},
+{
+"id": "70",
+"v": [
+"Santiago",
+"San Pedro",
+"San Juan"
+],
+"ang": [
+"46 50 44.25",
+"21 33 24.89",
+"111 35 57.07"
+],
+"raw": 6.21,
+"obs": 6.21,
+"se": 4.06,
+"area": 798030164.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.7993,
+0.9037,
+0.8467
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.15,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"46 50 43.39",
+"21 33 24.68",
+"111 35 55.99"
+]
+},
+{
+"id": "71",
+"v": [
+"Santiago",
+"Niguel",
+"Wilson Peak"
+],
+"ang": [
+"99 19 40.02",
+"61 03 12.89",
+"19 37 14.46"
+],
+"raw": 7.37,
+"obs": 7.37,
+"se": 5.41,
+"area": 1063443761.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.8541,
+0.9037,
+0.9015
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.96,
+"note": "",
+"printed": [
+"99 19 39.32",
+"61 03 12.19",
+"19 37 13.90"
+]
+},
+{
+"id": "72",
+"v": [
+"Santiago",
+"Niguel",
+"San Juan"
+],
+"ang": [
+"99 51 35.77",
+"40 36 17.04",
+"39 32 10.02"
+],
+"raw": 2.83,
+"obs": 2.83,
+"se": 2.12,
+"area": 416553350.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 525",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p525.webp",
+"box": [
+0.0963,
+0.9093,
+0.9037,
+0.9563
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.71,
+"note": "",
+"printed": [
+"99 51 35.46",
+"40 36 17.26",
+"39 32 09.40"
+]
+},
+{
+"id": "73",
+"v": [
+"Santiago",
+"Wilson Peak",
+"San Juan"
+],
+"ang": [
+"0 31 55.750",
+"0 20 37.620",
+"179 07 27.960"
+],
+"raw": 1.33,
+"obs": 1.33,
+"se": 0.052,
+"area": 10236027.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one side comes from an earlier adjustment, so the first observed sum is not printed here",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.1328,
+0.9041,
+0.1801
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.278,
+"note": "The directions along the fixed side already held the corrections of an earlier adjustment (p. 503).",
+"printed": [
+"0 31 56.135",
+"0 20 37.030",
+"179 07 26.887"
+]
+},
+{
+"id": "74",
+"v": [
+"Niguel",
+"San Pedro",
+"Santiago"
+],
+"ang": [
+"105 04 24.42",
+"21 54 49.25",
+"53 00 51.52"
+],
+"raw": 5.19,
+"obs": 5.19,
+"se": 4.35,
+"area": 854654674.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.1871,
+0.9041,
+0.2341
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.84,
+"note": "",
+"printed": [
+"105 04 23.73",
+"21 54 48.55",
+"53 00 52.07"
+]
+},
+{
+"id": "75",
+"v": [
+"San Jacinto",
+"Santiago",
+"Wilson Peak"
+],
+"ang": [
+"28 00 57.12",
+"121 53 13.55",
+"30 06 02.07"
+],
+"raw": 12.74,
+"obs": 12.74,
+"se": 12.94,
+"area": 2546268488.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.241,
+0.9041,
+0.288
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.2,
+"note": "",
+"printed": [
+"28 00 56.49",
+"121 53 14.10",
+"30 06 02.35"
+]
+},
+{
+"id": "76",
+"v": [
+"San Jacinto",
+"San Juan",
+"Wilson Peak"
+],
+"ang": [
+"13 15 27.71",
+"136 59 14.05",
+"29 45 24.45"
+],
+"raw": 6.21,
+"obs": 6.21,
+"se": 7.78,
+"area": 1531366237.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.2958,
+0.9041,
+0.3423
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.57,
+"note": "",
+"printed": [
+"13 15 27.59",
+"136 59 14.87",
+"29 45 25.32"
+]
+},
+{
+"id": "77",
+"v": [
+"San Jacinto",
+"Santiago",
+"San Juan"
+],
+"ang": [
+"14 45 29.41",
+"121 21 17.80",
+"43 53 17.99"
+],
+"raw": 5.2,
+"obs": 5.2,
+"se": 5.11,
+"area": 1004666223.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.3501,
+0.9041,
+0.3971
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.09,
+"note": "",
+"printed": [
+"14 45 28.90",
+"121 21 17.96",
+"43 53 18.25"
+]
+},
+{
+"id": "78",
+"v": [
+"Cuyamaca",
+"Santiago",
+"San Jacinto"
+],
+"ang": [
+"41 17 38.13",
+"52 44 07.08",
+"85 58 34.65"
+],
+"raw": 19.86,
+"obs": 19.86,
+"se": 19.58,
+"area": 3851888930.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.4052,
+0.9041,
+0.451
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.28,
+"note": "",
+"printed": [
+"41 17 37.40",
+"52 44 07.37",
+"85 58 34.81"
+]
+},
+{
+"id": "79",
+"v": [
+"Niguel",
+"Santiago",
+"Cuyamaca"
+],
+"ang": [
+"80 23 42.38",
+"86 02 59.35",
+"13 33 26.91"
+],
+"raw": 8.64,
+"obs": 8.64,
+"se": 8.82,
+"area": 1735313410.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.4583,
+0.9041,
+0.5057
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.18,
+"note": "",
+"printed": [
+"80 23 42.35",
+"86 02 59.20",
+"13 33 27.27"
+]
+},
+{
+"id": "80",
+"v": [
+"Soledad",
+"Niguel",
+"Santiago"
+],
+"ang": [
+"15 47 57.20",
+"108 40 32.79",
+"55 31 38.21"
+],
+"raw": 8.2,
+"obs": 8.2,
+"se": 6.03,
+"area": 1186252990.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.5127,
+0.9041,
+0.5596
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.17,
+"note": "",
+"printed": [
+"15 47 56.69",
+"108 40 31.94",
+"55 31 37.40"
+]
+},
+{
+"id": "81",
+"v": [
+"Soledad",
+"Santiago",
+"Cuyamaca"
+],
+"ang": [
+"93 51 08.56",
+"30 31 21.14",
+"55 37 45.03"
+],
+"raw": 14.73,
+"obs": 14.73,
+"se": 15.63,
+"area": 3073883449.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.567,
+0.9041,
+0.6144
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.9,
+"note": "",
+"printed": [
+"93 51 08.54",
+"30 31 21.80",
+"55 37 45.29"
+]
+},
+{
+"id": "82",
+"v": [
+"Cuyamaca",
+"Soledad",
+"Niguel"
+],
+"ang": [
+"42 04 18.12",
+"109 39 05.76",
+"28 16 50.41"
+],
+"raw": 14.29,
+"obs": 14.29,
+"se": 12.83,
+"area": 2524823029.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.6221,
+0.9041,
+0.6691
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.46,
+"note": "",
+"printed": [
+"42 04 18.02",
+"109 39 05.22",
+"28 16 49.59"
+]
+},
+{
+"id": "83",
+"v": [
+"Boundary Monument",
+"Soledad",
+"Cuyamaca"
+],
+"ang": [
+"66 11 31.50",
+"81 28 57.73",
+"32 19 37.60"
+],
+"raw": 6.83,
+"obs": 6.83,
+"se": 5.57,
+"area": 1095727839.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.7463,
+0.9041,
+0.7937
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.26,
+"note": "",
+"printed": [
+"66 11 30.42",
+"81 28 57.37",
+"32 19 37.78"
+]
+},
+{
+"id": "84",
+"v": [
+"Point Loma Light-house (old)",
+"Soledad",
+"Cuyamaca"
+],
+"ang": [
+"65 59 16.63",
+"97 56 59.26",
+"16 03 43.74"
+],
+"raw": -0.37,
+"obs": -0.37,
+"se": 2.89,
+"area": 568633230.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.7998,
+0.9041,
+0.848
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.26,
+"note": "",
+"printed": [
+"65 59 18.71",
+"97 57 00.27",
+"16 03 43.91"
+]
+},
+{
+"id": "85",
+"v": [
+"Point Loma Light-house (old)",
+"Cuyamaca",
+"Boundary Monument"
+],
+"ang": [
+"81 15 55.71",
+"16 15 53.86",
+"82 28 13.10"
+],
+"raw": 2.67,
+"obs": 2.67,
+"se": 3.16,
+"area": 622221479.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.855,
+0.9041,
+0.9024
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.49,
+"note": "",
+"printed": [
+"81 15 55.48",
+"16 15 53.88",
+"82 28 13.80"
+]
+},
+{
+"id": "86",
+"v": [
+"Point Loma Light-house (old)",
+"Soledad",
+"Boundary Monument"
+],
+"ang": [
+"147 15 12.34",
+"16 28 01.53",
+"16 16 41.60"
+],
+"raw": -4.53,
+"obs": -4.53,
+"se": 0.48,
+"area": 95126870.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 526",
+"apa": "Baldwin, A. L. (1904). Triangulation in California. In Report of the Superintendent of the Coast and Geodetic Survey for 1904 (Appendix 9). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_coast_1904/p526.webp",
+"box": [
+0.0959,
+0.9093,
+0.9041,
+0.9567
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 5.01,
+"note": "",
+"printed": [
+"147 15 14.19",
+"16 28 02.90",
+"16 16 43.39"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Arguello",
+"lat": 34.583044,
+"lon": -120.560836
+},
+{
+"name": "Boundary Monument",
+"lat": 32.534557,
+"lon": -117.122306
+},
+{
+"name": "Castle Mount",
+"lat": 35.939265,
+"lon": -120.339697
+},
+{
+"name": "Castro",
+"lat": 34.085901,
+"lon": -118.78512
+},
+{
+"name": "Chaffee",
+"lat": 34.300847,
+"lon": -119.330365
+},
+{
+"name": "Cuyamaca",
+"lat": 32.946845,
+"lon": -116.606257
+},
+{
+"name": "Gaviota",
+"lat": 34.502069,
+"lon": -120.198172
+},
+{
+"name": "Hepsedam",
+"lat": 36.314895,
+"lon": -120.823997
+},
+{
+"name": "Laguna",
+"lat": 34.108796,
+"lon": -119.064373
+},
+{
+"name": "Loma Prieta",
+"lat": 37.111375,
+"lon": -121.843452
+},
+{
+"name": "Los Angeles Northwest Base",
+"lat": 33.918235,
+"lon": -118.056603
+},
+{
+"name": "Los Angeles Southeast Base",
+"lat": 33.792955,
+"lon": -117.941755
+},
+{
+"name": "Lospe",
+"lat": 34.894021,
+"lon": -120.60554
+},
+{
+"name": "Mocho",
+"lat": 37.477693,
+"lon": -121.555217
+},
+{
+"name": "Mount Diablo",
+"lat": 37.882075,
+"lon": -121.913417
+},
+{
+"name": "Mount Tamalpais",
+"lat": 37.924312,
+"lon": -122.595873
+},
+{
+"name": "Mount Toro",
+"lat": 36.526315,
+"lon": -121.60898
+},
+{
+"name": "New San Miguel",
+"lat": 34.039934,
+"lon": -120.385976
+},
+{
+"name": "Niguel",
+"lat": 33.512631,
+"lon": -117.733648
+},
+{
+"name": "Point Loma Light-house (old)",
+"lat": 32.672094,
+"lon": -117.240485
+},
+{
+"name": "Rocky Butte",
+"lat": 35.665563,
+"lon": -121.058906
+},
+{
+"name": "San Fernando",
+"lat": 34.329997,
+"lon": -118.600404
+},
+{
+"name": "San Jacinto",
+"lat": 33.81485,
+"lon": -116.678941
+},
+{
+"name": "San Jose",
+"lat": 35.315459,
+"lon": -120.268951
+},
+{
+"name": "San Juan",
+"lat": 33.913925,
+"lon": -117.737575
+},
+{
+"name": "San Luis",
+"lat": 35.278084,
+"lon": -120.561135
+},
+{
+"name": "San Pedro",
+"lat": 33.746274,
+"lon": -118.33539
+},
+{
+"name": "Santa Ana",
+"lat": 36.905389,
+"lon": -121.232717
+},
+{
+"name": "Santa Barbara",
+"lat": 34.404888,
+"lon": -119.714746
+},
+{
+"name": "Santa Clara",
+"lat": 34.325898,
+"lon": -119.038607
+},
+{
+"name": "Santa Cruz East",
+"lat": 34.054968,
+"lon": -119.564136
+},
+{
+"name": "Santa Cruz West",
+"lat": 34.073342,
+"lon": -119.917438
+},
+{
+"name": "Santa Lucia",
+"lat": 36.145927,
+"lon": -121.418327
+},
+{
+"name": "Santiago",
+"lat": 33.710699,
+"lon": -117.533664
+},
+{
+"name": "Sierra Morena",
+"lat": 37.410639,
+"lon": -122.307766
+},
+{
+"name": "Soledad",
+"lat": 32.839982,
+"lon": -117.252008
+},
+{
+"name": "Tepusquet",
+"lat": 34.910398,
+"lon": -120.186015
+},
+{
+"name": "Wilson Peak",
+"lat": 34.223951,
+"lon": -118.061085
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Mocho",
+"Mount Tamalpais",
+"Mount Diablo"
+],
+"angles_printed": [
+"26 16 13.174",
+"23 47 55.965",
+"129 55 57.021"
+],
+"corrections_printed": [
+"-0.166",
+"+0.422",
+"+0.019"
+],
+"spherical_excess_printed": "6.435",
+"sides_m": {
+"Mocho-Mount Tamalpais": 104305.6,
+"Mocho-Mount Diablo": 54889.1,
+"Mount Tamalpais-Mount Diablo": 60204.6
+},
+"page": 521
+},
+{
+"no": "2",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Sierra Morena",
+"Mount Tamalpais",
+"Mount Diablo"
+],
+"angles_printed": [
+"57 27 09.664",
+"61 37 29.646",
+"60 55 29.176"
+],
+"corrections_printed": [
+"-0.651",
+"+0.328",
+"+0.234"
+],
+"spherical_excess_printed": "8.397",
+"sides_m": {
+"Sierra Morena-Mount Tamalpais": 62421.4,
+"Sierra Morena-Mount Diablo": 62840.9,
+"Mount Tamalpais-Mount Diablo": 60204.6
+},
+"page": 521
+},
+{
+"no": "3",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Sierra Morena",
+"Mount Diablo",
+"Mocho"
+],
+"angles_printed": [
+"49 53 06.524",
+"69 00 27.864",
+"61 06 33.452"
+],
+"corrections_printed": [
+"+0.638",
+"-0.234",
+"-0.066"
+],
+"spherical_excess_printed": "8.178",
+"sides_m": {
+"Sierra Morena-Mount Diablo": 62840.9,
+"Sierra Morena-Mocho": 67009.9,
+"Mount Diablo-Mocho": 54889.1
+},
+"page": 521
+},
+{
+"no": "4",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Sierra Morena",
+"Mount Tamalpais",
+"Mocho"
+],
+"angles_printed": [
+"107 20 16.188",
+"37 49 33.259",
+"34 50 20.444"
+],
+"corrections_printed": [
+"-0.013",
+"+0.328",
+"-0.066"
+],
+"spherical_excess_printed": "10.140",
+"sides_m": {
+"Sierra Morena-Mount Tamalpais": 62421.4,
+"Sierra Morena-Mocho": 67009.9,
+"Mount Tamalpais-Mocho": 104305.6
+},
+"page": 521
+},
+{
+"no": "5",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Loma Prieta",
+"Mount Diablo",
+"Mocho"
+],
+"angles_printed": [
+"36 11 03.965",
+"31 05 54.353",
+"112 43 07.570"
+],
+"corrections_printed": [
+"+0.491",
+"+0.011",
+"-0.215"
+],
+"spherical_excess_printed": "6.175",
+"sides_m": {
+"Loma Prieta-Mount Diablo": 85759.3,
+"Loma Prieta-Mocho": 48020.4,
+"Mount Diablo-Mocho": 54889.1
+},
+"page": 521
+},
+{
+"no": "6",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Loma Prieta",
+"Sierra Morena",
+"Mount Diablo"
+],
+"angles_printed": [
+"46 51 47.029",
+"95 13 49.163",
+"37 54 33.511"
+],
+"corrections_printed": [
+"-1.059",
+"+0.011",
+"-0.246"
+],
+"spherical_excess_printed": "8.409",
+"sides_m": {
+"Loma Prieta-Sierra Morena": 52910.8,
+"Loma Prieta-Mount Diablo": 85759.3,
+"Sierra Morena-Mount Diablo": 62840.9
+},
+"page": 521
+},
+{
+"no": "7",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Loma Prieta",
+"Sierra Morena",
+"Mocho"
+],
+"angles_printed": [
+"83 02 50.994",
+"45 20 42.639",
+"51 36 34.118"
+],
+"corrections_printed": [
+"-0.568",
+"-0.627",
+"-0.150"
+],
+"spherical_excess_printed": "6.406",
+"sides_m": {
+"Loma Prieta-Sierra Morena": 52910.8,
+"Loma Prieta-Mocho": 48020.4,
+"Sierra Morena-Mocho": 67009.9
+},
+"page": 521
+},
+{
+"no": "8",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Ana",
+"Loma Prieta",
+"Mocho"
+],
+"angles_printed": [
+"42 50 14.609",
+"80 33 21.913",
+"56 36 30.208"
+],
+"corrections_printed": [
+"-0.026",
+"+0.019",
+"+0.372"
+],
+"spherical_excess_printed": "7.095",
+"sides_m": {
+"Santa Ana-Loma Prieta": 58968.7,
+"Santa Ana-Mocho": 69669.9,
+"Loma Prieta-Mocho": 48020.4
+},
+"page": 521
+},
+{
+"no": "9",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Mount Toro",
+"Loma Prieta",
+"Mocho"
+],
+"angles_printed": [
+"20 22 10.950",
+"130 00 01.514",
+"29 37 54.060"
+],
+"corrections_printed": [
+"-0.145",
+"-0.032",
+"+0.026"
+],
+"spherical_excess_printed": "6.373",
+"sides_m": {
+"Mount Toro-Loma Prieta": 68212.3,
+"Mount Toro-Mocho": 105687.7,
+"Loma Prieta-Mocho": 48020.4
+},
+"page": 521
+},
+{
+"no": "10",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Mount Toro",
+"Loma Prieta",
+"Santa Ana"
+],
+"angles_printed": [
+"56 18 32.864",
+"49 26 39.601",
+"74 14 55.409"
+],
+"corrections_printed": [
+"-0.088",
+"-0.051",
+"+0.027"
+],
+"spherical_excess_printed": "7.762",
+"sides_m": {
+"Mount Toro-Loma Prieta": 68212.3,
+"Mount Toro-Santa Ana": 53848.0,
+"Loma Prieta-Santa Ana": 58968.7
+},
+"page": 521
+},
+{
+"no": "11",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Mount Toro",
+"Mocho",
+"Santa Ana"
+],
+"angles_printed": [
+"35 56 21.914",
+"26 58 36.148",
+"117 05 10.018"
+],
+"corrections_printed": [
+"+0.057",
+"+0.346",
+"+0.001"
+],
+"spherical_excess_printed": "8.484",
+"sides_m": {
+"Mount Toro-Mocho": 105687.7,
+"Mount Toro-Santa Ana": 53848.0,
+"Mocho-Santa Ana": 69669.9
+},
+"page": 521
+},
+{
+"no": "12",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Hepsedam",
+"Mount Toro",
+"Santa Ana"
+],
+"angles_printed": [
+"42 17 43.218",
+"69 40 43.700",
+"68 01 42.361"
+],
+"corrections_printed": [
+"+0.109",
+"+0.059",
+"+0.071"
+],
+"spherical_excess_printed": "9.518",
+"sides_m": {
+"Hepsedam-Mount Toro": 74206.6,
+"Hepsedam-Santa Ana": 75038.1,
+"Mount Toro-Santa Ana": 53848.0
+},
+"page": 522
+},
+{
+"no": "13",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Lucia",
+"Mount Toro",
+"Santa Ana"
+],
+"angles_printed": [
+"33 07 17.673",
+"119 21 05.540",
+"27 31 42.396"
+],
+"corrections_printed": [
+"-0.193",
+"-0.020",
+"+0.034"
+],
+"spherical_excess_printed": "5.430",
+"sides_m": {
+"Santa Lucia-Mount Toro": 45547.6,
+"Santa Lucia-Santa Ana": 85898.5,
+"Mount Toro-Santa Ana": 53848.0
+},
+"page": 522
+},
+{
+"no": "14",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Lucia",
+"Mount Toro",
+"Hepsedam"
+],
+"angles_printed": [
+"92 30 25.559",
+"49 40 21.840",
+"37 49 20.537"
+],
+"corrections_printed": [
+"-0.728",
+"-0.079",
+"-0.584"
+],
+"spherical_excess_printed": "6.545",
+"sides_m": {
+"Santa Lucia-Mount Toro": 45547.6,
+"Santa Lucia-Hepsedam": 56625.7,
+"Mount Toro-Hepsedam": 74206.6
+},
+"page": 522
+},
+{
+"no": "15",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Lucia",
+"Santa Ana",
+"Hepsedam"
+],
+"angles_printed": [
+"59 23 07.886",
+"40 29 59.965",
+"80 07 03.755"
+],
+"corrections_printed": [
+"-0.535",
+"+0.037",
+"-0.475"
+],
+"spherical_excess_printed": "10.633",
+"sides_m": {
+"Santa Lucia-Santa Ana": 85898.5,
+"Santa Lucia-Hepsedam": 56625.7,
+"Santa Ana-Hepsedam": 75038.1
+},
+"page": 522
+},
+{
+"no": "16",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Rocky Butte",
+"Santa Lucia",
+"Hepsedam"
+],
+"angles_printed": [
+"47 32 28.998",
+"78 04 27.543",
+"54 23 09.800"
+],
+"corrections_printed": [
+"+0.785",
+"+0.853",
+"+0.803"
+],
+"spherical_excess_printed": "8.782",
+"sides_m": {
+"Rocky Butte-Santa Lucia": 62397.6,
+"Rocky Butte-Hepsedam": 75096.9,
+"Santa Lucia-Hepsedam": 56625.7
+},
+"page": 522
+},
+{
+"no": "17",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Castle Mount",
+"Santa Lucia",
+"Hepsedam"
+],
+"angles_printed": [
+"30 15 49.895",
+"32 28 00.028",
+"117 16 16.406"
+],
+"corrections_printed": [
+"-0.125",
+"+0.926",
+"+0.582"
+],
+"spherical_excess_printed": "7.712",
+"sides_m": {
+"Castle Mount-Santa Lucia": 99870.7,
+"Castle Mount-Hepsedam": 60314.7,
+"Santa Lucia-Hepsedam": 56625.7
+},
+"page": 522
+},
+{
+"no": "18",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Castle Mount",
+"Rocky Butte",
+"Santa Lucia"
+],
+"angles_printed": [
+"38 25 05.580",
+"95 58 36.561",
+"45 36 27.515"
+],
+"corrections_printed": [
+"+0.934",
+"+0.794",
+"-0.072"
+],
+"spherical_excess_printed": "11.312",
+"sides_m": {
+"Castle Mount-Rocky Butte": 71752.4,
+"Castle Mount-Santa Lucia": 99870.7,
+"Rocky Butte-Santa Lucia": 62397.6
+},
+"page": 522
+},
+{
+"no": "19",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Castle Mount",
+"Rocky Butte",
+"Hepsedam"
+],
+"angles_printed": [
+"68 40 55.475",
+"48 26 07.563",
+"62 53 06.606"
+],
+"corrections_printed": [
+"+0.809",
+"+0.010",
+"-0.221"
+],
+"spherical_excess_printed": "10.242",
+"sides_m": {
+"Castle Mount-Rocky Butte": 71752.4,
+"Castle Mount-Hepsedam": 60314.7,
+"Rocky Butte-Hepsedam": 75096.9
+},
+"page": 522
+},
+{
+"no": "20",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Luis",
+"Rocky Butte",
+"Castle Mount"
+],
+"angles_printed": [
+"61 30 43.098",
+"68 40 53.004",
+"49 48 40.004"
+],
+"corrections_printed": [
+"-1.619",
+"-1.650",
+"-2.246"
+],
+"spherical_excess_printed": "10.591",
+"sides_m": {
+"San Luis-Rocky Butte": 62363.7,
+"San Luis-Castle Mount": 76051.7,
+"Rocky Butte-Castle Mount": 71752.4
+},
+"page": 522
+},
+{
+"no": "21",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jose",
+"Rocky Butte",
+"Castle Mount"
+],
+"angles_printed": [
+"56 02 57.733",
+"53 28 15.454",
+"70 29 00.353"
+],
+"corrections_printed": [
+"-0.743",
+"-0.319",
+"-0.535"
+],
+"spherical_excess_printed": "11.943",
+"sides_m": {
+"San Jose-Rocky Butte": 81529.4,
+"San Jose-Castle Mount": 69506.9,
+"Rocky Butte-Castle Mount": 71752.4
+},
+"page": 522
+},
+{
+"no": "22",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jose",
+"San Luis",
+"Castle Mount"
+],
+"angles_printed": [
+"93 30 49.212",
+"65 48 53.573",
+"20 40 20.349"
+],
+"corrections_printed": [
+"-0.467",
+"+0.362",
+"+1.712"
+],
+"spherical_excess_printed": "4.741",
+"sides_m": {
+"San Jose-San Luis": 26898.4,
+"San Jose-Castle Mount": 69506.9,
+"San Luis-Castle Mount": 76051.7
+},
+"page": 522
+},
+{
+"no": "23",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jose",
+"San Luis",
+"Rocky Butte"
+],
+"angles_printed": [
+"37 27 51.479",
+"127 19 36.671",
+"15 12 37.550"
+],
+"corrections_printed": [
+"+0.276",
+"-1.256",
+"-1.331"
+],
+"spherical_excess_printed": "3.389",
+"sides_m": {
+"San Jose-San Luis": 26898.4,
+"San Jose-Rocky Butte": 81529.4,
+"San Luis-Rocky Butte": 62363.7
+},
+"page": 522
+},
+{
+"no": "24",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Lospe",
+"Rocky Butte",
+"San Jose"
+],
+"angles_printed": [
+"58 46 48.643",
+"35 55 05.858",
+"85 18 14.734"
+],
+"corrections_printed": [
+"+0.978",
+"+0.140",
+"+1.193"
+],
+"spherical_excess_printed": "11.546",
+"sides_m": {
+"Lospe-Rocky Butte": 95016.1,
+"Lospe-San Jose": 55925.8,
+"Rocky Butte-San Jose": 81529.4
+},
+"page": 522
+},
+{
+"no": "25",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Lospe",
+"Rocky Butte",
+"San Luis"
+],
+"angles_printed": [
+"31 00 47.703",
+"20 42 28.308",
+"128 16 44.665"
+],
+"corrections_printed": [
+"+1.724",
+"+1.472",
+"+1.452"
+],
+"spherical_excess_printed": "5.324",
+"sides_m": {
+"Lospe-Rocky Butte": 95016.1,
+"Lospe-San Luis": 42799.6,
+"Rocky Butte-San Luis": 62363.7
+},
+"page": 522
+},
+{
+"no": "26",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Lospe",
+"San Luis",
+"San Jose"
+],
+"angles_printed": [
+"27 46 00.940",
+"104 23 38.664",
+"47 50 23.255"
+],
+"corrections_printed": [
+"-0.747",
+"-0.196",
+"+0.917"
+],
+"spherical_excess_printed": "2.833",
+"sides_m": {
+"Lospe-San Luis": 42799.6,
+"Lospe-San Jose": 55925.8,
+"San Luis-San Jose": 26898.4
+},
+"page": 522
+},
+{
+"no": "27",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Tepusquet",
+"San Luis",
+"San Jose"
+],
+"angles_printed": [
+"30 20 50.663",
+"58 51 44.620",
+"90 47 29.399"
+],
+"corrections_printed": [
+"-0.716",
+"-0.312",
+"-0.540"
+],
+"spherical_excess_printed": "3.114",
+"sides_m": {
+"Tepusquet-San Luis": 53234.4,
+"Tepusquet-San Jose": 45569.0,
+"San Luis-San Jose": 26898.4
+},
+"page": 522
+},
+{
+"no": "28",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Tepusquet",
+"Lospe",
+"San Jose"
+],
+"angles_printed": [
+"83 03 57.323",
+"53 59 03.171",
+"42 57 06.144"
+],
+"corrections_printed": [
+"-0.617",
+"-0.152",
+"-1.457"
+],
+"spherical_excess_printed": "4.412",
+"sides_m": {
+"Tepusquet-Lospe": 38387.0,
+"Tepusquet-San Jose": 45569.0,
+"Lospe-San Jose": 55925.8
+},
+"page": 523
+},
+{
+"no": "29",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Tepusquet",
+"Lospe",
+"San Luis"
+],
+"angles_printed": [
+"52 43 06.660",
+"81 45 04.111",
+"45 31 54.044"
+],
+"corrections_printed": [
+"+0.098",
+"-0.898",
+"+0.116"
+],
+"spherical_excess_printed": "4.131",
+"sides_m": {
+"Tepusquet-Lospe": 38387.0,
+"Tepusquet-San Luis": 53234.4,
+"Lospe-San Luis": 42799.6
+},
+"page": 523
+},
+{
+"no": "30",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Arguello",
+"Lospe",
+"Tepusquet"
+],
+"angles_printed": [
+"50 02 00.444",
+"86 03 08.393",
+"43 54 55.683"
+],
+"corrections_printed": [
+"-0.601",
+"-0.282",
+"-0.256"
+],
+"spherical_excess_printed": "3.381",
+"sides_m": {
+"Arguello-Lospe": 34739.6,
+"Arguello-Tepusquet": 49967.7,
+"Lospe-Tepusquet": 38387.0
+},
+"page": 523
+},
+{
+"no": "31",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Gaviota",
+"Lospe",
+"Tepusquet"
+],
+"angles_printed": [
+"41 56 00.541",
+"52 04 21.835",
+"85 59 42.305"
+],
+"corrections_printed": [
+"-0.189",
+"-0.114",
+"+0.031"
+],
+"spherical_excess_printed": "4.409",
+"sides_m": {
+"Gaviota-Lospe": 57303.0,
+"Gaviota-Tepusquet": 45310.4,
+"Lospe-Tepusquet": 38387.0
+},
+"page": 523
+},
+{
+"no": "32",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Gaviota",
+"Arguello",
+"Tepusquet"
+],
+"angles_printed": [
+"76 12 10.478",
+"61 43 06.997",
+"42 04 46.622"
+],
+"corrections_printed": [
+"-0.426",
+"-0.103",
+"+0.287"
+],
+"spherical_excess_printed": "3.855",
+"sides_m": {
+"Gaviota-Arguello": 34481.4,
+"Gaviota-Tepusquet": 45310.4,
+"Arguello-Tepusquet": 49967.7
+},
+"page": 523
+},
+{
+"no": "33",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Gaviota",
+"Arguello",
+"Lospe"
+],
+"angles_printed": [
+"34 16 09.937",
+"111 45 07.441",
+"33 58 46.558"
+],
+"corrections_printed": [
+"-0.237",
+"-0.704",
+"-0.168"
+],
+"spherical_excess_printed": "2.827",
+"sides_m": {
+"Gaviota-Arguello": 34481.4,
+"Gaviota-Lospe": 57303.0,
+"Arguello-Lospe": 34739.6
+},
+"page": 523
+},
+{
+"no": "34",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"New San Miguel",
+"Arguello",
+"Gaviota"
+],
+"angles_printed": [
+"33 29 59.541",
+"59 59 39.478",
+"86 30 24.556"
+],
+"corrections_printed": [
+"+0.202",
+"+0.651",
+"+0.304"
+],
+"spherical_excess_printed": "4.732",
+"sides_m": {
+"New San Miguel-Arguello": 62357.4,
+"New San Miguel-Gaviota": 54101.0,
+"Arguello-Gaviota": 34481.4
+},
+"page": 523
+},
+{
+"no": "35",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz West",
+"New San Miguel",
+"Gaviota"
+],
+"angles_printed": [
+"66 19 05.263",
+"66 22 57.619",
+"47 18 02.555"
+],
+"corrections_printed": [
+"-0.085",
+"+0.300",
+"-0.183"
+],
+"spherical_excess_printed": "5.469",
+"sides_m": {
+"Santa Cruz West-New San Miguel": 43416.4,
+"Santa Cruz West-Gaviota": 54127.0,
+"New San Miguel-Gaviota": 54101.0
+},
+"page": 523
+},
+{
+"no": "36",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz West",
+"New San Miguel",
+"Arguello"
+],
+"angles_printed": [
+"48 37 22.270",
+"99 52 57.160",
+"31 29 46.401"
+],
+"corrections_printed": [
+"+0.347",
+"+0.502",
+"+0.098"
+],
+"spherical_excess_printed": "6.778",
+"sides_m": {
+"Santa Cruz West-New San Miguel": 43416.4,
+"Santa Cruz West-Arguello": 81869.5,
+"New San Miguel-Arguello": 62357.4
+},
+"page": 523
+},
+{
+"no": "37",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz West",
+"Arguello",
+"Gaviota"
+],
+"angles_printed": [
+"17 41 42.993",
+"28 29 53.077",
+"133 48 27.111"
+],
+"corrections_printed": [
+"-0.433",
+"+0.554",
+"+0.121"
+],
+"spherical_excess_printed": "3.423",
+"sides_m": {
+"Santa Cruz West-Arguello": 81869.5,
+"Santa Cruz West-Gaviota": 54127.0,
+"Arguello-Gaviota": 34481.4
+},
+"page": 523
+},
+{
+"no": "38",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Barbara",
+"Santa Cruz West",
+"Gaviota"
+],
+"angles_printed": [
+"76 48 02.332",
+"55 18 30.731",
+"47 53 29.565"
+],
+"corrections_printed": [
+"+0.690",
+"+0.832",
+"+0.515"
+],
+"spherical_excess_printed": "4.665",
+"sides_m": {
+"Santa Barbara-Santa Cruz West": 41245.4,
+"Santa Barbara-Gaviota": 45712.7,
+"Santa Cruz West-Gaviota": 54127.0
+},
+"page": 523
+},
+{
+"no": "39",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz East",
+"Santa Cruz West",
+"Gaviota"
+],
+"angles_printed": [
+"36 50 59.460",
+"121 55 21.942",
+"21 13 41.286"
+],
+"corrections_printed": [
+"+0.325",
+"+0.383",
+"+0.419"
+],
+"spherical_excess_printed": "3.815",
+"sides_m": {
+"Santa Cruz East-Santa Cruz West": 32679.5,
+"Santa Cruz East-Gaviota": 76605.0,
+"Santa Cruz West-Gaviota": 54127.0
+},
+"page": 523
+},
+{
+"no": "40",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz East",
+"Santa Cruz West",
+"Santa Barbara"
+],
+"angles_printed": [
+"66 41 41.759",
+"66 36 51.211",
+"46 41 30.918"
+],
+"corrections_printed": [
+"+0.088",
+"-0.449",
+"-0.383"
+],
+"spherical_excess_printed": "3.144",
+"sides_m": {
+"Santa Cruz East-Santa Cruz West": 32679.5,
+"Santa Cruz East-Santa Barbara": 41220.3,
+"Santa Cruz West-Santa Barbara": 41245.4
+},
+"page": 523
+},
+{
+"no": "41",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Cruz East",
+"Gaviota",
+"Santa Barbara"
+],
+"angles_printed": [
+"29 50 42.299",
+"26 39 48.279",
+"123 29 33.250"
+],
+"corrections_printed": [
+"-0.237",
+"+0.097",
+"+0.306"
+],
+"spherical_excess_printed": "3.994",
+"sides_m": {
+"Santa Cruz East-Gaviota": 76605.0,
+"Santa Cruz East-Santa Barbara": 41220.3,
+"Gaviota-Santa Barbara": 45712.7
+},
+"page": 523
+},
+{
+"no": "42",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Chaffee",
+"Santa Cruz East",
+"Santa Barbara"
+],
+"angles_printed": [
+"69 47 58.13",
+"57 52 57.40",
+"52 19 07.00"
+],
+"corrections_printed": [
+"+0.57",
+"-0.26",
+"+0.24"
+],
+"spherical_excess_printed": "3.08",
+"sides_m": {
+"Chaffee-Santa Cruz East": 34761.2,
+"Chaffee-Santa Barbara": 37199.7,
+"Santa Cruz East-Santa Barbara": 41220.3
+},
+"page": 523
+},
+{
+"no": "43",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Laguna",
+"Santa Cruz East",
+"Santa Barbara"
+],
+"angles_printed": [
+"36 09 09.63",
+"102 06 58.02",
+"41 43 59.24"
+],
+"corrections_printed": [
+"-0.84",
+"-0.55",
+"-0.74"
+],
+"spherical_excess_printed": "4.76",
+"sides_m": {
+"Laguna-Santa Cruz East": 46512.0,
+"Laguna-Santa Barbara": 68317.1,
+"Santa Cruz East-Santa Barbara": 41220.3
+},
+"page": 523
+},
+{
+"no": "44",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Laguna",
+"Santa Barbara",
+"Chaffee"
+],
+"angles_printed": [
+"12 08 48.85",
+"10 35 07.76",
+"157 16 03.10"
+],
+"corrections_printed": [
+"+0.66",
+"+0.99",
+"-0.17"
+],
+"spherical_excess_printed": "1.19",
+"sides_m": {
+"Laguna-Santa Barbara": 68317.1,
+"Laguna-Chaffee": 32477.7,
+"Santa Barbara-Chaffee": 37199.7
+},
+"page": 524
+},
+{
+"no": "45",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Laguna",
+"Santa Cruz East",
+"Chaffee"
+],
+"angles_printed": [
+"48 17 58.48",
+"44 14 00.62",
+"87 28 04.97"
+],
+"corrections_printed": [
+"-0.19",
+"-0.28",
+"-0.73"
+],
+"spherical_excess_printed": "2.87",
+"sides_m": {
+"Laguna-Santa Cruz East": 46512.0,
+"Laguna-Chaffee": 32477.7,
+"Santa Cruz East-Chaffee": 34761.2
+},
+"page": 524
+},
+{
+"no": "46",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Clara",
+"Santa Cruz East",
+"Chaffee"
+],
+"angles_printed": [
+"25 50 24.99",
+"19 47 13.42",
+"134 22 23.51"
+],
+"corrections_printed": [
+"-0.89",
+"+0.47",
+"+0.21"
+],
+"spherical_excess_printed": "1.71",
+"sides_m": {
+"Santa Clara-Santa Cruz East": 57007.7,
+"Santa Clara-Chaffee": 26998.6,
+"Santa Cruz East-Chaffee": 34761.2
+},
+"page": 524
+},
+{
+"no": "47",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Clara",
+"Laguna",
+"Santa Cruz East"
+],
+"angles_printed": [
+"52 41 43.48",
+"102 51 31.16",
+"24 26 47.20"
+],
+"corrections_printed": [
+"+1.42",
+"+0.28",
+"-0.75"
+],
+"spherical_excess_printed": "2.79",
+"sides_m": {
+"Santa Clara-Laguna": 24198.5,
+"Santa Clara-Santa Cruz East": 57007.7,
+"Laguna-Santa Cruz East": 46512.0
+},
+"page": 524
+},
+{
+"no": "48",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santa Clara",
+"Laguna",
+"Chaffee"
+],
+"angles_printed": [
+"78 32 08.47",
+"54 33 32.68",
+"46 54 18.54"
+],
+"corrections_printed": [
+"+0.54",
+"+0.46",
+"+0.94"
+],
+"spherical_excess_printed": "1.63",
+"sides_m": {
+"Santa Clara-Laguna": 24198.5,
+"Santa Clara-Chaffee": 26998.6,
+"Laguna-Chaffee": 32477.7
+},
+"page": 524
+},
+{
+"no": "49",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Castro",
+"Laguna",
+"Santa Clara"
+],
+"angles_printed": [
+"43 05 43.68",
+"89 55 35.22",
+"46 58 44.74"
+],
+"corrections_printed": [
+"-0.57",
+"-0.95",
+"-0.53"
+],
+"spherical_excess_printed": "1.59",
+"sides_m": {
+"Castro-Laguna": 25894.6,
+"Castro-Santa Clara": 35418.6,
+"Laguna-Santa Clara": 24198.5
+},
+"page": 524
+},
+{
+"no": "50",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Fernando",
+"Castro",
+"Santa Clara"
+],
+"angles_printed": [
+"57 15 59.27",
+"73 18 20.96",
+"49 25 42.73"
+],
+"corrections_printed": [
+"0.00",
+"-0.45",
+"+0.25"
+],
+"spherical_excess_printed": "2.76",
+"sides_m": {
+"San Fernando-Castro": 31982.9,
+"San Fernando-Santa Clara": 40330.6,
+"Castro-Santa Clara": 35418.6
+},
+"page": 524
+},
+{
+"no": "51",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Pedro",
+"Laguna",
+"Castro"
+],
+"angles_printed": [
+"11 16 24.96",
+"25 03 49.78",
+"143 39 45.59"
+],
+"corrections_printed": [
+"-0.14",
+"+1.31",
+"+0.69"
+],
+"spherical_excess_printed": "2.19",
+"sides_m": {
+"San Pedro-Laguna": 78487.7,
+"San Pedro-Castro": 56114.1,
+"Laguna-Castro": 25894.6
+},
+"page": 524
+},
+{
+"no": "52",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Pedro",
+"Castro",
+"San Fernando"
+],
+"angles_printed": [
+"27 04 25.84",
+"99 56 09.77",
+"52 59 27.74"
+],
+"corrections_printed": [
+"+0.84",
+"+0.33",
+"-0.03"
+],
+"spherical_excess_printed": "4.49",
+"sides_m": {
+"San Pedro-Castro": 56114.1,
+"San Pedro-San Fernando": 69217.2,
+"Castro-San Fernando": 31982.9
+},
+"page": 524
+},
+{
+"no": "53",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"Castro",
+"San Fernando"
+],
+"angles_printed": [
+"26 11 24.69",
+"44 46 21.58",
+"109 02 15.24"
+],
+"corrections_printed": [
+"+0.28",
+"+0.98",
+"+1.15"
+],
+"spherical_excess_printed": "3.92",
+"sides_m": {
+"Wilson Peak-Castro": 68502.9,
+"Wilson Peak-San Fernando": 51037.7,
+"Castro-San Fernando": 31982.9
+},
+"page": 524
+},
+{
+"no": "54",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"San Pedro",
+"Castro"
+],
+"angles_printed": [
+"51 38 38.66",
+"73 11 41.16",
+"55 09 48.19"
+],
+"corrections_printed": [
+"+0.18",
+"+0.47",
+"-0.64"
+],
+"spherical_excess_printed": "8.02",
+"sides_m": {
+"Wilson Peak-San Pedro": 58734.0,
+"Wilson Peak-Castro": 68502.9,
+"San Pedro-Castro": 56114.1
+},
+"page": 524
+},
+{
+"no": "55",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"San Pedro",
+"San Fernando"
+],
+"angles_printed": [
+"77 50 03.35",
+"46 07 15.32",
+"56 02 47.50"
+],
+"corrections_printed": [
+"+0.46",
+"-0.37",
+"+1.19"
+],
+"spherical_excess_printed": "7.45",
+"sides_m": {
+"Wilson Peak-San Pedro": 58734.0,
+"Wilson Peak-San Fernando": 51037.7,
+"San Pedro-San Fernando": 69217.2
+},
+"page": 524
+},
+{
+"no": "56",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Juan",
+"Los Angeles Southeast Base",
+"Los Angeles Northwest Base"
+],
+"angles_printed": [
+"36 20 16.82",
+"91 56 42.11",
+"51 43 01.07"
+],
+"corrections_printed": [
+"+0.11",
+"+0.82",
+"+0.10"
+],
+"spherical_excess_printed": "1.03",
+"sides_m": {
+"San Juan-Los Angeles Southeast Base": 23175.1,
+"San Juan-Los Angeles Northwest Base": 29506.8,
+"Los Angeles Southeast Base-Los Angeles Northwest Base": 17494.2
+},
+"page": 524
+},
+{
+"no": "57",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Pedro",
+"Los Angeles Northwest Base",
+"Los Angeles Southeast Base"
+],
+"angles_printed": [
+"28 21 13.93",
+"91 03 15.00",
+"60 35 32.60"
+],
+"corrections_printed": [
+"+0.32",
+"-0.45",
+"+0.03"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"San Pedro-Los Angeles Northwest Base": 32090.1,
+"San Pedro-Los Angeles Southeast Base": 36830.3,
+"Los Angeles Northwest Base-Los Angeles Southeast Base": 17494.2
+},
+"page": 524
+},
+{
+"no": "58",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Juan",
+"San Pedro",
+"Los Angeles Northwest Base"
+],
+"angles_printed": [
+"19 25 26.53",
+"17 48 21.02",
+"142 46 16.07"
+],
+"corrections_printed": [
+"-0.22",
+"-1.60",
+"-0.34"
+],
+"spherical_excess_printed": "1.46",
+"sides_m": {
+"San Juan-San Pedro": 58380.5,
+"San Juan-Los Angeles Northwest Base": 29506.8,
+"San Pedro-Los Angeles Northwest Base": 32090.1
+},
+"page": 524
+},
+{
+"no": "59",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Los Angeles Southeast Base",
+"San Pedro",
+"San Juan"
+],
+"angles_printed": [
+"152 32 14.71",
+"10 32 52.91",
+"16 54 50.29"
+],
+"corrections_printed": [
+"+0.84",
+"+1.91",
+"+0.34"
+],
+"spherical_excess_printed": "1.00",
+"sides_m": {
+"Los Angeles Southeast Base-San Pedro": 36830.3,
+"Los Angeles Southeast Base-San Juan": 23175.1,
+"San Pedro-San Juan": 58380.5
+},
+"page": 525
+},
+{
+"no": "60",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"San Juan",
+"Los Angeles Northwest Base"
+],
+"angles_printed": [
+"40 21 45.85",
+"48 06 04.21",
+"91 32 10.77"
+],
+"corrections_printed": [
+"+0.76",
+"+0.37",
+"+0.58"
+],
+"spherical_excess_printed": "2.54",
+"sides_m": {
+"Wilson Peak-San Juan": 45545.5,
+"Wilson Peak-Los Angeles Northwest Base": 33912.7,
+"San Juan-Los Angeles Northwest Base": 29506.8
+},
+"page": 525
+},
+{
+"no": "61",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"San Juan",
+"Los Angeles Southeast Base"
+],
+"angles_printed": [
+"28 02 41.54",
+"84 26 21.03",
+"67 30 59.26"
+],
+"corrections_printed": [
+"-0.38",
+"+0.49",
+"+0.73"
+],
+"spherical_excess_printed": "2.67",
+"sides_m": {
+"Wilson Peak-San Juan": 45545.5,
+"Wilson Peak-Los Angeles Southeast Base": 49060.2,
+"San Juan-Los Angeles Southeast Base": 23175.1
+},
+"page": 525
+},
+{
+"no": "62",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Los Angeles Northwest Base",
+"Wilson Peak",
+"Los Angeles Southeast Base"
+],
+"angles_printed": [
+"143 15 11.84",
+"12 19 04.31",
+"24 25 42.85"
+],
+"corrections_printed": [
+"+0.68",
+"+1.13",
+"+0.09"
+],
+"spherical_excess_printed": "0.90",
+"sides_m": {
+"Los Angeles Northwest Base-Wilson Peak": 33912.7,
+"Los Angeles Northwest Base-Los Angeles Southeast Base": 17494.2,
+"Wilson Peak-Los Angeles Southeast Base": 49060.2
+},
+"page": 525
+},
+{
+"no": "63",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"San Juan",
+"San Pedro"
+],
+"angles_printed": [
+"66 42 20.22",
+"67 31 30.74",
+"45 46 16.54"
+],
+"corrections_printed": [
+"-0.06",
+"+0.15",
+"-1.35"
+],
+"spherical_excess_printed": "6.24",
+"sides_m": {
+"Wilson Peak-San Juan": 45545.5,
+"Wilson Peak-San Pedro": 58734.0,
+"San Juan-San Pedro": 58380.5
+},
+"page": 525
+},
+{
+"no": "64",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Wilson Peak",
+"Los Angeles Southeast Base",
+"San Pedro"
+],
+"angles_printed": [
+"38 39 38.68",
+"85 01 15.45",
+"56 19 09.45"
+],
+"corrections_printed": [
+"+0.32",
+"+0.12",
+"+0.56"
+],
+"spherical_excess_printed": "4.58",
+"sides_m": {
+"Wilson Peak-Los Angeles Southeast Base": 49060.2,
+"Wilson Peak-San Pedro": 58734.0,
+"Los Angeles Southeast Base-San Pedro": 36830.3
+},
+"page": 525
+},
+{
+"no": "65",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Los Angeles Northwest Base",
+"San Pedro",
+"Wilson Peak"
+],
+"angles_printed": [
+"125 41 33.16",
+"27 57 55.52",
+"26 20 34.37"
+],
+"corrections_printed": [
+"-0.23",
+"+0.25",
+"-0.82"
+],
+"spherical_excess_printed": "2.25",
+"sides_m": {
+"Los Angeles Northwest Base-San Pedro": 32090.1,
+"Los Angeles Northwest Base-Wilson Peak": 33912.7,
+"San Pedro-Wilson Peak": 58734.0
+},
+"page": 525
+},
+{
+"no": "66",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Niguel",
+"San Pedro",
+"Wilson Peak"
+],
+"angles_printed": [
+"44 01 11.53",
+"89 14 29.33",
+"46 44 28.08"
+],
+"corrections_printed": [
+"+0.01",
+"-0.91",
+"+1.15"
+],
+"spherical_excess_printed": "9.19",
+"sides_m": {
+"Niguel-San Pedro": 61553.7,
+"Niguel-Wilson Peak": 84514.4,
+"San Pedro-Wilson Peak": 58734.0
+},
+"page": 525
+},
+{
+"no": "67",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Niguel",
+"San Pedro",
+"San Juan"
+],
+"angles_printed": [
+"64 28 07.38",
+"43 28 14.14",
+"72 03 47.05"
+],
+"corrections_printed": [
+"-0.91",
+"-0.92",
+"-0.46"
+],
+"spherical_excess_printed": "6.28",
+"sides_m": {
+"Niguel-San Pedro": 61553.7,
+"Niguel-San Juan": 44510.6,
+"San Pedro-San Juan": 58380.5
+},
+"page": 525
+},
+{
+"no": "68",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Juan",
+"Niguel",
+"Wilson Peak"
+],
+"angles_printed": [
+"139 35 17.94",
+"20 26 55.85",
+"19 57 52.08"
+],
+"corrections_printed": [
+"-0.46",
+"-0.92",
+"-1.15"
+],
+"spherical_excess_printed": "3.34",
+"sides_m": {
+"San Juan-Niguel": 44510.6,
+"San Juan-Wilson Peak": 45545.5,
+"Niguel-Wilson Peak": 84514.4
+},
+"page": 525
+},
+{
+"no": "69",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santiago",
+"San Pedro",
+"Wilson Peak"
+],
+"angles_printed": [
+"46 18 48.50",
+"67 19 40.08",
+"66 21 42.54"
+],
+"corrections_printed": [
+"-1.25",
+"-0.21",
+"+0.59"
+],
+"spherical_excess_printed": "10.25",
+"sides_m": {
+"Santiago-San Pedro": 74408.2,
+"Santiago-Wilson Peak": 74946.6,
+"San Pedro-Wilson Peak": 58734.0
+},
+"page": 525
+},
+{
+"no": "70",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santiago",
+"San Pedro",
+"San Juan"
+],
+"angles_printed": [
+"46 50 44.25",
+"21 33 24.89",
+"111 35 57.07"
+],
+"corrections_printed": [
+"-0.86",
+"-0.21",
+"-1.08"
+],
+"spherical_excess_printed": "4.06",
+"sides_m": {
+"Santiago-San Pedro": 74408.2,
+"Santiago-San Juan": 29403.2,
+"San Pedro-San Juan": 58380.5
+},
+"page": 525
+},
+{
+"no": "71",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santiago",
+"Niguel",
+"Wilson Peak"
+],
+"angles_printed": [
+"99 19 40.02",
+"61 03 12.89",
+"19 37 14.46"
+],
+"corrections_printed": [
+"-0.70",
+"-0.70",
+"-0.56"
+],
+"spherical_excess_printed": "5.41",
+"sides_m": {
+"Santiago-Niguel": 28758.5,
+"Santiago-Wilson Peak": 74946.6,
+"Niguel-Wilson Peak": 84514.4
+},
+"page": 525
+},
+{
+"no": "72",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santiago",
+"Niguel",
+"San Juan"
+],
+"angles_printed": [
+"99 51 35.77",
+"40 36 17.04",
+"39 32 10.02"
+],
+"corrections_printed": [
+"-0.31",
+"+0.22",
+"-0.62"
+],
+"spherical_excess_printed": "2.12",
+"sides_m": {
+"Santiago-Niguel": 28758.5,
+"Santiago-San Juan": 29403.2,
+"Niguel-San Juan": 44510.6
+},
+"page": 525
+},
+{
+"no": "73",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Santiago",
+"Wilson Peak",
+"San Juan"
+],
+"angles_printed": [
+"0 31 55.750",
+"0 20 37.620",
+"179 07 27.960"
+],
+"corrections_printed": [
+"+0.385",
+"-0.590",
+"-1.073"
+],
+"spherical_excess_printed": "0.052",
+"sides_m": {
+"Santiago-Wilson Peak": 74946.6,
+"Santiago-San Juan": 29403.2,
+"Wilson Peak-San Juan": 45545.5
+},
+"page": 526
+},
+{
+"no": "74",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Niguel",
+"San Pedro",
+"Santiago"
+],
+"angles_printed": [
+"105 04 24.42",
+"21 54 49.25",
+"53 00 51.52"
+],
+"corrections_printed": [
+"-0.69",
+"-0.70",
+"+0.55"
+],
+"spherical_excess_printed": "4.35",
+"sides_m": {
+"Niguel-San Pedro": 61553.7,
+"Niguel-Santiago": 28758.5,
+"San Pedro-Santiago": 74408.2
+},
+"page": 526
+},
+{
+"no": "75",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jacinto",
+"Santiago",
+"Wilson Peak"
+],
+"angles_printed": [
+"28 00 57.12",
+"121 53 13.55",
+"30 06 02.07"
+],
+"corrections_printed": [
+"-0.63",
+"+0.55",
+"+0.28"
+],
+"spherical_excess_printed": "12.94",
+"sides_m": {
+"San Jacinto-Santiago": 80022.0,
+"San Jacinto-Wilson Peak": 135486.2,
+"Santiago-Wilson Peak": 74946.6
+},
+"page": 526
+},
+{
+"no": "76",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jacinto",
+"San Juan",
+"Wilson Peak"
+],
+"angles_printed": [
+"13 15 27.71",
+"136 59 14.05",
+"29 45 24.45"
+],
+"corrections_printed": [
+"-0.12",
+"+0.82",
+"+0.87"
+],
+"spherical_excess_printed": "7.78",
+"sides_m": {
+"San Jacinto-San Juan": 98573.0,
+"San Jacinto-Wilson Peak": 135486.2,
+"San Juan-Wilson Peak": 45545.5
+},
+"page": 526
+},
+{
+"no": "77",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"San Jacinto",
+"Santiago",
+"San Juan"
+],
+"angles_printed": [
+"14 45 29.41",
+"121 21 17.80",
+"43 53 17.99"
+],
+"corrections_printed": [
+"-0.51",
+"+0.16",
+"+0.26"
+],
+"spherical_excess_printed": "5.11",
+"sides_m": {
+"San Jacinto-Santiago": 80022.0,
+"San Jacinto-San Juan": 98573.0,
+"Santiago-San Juan": 29403.2
+},
+"page": 526
+},
+{
+"no": "78",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Cuyamaca",
+"Santiago",
+"San Jacinto"
+],
+"angles_printed": [
+"41 17 38.13",
+"52 44 07.08",
+"85 58 34.65"
+],
+"corrections_printed": [
+"-0.73",
+"+0.29",
+"+0.16"
+],
+"spherical_excess_printed": "19.58",
+"sides_m": {
+"Cuyamaca-Santiago": 120965.4,
+"Cuyamaca-San Jacinto": 96505.8,
+"Santiago-San Jacinto": 80022.0
+},
+"page": 526
+},
+{
+"no": "79",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Niguel",
+"Santiago",
+"Cuyamaca"
+],
+"angles_printed": [
+"80 23 42.38",
+"86 02 59.35",
+"13 33 26.91"
+],
+"corrections_printed": [
+"-0.03",
+"-0.15",
+"+0.36"
+],
+"spherical_excess_printed": "8.82",
+"sides_m": {
+"Niguel-Santiago": 28758.5,
+"Niguel-Cuyamaca": 122394.0,
+"Santiago-Cuyamaca": 120965.4
+},
+"page": 526
+},
+{
+"no": "80",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Soledad",
+"Niguel",
+"Santiago"
+],
+"angles_printed": [
+"15 47 57.20",
+"108 40 32.79",
+"55 31 38.21"
+],
+"corrections_printed": [
+"-0.51",
+"-0.85",
+"-0.81"
+],
+"spherical_excess_printed": "6.03",
+"sides_m": {
+"Soledad-Niguel": 87080.7,
+"Soledad-Santiago": 100069.3,
+"Niguel-Santiago": 28758.5
+},
+"page": 526
+},
+{
+"no": "81",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Soledad",
+"Santiago",
+"Cuyamaca"
+],
+"angles_printed": [
+"93 51 08.56",
+"30 31 21.14",
+"55 37 45.03"
+],
+"corrections_printed": [
+"-0.02",
+"+0.66",
+"+0.26"
+],
+"spherical_excess_printed": "15.63",
+"sides_m": {
+"Soledad-Santiago": 100069.3,
+"Soledad-Cuyamaca": 61572.3,
+"Santiago-Cuyamaca": 120965.4
+},
+"page": 526
+},
+{
+"no": "82",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Cuyamaca",
+"Soledad",
+"Niguel"
+],
+"angles_printed": [
+"42 04 18.12",
+"109 39 05.76",
+"28 16 50.41"
+],
+"corrections_printed": [
+"-0.10",
+"-0.54",
+"-0.82"
+],
+"spherical_excess_printed": "12.83",
+"sides_m": {
+"Cuyamaca-Soledad": 61572.3,
+"Cuyamaca-Niguel": 122394.0,
+"Soledad-Niguel": 87080.7
+},
+"page": 526
+},
+{
+"no": "83",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Boundary Monument",
+"Soledad",
+"Cuyamaca"
+],
+"angles_printed": [
+"66 11 31.50",
+"81 28 57.73",
+"32 19 37.60"
+],
+"corrections_printed": [
+"-1.08",
+"-0.36",
+"+0.18"
+],
+"spherical_excess_printed": "5.57",
+"sides_m": {
+"Boundary Monument-Soledad": 35988.2,
+"Boundary Monument-Cuyamaca": 66557.3,
+"Soledad-Cuyamaca": 61572.3
+},
+"page": 526
+},
+{
+"no": "84",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Point Loma Light-house (old)",
+"Soledad",
+"Cuyamaca"
+],
+"angles_printed": [
+"65 59 16.63",
+"97 56 59.26",
+"16 03 43.74"
+],
+"corrections_printed": [
+"+2.08",
+"+1.01",
+"+0.17"
+],
+"spherical_excess_printed": "2.89",
+"sides_m": {
+"Point Loma Light-house (old)-Soledad": 18649.5,
+"Point Loma Light-house (old)-Cuyamaca": 66757.6,
+"Soledad-Cuyamaca": 61572.3
+},
+"page": 526
+},
+{
+"no": "85",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Point Loma Light-house (old)",
+"Cuyamaca",
+"Boundary Monument"
+],
+"angles_printed": [
+"81 15 55.71",
+"16 15 53.86",
+"82 28 13.10"
+],
+"corrections_printed": [
+"-0.23",
+"+0.02",
+"+0.70"
+],
+"spherical_excess_printed": "3.16",
+"sides_m": {
+"Point Loma Light-house (old)-Cuyamaca": 66757.6,
+"Point Loma Light-house (old)-Boundary Monument": 18859.8,
+"Cuyamaca-Boundary Monument": 66557.3
+},
+"page": 526
+},
+{
+"no": "86",
+"section": "US California coast, Mount Tamalpais to the Mexican boundary",
+"vertices": [
+"Point Loma Light-house (old)",
+"Soledad",
+"Boundary Monument"
+],
+"angles_printed": [
+"147 15 12.34",
+"16 28 01.53",
+"16 16 41.60"
+],
+"corrections_printed": [
+"+1.85",
+"+1.37",
+"+1.79"
+],
+"spherical_excess_printed": "0.48",
+"sides_m": {
+"Point Loma Light-house (old)-Soledad": 18649.5,
+"Point Loma Light-house (old)-Boundary Monument": 18859.8,
+"Soledad-Boundary Monument": 35988.2
+},
+"page": 526
+}
+]
+},
+"bases": [
+{
+"id": "los_angeles_base",
+"type": "base",
+"survey": "us_california_coast_1904",
+"name": "Los Angeles base",
+"country": "USA",
+"ends": [
+{
+"name": "Los Angeles Northwest Base",
+"lat": 33.918235,
+"lon": -118.056603
+},
+{
+"name": "Los Angeles Southeast Base",
+"lat": 33.792955,
+"lon": -117.941755
+}
+],
+"length_printed": "17 494.2387 ± 0.0182 m",
+"length_m": 17494.2387,
+"apparatus": "Compensating base bars, 5 metres, three measures",
+"dates": "1888 and 1889",
+"reductions": "reduced to sea level",
+"pages": "pp. 496 and 503"
+}
+]
+}

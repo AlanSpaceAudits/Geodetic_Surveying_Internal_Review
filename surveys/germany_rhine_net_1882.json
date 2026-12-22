@@ -1,0 +1,4029 @@
+{
+"id": "germany_rhine_net_1882",
+"title": "Germany, Rhine triangulation net",
+"years": "1867 to 1877",
+"region": "Belgian border to Switzerland, 47.3 to 51.2 N",
+"summary": "The net runs from Roermond along the Rhine to the Swiss stations Lägern, Röthifluh and Wiesenberg. For each triangle the book prints the three observed angles, their sum, and 180° plus the spherical excess.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle.",
+"refs": [
+"Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Roermond",
+"Ubagsberg",
+"Erkelenz"
+],
+"ang": [
+"64 6 33.638",
+"41 1 27.046",
+"74 52 1.433"
+],
+"raw": 2.117,
+"obs": 2.117,
+"se": 2.361,
+"area": 466133966.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 2",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p2.webp",
+"box": [
+[
+0.02,
+0.1888,
+0.98,
+0.3344
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"64 6 33.638",
+"41 1 27.046",
+"74 52 1.433"
+]
+},
+{
+"id": "II",
+"v": [
+"Ubagsberg",
+"Erkelenz",
+"Langschoss"
+],
+"ang": [
+"85 49 34.313",
+"42 11 47.675",
+"51 58 41.575"
+],
+"raw": 3.563,
+"obs": 3.563,
+"se": 2.851,
+"area": 562812531.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 2",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p2.webp",
+"box": [
+[
+0.02,
+0.3984,
+0.98,
+0.544
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"85 49 34.313",
+"42 11 47.675",
+"51 58 41.575"
+]
+},
+{
+"id": "III",
+"v": [
+"Erkelenz",
+"Langschoss",
+"Buchholz"
+],
+"ang": [
+"73 34 6.075",
+"27 49 2.571",
+"78 36 51.957"
+],
+"raw": 0.603,
+"obs": 0.603,
+"se": 2.454,
+"area": 484379817.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 2",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p2.webp",
+"box": [
+[
+0.02,
+0.6112,
+0.98,
+0.7536
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"73 34 6.075",
+"27 49 2.571",
+"78 36 51.957"
+]
+},
+{
+"id": "IV",
+"v": [
+"Langschoss",
+"Buchholz",
+"Michelsberg"
+],
+"ang": [
+"83 54 15.039",
+"45 29 33.227",
+"50 36 17.522"
+],
+"raw": 5.788,
+"obs": 5.788,
+"se": 4.72,
+"area": 931874164.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 2",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p2.webp",
+"box": [
+[
+0.02,
+0.8208,
+0.98,
+0.9648
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"83 54 15.039",
+"45 29 33.227",
+"50 36 17.522"
+]
+},
+{
+"id": "V",
+"v": [
+"Langschoss",
+"Michelsberg",
+"Cöln"
+],
+"ang": [
+"57 15 29.645",
+"76 43 17.205",
+"46 1 16.340"
+],
+"raw": 3.19,
+"obs": 3.19,
+"se": 4.978,
+"area": 983874089.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 3",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p3.webp",
+"box": [
+[
+0.02,
+0.0432,
+0.98,
+0.1752
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"57 15 29.645",
+"76 43 17.205",
+"46 1 16.340"
+]
+},
+{
+"id": "VI",
+"v": [
+"Buchholz",
+"Cöln",
+"Michelsberg"
+],
+"ang": [
+"56 10 31.437",
+"97 42 31.138",
+"26 6 59.683"
+],
+"raw": 2.258,
+"obs": 2.258,
+"se": 3.132,
+"area": 620453877.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 3",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p3.webp",
+"box": [
+[
+0.02,
+0.2512,
+0.98,
+0.3872
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 10 31.437",
+"97 42 31.138",
+"26 6 59.683"
+]
+},
+{
+"id": "VIII",
+"v": [
+"Langschoss",
+"Michelsberg",
+"Löwenburg"
+],
+"ang": [
+"24 12 0.890",
+"126 13 54.443",
+"29 34 8.199"
+],
+"raw": 3.532,
+"obs": 3.532,
+"se": 2.936,
+"area": 579515166.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 4",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p4.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.2032
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"24 12 0.890",
+"126 13 54.443",
+"29 34 8.199"
+]
+},
+{
+"id": "IX",
+"v": [
+"Cöln",
+"Löwenburg",
+"Michelsberg"
+],
+"ang": [
+"45 6 13.962",
+"85 23 13.723",
+"49 30 37.238"
+],
+"raw": 4.923,
+"obs": 4.923,
+"se": 3.236,
+"area": 638646387.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 4",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p4.webp",
+"box": [
+[
+0.02,
+0.3008,
+0.98,
+0.4608
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 6 13.962",
+"85 23 13.723",
+"49 30 37.238"
+]
+},
+{
+"id": "XI",
+"v": [
+"Cöln",
+"Löwenburg",
+"Siegburg"
+],
+"ang": [
+"13 56 55.709",
+"22 52 44.095",
+"143 10 22.067"
+],
+"raw": 1.871,
+"obs": 1.871,
+"se": 0.545,
+"area": 107548449.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 5",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p5.webp",
+"box": [
+[
+0.02,
+0.0464,
+0.98,
+0.2096
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"13 56 55.709",
+"22 52 44.095",
+"143 10 22.067"
+]
+},
+{
+"id": "XII",
+"v": [
+"Cöln",
+"Siegburg",
+"Michelsberg"
+],
+"ang": [
+"59 3 9.671",
+"91 17 38.540",
+"29 39 15.134"
+],
+"raw": 3.345,
+"obs": 3.345,
+"se": 2.541,
+"area": 501512012.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 5",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p5.webp",
+"box": [
+[
+0.02,
+0.304,
+0.98,
+0.4672
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"59 3 9.671",
+"91 17 38.540",
+"29 39 15.134"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Langschoss",
+"Löwenburg",
+"Nürburg"
+],
+"ang": [
+"36 54 42.953",
+"59 39 30.178",
+"83 25 52.026"
+],
+"raw": 5.157,
+"obs": 5.157,
+"se": 6.108,
+"area": 1205702075.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 6",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p6.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.2096
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"36 54 42.953",
+"59 39 30.178",
+"83 25 52.026"
+]
+},
+{
+"id": "XV",
+"v": [
+"Löwenburg",
+"Michelsberg",
+"Nürburg"
+],
+"ang": [
+"30 5 21.979",
+"92 48 49.847",
+"57 5 50.074"
+],
+"raw": 1.9,
+"obs": 1.9,
+"se": 1.803,
+"area": 355941256.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 6",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p6.webp",
+"box": [
+[
+0.02,
+0.3024,
+0.98,
+0.4672
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"30 5 21.979",
+"92 48 49.847",
+"57 5 50.074"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Löwenburg",
+"Nürburg",
+"Fleckert"
+],
+"ang": [
+"56 26 47.474",
+"80 2 42.727",
+"43 30 32.684"
+],
+"raw": 2.885,
+"obs": 2.885,
+"se": 5.1,
+"area": 1006960525.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 7",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p7.webp",
+"box": [
+[
+0.02,
+0.0912,
+0.98,
+0.2736
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 26 47.474",
+"80 2 42.727",
+"43 30 32.684"
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Löwenburg",
+"Fleckert",
+"Kühfeld"
+],
+"ang": [
+"67 51 17.834",
+"54 44 8.418",
+"57 24 40.772"
+],
+"raw": 7.024,
+"obs": 7.024,
+"se": 7.859,
+"area": 1551597043.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 7",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p7.webp",
+"box": [
+[
+0.02,
+0.4272,
+0.98,
+0.6096
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"67 51 17.834",
+"54 44 8.418",
+"57 24 40.772"
+]
+},
+{
+"id": "XIX",
+"v": [
+"Fleckert",
+"Kühfeld",
+"Feldberg i. T."
+],
+"ang": [
+"55 22 51.427",
+"59 11 42.194",
+"65 25 34.998"
+],
+"raw": 8.619,
+"obs": 8.619,
+"se": 8.224,
+"area": 1623662331.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 7",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p7.webp",
+"box": [
+[
+0.02,
+0.7632,
+0.98,
+0.9472
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"55 22 51.427",
+"59 11 42.194",
+"65 25 34.998"
+]
+},
+{
+"id": "XXI",
+"v": [
+"Nürburg",
+"Fleckert",
+"Erbeskopf"
+],
+"ang": [
+"61 3 38.341",
+"74 59 24.338",
+"43 57 6.315"
+],
+"raw": 8.994,
+"obs": 8.994,
+"se": 7.635,
+"area": 1507163918.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 8",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p8.webp",
+"box": [
+[
+0.02,
+0.5648,
+0.98,
+0.7168
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 3 38.341",
+"74 59 24.338",
+"43 57 6.315"
+]
+},
+{
+"id": "XXII",
+"v": [
+"Fleckert",
+"Erbeskopf",
+"Feldberg i. T."
+],
+"ang": [
+"131 23 3.133",
+"23 57 25.209",
+"24 39 38.868"
+],
+"raw": 7.21,
+"obs": 7.21,
+"se": 7.278,
+"area": 1436663641.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 8",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p8.webp",
+"box": [
+[
+0.02,
+0.8064,
+0.98,
+0.9616
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"131 23 3.133",
+"23 57 25.209",
+"24 39 38.868"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Nürburg",
+"Feldberg i. T.",
+"Erbeskopf"
+],
+"ang": [
+"75 36 59.664",
+"36 28 45.750",
+"67 54 31.524"
+],
+"raw": 16.938,
+"obs": 16.938,
+"se": 18.33,
+"area": 3618430168.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p9.webp",
+"box": [
+[
+0.02,
+0.0896,
+0.98,
+0.2256
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"75 36 59.664",
+"36 28 45.750",
+"67 54 31.524"
+]
+},
+{
+"id": "XXV",
+"v": [
+"Nürburg",
+"Feldberg i. T.",
+"Opel"
+],
+"ang": [
+"35 24 26.563",
+"36 49 53.829",
+"107 45 48.056"
+],
+"raw": 8.448,
+"obs": 8.448,
+"se": 10.755,
+"area": 2123249306.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p9.webp",
+"box": [
+[
+0.02,
+0.6464,
+0.98,
+0.7824
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 24 26.563",
+"36 49 53.829",
+"107 45 48.056"
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Nürburg",
+"Opel",
+"Erbeskopf"
+],
+"ang": [
+"40 12 33.101",
+"71 23 37.382",
+"68 23 57.406"
+],
+"raw": 7.889,
+"obs": 7.889,
+"se": 7.689,
+"area": 1517949169.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p9.webp",
+"box": [
+[
+0.02,
+0.8192,
+0.98,
+0.9568
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 12 33.101",
+"71 23 37.382",
+"68 23 57.406"
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Erbeskopf",
+"Opel",
+"Donnersberg"
+],
+"ang": [
+"40 24 33.856",
+"89 29 8.950",
+"50 6 22.704"
+],
+"raw": 5.51,
+"obs": 5.51,
+"se": 4.76,
+"area": 939565945.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 10",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p10.webp",
+"box": [
+[
+0.02,
+0.0896,
+0.98,
+0.2384
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 24 33.856",
+"89 29 8.950",
+"50 6 22.704"
+]
+},
+{
+"id": "XXVIII",
+"v": [
+"Feldberg i. T.",
+"Opel",
+"Donnersberg"
+],
+"ang": [
+"30 53 20.079",
+"91 21 25.612",
+"57 45 22.403"
+],
+"raw": 8.094,
+"obs": 8.094,
+"se": 6.623,
+"area": 1307561796.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 10",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p10.webp",
+"box": [
+[
+0.02,
+0.3248,
+0.98,
+0.472
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"30 53 20.079",
+"91 21 25.612",
+"57 45 22.403"
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Feldberg i. T.",
+"Donnersberg",
+"Melibocus"
+],
+"ang": [
+"42 28 54.018",
+"48 16 35.257",
+"89 14 38.642"
+],
+"raw": 7.917,
+"obs": 7.917,
+"se": 7.687,
+"area": 1517637121.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 11",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p11.webp",
+"box": [
+[
+0.02,
+0.5248,
+0.98,
+0.688
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 28 54.018",
+"48 16 35.257",
+"89 14 38.642"
+]
+},
+{
+"id": "XXXII",
+"v": [
+"Donnersberg",
+"Melibocus",
+"Calmit"
+],
+"ang": [
+"84 3 27.471",
+"36 11 36.589",
+"59 45 1.526"
+],
+"raw": 5.586,
+"obs": 5.586,
+"se": 4.731,
+"area": 933761743.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 11",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p11.webp",
+"box": [
+[
+0.02,
+0.7824,
+0.98,
+0.9472
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"84 3 27.471",
+"36 11 36.589",
+"59 45 1.526"
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Erbeskopf",
+"Donnersberg",
+"Calmit"
+],
+"ang": [
+"21 24 48.629",
+"119 48 12.165",
+"38 47 3.540"
+],
+"raw": 4.334,
+"obs": 4.334,
+"se": 4.84,
+"area": 955436052.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 12",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p12.webp",
+"box": [
+[
+0.02,
+0.0912,
+0.98,
+0.2752
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"21 24 48.629",
+"119 48 12.165",
+"38 47 3.540"
+]
+},
+{
+"id": "XXXIV",
+"v": [
+"Erbeskopf",
+"Donnersberg",
+"Ketterich"
+],
+"ang": [
+"50 10 7.756",
+"77 0 8.494",
+"52 49 52.429"
+],
+"raw": 8.679,
+"obs": 8.679,
+"se": 8.987,
+"area": 1773868226.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 12",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p12.webp",
+"box": [
+[
+0.02,
+0.4272,
+0.98,
+0.6112
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"50 10 7.756",
+"77 0 8.494",
+"52 49 52.429"
+]
+},
+{
+"id": "XXXV",
+"v": [
+"Erbeskopf",
+"Calmit",
+"Ketterich"
+],
+"ang": [
+"28 45 19.127",
+"61 57 31.518",
+"89 17 15.705"
+],
+"raw": 6.35,
+"obs": 6.35,
+"se": 7.8,
+"area": 1539393183.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 12",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p12.webp",
+"box": [
+[
+0.02,
+0.7632,
+0.98,
+0.9472
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"28 45 19.127",
+"61 57 31.518",
+"89 17 15.705"
+]
+},
+{
+"id": "XXXVIII",
+"v": [
+"Melibocus",
+"Calmit",
+"Katzenbuckel"
+],
+"ang": [
+"88 3 32.357",
+"34 35 46.018",
+"57 20 49.238"
+],
+"raw": 7.613,
+"obs": 7.613,
+"se": 6.217,
+"area": 1227116740.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 14",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p14.webp",
+"box": [
+[
+0.02,
+0.0496,
+0.98,
+0.2048
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"88 3 32.357",
+"34 35 46.018",
+"57 20 49.238"
+]
+},
+{
+"id": "XXXIX",
+"v": [
+"Calmit",
+"Katzenbuckel",
+"Solitude"
+],
+"ang": [
+"52 34 2.022",
+"79 5 50.220",
+"48 20 23.007"
+],
+"raw": 15.249,
+"obs": 15.249,
+"se": 13.566,
+"area": 2677604440.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 14",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p14.webp",
+"box": [
+[
+0.02,
+0.2992,
+0.98,
+0.456
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 34 2.022",
+"79 5 50.220",
+"48 20 23.007"
+]
+},
+{
+"id": "XXXX",
+"v": [
+"Calmit",
+"Solitude",
+"Hornisgrinde"
+],
+"ang": [
+"45 5 6.360",
+"56 13 34.896",
+"78 41 31.314"
+],
+"raw": 12.57,
+"obs": 12.57,
+"se": 13.48,
+"area": 2660569773.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 14",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p14.webp",
+"box": [
+[
+0.02,
+0.5536,
+0.98,
+0.7088
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 5 6.360",
+"56 13 34.896",
+"78 41 31.314"
+]
+},
+{
+"id": "XXXXI",
+"v": [
+"Calmit",
+"Ketterich",
+"Hornisgrinde"
+],
+"ang": [
+"67 15 29.016",
+"82 10 42.651",
+"30 33 55.696"
+],
+"raw": 7.363,
+"obs": 7.363,
+"se": 7.638,
+"area": 1507649432.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 14",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p14.webp",
+"box": [
+[
+0.02,
+0.808,
+0.98,
+0.9632
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"67 15 29.016",
+"82 10 42.651",
+"30 33 55.696"
+]
+},
+{
+"id": "XXXXIII",
+"v": [
+"Hornisgrinde",
+"Solitude",
+"Hohenzollern"
+],
+"ang": [
+"46 17 22.600",
+"63 28 24.980",
+"70 14 18.535"
+],
+"raw": 6.115,
+"obs": 6.115,
+"se": 8.049,
+"area": 1588456462.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 15",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p15.webp",
+"box": [
+[
+0.02,
+0.808,
+0.98,
+0.9616
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 17 22.600",
+"63 28 24.980",
+"70 14 18.535"
+]
+},
+{
+"id": "XXXXIV",
+"v": [
+"Hornisgrinde",
+"Hohenzollern",
+"Feldberg i. S."
+],
+"ang": [
+"71 34 49.926",
+"63 52 28.929",
+"44 32 56.621"
+],
+"raw": 15.476,
+"obs": 15.476,
+"se": 12.857,
+"area": 2536917557.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 16",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p16.webp",
+"box": [
+[
+0.02,
+0.0896,
+0.98,
+0.2752
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"71 34 49.926",
+"63 52 28.929",
+"44 32 56.621"
+]
+},
+{
+"id": "XXXXV",
+"v": [
+"Hornisgrinde",
+"Hohenzollern",
+"Plettenberg"
+],
+"ang": [
+"15 15 58.496",
+"75 16 17.441",
+"89 27 48.497"
+],
+"raw": 4.434,
+"obs": 4.434,
+"se": 2.696,
+"area": 532036066.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 16",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p16.webp",
+"box": [
+[
+0.02,
+0.4288,
+0.98,
+0.6128
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"15 15 58.496",
+"75 16 17.441",
+"89 27 48.497"
+]
+},
+{
+"id": "XXXXVI",
+"v": [
+"Hornisgrinde",
+"Plettenberg",
+"Feldberg i. S."
+],
+"ang": [
+"56 18 51.430",
+"76 25 3.879",
+"47 16 16.863"
+],
+"raw": 12.172,
+"obs": 12.172,
+"se": 10.906,
+"area": 2151900045.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 16",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p16.webp",
+"box": [
+[
+0.02,
+0.7664,
+0.98,
+0.9504
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 18 51.430",
+"76 25 3.879",
+"47 16 16.863"
+]
+},
+{
+"id": "XXXXVIII",
+"v": [
+"Hornisgrinde",
+"Plettenberg",
+"Dreifaltigkeitsberg"
+],
+"ang": [
+"10 18 9.292",
+"121 25 34.595",
+"48 16 17.110"
+],
+"raw": 0.997,
+"obs": 0.997,
+"se": 2.025,
+"area": 399640776.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 17",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p17.webp",
+"box": [
+[
+0.02,
+0.528,
+0.98,
+0.6864
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"10 18 9.292",
+"121 25 34.595",
+"48 16 17.110"
+]
+},
+{
+"id": "XXXXIX",
+"v": [
+"Plettenberg",
+"Dreifaltigkeitsberg",
+"Feldberg i. S."
+],
+"ang": [
+"45 0 30.716",
+"125 0 51.669",
+"9 58 40.563"
+],
+"raw": 2.948,
+"obs": 2.948,
+"se": 1.901,
+"area": 375186271.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 17",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p17.webp",
+"box": [
+[
+0.02,
+0.7856,
+0.98,
+0.944
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 0 30.716",
+"125 0 51.669",
+"9 58 40.563"
+]
+},
+{
+"id": "LI",
+"v": [
+"Hornisgrinde",
+"Feldberg i. S.",
+"Sulzer Belchen"
+],
+"ang": [
+"36 23 1.131",
+"97 15 31.817",
+"46 21 40.232"
+],
+"raw": 13.18,
+"obs": 13.18,
+"se": 14.101,
+"area": 2782583295.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 18",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p18.webp",
+"box": [
+[
+0.02,
+0.464,
+0.98,
+0.6032
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"36 23 1.131",
+"97 15 31.817",
+"46 21 40.232"
+]
+},
+{
+"id": "LII",
+"v": [
+"Hornisgrinde",
+"Donon",
+"Sulzer Belchen"
+],
+"ang": [
+"35 59 32.961",
+"102 15 34.689",
+"41 45 5.505"
+],
+"raw": 13.155,
+"obs": 13.155,
+"se": 13.049,
+"area": 2574930276.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 18",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p18.webp",
+"box": [
+[
+0.02,
+0.6944,
+0.98,
+0.832
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 59 32.961",
+"102 15 34.689",
+"41 45 5.505"
+]
+},
+{
+"id": "LIII",
+"v": [
+"Hornisgrinde",
+"Donon",
+"Ketterich"
+],
+"ang": [
+"60 29 46.372",
+"57 49 24.427",
+"61 41 1.771"
+],
+"raw": 12.57,
+"obs": 12.57,
+"se": 12.659,
+"area": 2498358836.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 19",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p19.webp",
+"box": [
+[
+0.02,
+0.0432,
+0.98,
+0.1824
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"60 29 46.372",
+"57 49 24.427",
+"61 41 1.771"
+]
+},
+{
+"id": "LV",
+"v": [
+"Dreifaltigkeitsberg",
+"Feldberg i. S.",
+"Hohentwiel"
+],
+"ang": [
+"74 51 52.682",
+"33 30 47.025",
+"71 37 24.598"
+],
+"raw": 4.305,
+"obs": 4.305,
+"se": 5.322,
+"area": 1050089998.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p20.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.208
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"74 51 52.682",
+"33 30 47.025",
+"71 37 24.598"
+]
+},
+{
+"id": "LVI",
+"v": [
+"Feldberg i. S.",
+"Hohentwiel",
+"Lägern"
+],
+"ang": [
+"44 35 57.807",
+"56 24 26.005",
+"78 59 43.237"
+],
+"raw": 7.049,
+"obs": 7.049,
+"se": 5.842,
+"area": 1152684701.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p20.webp",
+"box": [
+[
+0.02,
+0.2992,
+0.98,
+0.4544
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"44 35 57.807",
+"56 24 26.005",
+"78 59 43.237"
+]
+},
+{
+"id": "LVII",
+"v": [
+"Feldberg i. S.",
+"Wiesenberg",
+"Lägern"
+],
+"ang": [
+"44 28 21.811",
+"67 14 19.749",
+"68 17 23.271"
+],
+"raw": 4.831,
+"obs": 4.831,
+"se": 4.984,
+"area": 983083667.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p20.webp",
+"box": [
+[
+0.02,
+0.552,
+0.98,
+0.7072
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"44 28 21.811",
+"67 14 19.749",
+"68 17 23.271"
+]
+},
+{
+"id": "LVIII",
+"v": [
+"Feldberg i. S.",
+"Röthifluh",
+"Wiesenberg"
+],
+"ang": [
+"17 49 2.241",
+"31 25 46.541",
+"130 45 15.534"
+],
+"raw": 4.316,
+"obs": 4.316,
+"se": 3.186,
+"area": 628884967.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p20.webp",
+"box": [
+[
+0.02,
+0.8032,
+0.98,
+0.9584
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"17 49 2.241",
+"31 25 46.541",
+"130 45 15.534"
+]
+},
+{
+"id": "LIX",
+"v": [
+"Feldberg i. S.",
+"Sulzer Belchen",
+"Röthifluh"
+],
+"ang": [
+"65 5 21.873",
+"63 17 2.796",
+"51 37 45.504"
+],
+"raw": 10.173,
+"obs": 10.173,
+"se": 12.041,
+"area": 2375781702.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p21.webp",
+"box": [
+[
+0.02,
+0.0432,
+0.98,
+0.1824
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"65 5 21.873",
+"63 17 2.796",
+"51 37 45.504"
+]
+},
+{
+"id": "LXI",
+"v": [
+"Röthifluh",
+"Wiesenberg",
+"Lägern"
+],
+"ang": [
+"10 7 43.575",
+"162 0 24.717",
+"7 51 53.353"
+],
+"raw": 1.645,
+"obs": 1.645,
+"se": 0.98,
+"area": 193213184.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p22.webp",
+"box": [
+[
+0.02,
+0.0432,
+0.98,
+0.1904
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"10 7 43.575",
+"162 0 24.717",
+"7 51 53.353"
+]
+},
+{
+"id": "LXIII",
+"v": [
+"Donnersberg",
+"Melibocus",
+"Mannheim"
+],
+"ang": [
+"34 2 49.642",
+"52 14 19.589",
+"93 42 53.024"
+],
+"raw": 2.255,
+"obs": 2.255,
+"se": 3.086,
+"area": 609145246.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p22.webp",
+"box": [
+[
+0.02,
+0.7808,
+0.98,
+0.9264
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"34 2 49.642",
+"52 14 19.589",
+"93 42 53.024"
+]
+},
+{
+"id": "LXIV",
+"v": [
+"Donnersberg",
+"Mannheim",
+"Calmit"
+],
+"ang": [
+"50 0 37.829",
+"56 1 34.579",
+"73 57 52.854"
+],
+"raw": 5.262,
+"obs": 5.262,
+"se": 2.887,
+"area": 569829747.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p23.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.2016
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"50 0 37.829",
+"56 1 34.579",
+"73 57 52.854"
+]
+},
+{
+"id": "LXV",
+"v": [
+"Melibocus",
+"Calmit",
+"Königstuhl"
+],
+"ang": [
+"52 28 16.628",
+"37 3 48.872",
+"90 27 59.581"
+],
+"raw": 5.081,
+"obs": 5.081,
+"se": 4.409,
+"area": 870259770.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p23.webp",
+"box": [
+[
+0.02,
+0.3008,
+0.98,
+0.4576
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 28 16.628",
+"37 3 48.872",
+"90 27 59.581"
+]
+},
+{
+"id": "LXVI",
+"v": [
+"Melibocus",
+"Königstuhl",
+"Katzenbuckel"
+],
+"ang": [
+"35 35 15.729",
+"82 7 17.746",
+"62 17 29.358"
+],
+"raw": 2.833,
+"obs": 2.833,
+"se": 2.182,
+"area": 430653864.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p23.webp",
+"box": [
+[
+0.02,
+0.5536,
+0.98,
+0.7104
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 35 15.729",
+"82 7 17.746",
+"62 17 29.358"
+]
+},
+{
+"id": "LXVII",
+"v": [
+"Calmit",
+"Katzenbuckel",
+"Durlach"
+],
+"ang": [
+"64 29 2.615",
+"38 59 16.686",
+"76 31 49.240"
+],
+"raw": 8.541,
+"obs": 8.541,
+"se": 7.589,
+"area": 1497844815.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p23.webp",
+"box": [
+[
+0.02,
+0.8064,
+0.98,
+0.9648
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"64 29 2.615",
+"38 59 16.686",
+"76 31 49.240"
+]
+},
+{
+"id": "LXVIII",
+"v": [
+"Königstuhl",
+"Durlach",
+"Katzenbuckel"
+],
+"ang": [
+"129 57 10.005",
+"16 0 14.841",
+"34 2 36.566"
+],
+"raw": 1.412,
+"obs": 1.412,
+"se": 2.254,
+"area": 444827861.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p24.webp",
+"box": [
+[
+0.02,
+0.0896,
+0.98,
+0.2752
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"129 57 10.005",
+"16 0 14.841",
+"34 2 36.566"
+]
+},
+{
+"id": "LXIX",
+"v": [
+"Calmit",
+"Mannheim",
+"Durlach"
+],
+"ang": [
+"84 51 57.305",
+"57 54 4.673",
+"37 14 0.743"
+],
+"raw": 2.721,
+"obs": 2.721,
+"se": 3.87,
+"area": 763839132.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p24.webp",
+"box": [
+[
+0.02,
+0.4256,
+0.98,
+0.6112
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"84 51 57.305",
+"57 54 4.673",
+"37 14 0.743"
+]
+},
+{
+"id": "LXX",
+"v": [
+"Donnersberg",
+"Calmit",
+"Königstuhl"
+],
+"ang": [
+"48 51 58.820",
+"96 48 50.398",
+"34 19 16.201"
+],
+"raw": 5.419,
+"obs": 5.419,
+"se": 4.313,
+"area": 851212138.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p24.webp",
+"box": [
+[
+0.02,
+0.7616,
+0.98,
+0.9472
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"48 51 58.820",
+"96 48 50.398",
+"34 19 16.201"
+]
+},
+{
+"id": "LXXVIII",
+"v": [
+"Calmit",
+"Strassburg",
+"Durlach"
+],
+"ang": [
+"56 9 50.325",
+"32 48 7.767",
+"91 2 8.417"
+],
+"raw": 6.509,
+"obs": 6.509,
+"se": 8.34,
+"area": 1646095378.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p29.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.2
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 9 50.325",
+"32 48 7.767",
+"91 2 8.417"
+]
+},
+{
+"id": "LXXIX",
+"v": [
+"Calmit",
+"Hornisgrinde",
+"Strassburg"
+],
+"ang": [
+"22 59 44.558",
+"88 9 7.918",
+"68 51 12.947"
+],
+"raw": 5.423,
+"obs": 5.423,
+"se": 6.756,
+"area": 1333316893.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p29.webp",
+"box": [
+[
+0.02,
+0.2992,
+0.98,
+0.456
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"22 59 44.558",
+"88 9 7.918",
+"68 51 12.947"
+]
+},
+{
+"id": "LXXX",
+"v": [
+"Calmit",
+"Hornisgrinde",
+"Durlach"
+],
+"ang": [
+"33 10 5.767",
+"31 43 10.267",
+"115 6 49.090"
+],
+"raw": 5.124,
+"obs": 5.124,
+"se": 5.126,
+"area": 1011711003.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p29.webp",
+"box": [
+[
+0.02,
+0.5536,
+0.98,
+0.7104
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"33 10 5.767",
+"31 43 10.267",
+"115 6 49.090"
+]
+},
+{
+"id": "LXXXI",
+"v": [
+"Strassburg",
+"Donon",
+"Hornisgrinde"
+],
+"ang": [
+"174 52 34.367",
+"2 12 51.112",
+"2 54 34.150"
+],
+"raw": -0.371,
+"obs": -0.371,
+"se": 0.332,
+"area": 65563175.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Königlich Preussisches Geodätisches Institut (1882). Das Rheinische Dreiecksnetz, III. Heft: Die Netzausgleichung. Berlin: P. Stankiewicz.",
+"img": "germany_rhine_net_1882/p29.webp",
+"box": [
+[
+0.02,
+0.8032,
+0.98,
+0.96
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"174 52 34.367",
+"2 12 51.112",
+"2 54 34.150"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Roermond",
+"lat": 51.197828,
+"lon": 5.98387
+},
+{
+"name": "Ubagsberg",
+"lat": 50.847426,
+"lon": 5.952477
+},
+{
+"name": "Erkelenz",
+"lat": 51.081174,
+"lon": 6.314776
+},
+{
+"name": "Langschoss",
+"lat": 50.667409,
+"lon": 6.288284
+},
+{
+"name": "Buchholz",
+"lat": 51.017394,
+"lon": 6.610687
+},
+{
+"name": "Cöln",
+"lat": 50.942595,
+"lon": 6.957859
+},
+{
+"name": "Siegburg",
+"lat": 50.796987,
+"lon": 7.210599
+},
+{
+"name": "Löwenburg",
+"lat": 50.665236,
+"lon": 7.249984
+},
+{
+"name": "Michelsberg",
+"lat": 50.5139,
+"lon": 6.823886
+},
+{
+"name": "Nürburg",
+"lat": 50.347847,
+"lon": 6.953268
+},
+{
+"name": "Fleckert",
+"lat": 50.187661,
+"lon": 7.604855
+},
+{
+"name": "Kühfeld",
+"lat": 50.692699,
+"lon": 8.055081
+},
+{
+"name": "Feldberg i. T.",
+"lat": 50.233705,
+"lon": 8.457171
+},
+{
+"name": "Opel",
+"lat": 49.940331,
+"lon": 7.661092
+},
+{
+"name": "Erbeskopf",
+"lat": 49.731619,
+"lon": 7.090353
+},
+{
+"name": "Donnersberg",
+"lat": 49.625905,
+"lon": 7.926399
+},
+{
+"name": "Melibocus",
+"lat": 49.72586,
+"lon": 8.636087
+},
+{
+"name": "Katzenbuckel",
+"lat": 49.472002,
+"lon": 9.041563
+},
+{
+"name": "Calmit",
+"lat": 49.320215,
+"lon": 8.08244
+},
+{
+"name": "Ketterich",
+"lat": 49.140105,
+"lon": 7.591734
+},
+{
+"name": "Donon",
+"lat": 48.513666,
+"lon": 7.164404
+},
+{
+"name": "Hornisgrinde",
+"lat": 48.606806,
+"lon": 8.201979
+},
+{
+"name": "Solitude",
+"lat": 48.787912,
+"lon": 9.084276
+},
+{
+"name": "Hohenzollern",
+"lat": 48.324796,
+"lon": 8.966454
+},
+{
+"name": "Plettenberg",
+"lat": 48.214625,
+"lon": 8.807244
+},
+{
+"name": "Dreifaltigkeitsberg",
+"lat": 48.083327,
+"lon": 8.761924
+},
+{
+"name": "Hohentwiel",
+"lat": 47.765613,
+"lon": 8.818859
+},
+{
+"name": "Feldberg i. S.",
+"lat": 47.874554,
+"lon": 8.004007
+},
+{
+"name": "Sulzer Belchen",
+"lat": 47.901887,
+"lon": 7.098084
+},
+{
+"name": "Röthifluh",
+"lat": 47.258891,
+"lon": 7.527658
+},
+{
+"name": "Wiesenberg",
+"lat": 47.403387,
+"lon": 7.8818
+},
+{
+"name": "Lägern",
+"lat": 47.482452,
+"lon": 8.400486
+},
+{
+"name": "Mannheim",
+"lat": 49.487651,
+"lon": 8.459525
+},
+{
+"name": "Königstuhl",
+"lat": 49.404398,
+"lon": 8.728618
+},
+{
+"name": "Durlach",
+"lat": 48.99799,
+"lon": 8.485391
+},
+{
+"name": "Strassburg",
+"lat": 48.582838,
+"lon": 7.750171
+}
+],
+"triangles": [
+{
+"no": "I",
+"section": "Main net",
+"vertices": [
+"Roermond",
+"Ubagsberg",
+"Erkelenz"
+],
+"angles_printed": [
+"64 6 33.638",
+"41 1 27.046",
+"74 52 1.433"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.361",
+"sides_m": {
+"Roermond-Ubagsberg": 39039.525,
+"Roermond-Erkelenz": 26544.301,
+"Ubagsberg-Erkelenz": 36382.584
+},
+"page": "p. 2"
+},
+{
+"no": "II",
+"section": "Main net",
+"vertices": [
+"Ubagsberg",
+"Erkelenz",
+"Langschoss"
+],
+"angles_printed": [
+"85 49 34.313",
+"42 11 47.675",
+"51 58 41.575"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.851",
+"sides_m": {
+"Ubagsberg-Erkelenz": 36382.584,
+"Ubagsberg-Langschoss": 31020.663,
+"Erkelenz-Langschoss": 46062.196
+},
+"page": "p. 2"
+},
+{
+"no": "III",
+"section": "Main net",
+"vertices": [
+"Erkelenz",
+"Langschoss",
+"Buchholz"
+],
+"angles_printed": [
+"73 34 6.075",
+"27 49 2.571",
+"78 36 51.957"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.454",
+"sides_m": {
+"Erkelenz-Langschoss": 46062.196,
+"Erkelenz-Buchholz": 21927.17,
+"Langschoss-Buchholz": 45067.376
+},
+"page": "p. 2"
+},
+{
+"no": "IV",
+"section": "Main net",
+"vertices": [
+"Langschoss",
+"Buchholz",
+"Michelsberg"
+],
+"angles_printed": [
+"83 54 15.039",
+"45 29 33.227",
+"50 36 17.522"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.72",
+"sides_m": {
+"Langschoss-Buchholz": 45067.376,
+"Langschoss-Michelsberg": 41589.614,
+"Buchholz-Michelsberg": 57988.371
+},
+"page": "p. 2"
+},
+{
+"no": "V",
+"section": "Main net",
+"vertices": [
+"Langschoss",
+"Michelsberg",
+"Cöln"
+],
+"angles_printed": [
+"57 15 29.645",
+"76 43 17.205",
+"46 1 16.340"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.978",
+"sides_m": {
+"Langschoss-Michelsberg": 41589.614,
+"Langschoss-Cöln": 56250.618,
+"Michelsberg-Cöln": 48612.825
+},
+"page": "p. 3"
+},
+{
+"no": "VI",
+"section": "Main net",
+"vertices": [
+"Buchholz",
+"Cöln",
+"Michelsberg"
+],
+"angles_printed": [
+"56 10 31.437",
+"97 42 31.138",
+"26 6 59.683"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.132",
+"sides_m": {
+"Buchholz-Cöln": 25758.946,
+"Buchholz-Michelsberg": 57988.371,
+"Cöln-Michelsberg": 48612.825
+},
+"page": "p. 3"
+},
+{
+"no": "VIII",
+"section": "Main net",
+"vertices": [
+"Langschoss",
+"Michelsberg",
+"Löwenburg"
+],
+"angles_printed": [
+"24 12 0.890",
+"126 13 54.443",
+"29 34 8.199"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.936",
+"sides_m": {
+"Langschoss-Michelsberg": 41589.614,
+"Langschoss-Löwenburg": 67983.786,
+"Michelsberg-Löwenburg": 34548.462
+},
+"page": "p. 4"
+},
+{
+"no": "IX",
+"section": "Main net",
+"vertices": [
+"Cöln",
+"Löwenburg",
+"Michelsberg"
+],
+"angles_printed": [
+"45 6 13.962",
+"85 23 13.723",
+"49 30 37.238"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.236",
+"sides_m": {
+"Cöln-Löwenburg": 37091.026,
+"Cöln-Michelsberg": 48612.825,
+"Löwenburg-Michelsberg": 34548.462
+},
+"page": "p. 4"
+},
+{
+"no": "XI",
+"section": "Main net",
+"vertices": [
+"Cöln",
+"Löwenburg",
+"Siegburg"
+],
+"angles_printed": [
+"13 56 55.709",
+"22 52 44.095",
+"143 10 22.067"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.545",
+"sides_m": {
+"Cöln-Löwenburg": 37091.026,
+"Cöln-Siegburg": 24057.75,
+"Löwenburg-Siegburg": 14916.147
+},
+"page": "p. 5"
+},
+{
+"no": "XII",
+"section": "Main net",
+"vertices": [
+"Cöln",
+"Siegburg",
+"Michelsberg"
+],
+"angles_printed": [
+"59 3 9.671",
+"91 17 38.540",
+"29 39 15.134"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.541",
+"sides_m": {
+"Cöln-Siegburg": 24057.75,
+"Cöln-Michelsberg": 48612.825,
+"Siegburg-Michelsberg": 41702.78
+},
+"page": "p. 5"
+},
+{
+"no": "XIV",
+"section": "Main net",
+"vertices": [
+"Langschoss",
+"Löwenburg",
+"Nürburg"
+],
+"angles_printed": [
+"36 54 42.953",
+"59 39 30.178",
+"83 25 52.026"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "6.108",
+"sides_m": {
+"Langschoss-Löwenburg": 67983.786,
+"Langschoss-Nürburg": 59059.443,
+"Löwenburg-Nürburg": 41099.565
+},
+"page": "p. 6"
+},
+{
+"no": "XV",
+"section": "Main net",
+"vertices": [
+"Löwenburg",
+"Michelsberg",
+"Nürburg"
+],
+"angles_printed": [
+"30 5 21.979",
+"92 48 49.847",
+"57 5 50.074"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.803",
+"sides_m": {
+"Löwenburg-Michelsberg": 34548.462,
+"Löwenburg-Nürburg": 41099.565,
+"Michelsberg-Nürburg": 20630.133
+},
+"page": "p. 6"
+},
+{
+"no": "XVII",
+"section": "Main net",
+"vertices": [
+"Löwenburg",
+"Nürburg",
+"Fleckert"
+],
+"angles_printed": [
+"56 26 47.474",
+"80 2 42.727",
+"43 30 32.684"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "5.1",
+"sides_m": {
+"Löwenburg-Nürburg": 41099.565,
+"Löwenburg-Fleckert": 58798.409,
+"Nürburg-Fleckert": 49749.695
+},
+"page": "p. 7"
+},
+{
+"no": "XVIII",
+"section": "Main net",
+"vertices": [
+"Löwenburg",
+"Fleckert",
+"Kühfeld"
+],
+"angles_printed": [
+"67 51 17.834",
+"54 44 8.418",
+"57 24 40.772"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.859",
+"sides_m": {
+"Löwenburg-Fleckert": 58798.409,
+"Löwenburg-Kühfeld": 56979.763,
+"Fleckert-Kühfeld": 64637.82
+},
+"page": "p. 7"
+},
+{
+"no": "XIX",
+"section": "Main net",
+"vertices": [
+"Fleckert",
+"Kühfeld",
+"Feldberg i. T."
+],
+"angles_printed": [
+"55 22 51.427",
+"59 11 42.194",
+"65 25 34.998"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "8.224",
+"sides_m": {
+"Fleckert-Kühfeld": 64637.82,
+"Fleckert-Feldberg i. T.": 61047.384,
+"Kühfeld-Feldberg i. T.": 58490.765
+},
+"page": "p. 7"
+},
+{
+"no": "XXI",
+"section": "Main net",
+"vertices": [
+"Nürburg",
+"Fleckert",
+"Erbeskopf"
+],
+"angles_printed": [
+"61 3 38.341",
+"74 59 24.338",
+"43 57 6.315"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.635",
+"sides_m": {
+"Nürburg-Fleckert": 49749.695,
+"Nürburg-Erbeskopf": 69234.916,
+"Fleckert-Erbeskopf": 62729.711
+},
+"page": "p. 8"
+},
+{
+"no": "XXII",
+"section": "Main net",
+"vertices": [
+"Fleckert",
+"Erbeskopf",
+"Feldberg i. T."
+],
+"angles_printed": [
+"131 23 3.133",
+"23 57 25.209",
+"24 39 38.868"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.278",
+"sides_m": {
+"Fleckert-Erbeskopf": 62729.711,
+"Fleckert-Feldberg i. T.": 61047.384,
+"Erbeskopf-Feldberg i. T.": 112805.648
+},
+"page": "p. 8"
+},
+{
+"no": "XXIII",
+"section": "Main net",
+"vertices": [
+"Nürburg",
+"Feldberg i. T.",
+"Erbeskopf"
+],
+"angles_printed": [
+"75 36 59.664",
+"36 28 45.750",
+"67 54 31.524"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "18.33",
+"sides_m": {
+"Nürburg-Feldberg i. T.": 107906.135,
+"Nürburg-Erbeskopf": 69234.916,
+"Feldberg i. T.-Erbeskopf": 112805.648
+},
+"page": "p. 9"
+},
+{
+"no": "XXV",
+"section": "Main net",
+"vertices": [
+"Nürburg",
+"Feldberg i. T.",
+"Opel"
+],
+"angles_printed": [
+"35 24 26.563",
+"36 49 53.829",
+"107 45 48.056"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "10.755",
+"sides_m": {
+"Nürburg-Feldberg i. T.": 107906.135,
+"Nürburg-Opel": 67922.743,
+"Feldberg i. T.-Opel": 65647.696
+},
+"page": "p. 9"
+},
+{
+"no": "XXVI",
+"section": "Main net",
+"vertices": [
+"Nürburg",
+"Opel",
+"Erbeskopf"
+],
+"angles_printed": [
+"40 12 33.101",
+"71 23 37.382",
+"68 23 57.406"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.689",
+"sides_m": {
+"Nürburg-Opel": 67922.743,
+"Nürburg-Erbeskopf": 69234.916,
+"Opel-Erbeskopf": 47160.921
+},
+"page": "p. 9"
+},
+{
+"no": "XXVII",
+"section": "Main net",
+"vertices": [
+"Erbeskopf",
+"Opel",
+"Donnersberg"
+],
+"angles_printed": [
+"40 24 33.856",
+"89 29 8.950",
+"50 6 22.704"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.76",
+"sides_m": {
+"Erbeskopf-Opel": 47160.921,
+"Erbeskopf-Donnersberg": 61466.456,
+"Opel-Donnersberg": 39846.405
+},
+"page": "p. 10"
+},
+{
+"no": "XXVIII",
+"section": "Main net",
+"vertices": [
+"Feldberg i. T.",
+"Opel",
+"Donnersberg"
+],
+"angles_printed": [
+"30 53 20.079",
+"91 21 25.612",
+"57 45 22.403"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "6.623",
+"sides_m": {
+"Feldberg i. T.-Opel": 65647.696,
+"Feldberg i. T.-Donnersberg": 77596.36,
+"Opel-Donnersberg": 39846.405
+},
+"page": "p. 10"
+},
+{
+"no": "XXXI",
+"section": "Main net",
+"vertices": [
+"Feldberg i. T.",
+"Donnersberg",
+"Melibocus"
+],
+"angles_printed": [
+"42 28 54.018",
+"48 16 35.257",
+"89 14 38.642"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.687",
+"sides_m": {
+"Feldberg i. T.-Donnersberg": 77596.36,
+"Feldberg i. T.-Melibocus": 57919.701,
+"Donnersberg-Melibocus": 52408.788
+},
+"page": "p. 11"
+},
+{
+"no": "XXXII",
+"section": "Main net",
+"vertices": [
+"Donnersberg",
+"Melibocus",
+"Calmit"
+],
+"angles_printed": [
+"84 3 27.471",
+"36 11 36.589",
+"59 45 1.526"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.731",
+"sides_m": {
+"Donnersberg-Melibocus": 52408.788,
+"Donnersberg-Calmit": 35826.052,
+"Melibocus-Calmit": 60343.865
+},
+"page": "p. 11"
+},
+{
+"no": "XXXIII",
+"section": "Main net",
+"vertices": [
+"Erbeskopf",
+"Donnersberg",
+"Calmit"
+],
+"angles_printed": [
+"21 24 48.629",
+"119 48 12.165",
+"38 47 3.540"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.84",
+"sides_m": {
+"Erbeskopf-Donnersberg": 61466.456,
+"Erbeskopf-Calmit": 85150.509,
+"Donnersberg-Calmit": 35826.052
+},
+"page": "p. 12"
+},
+{
+"no": "XXXIV",
+"section": "Main net",
+"vertices": [
+"Erbeskopf",
+"Donnersberg",
+"Ketterich"
+],
+"angles_printed": [
+"50 10 7.756",
+"77 0 8.494",
+"52 49 52.429"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "8.987",
+"sides_m": {
+"Erbeskopf-Donnersberg": 61466.456,
+"Erbeskopf-Ketterich": 75160.141,
+"Donnersberg-Ketterich": 59235.342
+},
+"page": "p. 12"
+},
+{
+"no": "XXXV",
+"section": "Main net",
+"vertices": [
+"Erbeskopf",
+"Calmit",
+"Ketterich"
+],
+"angles_printed": [
+"28 45 19.127",
+"61 57 31.518",
+"89 17 15.705"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.8",
+"sides_m": {
+"Erbeskopf-Calmit": 85150.509,
+"Erbeskopf-Ketterich": 75160.141,
+"Calmit-Ketterich": 40965.58
+},
+"page": "p. 12"
+},
+{
+"no": "XXXVIII",
+"section": "Main net",
+"vertices": [
+"Melibocus",
+"Calmit",
+"Katzenbuckel"
+],
+"angles_printed": [
+"88 3 32.357",
+"34 35 46.018",
+"57 20 49.238"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "6.217",
+"sides_m": {
+"Melibocus-Calmit": 60343.865,
+"Melibocus-Katzenbuckel": 40693.736,
+"Calmit-Katzenbuckel": 71630.689
+},
+"page": "p. 14"
+},
+{
+"no": "XXXIX",
+"section": "Main net",
+"vertices": [
+"Calmit",
+"Katzenbuckel",
+"Solitude"
+],
+"angles_printed": [
+"52 34 2.022",
+"79 5 50.220",
+"48 20 23.007"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "13.566",
+"sides_m": {
+"Calmit-Katzenbuckel": 71630.689,
+"Calmit-Solitude": 94149.724,
+"Katzenbuckel-Solitude": 76134.433
+},
+"page": "p. 14"
+},
+{
+"no": "XXXX",
+"section": "Main net",
+"vertices": [
+"Calmit",
+"Solitude",
+"Hornisgrinde"
+],
+"angles_printed": [
+"45 5 6.360",
+"56 13 34.896",
+"78 41 31.314"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "13.48",
+"sides_m": {
+"Calmit-Solitude": 94149.724,
+"Calmit-Hornisgrinde": 79809.824,
+"Solitude-Hornisgrinde": 67991.592
+},
+"page": "p. 14"
+},
+{
+"no": "XXXXI",
+"section": "Main net",
+"vertices": [
+"Calmit",
+"Ketterich",
+"Hornisgrinde"
+],
+"angles_printed": [
+"67 15 29.016",
+"82 10 42.651",
+"30 33 55.696"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.638",
+"sides_m": {
+"Calmit-Ketterich": 40965.58,
+"Calmit-Hornisgrinde": 79809.824,
+"Ketterich-Hornisgrinde": 74295.96
+},
+"page": "p. 14"
+},
+{
+"no": "XXXXIII",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Solitude",
+"Hohenzollern"
+],
+"angles_printed": [
+"46 17 22.600",
+"63 28 24.980",
+"70 14 18.535"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "8.049",
+"sides_m": {
+"Hornisgrinde-Solitude": 67991.592,
+"Hornisgrinde-Hohenzollern": 64640.638,
+"Solitude-Hohenzollern": 52222.333
+},
+"page": "p. 15"
+},
+{
+"no": "XXXXIV",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Hohenzollern",
+"Feldberg i. S."
+],
+"angles_printed": [
+"71 34 49.926",
+"63 52 28.929",
+"44 32 56.621"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "12.857",
+"sides_m": {
+"Hornisgrinde-Hohenzollern": 64640.638,
+"Hornisgrinde-Feldberg i. S.": 82730.552,
+"Hohenzollern-Feldberg i. S.": 87424.309
+},
+"page": "p. 16"
+},
+{
+"no": "XXXXV",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Hohenzollern",
+"Plettenberg"
+],
+"angles_printed": [
+"15 15 58.496",
+"75 16 17.441",
+"89 27 48.497"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.696",
+"sides_m": {
+"Hornisgrinde-Hohenzollern": 64640.638,
+"Hornisgrinde-Plettenberg": 62519.241,
+"Hohenzollern-Plettenberg": 17020.516
+},
+"page": "p. 16"
+},
+{
+"no": "XXXXVI",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Plettenberg",
+"Feldberg i. S."
+],
+"angles_printed": [
+"56 18 51.430",
+"76 25 3.879",
+"47 16 16.863"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "10.906",
+"sides_m": {
+"Hornisgrinde-Plettenberg": 62519.241,
+"Hornisgrinde-Feldberg i. S.": 82730.552,
+"Plettenberg-Feldberg i. S.": 70819.307
+},
+"page": "p. 16"
+},
+{
+"no": "XXXXVIII",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Plettenberg",
+"Dreifaltigkeitsberg"
+],
+"angles_printed": [
+"10 18 9.292",
+"121 25 34.595",
+"48 16 17.110"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.025",
+"sides_m": {
+"Hornisgrinde-Plettenberg": 62519.241,
+"Hornisgrinde-Dreifaltigkeitsberg": 71483.412,
+"Plettenberg-Dreifaltigkeitsberg": 14982.129
+},
+"page": "p. 17"
+},
+{
+"no": "XXXXIX",
+"section": "Main net",
+"vertices": [
+"Plettenberg",
+"Dreifaltigkeitsberg",
+"Feldberg i. S."
+],
+"angles_printed": [
+"45 0 30.716",
+"125 0 51.669",
+"9 58 40.563"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.901",
+"sides_m": {
+"Plettenberg-Dreifaltigkeitsberg": 14982.129,
+"Plettenberg-Feldberg i. S.": 70819.307,
+"Dreifaltigkeitsberg-Feldberg i. S.": 61151.784
+},
+"page": "p. 17"
+},
+{
+"no": "LI",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Feldberg i. S.",
+"Sulzer Belchen"
+],
+"angles_printed": [
+"36 23 1.131",
+"97 15 31.817",
+"46 21 40.232"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "14.101",
+"sides_m": {
+"Hornisgrinde-Feldberg i. S.": 82730.552,
+"Hornisgrinde-Sulzer Belchen": 113401.96,
+"Feldberg i. S.-Sulzer Belchen": 67810.198
+},
+"page": "p. 18"
+},
+{
+"no": "LII",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Donon",
+"Sulzer Belchen"
+],
+"angles_printed": [
+"35 59 32.961",
+"102 15 34.689",
+"41 45 5.505"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "13.049",
+"sides_m": {
+"Hornisgrinde-Donon": 77274.548,
+"Hornisgrinde-Sulzer Belchen": 113401.96,
+"Donon-Sulzer Belchen": 68196.98
+},
+"page": "p. 18"
+},
+{
+"no": "LIII",
+"section": "Main net",
+"vertices": [
+"Hornisgrinde",
+"Donon",
+"Ketterich"
+],
+"angles_printed": [
+"60 29 46.372",
+"57 49 24.427",
+"61 41 1.771"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "12.659",
+"sides_m": {
+"Hornisgrinde-Donon": 77274.548,
+"Hornisgrinde-Ketterich": 74295.96,
+"Donon-Ketterich": 76394.937
+},
+"page": "p. 19"
+},
+{
+"no": "LV",
+"section": "Main net",
+"vertices": [
+"Dreifaltigkeitsberg",
+"Feldberg i. S.",
+"Hohentwiel"
+],
+"angles_printed": [
+"74 51 52.682",
+"33 30 47.025",
+"71 37 24.598"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "5.322",
+"sides_m": {
+"Dreifaltigkeitsberg-Feldberg i. S.": 61151.784,
+"Dreifaltigkeitsberg-Hohentwiel": 35577.605,
+"Feldberg i. S.-Hohentwiel": 62202.569
+},
+"page": "p. 20"
+},
+{
+"no": "LVI",
+"section": "Main net",
+"vertices": [
+"Feldberg i. S.",
+"Hohentwiel",
+"Lägern"
+],
+"angles_printed": [
+"44 35 57.807",
+"56 24 26.005",
+"78 59 43.237"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "5.842",
+"sides_m": {
+"Feldberg i. S.-Hohentwiel": 62202.569,
+"Feldberg i. S.-Lägern": 52784.492,
+"Hohentwiel-Lägern": 44492.983
+},
+"page": "p. 20"
+},
+{
+"no": "LVII",
+"section": "Main net",
+"vertices": [
+"Feldberg i. S.",
+"Wiesenberg",
+"Lägern"
+],
+"angles_printed": [
+"44 28 21.811",
+"67 14 19.749",
+"68 17 23.271"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.984",
+"sides_m": {
+"Feldberg i. S.-Wiesenberg": 53178.698,
+"Feldberg i. S.-Lägern": 52784.492,
+"Wiesenberg-Lägern": 40092.475
+},
+"page": "p. 20"
+},
+{
+"no": "LVIII",
+"section": "Main net",
+"vertices": [
+"Feldberg i. S.",
+"Röthifluh",
+"Wiesenberg"
+],
+"angles_printed": [
+"17 49 2.241",
+"31 25 46.541",
+"130 45 15.534"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.186",
+"sides_m": {
+"Feldberg i. S.-Röthifluh": 77258.438,
+"Feldberg i. S.-Wiesenberg": 53178.698,
+"Röthifluh-Wiesenberg": 31214.554
+},
+"page": "p. 20"
+},
+{
+"no": "LIX",
+"section": "Main net",
+"vertices": [
+"Feldberg i. S.",
+"Sulzer Belchen",
+"Röthifluh"
+],
+"angles_printed": [
+"65 5 21.873",
+"63 17 2.796",
+"51 37 45.504"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "12.041",
+"sides_m": {
+"Feldberg i. S.-Sulzer Belchen": 67810.198,
+"Feldberg i. S.-Röthifluh": 77258.438,
+"Sulzer Belchen-Röthifluh": 78445.248
+},
+"page": "p. 21"
+},
+{
+"no": "LXI",
+"section": "Main net",
+"vertices": [
+"Röthifluh",
+"Wiesenberg",
+"Lägern"
+],
+"angles_printed": [
+"10 7 43.575",
+"162 0 24.717",
+"7 51 53.353"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.98",
+"sides_m": {
+"Röthifluh-Wiesenberg": 31214.554,
+"Röthifluh-Lägern": 70444.204,
+"Wiesenberg-Lägern": 40092.475
+},
+"page": "p. 22"
+},
+{
+"no": "LXIII",
+"section": "Secondary net",
+"vertices": [
+"Donnersberg",
+"Melibocus",
+"Mannheim"
+],
+"angles_printed": [
+"34 2 49.642",
+"52 14 19.589",
+"93 42 53.024"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.086",
+"sides_m": {
+"Donnersberg-Melibocus": 52408.788,
+"Donnersberg-Mannheim": 41519.902,
+"Melibocus-Mannheim": 29403.938
+},
+"page": "p. 22"
+},
+{
+"no": "LXIV",
+"section": "Secondary net",
+"vertices": [
+"Donnersberg",
+"Mannheim",
+"Calmit"
+],
+"angles_printed": [
+"50 0 37.829",
+"56 1 34.579",
+"73 57 52.854"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.887",
+"sides_m": {
+"Donnersberg-Mannheim": 41519.902,
+"Donnersberg-Calmit": 35826.052,
+"Mannheim-Calmit": 33098.69
+},
+"page": "p. 23"
+},
+{
+"no": "LXV",
+"section": "Secondary net",
+"vertices": [
+"Melibocus",
+"Calmit",
+"Königstuhl"
+],
+"angles_printed": [
+"52 28 16.628",
+"37 3 48.872",
+"90 27 59.581"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.409",
+"sides_m": {
+"Melibocus-Calmit": 60343.865,
+"Melibocus-Königstuhl": 36370.257,
+"Calmit-Königstuhl": 47856.801
+},
+"page": "p. 23"
+},
+{
+"no": "LXVI",
+"section": "Secondary net",
+"vertices": [
+"Melibocus",
+"Königstuhl",
+"Katzenbuckel"
+],
+"angles_printed": [
+"35 35 15.729",
+"82 7 17.746",
+"62 17 29.358"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.182",
+"sides_m": {
+"Melibocus-Königstuhl": 36370.257,
+"Melibocus-Katzenbuckel": 40693.736,
+"Königstuhl-Katzenbuckel": 23907.221
+},
+"page": "p. 23"
+},
+{
+"no": "LXVII",
+"section": "Secondary net",
+"vertices": [
+"Calmit",
+"Katzenbuckel",
+"Durlach"
+],
+"angles_printed": [
+"64 29 2.615",
+"38 59 16.686",
+"76 31 49.240"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "7.589",
+"sides_m": {
+"Calmit-Katzenbuckel": 71630.689,
+"Calmit-Durlach": 46340.888,
+"Katzenbuckel-Durlach": 66472.497
+},
+"page": "p. 23"
+},
+{
+"no": "LXVIII",
+"section": "Secondary net",
+"vertices": [
+"Königstuhl",
+"Durlach",
+"Katzenbuckel"
+],
+"angles_printed": [
+"129 57 10.005",
+"16 0 14.841",
+"34 2 36.566"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.254",
+"sides_m": {
+"Königstuhl-Durlach": 48544.038,
+"Königstuhl-Katzenbuckel": 23907.221,
+"Durlach-Katzenbuckel": 66472.497
+},
+"page": "p. 24"
+},
+{
+"no": "LXIX",
+"section": "Secondary net",
+"vertices": [
+"Calmit",
+"Mannheim",
+"Durlach"
+],
+"angles_printed": [
+"84 51 57.305",
+"57 54 4.673",
+"37 14 0.743"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.87",
+"sides_m": {
+"Calmit-Mannheim": 33098.69,
+"Calmit-Durlach": 46340.888,
+"Mannheim-Durlach": 54483.734
+},
+"page": "p. 24"
+},
+{
+"no": "LXX",
+"section": "Secondary net",
+"vertices": [
+"Donnersberg",
+"Calmit",
+"Königstuhl"
+],
+"angles_printed": [
+"48 51 58.820",
+"96 48 50.398",
+"34 19 16.201"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.313",
+"sides_m": {
+"Donnersberg-Calmit": 35826.052,
+"Donnersberg-Königstuhl": 63092.008,
+"Calmit-Königstuhl": 47856.801
+},
+"page": "p. 24"
+},
+{
+"no": "LXXVIII",
+"section": "Secondary net",
+"vertices": [
+"Calmit",
+"Strassburg",
+"Durlach"
+],
+"angles_printed": [
+"56 9 50.325",
+"32 48 7.767",
+"91 2 8.417"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "8.34",
+"sides_m": {
+"Calmit-Strassburg": 85527.801,
+"Calmit-Durlach": 46340.888,
+"Strassburg-Durlach": 71053.428
+},
+"page": "p. 29"
+},
+{
+"no": "LXXIX",
+"section": "Secondary net",
+"vertices": [
+"Calmit",
+"Hornisgrinde",
+"Strassburg"
+],
+"angles_printed": [
+"22 59 44.558",
+"88 9 7.918",
+"68 51 12.947"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "6.756",
+"sides_m": {
+"Calmit-Hornisgrinde": 79809.824,
+"Calmit-Strassburg": 85527.801,
+"Hornisgrinde-Strassburg": 33429.239
+},
+"page": "p. 29"
+},
+{
+"no": "LXXX",
+"section": "Secondary net",
+"vertices": [
+"Calmit",
+"Hornisgrinde",
+"Durlach"
+],
+"angles_printed": [
+"33 10 5.767",
+"31 43 10.267",
+"115 6 49.090"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "5.126",
+"sides_m": {
+"Calmit-Hornisgrinde": 79809.824,
+"Calmit-Durlach": 46340.888,
+"Hornisgrinde-Durlach": 48221.722
+},
+"page": "p. 29"
+},
+{
+"no": "LXXXI",
+"section": "Secondary net",
+"vertices": [
+"Strassburg",
+"Donon",
+"Hornisgrinde"
+],
+"angles_printed": [
+"174 52 34.367",
+"2 12 51.112",
+"2 54 34.150"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.332",
+"sides_m": {
+"Strassburg-Donon": 43921.195,
+"Strassburg-Hornisgrinde": 33429.239,
+"Donon-Hornisgrinde": 77274.548
+},
+"page": "p. 29"
+}
+]
+},
+"bases": []
+}

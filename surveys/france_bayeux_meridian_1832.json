@@ -1,0 +1,2957 @@
+{
+"id": "france_bayeux_meridian_1832",
+"title": "France, meridian of Bayeux (Puissant)",
+"years": "1818 to 1824",
+"region": "France, Bayeux to the Garonne, 44.2 to 49.3 N",
+"summary": "A chain from Bayeux to the south-west of France, measured by Delcros, Delahaye, Béraud and Mareuse. For each triangle the book prints the spherical angles, the error of closure, the mean angles and the sides. The error put back into the angles gives the observed sum.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "N3",
+"v": [
+"Blinettes",
+"Angers (Tour Saint-Aubin)",
+"Alligny"
+],
+"ang": [
+"48 19 59.772",
+"83 06 00.810",
+"48 33 59.839"
+],
+"raw": 0.421,
+"obs": 0.421,
+"se": 1.555,
+"area": 305647112.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p433.webp",
+"box": [
+[
+0.005,
+0.6088,
+0.995,
+0.6771
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.134,
+"note": "",
+"printed": [
+"53. 7037. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 3337. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"53. 9630. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N4",
+"v": [
+"Chemazé",
+"Blinettes",
+"Angers (Tour Saint-Aubin)"
+],
+"ang": [
+"35 42 19.591",
+"66 27 14.386",
+"77 50 28.356"
+],
+"raw": 2.333,
+"obs": 2.333,
+"se": 2.398,
+"area": 474483204.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p433.webp",
+"box": [
+[
+0.005,
+0.6747,
+0.995,
+0.743
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.065,
+"note": "",
+"printed": [
+"39. 6727. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 8377. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"86. 4902. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N5",
+"v": [
+"Viviers",
+"Chemazé",
+"Blinettes"
+],
+"ang": [
+"47 22 09.354",
+"70 27 34.308",
+"62 10 23.239"
+],
+"raw": 6.901,
+"obs": 6.901,
+"se": 4.99,
+"area": 982090464.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p433.webp",
+"box": [
+[
+0.005,
+0.7411,
+0.995,
+0.8094
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.912,
+"note": "",
+"printed": [
+"52. 6323. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 2881. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 0810. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N6",
+"v": [
+"Baconnière",
+"Viviers",
+"Chemazé"
+],
+"ang": [
+"65 12 09.371",
+"54 40 45.865",
+"60 07 06.773"
+],
+"raw": 2.009,
+"obs": 2.009,
+"se": 4.957,
+"area": 976193117.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.151,
+0.995,
+0.2182
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.948,
+"note": "",
+"printed": [
+"72. 4476. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 7552. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 7986. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N7",
+"v": [
+"Bulleux",
+"Baconnière",
+"Viviers"
+],
+"ang": [
+"89 27 01.062",
+"41 54 50.126",
+"48 38 10.723"
+],
+"raw": 1.912,
+"obs": 1.912,
+"se": 2.916,
+"area": 572936588.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.2164,
+0.995,
+0.2836
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.004,
+"note": "",
+"printed": [
+"99. 3893. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 5711. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 0404. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N8",
+"v": [
+"Hérouse",
+"Bulleux",
+"Baconnière"
+],
+"ang": [
+"59 51 01.620",
+"44 53 31.394",
+"75 15 31.522"
+],
+"raw": 4.536,
+"obs": 4.536,
+"se": 2.592,
+"area": 508116260.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.2813,
+0.995,
+0.3485
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.944,
+"note": "",
+"printed": [
+"66. 5003. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 8798. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"83. 6206. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N9",
+"v": [
+"Charlemagne",
+"Hérouse",
+"Bulleux"
+],
+"ang": [
+"56 39 33.628",
+"46 15 32.317",
+"77 04 59.790"
+],
+"raw": 5.735,
+"obs": 5.735,
+"se": 3.467,
+"area": 678704039.7,
+"ab": "printed positions",
+"use": 0,
+"why": "the same triangle is counted in the survey of the parallel of Paris",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.3476,
+0.995,
+0.4148
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.268,
+"note": "",
+"printed": [
+"62. 9545. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 3986. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 6478. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N10",
+"v": [
+"Saint-Martin-de-Chaulieu",
+"Charlemagne",
+"Hérouse"
+],
+"ang": [
+"88 43 03.173",
+"47 04 00.152",
+"44 12 57.614"
+],
+"raw": 0.94,
+"obs": 0.94,
+"se": 2.851,
+"area": 559749383.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same triangle is counted in the survey of the parallel of Paris",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.413,
+0.995,
+0.4802
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.912,
+"note": "",
+"printed": [
+"98. 5752. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 2965. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 1290. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N11",
+"v": [
+"Mont-Pinson",
+"Saint-Martin-de-Chaulieu",
+"Charlemagne"
+],
+"ang": [
+"54 26 38.800",
+"73 27 15.214",
+"52 06 09.259"
+],
+"raw": 3.272,
+"obs": 3.272,
+"se": 2.527,
+"area": 495850795.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.4779,
+0.995,
+0.5451
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.745,
+"note": "",
+"printed": [
+"60. 4933. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 6157. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 8916. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N12",
+"v": [
+"Saint-Jean-des-Baisants",
+"Mont-Pinson",
+"Saint-Martin-de-Chaulieu"
+],
+"ang": [
+"50 52 28.430",
+"83 54 10.955",
+"45 13 26.382"
+],
+"raw": 5.767,
+"obs": 5.767,
+"se": 2.333,
+"area": 456516218.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.5437,
+0.995,
+0.611
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.434,
+"note": "",
+"printed": [
+"56. 5269. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 2252. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 2485. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N13",
+"v": [
+"Bayeux",
+"Mont-Pinson",
+"Saint-Jean-des-Baisants"
+],
+"ang": [
+"54 22 13.800",
+"52 17 16.796",
+"73 20 32.838"
+],
+"raw": 3.434,
+"obs": 3.434,
+"se": 2.009,
+"area": 391731342.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.61,
+0.995,
+0.6773
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.426,
+"note": "",
+"printed": [
+"60. 4115. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 0976. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 4914. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "N14",
+"v": [
+"Béni",
+"Bayeux",
+"Mont-Pinson"
+],
+"ang": [
+"63 34 28.902",
+"85 07 23.606",
+"31 18 09.209"
+],
+"raw": 1.717,
+"obs": 1.717,
+"se": 1.717,
+"area": 337399967.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 434",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p434.webp",
+"box": [
+[
+0.005,
+0.6754,
+0.995,
+0.7426
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.0,
+"note": "",
+"printed": [
+"70. 6385. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"94. 5813. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"34. 7806. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M1",
+"v": [
+"Saint-Pierre-du-Chemin",
+"Bressuire",
+"Saint-Michel-Mont-Malchus"
+],
+"ang": [
+"87 11 22.970",
+"43 23 14.827",
+"49 25 25.313"
+],
+"raw": 3.11,
+"obs": 3.11,
+"se": 1.166,
+"area": 232944720.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 438",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p438.webp",
+"box": [
+[
+0.005,
+0.7477,
+0.995,
+0.8141
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.944,
+"note": "",
+"printed": [
+"96. 8772. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 2080. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 9150. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M2",
+"v": [
+"Saint-Aubin-de-la-Plaine",
+"Saint-Pierre-du-Chemin",
+"Saint-Michel-Mont-Malchus"
+],
+"ang": [
+"32 07 08.526",
+"84 21 19.098",
+"63 31 31.307"
+],
+"raw": -1.069,
+"obs": -1.069,
+"se": 1.794,
+"area": 353393588.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 438",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p438.webp",
+"box": [
+[
+0.005,
+0.8122,
+0.995,
+0.8786
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.56,
+"note": "The page prints a computed excess of 1.49″. The area of the triangle gives 1.79″, and the table uses that value.",
+"printed": [
+"35. 6880. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 7283. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"70. 5840. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M3",
+"v": [
+"Saint-Michel-le-Cloucq",
+"Saint-Pierre-du-Chemin",
+"Saint-Aubin-de-la-Plaine"
+],
+"ang": [
+"91 27 47.711",
+"44 09 47.632",
+"44 22 26.699"
+],
+"raw": 2.041,
+"obs": 2.041,
+"se": 1.49,
+"area": 291390629.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.1615,
+0.995,
+0.23
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.551,
+"note": "",
+"printed": [
+"101. 6257. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 0702. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 3044. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M4",
+"v": [
+"Courson",
+"Saint-Michel-le-Cloucq",
+"Saint-Aubin-de-la-Plaine"
+],
+"ang": [
+"43 26 12.163",
+"84 24 57.625",
+"52 08 53.776"
+],
+"raw": 3.564,
+"obs": 3.564,
+"se": 1.685,
+"area": 331903198.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.2286,
+0.995,
+0.2972
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.879,
+"note": "",
+"printed": [
+"48. 2628. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 7953. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 9423. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M5",
+"v": [
+"La Grange-Saint-Gelais",
+"Saint-Michel-le-Cloucq",
+"Courson"
+],
+"ang": [
+"51 46 24.208",
+"75 36 46.721",
+"52 36 50.756"
+],
+"raw": 1.685,
+"obs": 1.685,
+"se": 1.879,
+"area": 375222352.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.2948,
+0.995,
+0.3634
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.194,
+"note": "The page prints the side Courson to Saint-Michel-le-Cloucq (29319.66 m) with a value that does not fit the angles. The angles and positions give 27993 m.",
+"printed": [
+"57. 5260. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 0144. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 4601. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M6",
+"v": [
+"Aguré",
+"La Grange-Saint-Gelais",
+"Courson"
+],
+"ang": [
+"81 33 01.206",
+"28 24 02.455",
+"70 02 58.088"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 1.328,
+"area": 263194236.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.3615,
+0.995,
+0.43
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.421,
+"note": "",
+"printed": [
+"90. 6114. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"31. 5562. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 8327. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M7",
+"v": [
+"Raimbault",
+"La Grange-Saint-Gelais",
+"Aguré"
+],
+"ang": [
+"112 56 02.944",
+"29 46 35.238",
+"37 17 25.901"
+],
+"raw": 4.082,
+"obs": 4.082,
+"se": 0.875,
+"area": 171791687.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.4282,
+0.995,
+0.4967
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.208,
+"note": "",
+"printed": [
+"125. 4820. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 0846. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 4335. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M8",
+"v": [
+"Les Souverts",
+"Raimbault",
+"Aguré"
+],
+"ang": [
+"56 13 04.386",
+"57 34 19.776",
+"66 12 35.838"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.713,
+"area": 142083934.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.4939,
+0.995,
+0.5624
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.713,
+"note": "",
+"printed": [
+"62. 4643. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"63. 9691. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 5666. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M9",
+"v": [
+"Les Éducts",
+"Raimbault",
+"Les Souverts"
+],
+"ang": [
+"47 26 14.147",
+"58 03 03.078",
+"74 30 46.048"
+],
+"raw": 3.272,
+"obs": 3.272,
+"se": 1.037,
+"area": 205743342.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.5587,
+0.995,
+0.6272
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.236,
+"note": "",
+"printed": [
+"52. 7078. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 5007. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 7917. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M10",
+"v": [
+"Burie",
+"Les Éducts",
+"Les Souverts"
+],
+"ang": [
+"44 43 10.481",
+"62 44 18.391",
+"72 32 33.331"
+],
+"raw": 2.203,
+"obs": 2.203,
+"se": 1.523,
+"area": 296410147.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.6263,
+0.995,
+0.6948
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.68,
+"note": "",
+"printed": [
+"49. 6883. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 7093. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 6028. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "M11",
+"v": [
+"Rouillac",
+"Les Éducts",
+"Burie"
+],
+"ang": [
+"66 47 55.673",
+"60 13 00.160",
+"52 59 05.788"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 1.75,
+"area": 340849046.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 439",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p439.webp",
+"box": [
+[
+0.005,
+0.693,
+0.995,
+0.7615
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.13,
+"note": "",
+"printed": [
+"74. 2209. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 9074. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 8721. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S1",
+"v": [
+"Saint-Thomas",
+"Chadenac",
+"Épargne"
+],
+"ang": [
+"76 45 31.003",
+"48 49 53.327",
+"54 24 35.168"
+],
+"raw": -0.502,
+"obs": -0.502,
+"se": 1.076,
+"area": 211252849.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.1618,
+0.995,
+0.2287
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.578,
+"note": "",
+"printed": [
+"85. 2875. 09 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 2573. 62 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 4554. 61 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S2",
+"v": [
+"Soubran",
+"Chadenac",
+"Saint-Thomas"
+],
+"ang": [
+"73 42 19.017",
+"29 18 40.036",
+"76 59 08.736"
+],
+"raw": 7.789,
+"obs": 7.789,
+"se": 0.593,
+"area": 116500974.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.2269,
+0.995,
+0.2938
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -7.196,
+"note": "",
+"printed": [
+"81. 8940. 18 gr (angle sphérique, closed to 200 gr + computed excess)",
+"32. 5671. 72 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 5389. 93 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S3",
+"v": [
+"Chantillac",
+"Chadenac",
+"Soubran"
+],
+"ang": [
+"46 35 58.492",
+"46 54 56.085",
+"86 29 08.867"
+],
+"raw": 3.444,
+"obs": 3.444,
+"se": 1.234,
+"area": 242370468.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.292,
+0.995,
+0.3589
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.21,
+"note": "",
+"printed": [
+"51. 7770. 85 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 1281. 94 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 0951. 02 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S4",
+"v": [
+"Saint-Savin",
+"Chantillac",
+"Soubran"
+],
+"ang": [
+"52 37 47.840",
+"59 47 28.478",
+"67 34 47.130"
+],
+"raw": 3.447,
+"obs": 3.447,
+"se": 1.247,
+"area": 245361052.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.357,
+0.995,
+0.424
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.2,
+"note": "",
+"printed": [
+"58. 4775. 02 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 4344. 89 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 0883. 94 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S5",
+"v": [
+"Cars",
+"Saint-Savin",
+"Soubran"
+],
+"ang": [
+"67 47 27.981",
+"80 29 03.367",
+"31 43 26.958"
+],
+"raw": -1.695,
+"obs": -1.695,
+"se": 0.823,
+"area": 161675337.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.4221,
+0.995,
+0.4891
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.517,
+"note": "",
+"printed": [
+"75. 3237. 10 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 4272. 24 gr (angle sphérique, closed to 200 gr + computed excess)",
+"35. 2493. 20 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S6",
+"v": [
+"Samonac",
+"Saint-Savin",
+"Cars"
+],
+"ang": [
+"76 04 10.870",
+"34 29 36.387",
+"69 26 14.901"
+],
+"raw": 2.158,
+"obs": 2.158,
+"se": 0.259,
+"area": 50864709.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.4868,
+0.995,
+0.5537
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.899,
+"note": "",
+"printed": [
+"84. 5216. 78 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 3258. 50 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 1525. 52 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S7",
+"v": [
+"Saint-André-de-Cubzac",
+"Saint-Savin",
+"Samonac"
+],
+"ang": [
+"53 37 52.776",
+"48 58 43.311",
+"77 23 26.677"
+],
+"raw": 2.764,
+"obs": 2.764,
+"se": 0.402,
+"area": 79224200.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.5528,
+0.995,
+0.6197
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.362,
+"note": "",
+"printed": [
+"59. 5901. 20 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 4205. 32 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 9894. 72 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S8",
+"v": [
+"Blanquefort",
+"Saint-André-de-Cubzac",
+"Samonac"
+],
+"ang": [
+"40 42 36.353",
+"72 00 14.886",
+"67 17 10.025"
+],
+"raw": 1.264,
+"obs": 1.264,
+"se": 0.522,
+"area": 102315386.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.6179,
+0.995,
+0.6848
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.742,
+"note": "",
+"printed": [
+"45. 2333. 66 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 0045. 18 gr (angle sphérique, closed to 200 gr + computed excess)",
+"74. 7622. 77 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S9",
+"v": [
+"Bouliac",
+"Saint-André-de-Cubzac",
+"Blanquefort"
+],
+"ang": [
+"55 10 36.326",
+"44 29 42.454",
+"80 19 43.543"
+],
+"raw": 2.323,
+"obs": 2.323,
+"se": 0.651,
+"area": 128047450.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.6829,
+0.995,
+0.7499
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.672,
+"note": "",
+"printed": [
+"61. 3073. 36 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 4388. 57 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 2540. 08 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S10",
+"v": [
+"Créon",
+"Saint-André-de-Cubzac",
+"Bouliac"
+],
+"ang": [
+"52 10 13.713",
+"29 32 10.373",
+"98 17 38.756"
+],
+"raw": 2.841,
+"obs": 2.841,
+"se": 0.69,
+"area": 135503192.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p442.webp",
+"box": [
+[
+0.005,
+0.7485,
+0.995,
+0.8154
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.151,
+"note": "",
+"printed": [
+"57. 9669. 74 gr (angle sphérique, closed to 200 gr + computed excess)",
+"32. 8177. 95 gr (angle sphérique, closed to 200 gr + computed excess)",
+"109. 2154. 44 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S11",
+"v": [
+"Montagne",
+"Saint-André-de-Cubzac",
+"Créon"
+],
+"ang": [
+"61 40 41.301",
+"55 18 36.671",
+"63 00 47.303"
+],
+"raw": 5.275,
+"obs": 5.275,
+"se": 1.458,
+"area": 286634851.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.1552,
+0.995,
+0.2228
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.817,
+"note": "",
+"printed": [
+"68. 5308. 73 gr (angle sphérique, closed to 200 gr + computed excess)",
+"61. 4553. 70 gr (angle sphérique, closed to 200 gr + computed excess)",
+"70. 0142. 07 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S12",
+"v": [
+"Launay",
+"Montagne",
+"Créon"
+],
+"ang": [
+"51 32 46.177",
+"71 54 40.158",
+"56 32 37.770"
+],
+"raw": 4.105,
+"obs": 4.105,
+"se": 1.555,
+"area": 304271684.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.2201,
+0.995,
+0.2878
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.55,
+"note": "",
+"printed": [
+"57. 2732. 49 gr (angle sphérique, closed to 200 gr + computed excess)",
+"79. 9010. 21 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 8262. 10 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S13",
+"v": [
+"Pyros",
+"Launay",
+"Créon"
+],
+"ang": [
+"79 49 26.945",
+"64 58 37.113",
+"35 11 58.563"
+],
+"raw": 2.621,
+"obs": 2.621,
+"se": 1.196,
+"area": 234921451.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.2855,
+0.995,
+0.3531
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.426,
+"note": "",
+"printed": [
+"88. 6933. 55 gr (angle sphérique, closed to 200 gr + computed excess)",
+"72. 1964. 93 gr (angle sphérique, closed to 200 gr + computed excess)",
+"39. 1105. 21 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S14",
+"v": [
+"Escassefort",
+"Launay",
+"Pyros"
+],
+"ang": [
+"37 22 52.717",
+"78 36 38.640",
+"64 00 31.788"
+],
+"raw": 3.146,
+"obs": 3.146,
+"se": 1.121,
+"area": 220364685.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.3517,
+0.995,
+0.4194
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.025,
+"note": "",
+"printed": [
+"41. 5345. 81 gr (angle sphérique, closed to 200 gr + computed excess)",
+"87. 3450. 51 gr (angle sphérique, closed to 200 gr + computed excess)",
+"71. 1207. 14 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S15",
+"v": [
+"Romestaing",
+"Escassefort",
+"Pyros"
+],
+"ang": [
+"76 00 20.321",
+"48 50 41.799",
+"55 09 01.547"
+],
+"raw": 3.668,
+"obs": 3.668,
+"se": 1.283,
+"area": 252080474.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.4176,
+0.995,
+0.4853
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.385,
+"note": "",
+"printed": [
+"84. 4504. 71 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 2719. 15 gr (angle sphérique, closed to 200 gr + computed excess)",
+"61. 2780. 10 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S16",
+"v": [
+"Monclar",
+"Escassefort",
+"Romestaing"
+],
+"ang": [
+"30 50 05.511",
+"115 43 11.587",
+"33 26 42.658"
+],
+"raw": -0.243,
+"obs": -0.243,
+"se": 1.396,
+"area": 274303385.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.4834,
+0.995,
+0.5511
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.639,
+"note": "The angle at Monclar and Escassefort is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"34. 2611. 29 gr (angle sphérique, closed to 200 gr + computed excess)",
+"128. 5778. 19 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 1614. 83 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S17",
+"v": [
+"Xaintrailles",
+"Monclar",
+"Escassefort"
+],
+"ang": [
+"41 09 29.899",
+"77 15 52.864",
+"61 34 44.077"
+],
+"raw": 6.84,
+"obs": 6.84,
+"se": 2.171,
+"area": 426711379.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.5497,
+0.995,
+0.6174
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.669,
+"note": "The angle at Xaintrailles and Monclar is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"45. 7309. 70 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 8491. 69 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 4205. 31 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "S18",
+"v": [
+"Xaintrailles",
+"Escassefort",
+"Romestaing"
+],
+"ang": [
+"38 48 24.275",
+"54 08 27.524",
+"87 03 16.592"
+],
+"raw": 8.392,
+"obs": 8.392,
+"se": 1.847,
+"area": 365710787.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 443",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_bayeux_meridian_1832/p443.webp",
+"box": [
+[
+0.005,
+0.6151,
+0.995,
+0.6828
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -6.545,
+"note": "The angle at Xaintrailles and Escassefort is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"43. 1179. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 1559. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 7266. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Angers (Tour Saint-Aubin)",
+"lat": 47.469616,
+"lon": -0.553839
+},
+{
+"name": "Alligny",
+"lat": 47.309161,
+"lon": -0.326153
+},
+{
+"name": "Blinettes",
+"lat": 47.604272,
+"lon": -0.290169
+},
+{
+"name": "Chemazé",
+"lat": 47.787858,
+"lon": -0.773827
+},
+{
+"name": "Viviers",
+"lat": 48.083842,
+"lon": -0.268923
+},
+{
+"name": "Baconnière",
+"lat": 48.184458,
+"lon": -0.893524
+},
+{
+"name": "Bulleux",
+"lat": 48.338237,
+"lon": -0.468544
+},
+{
+"name": "Hérouse",
+"lat": 48.440146,
+"lon": -0.988453
+},
+{
+"name": "Charlemagne",
+"lat": 48.649723,
+"lon": -0.438326
+},
+{
+"name": "Saint-Martin-de-Chaulieu",
+"lat": 48.736908,
+"lon": -0.862043
+},
+{
+"name": "Mont-Pinson",
+"lat": 48.973807,
+"lon": -0.622201
+},
+{
+"name": "Saint-Jean-des-Baisants",
+"lat": 49.0946,
+"lon": -0.973577
+},
+{
+"name": "Bayeux",
+"lat": 49.276394,
+"lon": -0.703553
+},
+{
+"name": "Béni",
+"lat": 49.292107,
+"lon": -0.432093
+},
+{
+"name": "Bressuire",
+"lat": 46.842373,
+"lon": -0.492084
+},
+{
+"name": "Saint-Michel-Mont-Malchus",
+"lat": 46.832255,
+"lon": -0.883375
+},
+{
+"name": "Saint-Pierre-du-Chemin",
+"lat": 46.696696,
+"lon": -0.700609
+},
+{
+"name": "Saint-Aubin-de-la-Plaine",
+"lat": 46.508469,
+"lon": -1.060042
+},
+{
+"name": "Saint-Michel-le-Cloucq",
+"lat": 46.481573,
+"lon": -0.748472
+},
+{
+"name": "Courson",
+"lat": 46.238747,
+"lon": -0.828132
+},
+{
+"name": "La Grange-Saint-Gelais",
+"lat": 46.365953,
+"lon": -0.424868
+},
+{
+"name": "Aguré",
+"lat": 46.133471,
+"lon": -0.67907
+},
+{
+"name": "Raimbault",
+"lat": 46.175639,
+"lon": -0.460912
+},
+{
+"name": "Les Souverts",
+"lat": 46.00993,
+"lon": -0.533452
+},
+{
+"name": "Les Éducts",
+"lat": 46.004616,
+"lon": -0.247126
+},
+{
+"name": "Burie",
+"lat": 45.767578,
+"lon": -0.43393
+},
+{
+"name": "Rouillac",
+"lat": 45.803705,
+"lon": -0.072377
+},
+{
+"name": "Chadenac",
+"lat": 45.545896,
+"lon": -0.471565
+},
+{
+"name": "Épargne",
+"lat": 45.542754,
+"lon": -0.803513
+},
+{
+"name": "Saint-Thomas",
+"lat": 45.39762,
+"lon": -0.651267
+},
+{
+"name": "Soubran",
+"lat": 45.351859,
+"lon": -0.526079
+},
+{
+"name": "Chantillac",
+"lat": 45.325047,
+"lon": -0.246694
+},
+{
+"name": "Saint-Savin",
+"lat": 45.142768,
+"lon": -0.448181
+},
+{
+"name": "Cars",
+"lat": 45.131509,
+"lon": -0.620979
+},
+{
+"name": "Samonac",
+"lat": 45.067037,
+"lon": -0.576832
+},
+{
+"name": "Saint-André-de-Cubzac",
+"lat": 44.999234,
+"lon": -0.452875
+},
+{
+"name": "Blanquefort",
+"lat": 44.910601,
+"lon": -0.635383
+},
+{
+"name": "Bouliac",
+"lat": 44.814294,
+"lon": -0.504306
+},
+{
+"name": "Créon",
+"lat": 44.775003,
+"lon": -0.348524
+},
+{
+"name": "Montagne",
+"lat": 44.931478,
+"lon": -0.129868
+},
+{
+"name": "Launay",
+"lat": 44.721985,
+"lon": 0.019872
+},
+{
+"name": "Pyros",
+"lat": 44.595959,
+"lon": -0.11093
+},
+{
+"name": "Escassefort",
+"lat": 44.549327,
+"lon": 0.237338
+},
+{
+"name": "Romestaing",
+"lat": 44.416895,
+"lon": 0.002177
+},
+{
+"name": "Monclar",
+"lat": 44.447398,
+"lon": 0.525918
+},
+{
+"name": "Xaintrailles",
+"lat": 44.208273,
+"lon": 0.255995
+}
+],
+"triangles": [
+{
+"no": "N3",
+"section": "Northern part",
+"vertices": [
+"Blinettes",
+"Angers (Tour Saint-Aubin)",
+"Alligny"
+],
+"angles_printed": [
+"53.70375 gr",
+"92.33370 gr",
+"53.96303 gr"
+],
+"corrections_printed": [
+"+0.378″",
+"+0.378″",
+"+0.378″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Angers (Tour Saint-Aubin)-Alligny": 24769.72,
+"Blinettes-Alligny": 32917.74,
+"Blinettes-Angers (Tour Saint-Aubin)": 24859.29
+},
+"page": "p. 433"
+},
+{
+"no": "N4",
+"section": "Northern part",
+"vertices": [
+"Chemazé",
+"Blinettes",
+"Angers (Tour Saint-Aubin)"
+],
+"angles_printed": [
+"39.67272 gr",
+"73.83778 gr",
+"86.49024 gr"
+],
+"corrections_printed": [
+"+0.022″",
+"+0.022″",
+"+0.022″"
+],
+"spherical_excess_printed": "7.4 centesimal seconds",
+"sides_m": {
+"Blinettes-Angers (Tour Saint-Aubin)": 24859.29,
+"Chemazé-Angers (Tour Saint-Aubin)": 39048.76,
+"Chemazé-Blinettes": 41639.8
+},
+"page": "p. 433"
+},
+{
+"no": "N5",
+"section": "Northern part",
+"vertices": [
+"Viviers",
+"Chemazé",
+"Blinettes"
+],
+"angles_printed": [
+"52.63232 gr",
+"78.28817 gr",
+"69.08105 gr"
+],
+"corrections_printed": [
+"-0.637″",
+"-0.637″",
+"-0.637″"
+],
+"spherical_excess_printed": "15.4 centesimal seconds",
+"sides_m": {
+"Chemazé-Blinettes": 41639.8,
+"Viviers-Blinettes": 53336.96,
+"Viviers-Chemazé": 50051.79
+},
+"page": "p. 433"
+},
+{
+"no": "N6",
+"section": "Northern part",
+"vertices": [
+"Baconnière",
+"Viviers",
+"Chemazé"
+],
+"angles_printed": [
+"72.44764 gr",
+"60.75520 gr",
+"66.79869 gr"
+],
+"corrections_printed": [
+"+0.983″",
+"+0.983″",
+"+0.983″"
+],
+"spherical_excess_printed": "15.3 centesimal seconds",
+"sides_m": {
+"Viviers-Chemazé": 50051.79,
+"Baconnière-Chemazé": 44986.64,
+"Baconnière-Viviers": 47805.64
+},
+"page": "p. 434"
+},
+{
+"no": "N7",
+"section": "Northern part",
+"vertices": [
+"Bulleux",
+"Baconnière",
+"Viviers"
+],
+"angles_printed": [
+"99.38932 gr",
+"46.57113 gr",
+"54.04045 gr"
+],
+"corrections_printed": [
+"+0.335″",
+"+0.335″",
+"+0.335″"
+],
+"spherical_excess_printed": "9.0 centesimal seconds",
+"sides_m": {
+"Baconnière-Viviers": 47805.64,
+"Bulleux-Viviers": 31936.17,
+"Bulleux-Baconnière": 35881.13
+},
+"page": "p. 434"
+},
+{
+"no": "N8",
+"section": "Northern part",
+"vertices": [
+"Hérouse",
+"Bulleux",
+"Baconnière"
+],
+"angles_printed": [
+"66.50030 gr",
+"49.87986 gr",
+"83.62064 gr"
+],
+"corrections_printed": [
+"-0.648″",
+"-0.648″",
+"-0.648″"
+],
+"spherical_excess_printed": "8.0 centesimal seconds",
+"sides_m": {
+"Bulleux-Baconnière": 35881.13,
+"Hérouse-Baconnière": 29285.7,
+"Hérouse-Bulleux": 40128.92
+},
+"page": "p. 434"
+},
+{
+"no": "N9",
+"section": "Northern part",
+"vertices": [
+"Charlemagne",
+"Hérouse",
+"Bulleux"
+],
+"angles_printed": [
+"62.95459 gr",
+"51.39863 gr",
+"85.64785 gr"
+],
+"corrections_printed": [
+"-0.756″",
+"-0.756″",
+"-0.756″"
+],
+"spherical_excess_printed": "10.7 centesimal seconds",
+"sides_m": {
+"Hérouse-Bulleux": 40128.92,
+"Charlemagne-Bulleux": 34703.55,
+"Charlemagne-Hérouse": 46819.3
+},
+"page": "p. 434"
+},
+{
+"no": "N10",
+"section": "Northern part",
+"vertices": [
+"Saint-Martin-de-Chaulieu",
+"Charlemagne",
+"Hérouse"
+],
+"angles_printed": [
+"98.57525 gr",
+"52.29654 gr",
+"49.12909 gr"
+],
+"corrections_printed": [
+"+0.637″",
+"+0.637″",
+"+0.637″"
+],
+"spherical_excess_printed": "8.8 centesimal seconds",
+"sides_m": {
+"Charlemagne-Hérouse": 46819.3,
+"Saint-Martin-de-Chaulieu-Hérouse": 34287.15,
+"Saint-Martin-de-Chaulieu-Charlemagne": 32658.29
+},
+"page": "p. 434"
+},
+{
+"no": "N11",
+"section": "Northern part",
+"vertices": [
+"Mont-Pinson",
+"Saint-Martin-de-Chaulieu",
+"Charlemagne"
+],
+"angles_printed": [
+"60.49338 gr",
+"81.61573 gr",
+"57.89167 gr"
+],
+"corrections_printed": [
+"-0.248″",
+"-0.248″",
+"-0.248″"
+],
+"spherical_excess_printed": "7.8 centesimal seconds",
+"sides_m": {
+"Saint-Martin-de-Chaulieu-Charlemagne": 32658.29,
+"Mont-Pinson-Charlemagne": 38480.88,
+"Mont-Pinson-Saint-Martin-de-Chaulieu": 31677.31
+},
+"page": "p. 434"
+},
+{
+"no": "N12",
+"section": "Northern part",
+"vertices": [
+"Saint-Jean-des-Baisants",
+"Mont-Pinson",
+"Saint-Martin-de-Chaulieu"
+],
+"angles_printed": [
+"56.52694 gr",
+"93.22525 gr",
+"50.24853 gr"
+],
+"corrections_printed": [
+"-1.145″",
+"-1.145″",
+"-1.145″"
+],
+"spherical_excess_printed": "7.2 centesimal seconds",
+"sides_m": {
+"Mont-Pinson-Saint-Martin-de-Chaulieu": 31677.31,
+"Saint-Jean-des-Baisants-Saint-Martin-de-Chaulieu": 40602.86,
+"Saint-Jean-des-Baisants-Mont-Pinson": 28986.31
+},
+"page": "p. 434"
+},
+{
+"no": "N13",
+"section": "Northern part",
+"vertices": [
+"Bayeux",
+"Mont-Pinson",
+"Saint-Jean-des-Baisants"
+],
+"angles_printed": [
+"60.41152 gr",
+"58.09763 gr",
+"81.49147 gr"
+],
+"corrections_printed": [
+"-0.475″",
+"-0.475″",
+"-0.475″"
+],
+"spherical_excess_printed": "6.2 centesimal seconds",
+"sides_m": {
+"Mont-Pinson-Saint-Jean-des-Baisants": 28986.31,
+"Bayeux-Saint-Jean-des-Baisants": 28212.23,
+"Bayeux-Mont-Pinson": 34165.76
+},
+"page": "p. 434"
+},
+{
+"no": "N14",
+"section": "Northern part",
+"vertices": [
+"Béni",
+"Bayeux",
+"Mont-Pinson"
+],
+"angles_printed": [
+"70.63855 gr",
+"94.58136 gr",
+"34.78062 gr"
+],
+"corrections_printed": [
+"+0.000″",
+"+0.000″",
+"+0.000″"
+],
+"spherical_excess_printed": "5.3 centesimal seconds",
+"sides_m": {
+"Bayeux-Mont-Pinson": 34165.76,
+"Béni-Mont-Pinson": 38014.0,
+"Béni-Bayeux": 19822.12
+},
+"page": "p. 434"
+},
+{
+"no": "M1",
+"section": "Middle part",
+"vertices": [
+"Saint-Pierre-du-Chemin",
+"Bressuire",
+"Saint-Michel-Mont-Malchus"
+],
+"angles_printed": [
+"96.87726 gr",
+"48.20808 gr",
+"54.91502 gr"
+],
+"corrections_printed": [
+"-0.648″",
+"-0.648″",
+"-0.648″"
+],
+"spherical_excess_printed": "3.6 centesimal seconds",
+"sides_m": {
+"Bressuire-Saint-Michel-Mont-Malchus": 29864.48,
+"Saint-Pierre-du-Chemin-Saint-Michel-Mont-Malchus": 20539.36,
+"Saint-Pierre-du-Chemin-Bressuire": 22710.51
+},
+"page": "p. 438"
+},
+{
+"no": "M2",
+"section": "Middle part",
+"vertices": [
+"Saint-Aubin-de-la-Plaine",
+"Saint-Pierre-du-Chemin",
+"Saint-Michel-Mont-Malchus"
+],
+"angles_printed": [
+"35.68808 gr",
+"93.72838 gr",
+"70.58400 gr"
+],
+"corrections_printed": [
+"+0.853″",
+"+0.853″",
+"+0.853″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Saint-Pierre-du-Chemin-Saint-Michel-Mont-Malchus": 20539.36,
+"Saint-Aubin-de-la-Plaine-Saint-Michel-Mont-Malchus": 38443.64,
+"Saint-Aubin-de-la-Plaine-Saint-Pierre-du-Chemin": 34579.86
+},
+"page": "p. 438"
+},
+{
+"no": "M3",
+"section": "Middle part",
+"vertices": [
+"Saint-Michel-le-Cloucq",
+"Saint-Pierre-du-Chemin",
+"Saint-Aubin-de-la-Plaine"
+],
+"angles_printed": [
+"101.62578 gr",
+"49.07020 gr",
+"49.30448 gr"
+],
+"corrections_printed": [
+"-0.184″",
+"-0.184″",
+"-0.184″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Saint-Pierre-du-Chemin-Saint-Aubin-de-la-Plaine": 34579.86,
+"Saint-Michel-le-Cloucq-Saint-Aubin-de-la-Plaine": 24099.73,
+"Saint-Michel-le-Cloucq-Saint-Pierre-du-Chemin": 24190.88
+},
+"page": "p. 439"
+},
+{
+"no": "M4",
+"section": "Middle part",
+"vertices": [
+"Courson",
+"Saint-Michel-le-Cloucq",
+"Saint-Aubin-de-la-Plaine"
+],
+"angles_printed": [
+"48.26282 gr",
+"93.79537 gr",
+"57.94233 gr"
+],
+"corrections_printed": [
+"-0.626″",
+"-0.626″",
+"-0.626″"
+],
+"spherical_excess_printed": "5.2 centesimal seconds",
+"sides_m": {
+"Saint-Michel-le-Cloucq-Saint-Aubin-de-la-Plaine": 24099.73,
+"Courson-Saint-Aubin-de-la-Plaine": 34885.32,
+"Courson-Saint-Michel-le-Cloucq": 27676.73
+},
+"page": "p. 439"
+},
+{
+"no": "M5",
+"section": "Middle part",
+"vertices": [
+"La Grange-Saint-Gelais",
+"Saint-Michel-le-Cloucq",
+"Courson"
+],
+"angles_printed": [
+"57.52601 gr",
+"84.01444 gr",
+"58.46013 gr"
+],
+"corrections_printed": [
+"+0.065″",
+"+0.065″",
+"+0.065″"
+],
+"spherical_excess_printed": "5.8 centesimal seconds",
+"sides_m": {
+"Saint-Michel-le-Cloucq-Courson": 27676.73,
+"La Grange-Saint-Gelais-Courson": 34126.57,
+"La Grange-Saint-Gelais-Saint-Michel-le-Cloucq": 29319.66
+},
+"page": "p. 439"
+},
+{
+"no": "M6",
+"section": "Middle part",
+"vertices": [
+"Aguré",
+"La Grange-Saint-Gelais",
+"Courson"
+],
+"angles_printed": [
+"90.61144 gr",
+"31.55627 gr",
+"77.83270 gr"
+],
+"corrections_printed": [
+"-0.140″",
+"-0.140″",
+"-0.140″"
+],
+"spherical_excess_printed": "4.1 centesimal seconds",
+"sides_m": {
+"La Grange-Saint-Gelais-Courson": 34126.57,
+"Aguré-Courson": 16409.83,
+"Aguré-La Grange-Saint-Gelais": 32430.56
+},
+"page": "p. 439"
+},
+{
+"no": "M7",
+"section": "Middle part",
+"vertices": [
+"Raimbault",
+"La Grange-Saint-Gelais",
+"Aguré"
+],
+"angles_printed": [
+"125.48206 gr",
+"33.08462 gr",
+"41.43359 gr"
+],
+"corrections_printed": [
+"-1.069″",
+"-1.069″",
+"-1.069″"
+],
+"spherical_excess_printed": "2.7 centesimal seconds",
+"sides_m": {
+"La Grange-Saint-Gelais-Aguré": 32430.56,
+"Raimbault-Aguré": 17487.69,
+"Raimbault-La Grange-Saint-Gelais": 21334.47
+},
+"page": "p. 439"
+},
+{
+"no": "M8",
+"section": "Middle part",
+"vertices": [
+"Les Souverts",
+"Raimbault",
+"Aguré"
+],
+"angles_printed": [
+"62.46439 gr",
+"63.96914 gr",
+"73.56669 gr"
+],
+"corrections_printed": [
+"+0.238″",
+"+0.238″",
+"+0.238″"
+],
+"spherical_excess_printed": "2.2 centesimal seconds",
+"sides_m": {
+"Raimbault-Aguré": 17487.69,
+"Les Souverts-Aguré": 17759.31,
+"Les Souverts-Raimbault": 19252.36
+},
+"page": "p. 439"
+},
+{
+"no": "M9",
+"section": "Middle part",
+"vertices": [
+"Les Éducts",
+"Raimbault",
+"Les Souverts"
+],
+"angles_printed": [
+"52.70784 gr",
+"64.50072 gr",
+"82.79176 gr"
+],
+"corrections_printed": [
+"-0.745″",
+"-0.745″",
+"-0.745″"
+],
+"spherical_excess_printed": "3.2 centesimal seconds",
+"sides_m": {
+"Raimbault-Les Souverts": 19252.36,
+"Les Éducts-Les Souverts": 22179.46,
+"Les Éducts-Raimbault": 25189.99
+},
+"page": "p. 439"
+},
+{
+"no": "M10",
+"section": "Middle part",
+"vertices": [
+"Burie",
+"Les Éducts",
+"Les Souverts"
+],
+"angles_printed": [
+"49.68835 gr",
+"69.70931 gr",
+"80.60281 gr"
+],
+"corrections_printed": [
+"-0.227″",
+"-0.227″",
+"-0.227″"
+],
+"spherical_excess_printed": "4.7 centesimal seconds",
+"sides_m": {
+"Les Éducts-Les Souverts": 22179.46,
+"Burie-Les Souverts": 28019.97,
+"Burie-Les Éducts": 30069.36
+},
+"page": "p. 439"
+},
+{
+"no": "M11",
+"section": "Middle part",
+"vertices": [
+"Rouillac",
+"Les Éducts",
+"Burie"
+],
+"angles_printed": [
+"74.22090 gr",
+"66.90747 gr",
+"58.87217 gr"
+],
+"corrections_printed": [
+"+0.043″",
+"+0.043″",
+"+0.043″"
+],
+"spherical_excess_printed": "5.4 centesimal seconds",
+"sides_m": {
+"Les Éducts-Burie": 30069.36,
+"Rouillac-Burie": 28393.79,
+"Rouillac-Les Éducts": 26122.26
+},
+"page": "p. 439"
+},
+{
+"no": "S1",
+"section": "Southern part",
+"vertices": [
+"Saint-Thomas",
+"Chadenac",
+"Épargne"
+],
+"angles_printed": [
+"85.287509 gr",
+"54.257362 gr",
+"60.455461 gr"
+],
+"corrections_printed": [
+"+0.526″",
+"+0.526″",
+"+0.526″"
+],
+"spherical_excess_printed": "3.32 centesimal seconds",
+"sides_m": {
+"Chadenac-Épargne": 25920.38,
+"Saint-Thomas-Épargne": 20045.2,
+"Saint-Thomas-Chadenac": 21654.17
+},
+"page": "p. 442"
+},
+{
+"no": "S2",
+"section": "Southern part",
+"vertices": [
+"Soubran",
+"Chadenac",
+"Saint-Thomas"
+],
+"angles_printed": [
+"81.894018 gr",
+"32.567172 gr",
+"85.538993 gr"
+],
+"corrections_printed": [
+"-2.399″",
+"-2.399″",
+"-2.399″"
+],
+"spherical_excess_printed": "1.83 centesimal seconds",
+"sides_m": {
+"Chadenac-Saint-Thomas": 21654.17,
+"Soubran-Saint-Thomas": 11044.27,
+"Soubran-Chadenac": 21980.92
+},
+"page": "p. 442"
+},
+{
+"no": "S3",
+"section": "Southern part",
+"vertices": [
+"Chantillac",
+"Chadenac",
+"Soubran"
+],
+"angles_printed": [
+"51.777085 gr",
+"52.128194 gr",
+"96.095102 gr"
+],
+"corrections_printed": [
+"-0.737″",
+"-0.737″",
+"-0.737″"
+],
+"spherical_excess_printed": "3.81 centesimal seconds",
+"sides_m": {
+"Chadenac-Soubran": 21980.92,
+"Chantillac-Soubran": 22095.22,
+"Chantillac-Chadenac": 30196.27
+},
+"page": "p. 442"
+},
+{
+"no": "S4",
+"section": "Southern part",
+"vertices": [
+"Saint-Savin",
+"Chantillac",
+"Soubran"
+],
+"angles_printed": [
+"58.477502 gr",
+"66.434489 gr",
+"75.088394 gr"
+],
+"corrections_printed": [
+"-0.733″",
+"-0.733″",
+"-0.733″"
+],
+"spherical_excess_printed": "3.85 centesimal seconds",
+"sides_m": {
+"Chantillac-Soubran": 22095.22,
+"Saint-Savin-Soubran": 24026.53,
+"Saint-Savin-Chantillac": 25700.63
+},
+"page": "p. 442"
+},
+{
+"no": "S5",
+"section": "Southern part",
+"vertices": [
+"Cars",
+"Saint-Savin",
+"Soubran"
+],
+"angles_printed": [
+"75.323710 gr",
+"89.427224 gr",
+"35.249320 gr"
+],
+"corrections_printed": [
+"+0.839″",
+"+0.839″",
+"+0.839″"
+],
+"spherical_excess_printed": "2.54 centesimal seconds",
+"sides_m": {
+"Saint-Savin-Soubran": 24026.53,
+"Cars-Soubran": 25594.74,
+"Cars-Saint-Savin": 13646.31
+},
+"page": "p. 442"
+},
+{
+"no": "S6",
+"section": "Southern part",
+"vertices": [
+"Samonac",
+"Saint-Savin",
+"Cars"
+],
+"angles_printed": [
+"84.521678 gr",
+"38.325850 gr",
+"77.152552 gr"
+],
+"corrections_printed": [
+"-0.633″",
+"-0.633″",
+"-0.633″"
+],
+"spherical_excess_printed": "0.8 centesimal seconds",
+"sides_m": {
+"Saint-Savin-Cars": 13646.31,
+"Samonac-Cars": 7962.21,
+"Samonac-Saint-Savin": 13164.06
+},
+"page": "p. 442"
+},
+{
+"no": "S7",
+"section": "Southern part",
+"vertices": [
+"Saint-André-de-Cubzac",
+"Saint-Savin",
+"Samonac"
+],
+"angles_printed": [
+"59.590120 gr",
+"54.420532 gr",
+"85.989472 gr"
+],
+"corrections_printed": [
+"-0.787″",
+"-0.787″",
+"-0.787″"
+],
+"spherical_excess_printed": "1.24 centesimal seconds",
+"sides_m": {
+"Saint-Savin-Samonac": 13164.06,
+"Saint-André-de-Cubzac-Samonac": 12334.33,
+"Saint-André-de-Cubzac-Saint-Savin": 15954.18
+},
+"page": "p. 442"
+},
+{
+"no": "S8",
+"section": "Southern part",
+"vertices": [
+"Blanquefort",
+"Saint-André-de-Cubzac",
+"Samonac"
+],
+"angles_printed": [
+"45.233366 gr",
+"80.004518 gr",
+"74.762277 gr"
+],
+"corrections_printed": [
+"-0.247″",
+"-0.247″",
+"-0.247″"
+],
+"spherical_excess_printed": "1.61 centesimal seconds",
+"sides_m": {
+"Saint-André-de-Cubzac-Samonac": 12334.33,
+"Blanquefort-Samonac": 17985.83,
+"Blanquefort-Saint-André-de-Cubzac": 17444.32
+},
+"page": "p. 442"
+},
+{
+"no": "S9",
+"section": "Southern part",
+"vertices": [
+"Bouliac",
+"Saint-André-de-Cubzac",
+"Blanquefort"
+],
+"angles_printed": [
+"61.307336 gr",
+"49.438857 gr",
+"89.254008 gr"
+],
+"corrections_printed": [
+"-0.557″",
+"-0.557″",
+"-0.557″"
+],
+"spherical_excess_printed": "2.01 centesimal seconds",
+"sides_m": {
+"Saint-André-de-Cubzac-Blanquefort": 17444.32,
+"Bouliac-Blanquefort": 14892.87,
+"Bouliac-Saint-André-de-Cubzac": 20947.83
+},
+"page": "p. 442"
+},
+{
+"no": "S10",
+"section": "Southern part",
+"vertices": [
+"Créon",
+"Saint-André-de-Cubzac",
+"Bouliac"
+],
+"angles_printed": [
+"57.966974 gr",
+"32.817795 gr",
+"109.215444 gr"
+],
+"corrections_printed": [
+"-0.717″",
+"-0.717″",
+"-0.717″"
+],
+"spherical_excess_printed": "2.13 centesimal seconds",
+"sides_m": {
+"Saint-André-de-Cubzac-Bouliac": 20947.83,
+"Créon-Bouliac": 13074.41,
+"Créon-Saint-André-de-Cubzac": 26244.35
+},
+"page": "p. 442"
+},
+{
+"no": "S11",
+"section": "Southern part",
+"vertices": [
+"Montagne",
+"Saint-André-de-Cubzac",
+"Créon"
+],
+"angles_printed": [
+"68.530873 gr",
+"61.455370 gr",
+"70.014207 gr"
+],
+"corrections_printed": [
+"-1.272″",
+"-1.272″",
+"-1.272″"
+],
+"spherical_excess_printed": "4.5 centesimal seconds",
+"sides_m": {
+"Saint-André-de-Cubzac-Créon": 26244.35,
+"Montagne-Créon": 24513.63,
+"Montagne-Saint-André-de-Cubzac": 26566.75
+},
+"page": "p. 443"
+},
+{
+"no": "S12",
+"section": "Southern part",
+"vertices": [
+"Launay",
+"Montagne",
+"Créon"
+],
+"angles_printed": [
+"57.273249 gr",
+"79.901021 gr",
+"62.826210 gr"
+],
+"corrections_printed": [
+"-0.850″",
+"-0.850″",
+"-0.850″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Montagne-Créon": 24513.63,
+"Launay-Créon": 29755.92,
+"Launay-Montagne": 26116.3
+},
+"page": "p. 443"
+},
+{
+"no": "S13",
+"section": "Southern part",
+"vertices": [
+"Pyros",
+"Launay",
+"Créon"
+],
+"angles_printed": [
+"88.693355 gr",
+"72.196493 gr",
+"39.110521 gr"
+],
+"corrections_printed": [
+"-0.475″",
+"-0.475″",
+"-0.475″"
+],
+"spherical_excess_printed": "3.69 centesimal seconds",
+"sides_m": {
+"Launay-Créon": 29755.92,
+"Pyros-Créon": 27393.83,
+"Pyros-Launay": 17426.13
+},
+"page": "p. 443"
+},
+{
+"no": "S14",
+"section": "Southern part",
+"vertices": [
+"Escassefort",
+"Launay",
+"Pyros"
+],
+"angles_printed": [
+"41.534581 gr",
+"87.345051 gr",
+"71.120714 gr"
+],
+"corrections_printed": [
+"-0.675″",
+"-0.675″",
+"-0.675″"
+],
+"spherical_excess_printed": "3.46 centesimal seconds",
+"sides_m": {
+"Launay-Pyros": 17426.13,
+"Escassefort-Pyros": 28138.04,
+"Escassefort-Launay": 25800.22
+},
+"page": "p. 443"
+},
+{
+"no": "S15",
+"section": "Southern part",
+"vertices": [
+"Romestaing",
+"Escassefort",
+"Pyros"
+],
+"angles_printed": [
+"84.450471 gr",
+"54.271915 gr",
+"61.278010 gr"
+],
+"corrections_printed": [
+"-0.795″",
+"-0.795″",
+"-0.795″"
+],
+"spherical_excess_printed": "3.96 centesimal seconds",
+"sides_m": {
+"Escassefort-Pyros": 28138.04,
+"Romestaing-Pyros": 21833.97,
+"Romestaing-Escassefort": 23797.89
+},
+"page": "p. 443"
+},
+{
+"no": "S16",
+"section": "Southern part",
+"vertices": [
+"Monclar",
+"Escassefort",
+"Romestaing"
+],
+"angles_printed": [
+"34.261129 gr",
+"128.577819 gr",
+"37.161483 gr"
+],
+"corrections_printed": [
+"+0.546″",
+"+0.546″",
+"+0.546″"
+],
+"spherical_excess_printed": "4.31 centesimal seconds",
+"sides_m": {
+"Escassefort-Romestaing": 23797.89,
+"Monclar-Romestaing": 41829.06,
+"Monclar-Escassefort": 25588.81
+},
+"page": "p. 443"
+},
+{
+"no": "S17",
+"section": "Southern part",
+"vertices": [
+"Xaintrailles",
+"Monclar",
+"Escassefort"
+],
+"angles_printed": [
+"45.730970 gr",
+"85.849169 gr",
+"68.420531 gr"
+],
+"corrections_printed": [
+"-1.556″",
+"-1.556″",
+"-1.556″"
+],
+"spherical_excess_printed": "6.7 centesimal seconds",
+"sides_m": {
+"Monclar-Escassefort": 25588.81,
+"Xaintrailles-Escassefort": 37924.29,
+"Xaintrailles-Monclar": 34194.5
+},
+"page": "p. 443"
+},
+{
+"no": "S18",
+"section": "Southern part",
+"vertices": [
+"Xaintrailles",
+"Escassefort",
+"Romestaing"
+],
+"angles_printed": [
+"43.11793 gr",
+"60.15597 gr",
+"96.72667 gr"
+],
+"corrections_printed": [
+"-2.182″",
+"-2.182″",
+"-2.182″"
+],
+"spherical_excess_printed": "5.7 centesimal seconds",
+"sides_m": {
+"Escassefort-Romestaing": 23797.89,
+"Xaintrailles-Romestaing": 30776.31,
+"Xaintrailles-Escassefort": 37924.06
+},
+"page": "p. 443"
+}
+]
+},
+"bases": []
+}

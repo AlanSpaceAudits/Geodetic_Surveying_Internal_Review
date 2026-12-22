@@ -1,0 +1,6364 @@
+{
+"id": "germany_kurhessen_gerling_1839",
+"title": "Germany, Electoral Hesse (Gerling)",
+"years": "1822 to 1837",
+"region": "Germany, Hanau to Göttingen, 50.1 to 51.9 N",
+"summary": "Gerling joined Electoral Hesse to the Hanover triangles of Gauss. For each triangle the book prints the measured angles, the corrections, the corrected angles, the spherical excess and the sides. An angle in brackets was not measured.",
+"angle_status": "Measured angles before the net adjustment.",
+"excess_formula": "Spheroidal excess with the Walbeck elements: flattening 1/302.78, mean degree 57009.76 toises (p. 73).",
+"refs": [
+"Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Hohenhagen",
+"Meridian mark",
+"Göttingen"
+],
+"ang": [
+"15 41 35.24",
+"48 19 36.03",
+"115 58 47.45"
+],
+"raw": -1.28,
+"obs": -1.28,
+"se": 0.17,
+"area": 31208433.5,
+"ab": "printed positions",
+"use": 0,
+"why": "reprint of a triangle that is counted in the survey of Hanover by Gauss",
+"page": "p. 183",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p183.webp",
+"box": [
+[
+0.05,
+0.3883,
+0.995,
+0.4786
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"15 41 35.24",
+"48 19 36.03",
+"115 58 47.45"
+]
+},
+{
+"id": "2",
+"v": [
+"Hohenhagen",
+"Hils",
+"Meridian mark"
+],
+"ang": [
+"42 31 25.66",
+"17 51 7.70",
+"119 37 29.29"
+],
+"raw": 2.65,
+"obs": 2.65,
+"se": 1.39,
+"area": 266133493.6,
+"ab": "printed positions",
+"use": 0,
+"why": "reprint of a triangle that is counted in the survey of Hanover by Gauss",
+"page": "p. 183",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p183.webp",
+"box": [
+[
+0.05,
+0.4983,
+0.995,
+0.5885
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 31 25.66",
+"17 51 7.70",
+"119 37 29.29"
+]
+},
+{
+"id": "3",
+"v": [
+"Hohenhagen",
+"Hils",
+"Brocken"
+],
+"ang": [
+"52 29 10.84",
+"84 40 26.87",
+"42 50 30.68"
+],
+"raw": 8.39,
+"obs": 8.39,
+"se": 6.61,
+"area": 1296841330.7,
+"ab": "printed positions",
+"use": 0,
+"why": "reprint of a triangle that is counted in the survey of Hanover by Gauss",
+"page": "p. 183",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p183.webp",
+"box": [
+[
+0.05,
+0.614,
+0.995,
+0.7043
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 29 10.84",
+"84 40 26.87",
+"42 50 30.68"
+]
+},
+{
+"id": "4",
+"v": [
+"Hohenhagen",
+"Brocken",
+"Inselsberg"
+],
+"ang": [
+"86 13 58.43",
+"53 6 45.63",
+"40 39 30.14"
+],
+"raw": 14.2,
+"obs": 14.2,
+"se": 14.87,
+"area": 2932593963.4,
+"ab": "printed positions",
+"use": 0,
+"why": "reprint of a triangle that is counted in the survey of Hanover by Gauss",
+"page": "p. 183",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p183.webp",
+"box": [
+[
+0.05,
+0.7297,
+0.995,
+0.82
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"86 13 58.43",
+"53 6 45.63",
+"40 39 30.14"
+]
+},
+{
+"id": "5",
+"v": [
+"Meisner",
+"Hohenhagen",
+"Brocken"
+],
+"ang": [
+"52 23 3.11 ..",
+"108 41 25.28",
+"18 55 35.41"
+],
+"raw": null,
+"obs": null,
+"se": 4.7,
+"area": 928598996.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 183",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p183.webp",
+"box": [
+[
+0.05,
+0.8455,
+0.995,
+0.9387
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"52 23 3.11",
+"108 41 25.28",
+"18 55 35.41"
+]
+},
+{
+"id": "6",
+"v": [
+"Meisner",
+"Hohenhagen",
+"Göttingen"
+],
+"ang": [
+"23 13 47.44",
+"102 57 35.22",
+"53 48 35.54"
+],
+"raw": -1.8,
+"obs": -1.8,
+"se": 1.0,
+"area": 191171495.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.1968
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"23 13 47.44",
+"102 57 35.22",
+"53 48 35.54"
+]
+},
+{
+"id": "7",
+"v": [
+"Meisner",
+"Hohenhagen",
+"Inselsberg"
+],
+"ang": [
+"147 6 18.79",
+"22 27 26.85",
+"10 26 13.53"
+],
+"raw": -0.83,
+"obs": -0.83,
+"se": 2.32,
+"area": 459694746.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.2338,
+0.995,
+0.3206
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"147 6 18.79",
+"22 27 26.85",
+"10 26 13.53"
+]
+},
+{
+"id": "8",
+"v": [
+"Stauffenberg",
+"Hohenhagen",
+"Meisner"
+],
+"ang": [
+"41 39 2.27",
+"118 23 5.97 ..",
+"19 57 52.79"
+],
+"raw": null,
+"obs": null,
+"se": 0.92,
+"area": 181426671.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.3565,
+0.995,
+0.4468
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"41 39 2.27",
+"118 23 5.97",
+"19 57 52.79"
+]
+},
+{
+"id": "9",
+"v": [
+"Meisner",
+"Brocken",
+"Inselsberg"
+],
+"ang": [
+"94 43 17.53 ..",
+"34 11 10.22",
+"51 5 43.68"
+],
+"raw": null,
+"obs": null,
+"se": 12.48,
+"area": 2463689712.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.4826,
+0.995,
+0.5712
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"94 43 17.53",
+"34 11 10.22",
+"51 5 43.68"
+]
+},
+{
+"id": "10",
+"v": [
+"Meisner",
+"Inselsberg",
+"Milseburg"
+],
+"ang": [
+"43 42 48.53",
+"84 37 37.93",
+"51 39 43.23"
+],
+"raw": 9.69,
+"obs": 9.69,
+"se": 7.91,
+"area": 1565624293.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.6065,
+0.995,
+0.6956
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 42 48.53",
+"84 37 37.93",
+"51 39 43.23"
+]
+},
+{
+"id": "11",
+"v": [
+"Meisner",
+"Inselsberg",
+"Knill"
+],
+"ang": [
+"87 36 5.94",
+"38 26 43.63",
+"53 57 16.47"
+],
+"raw": 6.04,
+"obs": 6.04,
+"se": 6.91,
+"area": 1371377081.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.7315,
+0.995,
+0.82
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"87 36 5.94",
+"38 26 43.63",
+"53 57 16.47"
+]
+},
+{
+"id": "12",
+"v": [
+"Meisner",
+"Inselsberg",
+"Hercules"
+],
+"ang": [
+"153 24 45.35",
+"9 32 41.76",
+"17 2 38.36 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.29,
+"area": 451921487.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 184",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p184.webp",
+"box": [
+[
+0.05,
+0.853,
+0.995,
+0.9416
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"153 24 45.35",
+"9 32 41.76",
+"17 2 38.36"
+]
+},
+{
+"id": "13",
+"v": [
+"Meisner",
+"Milseburg",
+"Knill"
+],
+"ang": [
+"43 53 17.41",
+"36 42 17.47",
+"99 24 30.98"
+],
+"raw": 5.86,
+"obs": 5.86,
+"se": 6.1,
+"area": 1207806627.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.1968
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 53 17.41",
+"36 42 17.47",
+"99 24 30.98"
+]
+},
+{
+"id": "14",
+"v": [
+"Meisner",
+"Knill",
+"Amöneburg"
+],
+"ang": [
+"12 38 46.01",
+"151 50 60.62",
+"15 30 14.22 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.07,
+"area": 407855400.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.2321,
+0.995,
+0.3206
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"12 38 46.01",
+"151 50 60.62",
+"15 30 14.22"
+]
+},
+{
+"id": "15",
+"v": [
+"Meisner",
+"Knill",
+"Hohelohr"
+],
+"ang": [
+"27 46 59.63",
+"107 54 18.01",
+"44 18 48.22"
+],
+"raw": 5.86,
+"obs": 5.86,
+"se": 3.44,
+"area": 670175893.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.3565,
+0.995,
+0.4456
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"27 46 59.63",
+"107 54 18.01",
+"44 18 48.22"
+]
+},
+{
+"id": "16",
+"v": [
+"Meisner",
+"Knill",
+"Weidelsberg"
+],
+"ang": [
+"54 36 60.95",
+"67 19 43.86",
+"58 3 19.31 .."
+],
+"raw": null,
+"obs": null,
+"se": 4.74,
+"area": 935771154.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.4809,
+0.995,
+0.5694
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"54 36 60.95",
+"67 19 43.86",
+"58 3 19.31"
+]
+},
+{
+"id": "17",
+"v": [
+"Meisner",
+"Knill",
+"Hercules"
+],
+"ang": [
+"65 48 39.40",
+"43 50 56.05",
+"70 20 28.18 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.59,
+"area": 708290713.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.6042,
+0.995,
+0.6927
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"65 48 39.40",
+"43 50 56.05",
+"70 20 28.18"
+]
+},
+{
+"id": "18",
+"v": [
+"Stauffenberg",
+"Meisner",
+"Knill"
+],
+"ang": [
+"41 44 48.47",
+"105 19 42.48",
+"32 55 34.08 .."
+],
+"raw": null,
+"obs": null,
+"se": 4.21,
+"area": 831011386.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.724,
+0.995,
+0.8131
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"41 44 48.47",
+"105 19 42.48",
+"32 55 34.08"
+]
+},
+{
+"id": "19",
+"v": [
+"Meisner",
+"Amöneburg",
+"Hohelohr"
+],
+"ang": [
+"15 8 13.62",
+"38 19 9.66 ..",
+"126 32 41.55"
+],
+"raw": null,
+"obs": null,
+"se": 3.36,
+"area": 662623109.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 185",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p185.webp",
+"box": [
+[
+0.05,
+0.8455,
+0.995,
+0.9346
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"15 8 13.62",
+"38 19 9.66",
+"126 32 41.55"
+]
+},
+{
+"id": "20",
+"v": [
+"Desenberg",
+"Meisner",
+"Hohelohr"
+],
+"ang": [
+"69 49 20.42",
+"54 31 53.88",
+"55 38 50.43"
+],
+"raw": 4.73,
+"obs": 4.73,
+"se": 7.11,
+"area": 1402952747.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.1036,
+0.995,
+0.195
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"69 49 20.42",
+"54 31 53.88",
+"55 38 50.43"
+]
+},
+{
+"id": "21",
+"v": [
+"Meisner",
+"Hohelohr",
+"Weidelsberg"
+],
+"ang": [
+"26 50 1.32",
+"51 24 1.92",
+"101 45 59.16 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.57,
+"area": 705741999.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.2263,
+0.995,
+0.3194
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"26 50 1.32",
+"51 24 1.92",
+"101 45 59.16"
+]
+},
+{
+"id": "22",
+"v": [
+"Meisner",
+"Hohelohr",
+"Hercules"
+],
+"ang": [
+"38 1 39.78",
+"30 4 15.33",
+"111 54 6.90 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.3,
+"area": 651571680.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.3519,
+0.995,
+0.4439
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"38 1 39.78",
+"30 4 15.33",
+"111 54 6.90"
+]
+},
+{
+"id": "23",
+"v": [
+"Desenberg",
+"Meisner",
+"Weidelsberg"
+],
+"ang": [
+"65 2 9.91",
+"27 41 52.56",
+"87 15 60.16 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.24,
+"area": 639180138.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.4757,
+0.995,
+0.5671
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"65 2 9.91",
+"27 41 52.56",
+"87 15 60.16"
+]
+},
+{
+"id": "24",
+"v": [
+"Desenberg",
+"Meisner",
+"Hercules"
+],
+"ang": [
+"22 58 51.92",
+"16 30 14.10",
+"140 30 54.93 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.34,
+"area": 264277990.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.6007,
+0.995,
+0.6927
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"22 58 51.92",
+"16 30 14.10",
+"140 30 54.93"
+]
+},
+{
+"id": "25",
+"v": [
+"Stauffenberg",
+"Meisner",
+"Hercules"
+],
+"ang": [
+"62 0 13.08",
+"39 31 3.08",
+"78 28 46.46 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.04,
+"area": 403336536.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.7222,
+0.995,
+0.8142
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"62 0 13.08",
+"39 31 3.08",
+"78 28 46.46"
+]
+},
+{
+"id": "26",
+"v": [
+"Desenberg",
+"Stauffenberg",
+"Meisner"
+],
+"ang": [
+"35 32 32.67",
+"121 26 41.40",
+"23 0 48.97"
+],
+"raw": 3.04,
+"obs": 3.04,
+"se": 2.07,
+"area": 403597405.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 186",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p186.webp",
+"box": [
+[
+0.05,
+0.8438,
+0.995,
+0.9358
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 32 32.67",
+"121 26 41.40",
+"23 0 48.97"
+]
+},
+{
+"id": "27",
+"v": [
+"Knill",
+"Inselsberg",
+"Milseburg"
+],
+"ang": [
+"45 27 14.51",
+"46 10 54.30",
+"88 21 60.70"
+],
+"raw": 9.51,
+"obs": 9.51,
+"se": 7.11,
+"area": 1402053838.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.2008
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 27 14.51",
+"46 10 54.30",
+"88 21 60.70"
+]
+},
+{
+"id": "28",
+"v": [
+"Knill",
+"Milseburg",
+"Taufstein"
+],
+"ang": [
+"55 39 31.99",
+"54 34 30.49",
+"69 46 4.83"
+],
+"raw": 7.31,
+"obs": 7.31,
+"se": 5.16,
+"area": 1018249779.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.2309,
+0.995,
+0.3229
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"55 39 31.99",
+"54 34 30.49",
+"69 46 4.83"
+]
+},
+{
+"id": "29",
+"v": [
+"Knill",
+"Taufstein",
+"Amöneburg"
+],
+"ang": [
+"53 4 56.42",
+"51 47 54.55",
+"75 7 15.24"
+],
+"raw": 6.21,
+"obs": 6.21,
+"se": 3.52,
+"area": 696210172.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.3565,
+0.995,
+0.4479
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"53 4 56.42",
+"51 47 54.55",
+"75 7 15.24"
+]
+},
+{
+"id": "30",
+"v": [
+"Knill",
+"Taufstein",
+"Hohelohr"
+],
+"ang": [
+"97 1 39.02",
+"31 18 21.98 ..",
+"51 40 2.16"
+],
+"raw": null,
+"obs": null,
+"se": 3.57,
+"area": 704100308.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.4797,
+0.995,
+0.5718
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"97 1 39.02",
+"31 18 21.98",
+"51 40 2.16"
+]
+},
+{
+"id": "31",
+"v": [
+"Knill",
+"Amöneburg",
+"Hohelohr"
+],
+"ang": [
+"43 56 42.60",
+"53 49 23.66",
+"82 13 53.33"
+],
+"raw": -0.41,
+"obs": -0.41,
+"se": 2.07,
+"area": 400302615.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.6042,
+0.995,
+0.6968
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 56 42.60",
+"53 49 23.66",
+"82 13 53.33"
+]
+},
+{
+"id": "32",
+"v": [
+"Knill",
+"Hohelohr",
+"Weidelsberg"
+],
+"ang": [
+"40 34 34.16",
+"95 42 50.14",
+"43 42 39.81 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.23,
+"area": 440146738.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.7297,
+0.995,
+0.8218
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"40 34 34.16",
+"95 42 50.14",
+"43 42 39.81"
+]
+},
+{
+"id": "33",
+"v": [
+"Knill",
+"Hohelohr",
+"Hercules"
+],
+"ang": [
+"64 3 21.96",
+"74 23 3.55",
+"41 33 38.69 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.11,
+"area": 613456860.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 187",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p187.webp",
+"box": [
+[
+0.05,
+0.8513,
+0.995,
+0.9444
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"64 3 21.96",
+"74 23 3.55",
+"41 33 38.69"
+]
+},
+{
+"id": "34",
+"v": [
+"Knill",
+"Hercules",
+"Inselsberg"
+],
+"ang": [
+"97 48 12.52",
+"53 17 49.85 ..",
+"28 53 61.88"
+],
+"raw": null,
+"obs": null,
+"se": 8.25,
+"area": 1627746307.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.1019,
+0.995,
+0.1939
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"97 48 12.52",
+"53 17 49.85",
+"28 53 61.88"
+]
+},
+{
+"id": "35",
+"v": [
+"Taufstein",
+"Milseburg",
+"Orber-Reisig"
+],
+"ang": [
+"78 4 11.69",
+"43 32 36.86",
+"58 23 18.32"
+],
+"raw": 6.87,
+"obs": 6.87,
+"se": 4.43,
+"area": 870317326.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.228,
+0.995,
+0.3194
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"78 4 11.69",
+"43 32 36.86",
+"58 23 18.32"
+]
+},
+{
+"id": "36",
+"v": [
+"Taufstein",
+"Orber-Reisig",
+"Berger Warte"
+],
+"ang": [
+"57 58 40.93 ..",
+"77 57 54.03",
+"44 3 27.78"
+],
+"raw": null,
+"obs": null,
+"se": 4.35,
+"area": 858068745.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.3524,
+0.995,
+0.4439
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"57 58 40.93",
+"77 57 54.03",
+"44 3 27.78"
+]
+},
+{
+"id": "37",
+"v": [
+"Taufstein",
+"Orber-Reisig",
+"Johannisberg"
+],
+"ang": [
+"81 10 36.62",
+"51 13 46.33",
+"47 35 37.14"
+],
+"raw": 0.09,
+"obs": 0.09,
+"se": 3.8,
+"area": 750827431.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.478,
+0.995,
+0.5694
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"81 10 36.62",
+"51 13 46.33",
+"47 35 37.14"
+]
+},
+{
+"id": "38",
+"v": [
+"Taufstein",
+"Berger Warte",
+"Johannisberg"
+],
+"ang": [
+"23 11 57.00 ..",
+"43 39 26.43",
+"113 8 38.81"
+],
+"raw": null,
+"obs": null,
+"se": 2.13,
+"area": 420970181.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.6036,
+0.995,
+0.6944
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"23 11 57.00",
+"43 39 26.43",
+"113 8 38.81"
+]
+},
+{
+"id": "39",
+"v": [
+"Taufstein",
+"Johannisberg",
+"Dünsberg"
+],
+"ang": [
+"42 39 30.04",
+"82 56 52.68",
+"54 23 39.63"
+],
+"raw": 2.35,
+"obs": 2.35,
+"se": 3.37,
+"area": 663613797.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.7257,
+0.995,
+0.8171
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"42 39 30.04",
+"82 56 52.68",
+"54 23 39.63"
+]
+},
+{
+"id": "40",
+"v": [
+"Taufstein",
+"Dünsberg",
+"Amöneburg"
+],
+"ang": [
+"36 31 42.27",
+"51 29 37.94",
+"91 58 42.96"
+],
+"raw": 3.17,
+"obs": 3.17,
+"se": 2.8,
+"area": 557134093.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 188",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p188.webp",
+"box": [
+[
+0.05,
+0.8484,
+0.995,
+0.9387
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"36 31 42.27",
+"51 29 37.94",
+"91 58 42.96"
+]
+},
+{
+"id": "41",
+"v": [
+"Taufstein",
+"Amöneburg",
+"Hohelohr"
+],
+"ang": [
+"20 29 30.09 ..",
+"128 56 38.90",
+"30 33 51.17"
+],
+"raw": null,
+"obs": null,
+"se": 1.99,
+"area": 392412479.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.1979
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"20 29 30.09",
+"128 56 38.90",
+"30 33 51.17"
+]
+},
+{
+"id": "42",
+"v": [
+"Johannisberg",
+"Orber-Reisig",
+"Berger Warte"
+],
+"ang": [
+"65 33 1.67",
+"26 44 7.70",
+"87 42 54.21"
+],
+"raw": 3.58,
+"obs": 3.58,
+"se": 2.69,
+"area": 528211495.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.2321,
+0.995,
+0.3229
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"65 33 1.67",
+"26 44 7.70",
+"87 42 54.21"
+]
+},
+{
+"id": "43",
+"v": [
+"Amöneburg",
+"Dünsberg",
+"Hasserod"
+],
+"ang": [
+"65 46 41.70",
+"58 11 27.44",
+"56 1 49.99"
+],
+"raw": -0.87,
+"obs": -0.87,
+"se": 2.01,
+"area": 396249957.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.3576,
+0.995,
+0.4479
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"65 46 41.70",
+"58 11 27.44",
+"56 1 49.99"
+]
+},
+{
+"id": "44",
+"v": [
+"Amöneburg",
+"Dünsberg",
+"Hohelohr"
+],
+"ang": [
+"139 4 38.13",
+"19 23 46.46 ..",
+"21 31 37.63"
+],
+"raw": null,
+"obs": null,
+"se": 1.27,
+"area": 251387094.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.4826,
+0.995,
+0.5729
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"139 4 38.13",
+"19 23 46.46",
+"21 31 37.63"
+]
+},
+{
+"id": "45",
+"v": [
+"Amöneburg",
+"Hasserod",
+"Hohelohr"
+],
+"ang": [
+"73 17 56.44",
+"48 35 15.96",
+"58 6 52.83"
+],
+"raw": 5.23,
+"obs": 5.23,
+"se": 1.87,
+"area": 376660122.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.6053,
+0.995,
+0.6968
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"73 17 56.44",
+"48 35 15.96",
+"58 6 52.83"
+]
+},
+{
+"id": "46",
+"v": [
+"Hohelohr",
+"Dünsberg",
+"Hasserod"
+],
+"ang": [
+"36 35 15.20",
+"38 47 42.63 ..",
+"104 37 5.94"
+],
+"raw": null,
+"obs": null,
+"se": 2.64,
+"area": 521522985.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.728,
+0.995,
+0.8183
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"36 35 15.20",
+"38 47 42.63",
+"104 37 5.94"
+]
+},
+{
+"id": "47",
+"v": [
+"Hohelohr",
+"Hasserod",
+"Homberg"
+],
+"ang": [
+"35 25 26.60",
+"48 17 1.08",
+"96 17 34.79"
+],
+"raw": 2.47,
+"obs": 2.47,
+"se": 1.23,
+"area": 246602326.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 189",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p189.webp",
+"box": [
+[
+0.05,
+0.8495,
+0.995,
+0.9416
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"35 25 26.60",
+"48 17 1.08",
+"96 17 34.79"
+]
+},
+{
+"id": "48",
+"v": [
+"Hohelohr",
+"Homberg",
+"Weidelsberg"
+],
+"ang": [
+"88 30 57.11",
+"49 37 23.16",
+"41 51 39.24 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.85,
+"area": 364615521.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.1019,
+0.995,
+0.1933
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"88 30 57.11",
+"49 37 23.16",
+"41 51 39.24"
+]
+},
+{
+"id": "49",
+"v": [
+"Desenberg",
+"Hercules",
+"Hohelohr"
+],
+"ang": [
+"46 50 28.49",
+"107 34 58.16 ..",
+"25 34 35.10"
+],
+"raw": null,
+"obs": null,
+"se": 2.47,
+"area": 487103076.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.2269,
+0.995,
+0.3183
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"46 50 28.49",
+"107 34 58.16",
+"25 34 35.10"
+]
+},
+{
+"id": "50",
+"v": [
+"Desenberg",
+"Weidelsberg",
+"Hohelohr"
+],
+"ang": [
+"4 47 10.51",
+"170 58 0.67 ..",
+"4 14 48.51"
+],
+"raw": null,
+"obs": null,
+"se": 0.3,
+"area": 58030610.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.3519,
+0.995,
+0.4427
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"4 47 10.51",
+"170 58 0.67",
+"4 14 48.51"
+]
+},
+{
+"id": "51",
+"v": [
+"Desenberg",
+"Deisselberg",
+"Hercules"
+],
+"ang": [
+"92 32 53.10",
+"56 31 42.60",
+"30 55 26.84 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.94,
+"area": 186122471.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.4769,
+0.995,
+0.5671
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"92 32 53.10",
+"56 31 42.60",
+"30 55 26.84"
+]
+},
+{
+"id": "52",
+"v": [
+"Desenberg",
+"Stauffenberg",
+"Hercules"
+],
+"ang": [
+"58 31 24.59",
+"59 26 28.32",
+"62 2 8.44 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.34,
+"area": 264538859.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.6019,
+0.995,
+0.6916
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"58 31 24.59",
+"59 26 28.32",
+"62 2 8.44"
+]
+},
+{
+"id": "53",
+"v": [
+"Stauffenberg",
+"Hercules",
+"Deisselberg"
+],
+"ang": [
+"93 13 59.28",
+"31 6 41.58 ..",
+"55 39 18.75"
+],
+"raw": null,
+"obs": null,
+"se": 0.94,
+"area": 185343508.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.7234,
+0.995,
+0.8131
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "Hercules is placed at 0° 32′ 58.173″ west of Göttingen. The page prints 0° 22′ (p. 202), which does not fit the printed sides and angles.",
+"printed": [
+"93 13 59.28",
+"31 6 41.58",
+"55 39 18.75"
+]
+},
+{
+"id": "54",
+"v": [
+"Desenberg",
+"Deisselberg",
+"Langeberg"
+],
+"ang": [
+"15 52 33.20",
+"142 22 4.58",
+"21 45 23.11 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.26,
+"area": 51722282.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 190",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p190.webp",
+"box": [
+[
+0.05,
+0.8455,
+0.995,
+0.9346
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"15 52 33.20",
+"142 22 4.58",
+"21 45 23.11"
+]
+},
+{
+"id": "55",
+"v": [
+"Desenberg",
+"Deisselberg",
+"Stauffenberg"
+],
+"ang": [
+"34 1 28.51",
+"112 11 1.35",
+"33 47 30.96"
+],
+"raw": 0.82,
+"obs": 0.82,
+"se": 0.56,
+"area": 106927119.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.1105,
+0.995,
+0.2025
+]
+],
+"src": "P",
+"how": "The three measured angles are printed (column \"Gemessen\"). Observed excess = their sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"34 1 28.51",
+"112 11 1.35",
+"33 47 30.96"
+]
+},
+{
+"id": "56",
+"v": [
+"Desenberg",
+"Langeberg",
+"Stauffenberg"
+],
+"ang": [
+"18 8 55.31",
+"82 49 51.73 ..",
+"79 1 13.38"
+],
+"raw": null,
+"obs": null,
+"se": 0.5,
+"area": 98052510.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.235,
+0.995,
+0.327
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"18 8 55.31",
+"82 49 51.73",
+"79 1 13.38"
+]
+},
+{
+"id": "57",
+"v": [
+"Stauffenberg",
+"Deisselberg",
+"Langeberg"
+],
+"ang": [
+"45 13 42.42",
+"30 11 3.23",
+"104 35 14.86 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.22,
+"area": 42847673.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.3611,
+0.995,
+0.4514
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"45 13 42.42",
+"30 11 3.23",
+"104 35 14.86"
+]
+},
+{
+"id": "58",
+"v": [
+"Taufstein",
+"Dünsberg",
+"Frauenberg"
+],
+"ang": [
+"22 7 39.77",
+"56 22 5.72",
+"101 30 18.18 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.94,
+"area": 382586931.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.6082,
+0.995,
+0.7002
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"22 7 39.77",
+"56 22 5.72",
+"101 30 18.18"
+]
+},
+{
+"id": "59",
+"v": [
+"Dünsberg",
+"Hasserod",
+"Frauenberg"
+],
+"ang": [
+"53 18 59.65",
+"35 56 7.96",
+"90 44 52.80 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.22,
+"area": 241337226.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.7297,
+0.995,
+0.82
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"53 18 59.65",
+"35 56 7.96",
+"90 44 52.80"
+]
+},
+{
+"id": "60",
+"v": [
+"Hasserod",
+"Amöneburg",
+"Frauenberg"
+],
+"ang": [
+"20 5 42.03",
+"57 2 35.25",
+"102 51 42.95 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.67,
+"area": 131657353.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 191",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p191.webp",
+"box": [
+[
+0.05,
+0.8513,
+0.995,
+0.9416
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"20 5 42.03",
+"57 2 35.25",
+"102 51 42.95"
+]
+},
+{
+"id": "61",
+"v": [
+"Amöneburg",
+"Taufstein",
+"Frauenberg"
+],
+"ang": [
+"100 42 49.41",
+"14 24 2.50",
+"64 53 6.10 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.0,
+"area": 197802538.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.1036,
+0.995,
+0.1939
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"100 42 49.41",
+"14 24 2.50",
+"64 53 6.10"
+]
+},
+{
+"id": "62",
+"v": [
+"Amöneburg",
+"Dünsberg",
+"Frauenberg"
+],
+"ang": [
+"8 44 6.45",
+"4 52 27.79",
+"166 23 24.25 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.12,
+"area": 23255376.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.228,
+0.995,
+0.3183
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"8 44 6.45",
+"4 52 27.79",
+"166 23 24.25"
+]
+},
+{
+"id": "63",
+"v": [
+"Inselsberg",
+"Meisner",
+"Aalheimer"
+],
+"ang": [
+"22 24 9.16",
+"68 27 7.60",
+"89 8 47.94 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.21,
+"area": 632751983.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.3536,
+0.995,
+0.4439
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"22 24 9.16",
+"68 27 7.60",
+"89 8 47.94"
+]
+},
+{
+"id": "64",
+"v": [
+"Meisner",
+"Knill",
+"Aalheimer"
+],
+"ang": [
+"19 8 58.34",
+"16 59 60.09",
+"143 51 2.39 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.87,
+"area": 171608333.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.478,
+0.995,
+0.5683
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"19 8 58.34",
+"16 59 60.09",
+"143 51 2.39"
+]
+},
+{
+"id": "65",
+"v": [
+"Knill",
+"Inselsberg",
+"Aalheimer"
+],
+"ang": [
+"36 57 16.38",
+"16 2 34.47",
+"127 0 9.71 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.87,
+"area": 567016765.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.6024,
+0.995,
+0.6927
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"36 57 16.38",
+"16 2 34.47",
+"127 0 9.71"
+]
+},
+{
+"id": "66",
+"v": [
+"Dünsberg",
+"Hasserod",
+"Wehrshauser Höhe"
+],
+"ang": [
+"33 16 58.91",
+"37 51 24.59",
+"108 51 37.28 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.92,
+"area": 182475877.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.724,
+0.995,
+0.8142
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"33 16 58.91",
+"37 51 24.59",
+"108 51 37.28"
+]
+},
+{
+"id": "67",
+"v": [
+"Hasserod",
+"Amöneburg",
+"Wehrshauser Höhe"
+],
+"ang": [
+"18 10 25.39",
+"25 24 11.23",
+"136 25 22.78 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.44,
+"area": 86420180.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 192",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p192.webp",
+"box": [
+[
+0.05,
+0.8455,
+0.995,
+0.9369
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"18 10 25.39",
+"25 24 11.23",
+"136 25 22.78"
+]
+},
+{
+"id": "68",
+"v": [
+"Amöneburg",
+"Dünsberg",
+"Wehrshauser Höhe"
+],
+"ang": [
+"40 22 30.47",
+"24 54 28.53",
+"114 42 59.94 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.65,
+"area": 127353899.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.1105,
+0.995,
+0.2025
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"40 22 30.47",
+"24 54 28.53",
+"114 42 59.94"
+]
+},
+{
+"id": "69",
+"v": [
+"Johannisberg",
+"Taufstein",
+"Wachenbuchen"
+],
+"ang": [
+"95 23 37.72",
+"27 33 16.62",
+"57 3 5.61 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.23,
+"area": 440323975.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.235,
+0.995,
+0.327
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"95 23 37.72",
+"27 33 16.62",
+"57 3 5.61"
+]
+},
+{
+"id": "70",
+"v": [
+"Taufstein",
+"Orber-Reisig",
+"Wachenbuchen"
+],
+"ang": [
+"53 37 20.00",
+"75 42 20.47",
+"50 40 23.26 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.68,
+"area": 725769318.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.3594,
+0.995,
+0.4514
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"53 37 20.00",
+"75 42 20.47",
+"50 40 23.26"
+]
+},
+{
+"id": "71",
+"v": [
+"Orber-Reisig",
+"Johannisberg",
+"Wachenbuchen"
+],
+"ang": [
+"24 28 34.14",
+"47 48 0.58",
+"107 43 28.86 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.1,
+"area": 415265863.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.4838,
+0.995,
+0.5752
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"24 28 34.14",
+"47 48 0.58",
+"107 43 28.86"
+]
+},
+{
+"id": "72",
+"v": [
+"Berger Warte",
+"Johannisberg",
+"Ronneburg"
+],
+"ang": [
+"71 3 4.99",
+"57 27 31.26",
+"51 29 28.88 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.35,
+"area": 266179775.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.5966,
+0.995,
+0.6858
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"71 3 4.99",
+"57 27 31.26",
+"51 29 28.88"
+]
+},
+{
+"id": "73",
+"v": [
+"Johannisberg",
+"Taufstein",
+"Ronneburg"
+],
+"ang": [
+"55 41 7.56",
+"42 59 7.08",
+"81 19 43.77 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.32,
+"area": 457043141.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.7049,
+0.995,
+0.7957
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"55 41 7.56",
+"42 59 7.08",
+"81 19 43.77"
+]
+},
+{
+"id": "74",
+"v": [
+"Taufstein",
+"Berger Warte",
+"Ronneburg"
+],
+"ang": [
+"19 47 10.08",
+"27 23 38.56",
+"132 49 12.64 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.53,
+"area": 302252735.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 193",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p193.webp",
+"box": [
+[
+0.05,
+0.8148,
+0.995,
+0.9068
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "The angle at Taufstein comes from the provisional observations (p. 174).",
+"printed": [
+"19 47 10.08",
+"27 23 38.56",
+"132 49 12.64"
+]
+},
+{
+"id": "75",
+"v": [
+"Orber-Reisig",
+"Taufstein",
+"Frauenstein"
+],
+"ang": [
+"61 24 47.34",
+"48 46 4.89",
+"69 49 12.50 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.56,
+"area": 506258171.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.1979
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"61 24 47.34",
+"48 46 4.89",
+"69 49 12.50"
+]
+},
+{
+"id": "76",
+"v": [
+"Taufstein",
+"Milseburg",
+"Frauenstein"
+],
+"ang": [
+"29 18 6.80",
+"47 26 40.09",
+"103 15 14.05 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.06,
+"area": 407271599.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.2321,
+0.995,
+0.3223
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"29 18 6.80",
+"47 26 40.09",
+"103 15 14.05"
+]
+},
+{
+"id": "77",
+"v": [
+"Milseburg",
+"Orber-Reisig",
+"Frauenstein"
+],
+"ang": [
+"3 54 3.23",
+"3 1 29.02",
+"173 4 26.57 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.22,
+"area": 43212444.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.3576,
+0.995,
+0.4485
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"3 54 3.23",
+"3 1 29.02",
+"173 4 26.57"
+]
+},
+{
+"id": "78",
+"v": [
+"Taufstein",
+"Milseburg",
+"Herzberg"
+],
+"ang": [
+"56 56 22.87",
+"42 33 16.60",
+"80 30 25.57 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.2,
+"area": 631906332.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.4821,
+0.995,
+0.5723
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"56 56 22.87",
+"42 33 16.60",
+"80 30 25.57"
+]
+},
+{
+"id": "79",
+"v": [
+"Milseburg",
+"Inselsberg",
+"Herzberg"
+],
+"ang": [
+"100 23 14.59",
+"33 13 59.69",
+"46 22 51.80 .."
+],
+"raw": null,
+"obs": null,
+"se": 5.22,
+"area": 1031623582.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.6071,
+0.995,
+0.6973
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"100 23 14.59",
+"33 13 59.69",
+"46 22 51.80"
+]
+},
+{
+"id": "80",
+"v": [
+"Taufstein",
+"Milseburg",
+"Stoppelsberg"
+],
+"ang": [
+"34 42 10.23",
+"62 22 38.87",
+"82 55 17.04 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.83,
+"area": 558928629.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.7286,
+0.995,
+0.8183
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"34 42 10.23",
+"62 22 38.87",
+"82 55 17.04"
+]
+},
+{
+"id": "81",
+"v": [
+"Milseburg",
+"Inselsberg",
+"Stoppelsberg"
+],
+"ang": [
+"80 33 52.32",
+"28 49 24.80",
+"70 36 45.47 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.54,
+"area": 698507304.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 194",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p194.webp",
+"box": [
+[
+0.05,
+0.8501,
+0.995,
+0.9404
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"80 33 52.32",
+"28 49 24.80",
+"70 36 45.47"
+]
+},
+{
+"id": "82",
+"v": [
+"Taufstein",
+"Milseburg",
+"Wieselsberg"
+],
+"ang": [
+"26 12 12.99",
+"74 8 50.54",
+"79 39 1.56 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.41,
+"area": 474798782.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.1076,
+0.995,
+0.1979
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"26 12 12.99",
+"74 8 50.54",
+"79 39 1.56"
+]
+},
+{
+"id": "83",
+"v": [
+"Milseburg",
+"Inselsberg",
+"Wieselsberg"
+],
+"ang": [
+"68 47 40.65",
+"23 33 1.43",
+"87 39 20.63 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.61,
+"area": 516502479.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.2309,
+0.995,
+0.3212
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"68 47 40.65",
+"23 33 1.43",
+"87 39 20.63"
+]
+},
+{
+"id": "84",
+"v": [
+"Taufstein",
+"Milseburg",
+"Soisberg"
+],
+"ang": [
+"29 42 36.99",
+"91 15 55.76",
+"59 1 34.66 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.22,
+"area": 635454972.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.3553,
+0.995,
+0.4456
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"29 42 36.99",
+"91 15 55.76",
+"59 1 34.66"
+]
+},
+{
+"id": "85",
+"v": [
+"Milseburg",
+"Inselsberg",
+"Soisberg"
+],
+"ang": [
+"51 40 35.43",
+"30 41 26.19",
+"97 38 0.57 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.84,
+"area": 559712859.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.4797,
+0.995,
+0.57
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"51 40 35.43",
+"30 41 26.19",
+"97 38 0.57"
+]
+},
+{
+"id": "86",
+"v": [
+"Dünsberg",
+"Wehrshauser Höhe",
+"Marburg"
+],
+"ang": [
+"5 34 9.78",
+"120 31 56.46",
+"53 53 57.18 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.11,
+"area": 22306549.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.6042,
+0.995,
+0.6956
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"5 34 9.78",
+"120 31 56.46",
+"53 53 57.18"
+]
+},
+{
+"id": "87",
+"v": [
+"Dünsberg",
+"Frauenberg",
+"Marburg"
+],
+"ang": [
+"14 27 50.96",
+"115 32 5.05",
+"50 0 0.29 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.26,
+"area": 51968333.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.7257,
+0.995,
+0.8171
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"14 27 50.96",
+"115 32 5.05",
+"50 0 0.29"
+]
+},
+{
+"id": "88",
+"v": [
+"Meisner",
+"Knill",
+"Kassel"
+],
+"ang": [
+"70 46 51.92",
+"34 15 5.94",
+"74 58 4.85 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.94,
+"area": 580831620.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 195",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p195.webp",
+"box": [
+[
+0.05,
+0.8484,
+0.995,
+0.9398
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"70 46 51.92",
+"34 15 5.94",
+"74 58 4.85"
+]
+},
+{
+"id": "89",
+"v": [
+"Milseburg",
+"Inselsberg",
+"Gehülfersberg"
+],
+"ang": [
+"52 6 50.62",
+"21 24 56.07",
+"106 28 16.58 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.11,
+"area": 416319640.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 196",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p196.webp",
+"box": [
+[
+0.05,
+0.1036,
+0.995,
+0.195
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"52 6 50.62",
+"21 24 56.07",
+"106 28 16.58"
+]
+},
+{
+"id": "90",
+"v": [
+"Berger Warte",
+"Taufstein",
+"Feldberg"
+],
+"ang": [
+"109 41 39.96",
+"18 33 45.34",
+"51 44 37.38 .."
+],
+"raw": null,
+"obs": null,
+"se": 2.75,
+"area": 543298737.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 196",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p196.webp",
+"box": [
+[
+0.05,
+0.2292,
+0.995,
+0.3212
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "The angle at Taufstein comes from the provisional observations (p. 174).",
+"printed": [
+"109 41 39.96",
+"18 33 45.34",
+"51 44 37.38"
+]
+},
+{
+"id": "91",
+"v": [
+"Berger Warte",
+"Taufstein",
+"Hanau"
+],
+"ang": [
+"58 34 52.89",
+"13 30 51.96",
+"107 54 16.73 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.51,
+"area": 298313104.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 196",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p196.webp",
+"box": [
+[
+0.05,
+0.3536,
+0.995,
+0.4456
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "The angle at Taufstein comes from the provisional observations (p. 174).",
+"printed": [
+"58 34 52.89",
+"13 30 51.96",
+"107 54 16.73"
+]
+},
+{
+"id": "92",
+"v": [
+"Johannisberg",
+"Orber-Reisig",
+"Frankfurt"
+],
+"ang": [
+"73 40 3.74",
+"32 33 53.40",
+"73 46 7.23 .."
+],
+"raw": null,
+"obs": null,
+"se": 3.49,
+"area": 693332745.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 196",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p196.webp",
+"box": [
+[
+0.05,
+0.478,
+0.995,
+0.57
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"73 40 3.74",
+"32 33 53.40",
+"73 46 7.23"
+]
+},
+{
+"id": "93",
+"v": [
+"Johannisberg",
+"Berger Warte",
+"Naumburg"
+],
+"ang": [
+"34 27 29.89",
+"41 9 4.56",
+"104 23 26.02 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.51,
+"area": 100417126.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 196",
+"apa": "Gerling, C. L. (1839). Beiträge zur Geographie Kurhessens und der umliegenden Gegenden, aus der kurhessischen Triangulirung der Jahre 1822 bis 1837. Cassel: Krieger.",
+"img": "germany_kurhessen_gerling_1839/p196.webp",
+"box": [
+[
+0.05,
+0.6024,
+0.995,
+0.6956
+]
+],
+"src": "P",
+"how": "The page prints the third angle in brackets. It was computed from the other two and the spherical excess.",
+"pc": null,
+"note": "",
+"printed": [
+"34 27 29.89",
+"41 9 4.56",
+"104 23 26.02"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Feldberg",
+"lat": 50.233112,
+"lon": 8.457172
+},
+{
+"name": "Hasserod",
+"lat": 50.939051,
+"lon": 8.561892
+},
+{
+"name": "Dünsberg",
+"lat": 50.651371,
+"lon": 8.580275
+},
+{
+"name": "Homberg",
+"lat": 51.099228,
+"lon": 8.679336
+},
+{
+"name": "Frankfurt",
+"lat": 50.111691,
+"lon": 8.684893
+},
+{
+"name": "Johannisberg",
+"lat": 50.366169,
+"lon": 8.727117
+},
+{
+"name": "Wehrshauser Höhe",
+"lat": 50.811368,
+"lon": 8.731936
+},
+{
+"name": "Berger Warte",
+"lat": 50.160767,
+"lon": 8.738434
+},
+{
+"name": "Marburg",
+"lat": 50.811145,
+"lon": 8.767328
+},
+{
+"name": "Frauenberg",
+"lat": 50.757523,
+"lon": 8.787336
+},
+{
+"name": "Wachenbuchen",
+"lat": 50.179277,
+"lon": 8.831745
+},
+{
+"name": "Naumburg",
+"lat": 50.253835,
+"lon": 8.856618
+},
+{
+"name": "Hanau",
+"lat": 50.139722,
+"lon": 8.918859
+},
+{
+"name": "Amöneburg",
+"lat": 50.79774,
+"lon": 8.922305
+},
+{
+"name": "Hohelohr",
+"lat": 51.02635,
+"lon": 9.020962
+},
+{
+"name": "Ronneburg",
+"lat": 50.239553,
+"lon": 9.060828
+},
+{
+"name": "Weidelsberg",
+"lat": 51.273915,
+"lon": 9.144326
+},
+{
+"name": "Desenberg",
+"lat": 51.501708,
+"lon": 9.198327
+},
+{
+"name": "Taufstein",
+"lat": 50.518239,
+"lon": 9.238411
+},
+{
+"name": "Deisselberg",
+"lat": 51.581914,
+"lon": 9.374876
+},
+{
+"name": "Orber-Reisig",
+"lat": 50.19018,
+"lon": 9.38446
+},
+{
+"name": "Knill",
+"lat": 50.917671,
+"lon": 9.422155
+},
+{
+"name": "Herzberg",
+"lat": 50.770803,
+"lon": 9.459704
+},
+{
+"name": "Kassel",
+"lat": 51.318475,
+"lon": 9.501048
+},
+{
+"name": "Langeberg",
+"lat": 51.578953,
+"lon": 9.536153
+},
+{
+"name": "Hercules",
+"lat": 51.317389,
+"lon": 9.393567
+},
+{
+"name": "Stauffenberg",
+"lat": 51.509538,
+"lon": 9.5615
+},
+{
+"name": "Frauenstein",
+"lat": 50.381101,
+"lon": 9.689699
+},
+{
+"name": "Stoppelsberg",
+"lat": 50.752832,
+"lon": 9.701382
+},
+{
+"name": "Aalheimer",
+"lat": 51.038023,
+"lon": 9.73209
+},
+{
+"name": "Hohenhagen",
+"lat": 51.475344,
+"lon": 9.763856
+},
+{
+"name": "Wieselsberg",
+"lat": 50.724464,
+"lon": 9.799678
+},
+{
+"name": "Meisner",
+"lat": 51.227276,
+"lon": 9.856212
+},
+{
+"name": "Soisberg",
+"lat": 50.789489,
+"lon": 9.883466
+},
+{
+"name": "Gehülfersberg",
+"lat": 50.725958,
+"lon": 9.885249
+},
+{
+"name": "Milseburg",
+"lat": 50.545956,
+"lon": 9.898556
+},
+{
+"name": "Göttingen",
+"lat": 51.530008,
+"lon": 9.94306
+},
+{
+"name": "Inselsberg",
+"lat": 50.852404,
+"lon": 10.466472
+},
+{
+"name": "Brocken",
+"lat": 51.80051,
+"lon": 10.616125
+},
+{
+"name": "Hils",
+"lat": 51.898051,
+"lon": 9.83163
+},
+{
+"name": "Meridian mark",
+"lat": 51.575086,
+"lon": 9.943062
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "First-class points",
+"vertices": [
+"Hohenhagen",
+"Meridian mark",
+"Göttingen"
+],
+"angles_printed": [
+"15 41 35.24",
+"48 19 36.03",
+"115 58 47.45"
+],
+"corrections_printed": [
+"+0.32",
+"+0.77",
+"+0.36"
+],
+"spherical_excess_printed": "0.17",
+"sides_m": {
+"Hohenhagen-Meridian mark": 16664.83,
+"Hohenhagen-Göttingen": 13847.08,
+"Meridian mark-Göttingen": 5014.3
+},
+"page": "p. 183"
+},
+{
+"no": "2",
+"section": "First-class points",
+"vertices": [
+"Hohenhagen",
+"Hils",
+"Meridian mark"
+],
+"angles_printed": [
+"42 31 25.66",
+"17 51 7.70",
+"119 37 29.29"
+],
+"corrections_printed": [
+"-0.65",
+"-0.28",
+"-0.33"
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"Hohenhagen-Hils": 47255.11,
+"Hohenhagen-Meridian mark": 16664.83,
+"Hils-Meridian mark": 36742.21
+},
+"page": "p. 183"
+},
+{
+"no": "3",
+"section": "First-class points",
+"vertices": [
+"Hohenhagen",
+"Hils",
+"Brocken"
+],
+"angles_printed": [
+"52 29 10.84",
+"84 40 26.87",
+"42 50 30.68"
+],
+"corrections_printed": [
+"-0.70",
+"-0.62",
+"-0.46"
+],
+"spherical_excess_printed": "6.61",
+"sides_m": {
+"Hohenhagen-Hils": 47255.11,
+"Hohenhagen-Brocken": 69196.0,
+"Hils-Brocken": 55124.3
+},
+"page": "p. 183"
+},
+{
+"no": "4",
+"section": "First-class points",
+"vertices": [
+"Hohenhagen",
+"Brocken",
+"Inselsberg"
+],
+"angles_printed": [
+"86 13 58.43",
+"53 6 45.63",
+"40 39 30.14"
+],
+"corrections_printed": [
+"+0.09",
+"+0.45",
+"+0.13"
+],
+"spherical_excess_printed": "14.87",
+"sides_m": {
+"Hohenhagen-Brocken": 69196.0,
+"Hohenhagen-Inselsberg": 84943.6,
+"Brocken-Inselsberg": 105975.84
+},
+"page": "p. 183"
+},
+{
+"no": "5",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Hohenhagen",
+"Brocken"
+],
+"angles_printed": [
+"(52 23 3.11)",
+"108 41 25.28",
+"18 55 35.41"
+],
+"corrections_printed": [
+"—",
+"+1.29",
+"-0.39"
+],
+"spherical_excess_printed": "4.70",
+"sides_m": {
+"Meisner-Hohenhagen": 28333.51,
+"Meisner-Brocken": 82749.08,
+"Hohenhagen-Brocken": 69196.0
+},
+"page": "p. 183"
+},
+{
+"no": "6",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Hohenhagen",
+"Göttingen"
+],
+"angles_printed": [
+"23 13 47.44",
+"102 57 35.22",
+"53 48 35.54"
+],
+"corrections_printed": [
+"+1.37",
+"+0.93",
+"+0.50"
+],
+"spherical_excess_printed": "1.00",
+"sides_m": {
+"Meisner-Hohenhagen": 28333.51,
+"Meisner-Göttingen": 34212.69,
+"Hohenhagen-Göttingen": 13847.08
+},
+"page": "p. 184"
+},
+{
+"no": "7",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Hohenhagen",
+"Inselsberg"
+],
+"angles_printed": [
+"147 6 18.79",
+"22 27 26.85",
+"10 26 13.53"
+],
+"corrections_printed": [
+"+1.86",
+"+1.21",
+"+0.08"
+],
+"spherical_excess_printed": "2.32",
+"sides_m": {
+"Meisner-Hohenhagen": 28333.51,
+"Meisner-Inselsberg": 59747.32,
+"Hohenhagen-Inselsberg": 84943.6
+},
+"page": "p. 184"
+},
+{
+"no": "8",
+"section": "First-class points",
+"vertices": [
+"Stauffenberg",
+"Hohenhagen",
+"Meisner"
+],
+"angles_printed": [
+"41 39 2.27",
+"(118 23 5.97)",
+"19 57 52.79"
+],
+"corrections_printed": [
+"+0.50",
+"—",
+"-0.61"
+],
+"spherical_excess_printed": "0.92",
+"sides_m": {
+"Stauffenberg-Hohenhagen": 14556.53,
+"Stauffenberg-Meisner": 37507.59,
+"Hohenhagen-Meisner": 28333.51
+},
+"page": "p. 184"
+},
+{
+"no": "9",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Brocken",
+"Inselsberg"
+],
+"angles_printed": [
+"(94 43 17.53)",
+"34 11 10.22",
+"51 5 43.68"
+],
+"corrections_printed": [
+"—",
+"+0.84",
+"+0.21"
+],
+"spherical_excess_printed": "12.48",
+"sides_m": {
+"Meisner-Brocken": 82749.08,
+"Meisner-Inselsberg": 59747.32,
+"Brocken-Inselsberg": 105975.84
+},
+"page": "p. 184"
+},
+{
+"no": "10",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Inselsberg",
+"Milseburg"
+],
+"angles_printed": [
+"43 42 48.53",
+"84 37 37.93",
+"51 39 43.23"
+],
+"corrections_printed": [
+"-1.25",
+"-1.13",
+"+0.60"
+],
+"spherical_excess_printed": "7.91",
+"sides_m": {
+"Meisner-Inselsberg": 59747.32,
+"Meisner-Milseburg": 75838.67,
+"Inselsberg-Milseburg": 52638.84
+},
+"page": "p. 184"
+},
+{
+"no": "11",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Inselsberg",
+"Knill"
+],
+"angles_printed": [
+"87 36 5.94",
+"38 26 43.63",
+"53 57 16.47"
+],
+"corrections_printed": [
+"-1.01",
+"+2.10",
+"-0.22"
+],
+"spherical_excess_printed": "6.91",
+"sides_m": {
+"Meisner-Inselsberg": 59747.32,
+"Meisner-Knill": 45945.59,
+"Inselsberg-Knill": 73830.24
+},
+"page": "p. 184"
+},
+{
+"no": "12",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Inselsberg",
+"Hercules"
+],
+"angles_printed": [
+"153 24 45.35",
+"9 32 41.76",
+"(17 2 38.36)"
+],
+"corrections_printed": [
+"-1.36",
+"-1.82",
+"—"
+],
+"spherical_excess_printed": "2.29",
+"sides_m": {
+"Meisner-Inselsberg": 59747.32,
+"Meisner-Hercules": 33799.2,
+"Inselsberg-Hercules": 91235.07
+},
+"page": "p. 184"
+},
+{
+"no": "13",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Milseburg",
+"Knill"
+],
+"angles_printed": [
+"43 53 17.41",
+"36 42 17.47",
+"99 24 30.98"
+],
+"corrections_printed": [
+"+0.24",
+"-0.25",
+"+0.25"
+],
+"spherical_excess_printed": "6.10",
+"sides_m": {
+"Meisner-Milseburg": 75838.67,
+"Meisner-Knill": 45945.59,
+"Milseburg-Knill": 53291.76
+},
+"page": "p. 185"
+},
+{
+"no": "14",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Amöneburg"
+],
+"angles_printed": [
+"12 38 46.01",
+"151 50 60.62",
+"(15 30 14.22)"
+],
+"corrections_printed": [
+"+0.86",
+"+0.36",
+"—"
+],
+"spherical_excess_printed": "2.07",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Amöneburg": 81092.76,
+"Knill-Amöneburg": 37631.05
+},
+"page": "p. 185"
+},
+{
+"no": "15",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Hohelohr"
+],
+"angles_printed": [
+"27 46 59.63",
+"107 54 18.01",
+"44 18 48.22"
+],
+"corrections_printed": [
+"-0.57",
+"+0.12",
+"-1.97"
+],
+"spherical_excess_printed": "3.44",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Hohelohr": 62585.41,
+"Knill-Hohelohr": 30657.1
+},
+"page": "p. 185"
+},
+{
+"no": "16",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Weidelsberg"
+],
+"angles_printed": [
+"54 36 60.95",
+"67 19 43.86",
+"(58 3 19.31)"
+],
+"corrections_printed": [
+"+0.21",
+"+0.41",
+"—"
+],
+"spherical_excess_printed": "4.74",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Weidelsberg": 49961.8,
+"Knill-Weidelsberg": 44144.65
+},
+"page": "p. 185"
+},
+{
+"no": "17",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Hercules"
+],
+"angles_printed": [
+"65 48 39.40",
+"43 50 56.05",
+"(70 20 28.18)"
+],
+"corrections_printed": [
+"-0.34",
+"+0.30",
+"—"
+],
+"spherical_excess_printed": "3.59",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Hercules": 33799.2,
+"Knill-Hercules": 44505.57
+},
+"page": "p. 185"
+},
+{
+"no": "18",
+"section": "First-class points",
+"vertices": [
+"Stauffenberg",
+"Meisner",
+"Knill"
+],
+"angles_printed": [
+"41 44 48.47",
+"105 19 42.48",
+"(32 55 34.08)"
+],
+"corrections_printed": [
+"-0.58",
+"-0.24",
+"—"
+],
+"spherical_excess_printed": "4.21",
+"sides_m": {
+"Stauffenberg-Meisner": 37507.59,
+"Stauffenberg-Knill": 66550.06,
+"Meisner-Knill": 45945.59
+},
+"page": "p. 185"
+},
+{
+"no": "19",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Amöneburg",
+"Hohelohr"
+],
+"angles_printed": [
+"15 8 13.62",
+"(38 19 9.66)",
+"126 32 41.55"
+],
+"corrections_printed": [
+"-1.43",
+"—",
+"-0.04"
+],
+"spherical_excess_printed": "3.36",
+"sides_m": {
+"Meisner-Amöneburg": 81092.76,
+"Meisner-Hohelohr": 62585.41,
+"Amöneburg-Hohelohr": 26356.65
+},
+"page": "p. 185"
+},
+{
+"no": "20",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Meisner",
+"Hohelohr"
+],
+"angles_printed": [
+"69 49 20.42",
+"54 31 53.88",
+"55 38 50.43"
+],
+"corrections_printed": [
+"-0.49",
+"+0.81",
+"+2.06"
+],
+"spherical_excess_printed": "7.11",
+"sides_m": {
+"Desenberg-Meisner": 55047.92,
+"Desenberg-Hohelohr": 54304.61,
+"Meisner-Hohelohr": 62585.41
+},
+"page": "p. 186"
+},
+{
+"no": "21",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Hohelohr",
+"Weidelsberg"
+],
+"angles_printed": [
+"26 50 1.32",
+"51 24 1.92",
+"(101 45 59.16)"
+],
+"corrections_printed": [
+"+0.78",
+"+0.39",
+"—"
+],
+"spherical_excess_printed": "3.57",
+"sides_m": {
+"Meisner-Hohelohr": 62585.41,
+"Meisner-Weidelsberg": 49961.8,
+"Hohelohr-Weidelsberg": 28857.44
+},
+"page": "p. 186"
+},
+{
+"no": "22",
+"section": "First-class points",
+"vertices": [
+"Meisner",
+"Hohelohr",
+"Hercules"
+],
+"angles_printed": [
+"38 1 39.78",
+"30 4 15.33",
+"(111 54 6.90)"
+],
+"corrections_printed": [
+"+0.23",
+"+1.06",
+"—"
+],
+"spherical_excess_printed": "3.30",
+"sides_m": {
+"Meisner-Hohelohr": 62585.41,
+"Meisner-Hercules": 33799.2,
+"Hohelohr-Hercules": 41554.23
+},
+"page": "p. 186"
+},
+{
+"no": "23",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Meisner",
+"Weidelsberg"
+],
+"angles_printed": [
+"65 2 9.91",
+"27 41 52.56",
+"(87 15 60.16)"
+],
+"corrections_printed": [
+"+0.58",
+"+0.03",
+"—"
+],
+"spherical_excess_printed": "3.24",
+"sides_m": {
+"Desenberg-Meisner": 55047.92,
+"Desenberg-Weidelsberg": 25615.72,
+"Meisner-Weidelsberg": 49961.8
+},
+"page": "p. 186"
+},
+{
+"no": "24",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Meisner",
+"Hercules"
+],
+"angles_printed": [
+"22 58 51.92",
+"16 30 14.10",
+"(140 30 54.93)"
+],
+"corrections_printed": [
+"-0.19",
+"+0.58",
+"—"
+],
+"spherical_excess_printed": "1.34",
+"sides_m": {
+"Desenberg-Meisner": 55047.92,
+"Desenberg-Hercules": 24593.07,
+"Meisner-Hercules": 33799.2
+},
+"page": "p. 186"
+},
+{
+"no": "25",
+"section": "First-class points",
+"vertices": [
+"Stauffenberg",
+"Meisner",
+"Hercules"
+],
+"angles_printed": [
+"62 0 13.08",
+"39 31 3.08",
+"(78 28 46.46)"
+],
+"corrections_printed": [
+"-0.68",
+"+0.10",
+"—"
+],
+"spherical_excess_printed": "2.04",
+"sides_m": {
+"Stauffenberg-Meisner": 37507.59,
+"Stauffenberg-Hercules": 24357.27,
+"Meisner-Hercules": 33799.2
+},
+"page": "p. 186"
+},
+{
+"no": "26",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Stauffenberg",
+"Meisner"
+],
+"angles_printed": [
+"35 32 32.67",
+"121 26 41.40",
+"23 0 48.97"
+],
+"corrections_printed": [
+"-0.35",
+"-0.15",
+"-0.47"
+],
+"spherical_excess_printed": "2.07",
+"sides_m": {
+"Desenberg-Stauffenberg": 25225.12,
+"Desenberg-Meisner": 55047.92,
+"Stauffenberg-Meisner": 37507.59
+},
+"page": "p. 186"
+},
+{
+"no": "27",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Inselsberg",
+"Milseburg"
+],
+"angles_printed": [
+"45 27 14.51",
+"46 10 54.30",
+"88 21 60.70"
+],
+"corrections_printed": [
+"+0.47",
+"-3.22",
+"+0.35"
+],
+"spherical_excess_printed": "7.11",
+"sides_m": {
+"Knill-Inselsberg": 73830.24,
+"Knill-Milseburg": 53291.76,
+"Inselsberg-Milseburg": 52638.84
+},
+"page": "p. 187"
+},
+{
+"no": "28",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Milseburg",
+"Taufstein"
+],
+"angles_printed": [
+"55 39 31.99",
+"54 34 30.49",
+"69 46 4.83"
+],
+"corrections_printed": [
+"-0.43",
+"-1.90",
+"+0.18"
+],
+"spherical_excess_printed": "5.16",
+"sides_m": {
+"Knill-Milseburg": 53291.76,
+"Knill-Taufstein": 46281.31,
+"Milseburg-Taufstein": 46895.96
+},
+"page": "p. 187"
+},
+{
+"no": "29",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Taufstein",
+"Amöneburg"
+],
+"angles_printed": [
+"53 4 56.42",
+"51 47 54.55",
+"75 7 15.24"
+],
+"corrections_printed": [
+"-0.20",
+"-2.45",
+"-0.04"
+],
+"spherical_excess_printed": "3.52",
+"sides_m": {
+"Knill-Taufstein": 46281.31,
+"Knill-Amöneburg": 37631.05,
+"Taufstein-Amöneburg": 38285.51
+},
+"page": "p. 187"
+},
+{
+"no": "30",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Taufstein",
+"Hohelohr"
+],
+"angles_printed": [
+"97 1 39.02",
+"(31 18 21.98)",
+"51 40 2.16"
+],
+"corrections_printed": [
+"+0.05",
+"—",
+"+0.36"
+],
+"spherical_excess_printed": "3.57",
+"sides_m": {
+"Knill-Taufstein": 46281.31,
+"Knill-Hohelohr": 30657.1,
+"Taufstein-Hohelohr": 58557.72
+},
+"page": "p. 187"
+},
+{
+"no": "31",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Amöneburg",
+"Hohelohr"
+],
+"angles_printed": [
+"43 56 42.60",
+"53 49 23.66",
+"82 13 53.33"
+],
+"corrections_printed": [
+"+0.25",
+"+0.29",
+"+1.94"
+],
+"spherical_excess_printed": "2.07",
+"sides_m": {
+"Knill-Amöneburg": 37631.05,
+"Knill-Hohelohr": 30657.1,
+"Amöneburg-Hohelohr": 26356.65
+},
+"page": "p. 187"
+},
+{
+"no": "32",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Hohelohr",
+"Weidelsberg"
+],
+"angles_printed": [
+"40 34 34.16",
+"95 42 50.14",
+"(43 42 39.81)"
+],
+"corrections_printed": [
+"-0.29",
+"-1.59",
+"—"
+],
+"spherical_excess_printed": "2.23",
+"sides_m": {
+"Knill-Hohelohr": 30657.1,
+"Knill-Weidelsberg": 44144.65,
+"Hohelohr-Weidelsberg": 28857.44
+},
+"page": "p. 187"
+},
+{
+"no": "33",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Hohelohr",
+"Hercules"
+],
+"angles_printed": [
+"64 3 21.96",
+"74 23 3.55",
+"(41 33 38.69)"
+],
+"corrections_printed": [
+"-0.17",
+"-0.92",
+"—"
+],
+"spherical_excess_printed": "3.11",
+"sides_m": {
+"Knill-Hohelohr": 30657.1,
+"Knill-Hercules": 44505.57,
+"Hohelohr-Hercules": 41554.23
+},
+"page": "p. 187"
+},
+{
+"no": "34",
+"section": "First-class points",
+"vertices": [
+"Knill",
+"Hercules",
+"Inselsberg"
+],
+"angles_printed": [
+"97 48 12.52",
+"(53 17 49.85)",
+"28 53 61.88"
+],
+"corrections_printed": [
+"+0.08",
+"—",
+"+3.92"
+],
+"spherical_excess_printed": "8.25",
+"sides_m": {
+"Knill-Hercules": 44505.57,
+"Knill-Inselsberg": 73830.24,
+"Hercules-Inselsberg": 91235.07
+},
+"page": "p. 188"
+},
+{
+"no": "35",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Orber-Reisig"
+],
+"angles_printed": [
+"78 4 11.69",
+"43 32 36.86",
+"58 23 18.32"
+],
+"corrections_printed": [
+"-0.82",
+"+1.06",
+"-2.68"
+],
+"spherical_excess_printed": "4.43",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Orber-Reisig": 37936.19,
+"Milseburg-Orber-Reisig": 53877.82
+},
+"page": "p. 188"
+},
+{
+"no": "36",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Orber-Reisig",
+"Berger Warte"
+],
+"angles_printed": [
+"(57 58 40.93)",
+"77 57 54.03",
+"44 3 27.78"
+],
+"corrections_printed": [
+"—",
+"+1.72",
+"-0.11"
+],
+"spherical_excess_printed": "4.35",
+"sides_m": {
+"Taufstein-Orber-Reisig": 37936.19,
+"Taufstein-Berger Warte": 53355.71,
+"Orber-Reisig-Berger Warte": 46253.82
+},
+"page": "p. 188"
+},
+{
+"no": "37",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Orber-Reisig",
+"Johannisberg"
+],
+"angles_printed": [
+"81 10 36.62",
+"51 13 46.33",
+"47 35 37.14"
+],
+"corrections_printed": [
+"+1.33",
+"+2.48",
+"-0.10"
+],
+"spherical_excess_printed": "3.80",
+"sides_m": {
+"Taufstein-Orber-Reisig": 37936.19,
+"Taufstein-Johannisberg": 40057.49,
+"Orber-Reisig-Johannisberg": 50769.85
+},
+"page": "p. 188"
+},
+{
+"no": "38",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Berger Warte",
+"Johannisberg"
+],
+"angles_printed": [
+"(23 11 57.00)",
+"43 39 26.43",
+"113 8 38.81"
+],
+"corrections_printed": [
+"—",
+"+0.10",
+"-0.21"
+],
+"spherical_excess_printed": "2.13",
+"sides_m": {
+"Taufstein-Berger Warte": 53355.71,
+"Taufstein-Johannisberg": 40057.49,
+"Berger Warte-Johannisberg": 22857.74
+},
+"page": "p. 188"
+},
+{
+"no": "39",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Johannisberg",
+"Dünsberg"
+],
+"angles_printed": [
+"42 39 30.04",
+"82 56 52.68",
+"54 23 39.63"
+],
+"corrections_printed": [
+"-0.21",
+"+0.55",
+"+0.68"
+],
+"spherical_excess_printed": "3.37",
+"sides_m": {
+"Taufstein-Johannisberg": 40057.49,
+"Taufstein-Dünsberg": 48895.91,
+"Johannisberg-Dünsberg": 33385.44
+},
+"page": "p. 188"
+},
+{
+"no": "40",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Dünsberg",
+"Amöneburg"
+],
+"angles_printed": [
+"36 31 42.27",
+"51 29 37.94",
+"91 58 42.96"
+],
+"corrections_printed": [
+"+1.97",
+"-1.83",
+"-0.51"
+],
+"spherical_excess_printed": "2.80",
+"sides_m": {
+"Taufstein-Dünsberg": 48895.91,
+"Taufstein-Amöneburg": 38285.51,
+"Dünsberg-Amöneburg": 29121.45
+},
+"page": "p. 188"
+},
+{
+"no": "41",
+"section": "First-class points",
+"vertices": [
+"Taufstein",
+"Amöneburg",
+"Hohelohr"
+],
+"angles_printed": [
+"(20 29 30.09)",
+"128 56 38.90",
+"30 33 51.17"
+],
+"corrections_printed": [
+"—",
+"+0.25",
+"+1.58"
+],
+"spherical_excess_printed": "1.99",
+"sides_m": {
+"Taufstein-Amöneburg": 38285.51,
+"Taufstein-Hohelohr": 58557.72,
+"Amöneburg-Hohelohr": 26356.65
+},
+"page": "p. 189"
+},
+{
+"no": "42",
+"section": "First-class points",
+"vertices": [
+"Johannisberg",
+"Orber-Reisig",
+"Berger Warte"
+],
+"angles_printed": [
+"65 33 1.67",
+"26 44 7.70",
+"87 42 54.21"
+],
+"corrections_printed": [
+"-0.11",
+"-0.76",
+"-0.02"
+],
+"spherical_excess_printed": "2.69",
+"sides_m": {
+"Johannisberg-Orber-Reisig": 50769.85,
+"Johannisberg-Berger Warte": 22857.74,
+"Orber-Reisig-Berger Warte": 46253.82
+},
+"page": "p. 189"
+},
+{
+"no": "43",
+"section": "First-class points",
+"vertices": [
+"Amöneburg",
+"Dünsberg",
+"Hasserod"
+],
+"angles_printed": [
+"65 46 41.70",
+"58 11 27.44",
+"56 1 49.99"
+],
+"corrections_printed": [
+"+1.48",
+"+1.63",
+"-0.23"
+],
+"spherical_excess_printed": "2.01",
+"sides_m": {
+"Amöneburg-Dünsberg": 29121.45,
+"Amöneburg-Hasserod": 29840.54,
+"Dünsberg-Hasserod": 32023.04
+},
+"page": "p. 189"
+},
+{
+"no": "44",
+"section": "First-class points",
+"vertices": [
+"Amöneburg",
+"Dünsberg",
+"Hohelohr"
+],
+"angles_printed": [
+"139 4 38.13",
+"(19 23 46.46)",
+"21 31 37.63"
+],
+"corrections_printed": [
+"+0.27",
+"—",
+"-1.22"
+],
+"spherical_excess_printed": "1.27",
+"sides_m": {
+"Amöneburg-Dünsberg": 29121.45,
+"Amöneburg-Hohelohr": 26356.65,
+"Dünsberg-Hohelohr": 51986.57
+},
+"page": "p. 189"
+},
+{
+"no": "45",
+"section": "First-class points",
+"vertices": [
+"Amöneburg",
+"Hasserod",
+"Hohelohr"
+],
+"angles_printed": [
+"73 17 56.44",
+"48 35 15.96",
+"58 6 52.83"
+],
+"corrections_printed": [
+"-1.22",
+"-0.16",
+"-1.98"
+],
+"spherical_excess_printed": "1.87",
+"sides_m": {
+"Amöneburg-Hasserod": 29840.54,
+"Amöneburg-Hohelohr": 26356.65,
+"Hasserod-Hohelohr": 33661.16
+},
+"page": "p. 189"
+},
+{
+"no": "46",
+"section": "First-class points",
+"vertices": [
+"Hohelohr",
+"Dünsberg",
+"Hasserod"
+],
+"angles_printed": [
+"36 35 15.20",
+"(38 47 42.63)",
+"104 37 5.94"
+],
+"corrections_printed": [
+"-0.75",
+"—",
+"-0.38"
+],
+"spherical_excess_printed": "2.64",
+"sides_m": {
+"Hohelohr-Dünsberg": 51986.57,
+"Hohelohr-Hasserod": 33661.16,
+"Dünsberg-Hasserod": 32023.04
+},
+"page": "p. 189"
+},
+{
+"no": "47",
+"section": "First-class points",
+"vertices": [
+"Hohelohr",
+"Hasserod",
+"Homberg"
+],
+"angles_printed": [
+"35 25 26.60",
+"48 17 1.08",
+"96 17 34.79"
+],
+"corrections_printed": [
+"+0.19",
+"-0.30",
+"-1.13"
+],
+"spherical_excess_printed": "1.23",
+"sides_m": {
+"Hohelohr-Hasserod": 33661.16,
+"Hohelohr-Homberg": 25278.56,
+"Hasserod-Homberg": 19628.9
+},
+"page": "p. 189"
+},
+{
+"no": "48",
+"section": "First-class points",
+"vertices": [
+"Hohelohr",
+"Homberg",
+"Weidelsberg"
+],
+"angles_printed": [
+"88 30 57.11",
+"49 37 23.16",
+"(41 51 39.24)"
+],
+"corrections_printed": [
+"+1.43",
+"+0.91",
+"—"
+],
+"spherical_excess_printed": "1.85",
+"sides_m": {
+"Hohelohr-Homberg": 25278.56,
+"Hohelohr-Weidelsberg": 28857.44,
+"Homberg-Weidelsberg": 37867.87
+},
+"page": "p. 190"
+},
+{
+"no": "49",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Hercules",
+"Hohelohr"
+],
+"angles_printed": [
+"46 50 28.49",
+"(107 34 58.16)",
+"25 34 35.10"
+],
+"corrections_printed": [
+"-0.29",
+"—",
+"+1.01"
+],
+"spherical_excess_printed": "2.47",
+"sides_m": {
+"Desenberg-Hercules": 24593.07,
+"Desenberg-Hohelohr": 54304.61,
+"Hercules-Hohelohr": 41554.23
+},
+"page": "p. 190"
+},
+{
+"no": "50",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Weidelsberg",
+"Hohelohr"
+],
+"angles_printed": [
+"4 47 10.51",
+"(170 58 0.67)",
+"4 14 48.51"
+],
+"corrections_printed": [
+"-1.07",
+"—",
+"+1.68"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Desenberg-Weidelsberg": 25615.72,
+"Desenberg-Hohelohr": 54304.61,
+"Weidelsberg-Hohelohr": 28857.44
+},
+"page": "p. 190"
+},
+{
+"no": "51",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Deisselberg",
+"Hercules"
+],
+"angles_printed": [
+"92 32 53.10",
+"56 31 42.60",
+"(30 55 26.84)"
+],
+"corrections_printed": [
+"-0.38",
+"-1.22",
+"—"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Desenberg-Deisselberg": 15151.14,
+"Desenberg-Hercules": 24593.07,
+"Deisselberg-Hercules": 29453.41
+},
+"page": "p. 190"
+},
+{
+"no": "52",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Stauffenberg",
+"Hercules"
+],
+"angles_printed": [
+"58 31 24.59",
+"59 26 28.32",
+"(62 2 8.44)"
+],
+"corrections_printed": [
+"-0.54",
+"+0.53",
+"—"
+],
+"spherical_excess_printed": "1.34",
+"sides_m": {
+"Desenberg-Stauffenberg": 25225.12,
+"Desenberg-Hercules": 24593.07,
+"Stauffenberg-Hercules": 24357.27
+},
+"page": "p. 190"
+},
+{
+"no": "53",
+"section": "First-class points",
+"vertices": [
+"Stauffenberg",
+"Hercules",
+"Deisselberg"
+],
+"angles_printed": [
+"93 13 59.28",
+"(31 6 41.58)",
+"55 39 18.75"
+],
+"corrections_printed": [
+"+0.24",
+"—",
+"+1.09"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Stauffenberg-Hercules": 24357.27,
+"Stauffenberg-Deisselberg": 15243.0,
+"Hercules-Deisselberg": 29453.41
+},
+"page": "p. 190"
+},
+{
+"no": "54",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Deisselberg",
+"Langeberg"
+],
+"angles_printed": [
+"15 52 33.20",
+"142 22 4.58",
+"(21 45 23.11)"
+],
+"corrections_printed": [
+"-0.16",
+"-0.47",
+"—"
+],
+"spherical_excess_printed": "0.26",
+"sides_m": {
+"Desenberg-Deisselberg": 15151.14,
+"Desenberg-Langeberg": 24958.47,
+"Deisselberg-Langeberg": 11181.75
+},
+"page": "p. 190"
+},
+{
+"no": "55",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Deisselberg",
+"Stauffenberg"
+],
+"angles_printed": [
+"34 1 28.51",
+"112 11 1.35",
+"33 47 30.96"
+],
+"corrections_printed": [
+"+0.16",
+"-0.13",
+"-0.29"
+],
+"spherical_excess_printed": "0.56",
+"sides_m": {
+"Desenberg-Deisselberg": 15151.14,
+"Desenberg-Stauffenberg": 25225.12,
+"Deisselberg-Stauffenberg": 15243.0
+},
+"page": "p. 191"
+},
+{
+"no": "56",
+"section": "First-class points",
+"vertices": [
+"Desenberg",
+"Langeberg",
+"Stauffenberg"
+],
+"angles_printed": [
+"18 8 55.31",
+"(82 49 51.73)",
+"79 1 13.38"
+],
+"corrections_printed": [
+"+0.32",
+"—",
+"-0.24"
+],
+"spherical_excess_printed": "0.50",
+"sides_m": {
+"Desenberg-Langeberg": 24958.47,
+"Desenberg-Stauffenberg": 25225.12,
+"Langeberg-Stauffenberg": 7919.16
+},
+"page": "p. 191"
+},
+{
+"no": "57",
+"section": "First-class points",
+"vertices": [
+"Stauffenberg",
+"Deisselberg",
+"Langeberg"
+],
+"angles_printed": [
+"45 13 42.42",
+"30 11 3.23",
+"(104 35 14.86)"
+],
+"corrections_printed": [
+"+0.05",
+"-0.34",
+"—"
+],
+"spherical_excess_printed": "0.22",
+"sides_m": {
+"Stauffenberg-Deisselberg": 15243.0,
+"Stauffenberg-Langeberg": 7919.16,
+"Deisselberg-Langeberg": 11181.75
+},
+"page": "p. 191"
+},
+{
+"no": "58",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Dünsberg",
+"Frauenberg"
+],
+"angles_printed": [
+"22 7 39.77",
+"56 22 5.72",
+"(101 30 18.18)"
+],
+"corrections_printed": [
+"-0.76",
+"-0.97",
+"—"
+],
+"spherical_excess_printed": "1.94",
+"sides_m": {
+"Taufstein-Dünsberg": 48895.91,
+"Taufstein-Frauenberg": 41545.98,
+"Dünsberg-Frauenberg": 18795.05
+},
+"page": "p. 191"
+},
+{
+"no": "59",
+"section": "Second-class points",
+"vertices": [
+"Dünsberg",
+"Hasserod",
+"Frauenberg"
+],
+"angles_printed": [
+"53 18 59.65",
+"35 56 7.96",
+"(90 44 52.80)"
+],
+"corrections_printed": [
+"+0.76",
+"+0.05",
+"—"
+],
+"spherical_excess_printed": "1.22",
+"sides_m": {
+"Dünsberg-Hasserod": 32023.04,
+"Dünsberg-Frauenberg": 18795.05,
+"Hasserod-Frauenberg": 25683.06
+},
+"page": "p. 191"
+},
+{
+"no": "60",
+"section": "Second-class points",
+"vertices": [
+"Hasserod",
+"Amöneburg",
+"Frauenberg"
+],
+"angles_printed": [
+"20 5 42.03",
+"57 2 35.25",
+"(102 51 42.95)"
+],
+"corrections_printed": [
+"-0.27",
+"+0.71",
+"—"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Hasserod-Amöneburg": 29840.54,
+"Hasserod-Frauenberg": 25683.06,
+"Amöneburg-Frauenberg": 10516.36
+},
+"page": "p. 191"
+},
+{
+"no": "61",
+"section": "Second-class points",
+"vertices": [
+"Amöneburg",
+"Taufstein",
+"Frauenberg"
+],
+"angles_printed": [
+"100 42 49.41",
+"14 24 2.50",
+"(64 53 6.10)"
+],
+"corrections_printed": [
+"+0.26",
+"+2.73",
+"—"
+],
+"spherical_excess_printed": "1.00",
+"sides_m": {
+"Amöneburg-Taufstein": 38285.51,
+"Amöneburg-Frauenberg": 10516.36,
+"Taufstein-Frauenberg": 41545.98
+},
+"page": "p. 192"
+},
+{
+"no": "62",
+"section": "Second-class points",
+"vertices": [
+"Amöneburg",
+"Dünsberg",
+"Frauenberg"
+],
+"angles_printed": [
+"8 44 6.45",
+"4 52 27.79",
+"(166 23 24.25)"
+],
+"corrections_printed": [
+"+0.77",
+"+0.86",
+"—"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"Amöneburg-Dünsberg": 29121.45,
+"Amöneburg-Frauenberg": 10516.36,
+"Dünsberg-Frauenberg": 18795.05
+},
+"page": "p. 192"
+},
+{
+"no": "63",
+"section": "Second-class points",
+"vertices": [
+"Inselsberg",
+"Meisner",
+"Aalheimer"
+],
+"angles_printed": [
+"22 24 9.16",
+"68 27 7.60",
+"(89 8 47.94)"
+],
+"corrections_printed": [
+"-0.98",
+"-0.51",
+"—"
+],
+"spherical_excess_printed": "3.21",
+"sides_m": {
+"Inselsberg-Meisner": 59747.32,
+"Inselsberg-Aalheimer": 55577.64,
+"Meisner-Aalheimer": 22772.36
+},
+"page": "p. 192"
+},
+{
+"no": "64",
+"section": "Second-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Aalheimer"
+],
+"angles_printed": [
+"19 8 58.34",
+"16 59 60.09",
+"(143 51 2.39)"
+],
+"corrections_printed": [
+"-0.50",
+"+0.55",
+"—"
+],
+"spherical_excess_printed": "0.87",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Aalheimer": 22772.36,
+"Knill-Aalheimer": 25549.7
+},
+"page": "p. 192"
+},
+{
+"no": "65",
+"section": "Second-class points",
+"vertices": [
+"Knill",
+"Inselsberg",
+"Aalheimer"
+],
+"angles_printed": [
+"36 57 16.38",
+"16 2 34.47",
+"(127 0 9.71)"
+],
+"corrections_printed": [
+"-0.77",
+"+3.08",
+"—"
+],
+"spherical_excess_printed": "2.87",
+"sides_m": {
+"Knill-Inselsberg": 73830.24,
+"Knill-Aalheimer": 25549.7,
+"Inselsberg-Aalheimer": 55577.64
+},
+"page": "p. 192"
+},
+{
+"no": "66",
+"section": "Second-class points",
+"vertices": [
+"Dünsberg",
+"Hasserod",
+"Wehrshauser Höhe"
+],
+"angles_printed": [
+"33 16 58.91",
+"37 51 24.59",
+"(108 51 37.28)"
+],
+"corrections_printed": [
+"+0.55",
+"-0.41",
+"—"
+],
+"spherical_excess_printed": "0.92",
+"sides_m": {
+"Dünsberg-Hasserod": 32023.04,
+"Dünsberg-Wehrshauser Höhe": 20767.13,
+"Hasserod-Wehrshauser Höhe": 18570.55
+},
+"page": "p. 192"
+},
+{
+"no": "67",
+"section": "Second-class points",
+"vertices": [
+"Hasserod",
+"Amöneburg",
+"Wehrshauser Höhe"
+],
+"angles_printed": [
+"18 10 25.39",
+"25 24 11.23",
+"(136 25 22.78)"
+],
+"corrections_printed": [
+"+0.18",
+"+0.86",
+"—"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Hasserod-Amöneburg": 29840.54,
+"Hasserod-Wehrshauser Höhe": 18570.55,
+"Amöneburg-Wehrshauser Höhe": 13501.86
+},
+"page": "p. 192"
+},
+{
+"no": "68",
+"section": "Second-class points",
+"vertices": [
+"Amöneburg",
+"Dünsberg",
+"Wehrshauser Höhe"
+],
+"angles_printed": [
+"40 22 30.47",
+"24 54 28.53",
+"(114 42 59.94)"
+],
+"corrections_printed": [
+"+0.63",
+"+1.08",
+"—"
+],
+"spherical_excess_printed": "0.65",
+"sides_m": {
+"Amöneburg-Dünsberg": 29121.45,
+"Amöneburg-Wehrshauser Höhe": 13501.86,
+"Dünsberg-Wehrshauser Höhe": 20767.13
+},
+"page": "p. 193"
+},
+{
+"no": "69",
+"section": "Second-class points",
+"vertices": [
+"Johannisberg",
+"Taufstein",
+"Wachenbuchen"
+],
+"angles_printed": [
+"95 23 37.72",
+"27 33 16.62",
+"(57 3 5.61)"
+],
+"corrections_printed": [
+"+0.42",
+"+1.86",
+"—"
+],
+"spherical_excess_printed": "2.23",
+"sides_m": {
+"Johannisberg-Taufstein": 40057.49,
+"Johannisberg-Wachenbuchen": 22082.31,
+"Taufstein-Wachenbuchen": 47523.95
+},
+"page": "p. 193"
+},
+{
+"no": "70",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Orber-Reisig",
+"Wachenbuchen"
+],
+"angles_printed": [
+"53 37 20.00",
+"75 42 20.47",
+"(50 40 23.26)"
+],
+"corrections_printed": [
+"-0.53",
+"+0.48",
+"—"
+],
+"spherical_excess_printed": "3.68",
+"sides_m": {
+"Taufstein-Orber-Reisig": 37936.19,
+"Taufstein-Wachenbuchen": 47523.95,
+"Orber-Reisig-Wachenbuchen": 39484.9
+},
+"page": "p. 193"
+},
+{
+"no": "71",
+"section": "Second-class points",
+"vertices": [
+"Orber-Reisig",
+"Johannisberg",
+"Wachenbuchen"
+],
+"angles_printed": [
+"24 28 34.14",
+"47 48 0.58",
+"(107 43 28.86)"
+],
+"corrections_printed": [
+"-2.00",
+"+0.52",
+"—"
+],
+"spherical_excess_printed": "2.10",
+"sides_m": {
+"Orber-Reisig-Johannisberg": 50769.85,
+"Orber-Reisig-Wachenbuchen": 39484.9,
+"Johannisberg-Wachenbuchen": 22082.31
+},
+"page": "p. 193"
+},
+{
+"no": "72",
+"section": "Second-class points",
+"vertices": [
+"Berger Warte",
+"Johannisberg",
+"Ronneburg"
+],
+"angles_printed": [
+"71 3 4.99",
+"57 27 31.26",
+"(51 29 28.88)"
+],
+"corrections_printed": [
+"-2.06",
+"-1.72",
+"—"
+],
+"spherical_excess_printed": "1.35",
+"sides_m": {
+"Berger Warte-Johannisberg": 22857.74,
+"Berger Warte-Ronneburg": 24624.56,
+"Johannisberg-Ronneburg": 27627.64
+},
+"page": "p. 193"
+},
+{
+"no": "73",
+"section": "Second-class points",
+"vertices": [
+"Johannisberg",
+"Taufstein",
+"Ronneburg"
+],
+"angles_printed": [
+"55 41 7.56",
+"42 59 7.08",
+"(81 19 43.77)"
+],
+"corrections_printed": [
+"+1.51",
+"+2.40",
+"—"
+],
+"spherical_excess_printed": "2.32",
+"sides_m": {
+"Johannisberg-Taufstein": 40057.49,
+"Johannisberg-Ronneburg": 27627.64,
+"Taufstein-Ronneburg": 33468.33
+},
+"page": "p. 193"
+},
+{
+"no": "74",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Berger Warte",
+"Ronneburg"
+],
+"angles_printed": [
+"19 47 10.08",
+"27 23 38.56",
+"(132 49 12.64)"
+],
+"corrections_printed": [
+"+2.40",
+"-2.15",
+"—"
+],
+"spherical_excess_printed": "1.53",
+"sides_m": {
+"Taufstein-Berger Warte": 53355.71,
+"Taufstein-Ronneburg": 33468.33,
+"Berger Warte-Ronneburg": 24624.56
+},
+"page": "p. 193"
+},
+{
+"no": "75",
+"section": "Second-class points",
+"vertices": [
+"Orber-Reisig",
+"Taufstein",
+"Frauenstein"
+],
+"angles_printed": [
+"61 24 47.34",
+"48 46 4.89",
+"(69 49 12.50)"
+],
+"corrections_printed": [
+"-1.10",
+"-1.07",
+"—"
+],
+"spherical_excess_printed": "2.56",
+"sides_m": {
+"Orber-Reisig-Taufstein": 37936.19,
+"Orber-Reisig-Frauenstein": 30395.46,
+"Taufstein-Frauenstein": 35489.67
+},
+"page": "p. 194"
+},
+{
+"no": "76",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Frauenstein"
+],
+"angles_printed": [
+"29 18 6.80",
+"47 26 40.09",
+"(103 15 14.05)"
+],
+"corrections_printed": [
+"+0.25",
+"+0.87",
+"—"
+],
+"spherical_excess_printed": "2.06",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Frauenstein": 35489.67,
+"Milseburg-Frauenstein": 23579.31
+},
+"page": "p. 194"
+},
+{
+"no": "77",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Orber-Reisig",
+"Frauenstein"
+],
+"angles_printed": [
+"3 54 3.23",
+"3 1 29.02",
+"(173 4 26.57)"
+],
+"corrections_printed": [
+"-0.18",
+"+1.58",
+"—"
+],
+"spherical_excess_printed": "0.22",
+"sides_m": {
+"Milseburg-Orber-Reisig": 53877.82,
+"Milseburg-Frauenstein": 23579.31,
+"Orber-Reisig-Frauenstein": 30395.46
+},
+"page": "p. 194"
+},
+{
+"no": "78",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Herzberg"
+],
+"angles_printed": [
+"56 56 22.87",
+"42 33 16.60",
+"(80 30 25.57)"
+],
+"corrections_printed": [
+"-0.41",
+"-1.43",
+"—"
+],
+"spherical_excess_printed": "3.20",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Herzberg": 32155.04,
+"Milseburg-Herzberg": 39848.72
+},
+"page": "p. 194"
+},
+{
+"no": "79",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Inselsberg",
+"Herzberg"
+],
+"angles_printed": [
+"100 23 14.59",
+"33 13 59.69",
+"(46 22 51.80)"
+],
+"corrections_printed": [
+"-0.13",
+"-0.73",
+"—"
+],
+"spherical_excess_printed": "5.22",
+"sides_m": {
+"Milseburg-Inselsberg": 52638.84,
+"Milseburg-Herzberg": 39848.72,
+"Inselsberg-Herzberg": 71520.18
+},
+"page": "p. 194"
+},
+{
+"no": "80",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Stoppelsberg"
+],
+"angles_printed": [
+"34 42 10.23",
+"62 22 38.87",
+"(82 55 17.04)"
+],
+"corrections_printed": [
+"-1.59",
+"-1.72",
+"—"
+],
+"spherical_excess_printed": "2.83",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Stoppelsberg": 41869.69,
+"Milseburg-Stoppelsberg": 26903.4
+},
+"page": "p. 194"
+},
+{
+"no": "81",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Inselsberg",
+"Stoppelsberg"
+],
+"angles_printed": [
+"80 33 52.32",
+"28 49 24.80",
+"(70 36 45.47)"
+],
+"corrections_printed": [
+"+0.16",
+"+0.79",
+"—"
+],
+"spherical_excess_printed": "3.54",
+"sides_m": {
+"Milseburg-Inselsberg": 52638.84,
+"Milseburg-Stoppelsberg": 26903.4,
+"Inselsberg-Stoppelsberg": 55048.15
+},
+"page": "p. 194"
+},
+{
+"no": "82",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Wieselsberg"
+],
+"angles_printed": [
+"26 12 12.99",
+"74 8 50.54",
+"(79 39 1.56)"
+],
+"corrections_printed": [
+"-1.25",
+"-1.43",
+"—"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Wieselsberg": 45858.4,
+"Milseburg-Wieselsberg": 21049.56
+},
+"page": "p. 195"
+},
+{
+"no": "83",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Inselsberg",
+"Wieselsberg"
+],
+"angles_printed": [
+"68 47 40.65",
+"23 33 1.43",
+"(87 39 20.63)"
+],
+"corrections_printed": [
+"-0.13",
+"+0.03",
+"—"
+],
+"spherical_excess_printed": "2.61",
+"sides_m": {
+"Milseburg-Inselsberg": 52638.84,
+"Milseburg-Wieselsberg": 21049.56,
+"Inselsberg-Wieselsberg": 49115.67
+},
+"page": "p. 195"
+},
+{
+"no": "84",
+"section": "Second-class points",
+"vertices": [
+"Taufstein",
+"Milseburg",
+"Soisberg"
+],
+"angles_printed": [
+"29 42 36.99",
+"91 15 55.76",
+"(59 1 34.66)"
+],
+"corrections_printed": [
+"-2.44",
+"-1.75",
+"—"
+],
+"spherical_excess_printed": "3.22",
+"sides_m": {
+"Taufstein-Milseburg": 46895.96,
+"Taufstein-Soisberg": 54682.14,
+"Milseburg-Soisberg": 27107.07
+},
+"page": "p. 195"
+},
+{
+"no": "85",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Inselsberg",
+"Soisberg"
+],
+"angles_printed": [
+"51 40 35.43",
+"30 41 26.19",
+"(97 38 0.57)"
+],
+"corrections_printed": [
+"+0.20",
+"+0.45",
+"—"
+],
+"spherical_excess_printed": "2.84",
+"sides_m": {
+"Milseburg-Inselsberg": 52638.84,
+"Milseburg-Soisberg": 27107.07,
+"Inselsberg-Soisberg": 41665.41
+},
+"page": "p. 195"
+},
+{
+"no": "86",
+"section": "Second-class points",
+"vertices": [
+"Dünsberg",
+"Wehrshauser Höhe",
+"Marburg"
+],
+"angles_printed": [
+"5 34 9.78",
+"120 31 56.46",
+"(53 53 57.18)"
+],
+"corrections_printed": [
+"-3.05",
+"-0.26",
+"—"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Dünsberg-Wehrshauser Höhe": 20767.13,
+"Dünsberg-Marburg": 22138.69,
+"Wehrshauser Höhe-Marburg": 2494.08
+},
+"page": "p. 195"
+},
+{
+"no": "87",
+"section": "Second-class points",
+"vertices": [
+"Dünsberg",
+"Frauenberg",
+"Marburg"
+],
+"angles_printed": [
+"14 27 50.96",
+"115 32 5.05",
+"(50 0 0.29)"
+],
+"corrections_printed": [
+"+3.27",
+"+0.69",
+"—"
+],
+"spherical_excess_printed": "0.26",
+"sides_m": {
+"Dünsberg-Frauenberg": 18795.05,
+"Dünsberg-Marburg": 22138.69,
+"Frauenberg-Marburg": 6128.62
+},
+"page": "p. 195"
+},
+{
+"no": "88",
+"section": "Second-class points",
+"vertices": [
+"Meisner",
+"Knill",
+"Kassel"
+],
+"angles_printed": [
+"70 46 51.92",
+"34 15 5.94",
+"(74 58 4.85)"
+],
+"corrections_printed": [
+"+0.06",
+"+0.17",
+"—"
+],
+"spherical_excess_printed": "2.94",
+"sides_m": {
+"Meisner-Knill": 45945.59,
+"Meisner-Kassel": 26775.61,
+"Knill-Kassel": 44922.12
+},
+"page": "p. 195"
+},
+{
+"no": "89",
+"section": "Second-class points",
+"vertices": [
+"Milseburg",
+"Inselsberg",
+"Gehülfersberg"
+],
+"angles_printed": [
+"52 6 50.62",
+"21 24 56.07",
+"(106 28 16.58)"
+],
+"corrections_printed": [
+"-0.22",
+"-0.94",
+"—"
+],
+"spherical_excess_printed": "2.11",
+"sides_m": {
+"Milseburg-Inselsberg": 52638.84,
+"Milseburg-Gehülfersberg": 20042.09,
+"Inselsberg-Gehülfersberg": 43322.06
+},
+"page": "p. 196"
+},
+{
+"no": "90",
+"section": "Second-class points",
+"vertices": [
+"Berger Warte",
+"Taufstein",
+"Feldberg"
+],
+"angles_printed": [
+"109 41 39.96",
+"18 33 45.34",
+"(51 44 37.38)"
+],
+"corrections_printed": [
+"+0.07",
+"+0.00",
+"—"
+],
+"spherical_excess_printed": "2.75",
+"sides_m": {
+"Berger Warte-Taufstein": 53355.71,
+"Berger Warte-Feldberg": 21630.24,
+"Taufstein-Feldberg": 63973.12
+},
+"page": "p. 196"
+},
+{
+"no": "91",
+"section": "Second-class points",
+"vertices": [
+"Berger Warte",
+"Taufstein",
+"Hanau"
+],
+"angles_printed": [
+"58 34 52.89",
+"13 30 51.96",
+"(107 54 16.73)"
+],
+"corrections_printed": [
+"-0.07",
+"+0.00",
+"—"
+],
+"spherical_excess_printed": "1.51",
+"sides_m": {
+"Berger Warte-Taufstein": 53355.71,
+"Berger Warte-Hanau": 13103.17,
+"Taufstein-Hanau": 47850.07
+},
+"page": "p. 196"
+},
+{
+"no": "92",
+"section": "Second-class points",
+"vertices": [
+"Johannisberg",
+"Orber-Reisig",
+"Frankfurt"
+],
+"angles_printed": [
+"73 40 3.74",
+"32 33 53.40",
+"(73 46 7.23)"
+],
+"corrections_printed": [
+"-0.12",
+"-0.76",
+"—"
+],
+"spherical_excess_printed": "3.49",
+"sides_m": {
+"Johannisberg-Orber-Reisig": 50769.85,
+"Johannisberg-Frankfurt": 28461.15,
+"Orber-Reisig-Frankfurt": 50743.71
+},
+"page": "p. 196"
+},
+{
+"no": "93",
+"section": "Second-class points",
+"vertices": [
+"Johannisberg",
+"Berger Warte",
+"Naumburg"
+],
+"angles_printed": [
+"34 27 29.89",
+"41 9 4.56",
+"(104 23 26.02)"
+],
+"corrections_printed": [
+"+0.01",
+"+0.03",
+"—"
+],
+"spherical_excess_printed": "0.51",
+"sides_m": {
+"Johannisberg-Berger Warte": 22857.74,
+"Johannisberg-Naumburg": 15528.74,
+"Berger Warte-Naumburg": 13351.97
+},
+"page": "p. 196"
+}
+]
+},
+"bases": []
+}

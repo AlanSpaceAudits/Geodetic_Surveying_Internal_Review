@@ -1,0 +1,1772 @@
+{
+"id": "spain_cartagena_base_net_1884",
+"title": "Spain, base net of Cartagena",
+"years": "published 1884",
+"region": "Murcia, near 37.7 N",
+"summary": "The net that joins the measured base of Cartagena (2,700.38 m) to the first-order side Columbares to Santi-Spíritus: 9 stations and 28 triangles. The angles are printed before the net adjustment, with their sum and with 180° plus the spherical excess.",
+"angle_status": "Printed measured angles, before the net adjustment.",
+"excess_formula": "Printed for each triangle as 180 + ε.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Extremo Norte",
+"Extremo Sur",
+"Balsa quebrada"
+],
+"ang": [
+"81 17 31.784",
+"61 22 15.998",
+"37 20 13.522"
+],
+"raw": 1.304,
+"obs": 1.304,
+"se": 0.02649,
+"area": 5215157.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p069.webp",
+"box": [
+0.1,
+0.0702,
+0.9,
+0.1455
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.278,
+"note": "",
+"printed": [
+"81 17 31.784",
+"61 22 15.998",
+"37 20 13.522"
+]
+},
+{
+"id": "II",
+"v": [
+"Extremo Sur",
+"Balsa quebrada",
+"Ruizes"
+],
+"ang": [
+"61 22 54.567",
+"70 11 42.205",
+"48 25 22.164"
+],
+"raw": -1.064,
+"obs": -1.064,
+"se": 0.0543,
+"area": 10691247.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p069.webp",
+"box": [
+0.1,
+0.1639,
+0.9,
+0.2392
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.118,
+"note": "",
+"printed": [
+"61 22 54.567",
+"70 11 42.205",
+"48 25 22.164"
+]
+},
+{
+"id": "III",
+"v": [
+"Extremo Norte",
+"Balsa quebrada",
+"Ruizes"
+],
+"ang": [
+"98 43 42.523",
+"32 51 28.683",
+"48 24 49.487"
+],
+"raw": 0.693,
+"obs": 0.693,
+"se": 0.02781,
+"area": 5474691.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p069.webp",
+"box": [
+0.1,
+0.2577,
+0.9,
+0.3325
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.665,
+"note": "",
+"printed": [
+"98 43 42.523",
+"32 51 28.683",
+"48 24 49.487"
+]
+},
+{
+"id": "VI",
+"v": [
+"Extremo Norte",
+"Extremo Sur",
+"Estrecho"
+],
+"ang": [
+"61 21 31.103",
+"93 17 48.516",
+"25 20 39.434"
+],
+"raw": -0.947,
+"obs": -0.947,
+"se": 0.0379,
+"area": 7462005.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p070.webp",
+"box": [
+0.1,
+0.0679,
+0.9,
+0.1424
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.985,
+"note": "",
+"printed": [
+"61 21 31.103",
+"93 17 48.516",
+"25 20 39.434"
+]
+},
+{
+"id": "VII",
+"v": [
+"Extremo Sur",
+"Ruizes",
+"Estrecho"
+],
+"ang": [
+"93 17 9.947",
+"43 21 46.854",
+"43 21 2.228"
+],
+"raw": -0.971,
+"obs": -0.971,
+"se": 0.07769,
+"area": 15295965.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p070.webp",
+"box": [
+0.1,
+0.1618,
+0.9,
+0.236
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.049,
+"note": "",
+"printed": [
+"93 17 9.947",
+"43 21 46.854",
+"43 21 2.228"
+]
+},
+{
+"id": "VIII",
+"v": [
+"Balsa quebrada",
+"Ruizes",
+"Estrecho"
+],
+"ang": [
+"56 3 29.202",
+"91 47 9.018",
+"32 9 19.836"
+],
+"raw": -1.944,
+"obs": -1.944,
+"se": 0.10552,
+"area": 20775084.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p070.webp",
+"box": [
+0.1,
+0.2555,
+0.9,
+0.3297
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 2.05,
+"note": "",
+"printed": [
+"56 3 29.202",
+"91 47 9.018",
+"32 9 19.836"
+]
+},
+{
+"id": "XII",
+"v": [
+"Balsa quebrada",
+"Estrecho",
+"Albujón"
+],
+"ang": [
+"47 57 16.459",
+"57 49 17.867",
+"74 13 27.361"
+],
+"raw": 1.687,
+"obs": 1.687,
+"se": 0.15601,
+"area": 30716764.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 71",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p071.webp",
+"box": [
+0.1,
+0.3857,
+0.9,
+0.4692
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.531,
+"note": "",
+"printed": [
+"47 57 16.459",
+"57 49 17.867",
+"74 13 27.361"
+]
+},
+{
+"id": "XIII",
+"v": [
+"Extremo Sur",
+"Estrecho",
+"Albujón"
+],
+"ang": [
+"85 49 50.425",
+"46 37 35.475",
+"47 32 33.152"
+],
+"raw": -0.948,
+"obs": -0.948,
+"se": 0.07648,
+"area": 15058537.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 71",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p071.webp",
+"box": [
+0.1,
+0.506,
+0.9,
+0.5887
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.024,
+"note": "",
+"printed": [
+"85 49 50.425",
+"46 37 35.475",
+"47 32 33.152"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Extremo Norte",
+"Estrecho",
+"Albujón"
+],
+"ang": [
+"60 46 31.367",
+"71 58 14.909",
+"47 15 13.294"
+],
+"raw": -0.43,
+"obs": -0.43,
+"se": 0.11382,
+"area": 22408534.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 71",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p071.webp",
+"box": [
+0.1,
+0.6262,
+0.9,
+0.709
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.544,
+"note": "",
+"printed": [
+"60 46 31.367",
+"71 58 14.909",
+"47 15 13.294"
+]
+},
+{
+"id": "XV",
+"v": [
+"Ruizes",
+"Estrecho",
+"Albujón"
+],
+"ang": [
+"42 55 28.731",
+"89 58 37.703",
+"47 5 52.561"
+],
+"raw": -1.005,
+"obs": -1.005,
+"se": 0.15299,
+"area": 30122078.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 71",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p071.webp",
+"box": [
+0.1,
+0.7466,
+0.9,
+0.8321
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.158,
+"note": "",
+"printed": [
+"42 55 28.731",
+"89 58 37.703",
+"47 5 52.561"
+]
+},
+{
+"id": "XXI",
+"v": [
+"Ruizes",
+"Albujón",
+"Colorado"
+],
+"ang": [
+"69 8 36.650",
+"66 56 18.814",
+"43 55 5.406"
+],
+"raw": 0.87,
+"obs": 0.87,
+"se": 0.38015,
+"area": 74845820.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 73",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p073.webp",
+"box": [
+0.1,
+0.5964,
+0.9,
+0.6702
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.49,
+"note": "",
+"printed": [
+"69 8 36.650",
+"66 56 18.814",
+"43 55 5.406"
+]
+},
+{
+"id": "XXII",
+"v": [
+"Extremo Norte",
+"Albujón",
+"Colorado"
+],
+"ang": [
+"80 19 52.028",
+"66 46 58.081",
+"32 53 11.692"
+],
+"raw": 1.801,
+"obs": 1.801,
+"se": 0.28176,
+"area": 55474983.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 73",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p073.webp",
+"box": [
+0.1,
+0.6903,
+0.9,
+0.7641
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.519,
+"note": "",
+"printed": [
+"80 19 52.028",
+"66 46 58.081",
+"32 53 11.692"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Balsa quebrada",
+"Albujón",
+"Colorado"
+],
+"ang": [
+"106 41 28.344",
+"39 48 44.014",
+"33 29 46.903"
+],
+"raw": -0.739,
+"obs": -0.739,
+"se": 0.20534,
+"area": 40428475.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 73",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p073.webp",
+"box": [
+0.1,
+0.7846,
+0.9,
+0.8611
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.944,
+"note": "",
+"printed": [
+"106 41 28.344",
+"39 48 44.014",
+"33 29 46.903"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Ruizes",
+"Estrecho",
+"Colorado"
+],
+"ang": [
+"112 4 5.381",
+"44 57 46.314",
+"22 58 7.956"
+],
+"raw": -0.349,
+"obs": -0.349,
+"se": 0.27616,
+"area": 54371590.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 74",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p074.webp",
+"box": [
+0.1,
+0.0705,
+0.9,
+0.1476
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.625,
+"note": "",
+"printed": [
+"112 4 5.381",
+"44 57 46.314",
+"22 58 7.956"
+]
+},
+{
+"id": "XXV",
+"v": [
+"Extremo Sur",
+"Albujón",
+"Colorado"
+],
+"ang": [
+"91 54 0.736",
+"66 29 38.223",
+"21 36 22.245"
+],
+"raw": 1.204,
+"obs": 1.204,
+"se": 0.18806,
+"area": 37026290.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 74",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p074.webp",
+"box": [
+0.1,
+0.1734,
+0.9,
+0.25
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -1.016,
+"note": "",
+"printed": [
+"91 54 0.736",
+"66 29 38.223",
+"21 36 22.245"
+]
+},
+{
+"id": "XXXII",
+"v": [
+"Ruizes",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"69 13 9.073",
+"55 21 19.536",
+"55 25 31.272"
+],
+"raw": -0.119,
+"obs": -0.119,
+"se": 0.50409,
+"area": 99248075.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p076.webp",
+"box": [
+0.1,
+0.3598,
+0.9,
+0.435
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.623,
+"note": "",
+"printed": [
+"69 13 9.073",
+"55 21 19.536",
+"55 25 31.272"
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Balsa quebrada",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"78 22 31.439",
+"65 46 38.039",
+"35 50 50.078"
+],
+"raw": -0.444,
+"obs": -0.444,
+"se": 0.37935,
+"area": 74689582.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p076.webp",
+"box": [
+0.1,
+0.4641,
+0.9,
+0.5436
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.823,
+"note": "",
+"printed": [
+"78 22 31.439",
+"65 46 38.039",
+"35 50 50.078"
+]
+},
+{
+"id": "XXXIV",
+"v": [
+"Estrecho",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"45 47 31.784",
+"78 19 27.492",
+"55 53 1.106"
+],
+"raw": 0.382,
+"obs": 0.382,
+"se": 0.78694,
+"area": 154936912.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p076.webp",
+"box": [
+0.1,
+0.5717,
+0.9,
+0.6506
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.405,
+"note": "",
+"printed": [
+"45 47 31.784",
+"78 19 27.492",
+"55 53 1.106"
+]
+},
+{
+"id": "XXXV",
+"v": [
+"Albujón",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"43 4 27.667",
+"99 16 24.942",
+"37 39 7.592"
+],
+"raw": 0.201,
+"obs": 0.201,
+"se": 0.61418,
+"area": 120923234.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p076.webp",
+"box": [
+0.1,
+0.6794,
+0.9,
+0.7566
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.413,
+"note": "",
+"printed": [
+"43 4 27.667",
+"99 16 24.942",
+"37 39 7.592"
+]
+},
+{
+"id": "XXXVI",
+"v": [
+"Extremo Norte",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"64 41 23.846",
+"66 23 13.250",
+"48 55 21.622"
+],
+"raw": -1.282,
+"obs": -1.282,
+"se": 0.53157,
+"area": 104661024.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p076.webp",
+"box": [
+0.1,
+0.7831,
+0.9,
+0.8613
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.814,
+"note": "",
+"printed": [
+"64 41 23.846",
+"66 23 13.250",
+"48 55 21.622"
+]
+},
+{
+"id": "XXXVII",
+"v": [
+"Extremo Sur",
+"Colorado",
+"Columbares"
+],
+"ang": [
+"58 8 29.997",
+"77 40 2.697",
+"44 11 27.075"
+],
+"raw": -0.231,
+"obs": -0.231,
+"se": 0.55781,
+"area": 109825017.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.0651,
+0.9,
+0.1392
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.789,
+"note": "",
+"printed": [
+"58 8 29.997",
+"77 40 2.697",
+"44 11 27.075"
+]
+},
+{
+"id": "XIL",
+"v": [
+"Albujón",
+"Colorado",
+"Santi-Spíritus"
+],
+"ang": [
+"76 5 52.085",
+"62 40 5.647",
+"41 14 1.405"
+],
+"raw": -0.863,
+"obs": -0.863,
+"se": 0.72824,
+"area": 143378805.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.4116,
+0.9,
+0.4894
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.591,
+"note": "",
+"printed": [
+"76 5 52.085",
+"62 40 5.647",
+"41 14 1.405"
+]
+},
+{
+"id": "XL",
+"v": [
+"Estrecho",
+"Colorado",
+"Santi-Spíritus"
+],
+"ang": [
+"52 23 22.555",
+"83 37 3.097",
+"43 59 35.436"
+],
+"raw": 1.088,
+"obs": 1.088,
+"se": 1.05195,
+"area": 207112989.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.5085,
+0.9,
+0.5832
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.036,
+"note": "",
+"printed": [
+"52 23 22.555",
+"83 37 3.097",
+"43 59 35.436"
+]
+},
+{
+"id": "XLI",
+"v": [
+"Extremo Sur",
+"Colorado",
+"Santi-Spíritus"
+],
+"ang": [
+"62 15 40.463",
+"84 16 27.892",
+"33 27 51.614"
+],
+"raw": -0.031,
+"obs": -0.031,
+"se": 0.74839,
+"area": 147346728.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.6023,
+0.9,
+0.6771
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.779,
+"note": "",
+"printed": [
+"62 15 40.463",
+"84 16 27.892",
+"33 27 51.614"
+]
+},
+{
+"id": "XLII",
+"v": [
+"Estrecho",
+"Columbares",
+"Santi-Spíritus"
+],
+"ang": [
+"98 10 54.339",
+"45 36 29.656",
+"36 12 37.897"
+],
+"raw": 1.892,
+"obs": 1.892,
+"se": 1.5548,
+"area": 306115455.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.6961,
+0.9,
+0.7716
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": -0.337,
+"note": "",
+"printed": [
+"98 10 54.339",
+"45 36 29.656",
+"36 12 37.897"
+]
+},
+{
+"id": "XLIII",
+"v": [
+"Extremo Norte",
+"Columbares",
+"Santi-Spíritus"
+],
+"ang": [
+"118 26 20.380",
+"38 38 50.172",
+"22 54 49.391"
+],
+"raw": -0.057,
+"obs": -0.057,
+"se": 1.00812,
+"area": 198484081.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p077.webp",
+"box": [
+0.1,
+0.7897,
+0.9,
+0.8653
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.065,
+"note": "",
+"printed": [
+"118 26 20.380",
+"38 38 50.172",
+"22 54 49.391"
+]
+},
+{
+"id": "XLIV",
+"v": [
+"Ruizes",
+"Colorado",
+"Santi-Spíritus"
+],
+"ang": [
+"45 7 51.680",
+"106 35 11.053",
+"28 16 57.489"
+],
+"raw": 0.222,
+"obs": 0.222,
+"se": 0.77355,
+"area": 152299640.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 78",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p078.webp",
+"box": [
+0.1,
+0.0693,
+0.9,
+0.1538
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 0.552,
+"note": "",
+"printed": [
+"45 7 51.680",
+"106 35 11.053",
+"28 16 57.489"
+]
+},
+{
+"id": "XLV",
+"v": [
+"Balsa quebrada",
+"Colorado",
+"Santi-Spíritus"
+],
+"ang": [
+"60 33 12.842",
+"96 9 52.550",
+"23 16 53.317"
+],
+"raw": -1.291,
+"obs": -1.291,
+"se": 0.54479,
+"area": 107260310.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 78",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_cartagena_base_net_1884/p078.webp",
+"box": [
+0.1,
+0.1785,
+0.9,
+0.2617
+],
+"src": "P",
+"how": "Printed measured angles, before the adjustment of the net. The page also prints the sum and 180° plus the excess.",
+"pc": 1.836,
+"note": "",
+"printed": [
+"60 33 12.842",
+"96 9 52.550",
+"23 16 53.317"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Extremo Norte",
+"lat": 37.77962,
+"lon": -1.064728
+},
+{
+"name": "Extremo Sur",
+"lat": 37.756709,
+"lon": -1.054408
+},
+{
+"name": "Balsa quebrada",
+"lat": 37.786312,
+"lon": -1.02117
+},
+{
+"name": "Ruizes",
+"lat": 37.803667,
+"lon": -1.075579
+},
+{
+"name": "Estrecho",
+"lat": 37.737229,
+"lon": -1.112243
+},
+{
+"name": "Albujón",
+"lat": 37.710181,
+"lon": -1.034471
+},
+{
+"name": "Colorado",
+"lat": 37.799886,
+"lon": -0.91011
+},
+{
+"name": "Columbares",
+"lat": 37.925,
+"lon": -1.0125
+},
+{
+"name": "Santi-Spíritus",
+"lat": 37.61,
+"lon": -0.846667
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Extremo Norte",
+"Extremo Sur",
+"Balsa quebrada"
+],
+"angles_printed": [
+"81 17 31.784",
+"61 22 15.998",
+"37 20 13.522"
+],
+"sum_minus_180_printed": 1.304,
+"spherical_excess_printed": 0.02649,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Extremo Sur": 2700.2,
+"Extremo Sur-Balsa quebrada": 4400.8,
+"Extremo Norte-Balsa quebrada": 3907.8
+},
+"page": "p. 69"
+},
+{
+"no": "II",
+"vertices": [
+"Extremo Sur",
+"Balsa quebrada",
+"Ruizes"
+],
+"angles_printed": [
+"61 22 54.567",
+"70 11 42.205",
+"48 25 22.164"
+],
+"sum_minus_180_printed": -1.064,
+"spherical_excess_printed": 0.0543,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Balsa quebrada": 4400.8,
+"Balsa quebrada-Ruizes": 5164.2,
+"Extremo Sur-Ruizes": 5535.0
+},
+"page": "p. 69"
+},
+{
+"no": "III",
+"vertices": [
+"Extremo Norte",
+"Balsa quebrada",
+"Ruizes"
+],
+"angles_printed": [
+"98 43 42.523",
+"32 51 28.683",
+"48 24 49.487"
+],
+"sum_minus_180_printed": 0.693,
+"spherical_excess_printed": 0.02781,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Balsa quebrada": 3907.8,
+"Balsa quebrada-Ruizes": 5164.2,
+"Extremo Norte-Ruizes": 2834.7
+},
+"page": "p. 69"
+},
+{
+"no": "VI",
+"vertices": [
+"Extremo Norte",
+"Extremo Sur",
+"Estrecho"
+],
+"angles_printed": [
+"61 21 31.103",
+"93 17 48.516",
+"25 20 39.434"
+],
+"sum_minus_180_printed": -0.947,
+"spherical_excess_printed": 0.0379,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Extremo Sur": 2700.2,
+"Extremo Sur-Estrecho": 5536.1,
+"Extremo Norte-Estrecho": 6297.6
+},
+"page": "p. 70"
+},
+{
+"no": "VII",
+"vertices": [
+"Extremo Sur",
+"Ruizes",
+"Estrecho"
+],
+"angles_printed": [
+"93 17 9.947",
+"43 21 46.854",
+"43 21 2.228"
+],
+"sum_minus_180_printed": -0.971,
+"spherical_excess_printed": 0.07769,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Ruizes": 5535.0,
+"Ruizes-Estrecho": 8049.7,
+"Extremo Sur-Estrecho": 5536.1
+},
+"page": "p. 70"
+},
+{
+"no": "VIII",
+"vertices": [
+"Balsa quebrada",
+"Ruizes",
+"Estrecho"
+],
+"angles_printed": [
+"56 3 29.202",
+"91 47 9.018",
+"32 9 19.836"
+],
+"sum_minus_180_printed": -1.944,
+"spherical_excess_printed": 0.10552,
+"corrections_printed": null,
+"sides_m": {
+"Balsa quebrada-Ruizes": 5164.2,
+"Ruizes-Estrecho": 8049.7,
+"Balsa quebrada-Estrecho": 9698.3
+},
+"page": "p. 70"
+},
+{
+"no": "XII",
+"vertices": [
+"Balsa quebrada",
+"Estrecho",
+"Albujón"
+],
+"angles_printed": [
+"47 57 16.459",
+"57 49 17.867",
+"74 13 27.361"
+],
+"sum_minus_180_printed": 1.687,
+"spherical_excess_printed": 0.15601,
+"corrections_printed": null,
+"sides_m": {
+"Balsa quebrada-Estrecho": 9698.3,
+"Estrecho-Albujón": 7484.0,
+"Balsa quebrada-Albujón": 8529.9
+},
+"page": "p. 71"
+},
+{
+"no": "XIII",
+"vertices": [
+"Extremo Sur",
+"Estrecho",
+"Albujón"
+],
+"angles_printed": [
+"85 49 50.425",
+"46 37 35.475",
+"47 32 33.152"
+],
+"sum_minus_180_printed": -0.948,
+"spherical_excess_printed": 0.07648,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Estrecho": 5536.1,
+"Estrecho-Albujón": 7484.0,
+"Extremo Sur-Albujón": 5454.5
+},
+"page": "p. 71"
+},
+{
+"no": "XIV",
+"vertices": [
+"Extremo Norte",
+"Estrecho",
+"Albujón"
+],
+"angles_printed": [
+"60 46 31.367",
+"71 58 14.909",
+"47 15 13.294"
+],
+"sum_minus_180_printed": -0.43,
+"spherical_excess_printed": 0.11382,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Estrecho": 6297.6,
+"Estrecho-Albujón": 7484.0,
+"Extremo Norte-Albujón": 8154.5
+},
+"page": "p. 71"
+},
+{
+"no": "XV",
+"vertices": [
+"Ruizes",
+"Estrecho",
+"Albujón"
+],
+"angles_printed": [
+"42 55 28.731",
+"89 58 37.703",
+"47 5 52.561"
+],
+"sum_minus_180_printed": -1.005,
+"spherical_excess_printed": 0.15299,
+"corrections_printed": null,
+"sides_m": {
+"Ruizes-Estrecho": 8049.7,
+"Estrecho-Albujón": 7484.0,
+"Ruizes-Albujón": 10989.1
+},
+"page": "p. 71"
+},
+{
+"no": "XXI",
+"vertices": [
+"Ruizes",
+"Albujón",
+"Colorado"
+],
+"angles_printed": [
+"69 8 36.650",
+"66 56 18.814",
+"43 55 5.406"
+],
+"sum_minus_180_printed": 0.87,
+"spherical_excess_printed": 0.38015,
+"corrections_printed": null,
+"sides_m": {
+"Ruizes-Albujón": 10989.1,
+"Albujón-Colorado": 14804.9,
+"Ruizes-Colorado": 14576.9
+},
+"page": "p. 73"
+},
+{
+"no": "XXII",
+"vertices": [
+"Extremo Norte",
+"Albujón",
+"Colorado"
+],
+"angles_printed": [
+"80 19 52.028",
+"66 46 58.081",
+"32 53 11.692"
+],
+"sum_minus_180_printed": 1.801,
+"spherical_excess_printed": 0.28176,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Albujón": 8154.5,
+"Albujón-Colorado": 14804.9,
+"Extremo Norte-Colorado": 13802.0
+},
+"page": "p. 73"
+},
+{
+"no": "XXIII",
+"vertices": [
+"Balsa quebrada",
+"Albujón",
+"Colorado"
+],
+"angles_printed": [
+"106 41 28.344",
+"39 48 44.014",
+"33 29 46.903"
+],
+"sum_minus_180_printed": -0.739,
+"spherical_excess_printed": 0.20534,
+"corrections_printed": null,
+"sides_m": {
+"Balsa quebrada-Albujón": 8529.9,
+"Albujón-Colorado": 14804.9,
+"Balsa quebrada-Colorado": 9896.2
+},
+"page": "p. 73"
+},
+{
+"no": "XXIV",
+"vertices": [
+"Ruizes",
+"Estrecho",
+"Colorado"
+],
+"angles_printed": [
+"112 4 5.381",
+"44 57 46.314",
+"22 58 7.956"
+],
+"sum_minus_180_printed": -0.349,
+"spherical_excess_printed": 0.27616,
+"corrections_printed": null,
+"sides_m": {
+"Ruizes-Estrecho": 8049.7,
+"Estrecho-Colorado": 19116.9,
+"Ruizes-Colorado": 14576.9
+},
+"page": "p. 74"
+},
+{
+"no": "XXV",
+"vertices": [
+"Extremo Sur",
+"Albujón",
+"Colorado"
+],
+"angles_printed": [
+"91 54 0.736",
+"66 29 38.223",
+"21 36 22.245"
+],
+"sum_minus_180_printed": 1.204,
+"spherical_excess_printed": 0.18806,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Albujón": 5454.5,
+"Albujón-Colorado": 14804.9,
+"Extremo Sur-Colorado": 13583.8
+},
+"page": "p. 74"
+},
+{
+"no": "XXXII",
+"vertices": [
+"Ruizes",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"69 13 9.073",
+"55 21 19.536",
+"55 25 31.272"
+],
+"sum_minus_180_printed": -0.119,
+"spherical_excess_printed": 0.50409,
+"corrections_printed": null,
+"sides_m": {
+"Ruizes-Colorado": 14576.9,
+"Colorado-Columbares": 16551.9,
+"Ruizes-Columbares": 14564.7
+},
+"page": "p. 76"
+},
+{
+"no": "XXXIII",
+"vertices": [
+"Balsa quebrada",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"78 22 31.439",
+"65 46 38.039",
+"35 50 50.078"
+],
+"sum_minus_180_printed": -0.444,
+"spherical_excess_printed": 0.37935,
+"corrections_printed": null,
+"sides_m": {
+"Balsa quebrada-Colorado": 9896.2,
+"Colorado-Columbares": 16551.9,
+"Balsa quebrada-Columbares": 15410.7
+},
+"page": "p. 76"
+},
+{
+"no": "XXXIV",
+"vertices": [
+"Estrecho",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"45 47 31.784",
+"78 19 27.492",
+"55 53 1.106"
+],
+"sum_minus_180_printed": 0.382,
+"spherical_excess_printed": 0.78694,
+"corrections_printed": null,
+"sides_m": {
+"Estrecho-Colorado": 19116.9,
+"Colorado-Columbares": 16551.9,
+"Estrecho-Columbares": 22613.0
+},
+"page": "p. 76"
+},
+{
+"no": "XXXV",
+"vertices": [
+"Albujón",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"43 4 27.667",
+"99 16 24.942",
+"37 39 7.592"
+],
+"sum_minus_180_printed": 0.201,
+"spherical_excess_printed": 0.61418,
+"corrections_printed": null,
+"sides_m": {
+"Albujón-Colorado": 14804.9,
+"Colorado-Columbares": 16551.9,
+"Albujón-Columbares": 23919.2
+},
+"page": "p. 76"
+},
+{
+"no": "XXXVI",
+"vertices": [
+"Extremo Norte",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"64 41 23.846",
+"66 23 13.250",
+"48 55 21.622"
+],
+"sum_minus_180_printed": -1.282,
+"spherical_excess_printed": 0.53157,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Colorado": 13802.0,
+"Colorado-Columbares": 16551.9,
+"Extremo Norte-Columbares": 16776.4
+},
+"page": "p. 76"
+},
+{
+"no": "XXXVII",
+"vertices": [
+"Extremo Sur",
+"Colorado",
+"Columbares"
+],
+"angles_printed": [
+"58 8 29.997",
+"77 40 2.697",
+"44 11 27.075"
+],
+"sum_minus_180_printed": -0.231,
+"spherical_excess_printed": 0.55781,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Colorado": 13583.8,
+"Colorado-Columbares": 16551.9,
+"Extremo Sur-Columbares": 19037.9
+},
+"page": "p. 77"
+},
+{
+"no": "XIL",
+"vertices": [
+"Albujón",
+"Colorado",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"76 5 52.085",
+"62 40 5.647",
+"41 14 1.405"
+],
+"sum_minus_180_printed": -0.863,
+"spherical_excess_printed": 0.72824,
+"corrections_printed": null,
+"sides_m": {
+"Albujón-Colorado": 14804.9,
+"Colorado-Santi-Spíritus": 21803.2,
+"Albujón-Santi-Spíritus": 19953.6
+},
+"page": "p. 77"
+},
+{
+"no": "XL",
+"vertices": [
+"Estrecho",
+"Colorado",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"52 23 22.555",
+"83 37 3.097",
+"43 59 35.436"
+],
+"sum_minus_180_printed": 1.088,
+"spherical_excess_printed": 1.05195,
+"corrections_printed": null,
+"sides_m": {
+"Estrecho-Colorado": 19116.9,
+"Colorado-Santi-Spíritus": 21803.2,
+"Estrecho-Santi-Spíritus": 27352.6
+},
+"page": "p. 77"
+},
+{
+"no": "XLI",
+"vertices": [
+"Extremo Sur",
+"Colorado",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"62 15 40.463",
+"84 16 27.892",
+"33 27 51.614"
+],
+"sum_minus_180_printed": -0.031,
+"spherical_excess_printed": 0.74839,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Sur-Colorado": 13583.8,
+"Colorado-Santi-Spíritus": 21803.2,
+"Extremo Sur-Santi-Spíritus": 24511.3
+},
+"page": "p. 77"
+},
+{
+"no": "XLII",
+"vertices": [
+"Estrecho",
+"Columbares",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"98 10 54.339",
+"45 36 29.656",
+"36 12 37.897"
+],
+"sum_minus_180_printed": 1.892,
+"spherical_excess_printed": 1.5548,
+"corrections_printed": null,
+"sides_m": {
+"Estrecho-Columbares": 22613.0,
+"Columbares-Santi-Spíritus": 37888.7,
+"Estrecho-Santi-Spíritus": 27352.6
+},
+"page": "p. 77"
+},
+{
+"no": "XLIII",
+"vertices": [
+"Extremo Norte",
+"Columbares",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"118 26 20.380",
+"38 38 50.172",
+"22 54 49.391"
+],
+"sum_minus_180_printed": -0.057,
+"spherical_excess_printed": 1.00812,
+"corrections_printed": null,
+"sides_m": {
+"Extremo Norte-Columbares": 16776.4,
+"Columbares-Santi-Spíritus": 37888.7,
+"Extremo Norte-Santi-Spíritus": 26909.6
+},
+"page": "p. 77"
+},
+{
+"no": "XLIV",
+"vertices": [
+"Ruizes",
+"Colorado",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"45 7 51.680",
+"106 35 11.053",
+"28 16 57.489"
+],
+"sum_minus_180_printed": 0.222,
+"spherical_excess_printed": 0.77355,
+"corrections_printed": null,
+"sides_m": {
+"Ruizes-Colorado": 14576.9,
+"Colorado-Santi-Spíritus": 21803.2,
+"Ruizes-Santi-Spíritus": 29484.1
+},
+"page": "p. 78"
+},
+{
+"no": "XLV",
+"vertices": [
+"Balsa quebrada",
+"Colorado",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"60 33 12.842",
+"96 9 52.550",
+"23 16 53.317"
+],
+"sum_minus_180_printed": -1.291,
+"spherical_excess_printed": 0.54479,
+"corrections_printed": null,
+"sides_m": {
+"Balsa quebrada-Colorado": 9896.2,
+"Colorado-Santi-Spíritus": 21803.2,
+"Balsa quebrada-Santi-Spíritus": 24892.8
+},
+"page": "p. 78"
+}
+]
+},
+"bases": [
+{
+"id": "cartagena_base",
+"name": "Cartagena base",
+"length_printed": "2700.3807 ± 0.000712 m",
+"length_m": 2700.3807,
+"apparatus": "Ibáñez base apparatus",
+"dates": "May to June 1879",
+"reductions": "reduced to mean sea level at Alicante",
+"pages": "IGE (1884), p. 68",
+"type": "base",
+"survey": "spain_cartagena_base_net_1884",
+"country": "Spain",
+"ends": [
+{
+"name": "Extremo Norte",
+"lat": 37.77962,
+"lon": -1.064728
+},
+{
+"name": "Extremo Sur",
+"lat": 37.756709,
+"lon": -1.054408
+}
+]
+}
+]
+}

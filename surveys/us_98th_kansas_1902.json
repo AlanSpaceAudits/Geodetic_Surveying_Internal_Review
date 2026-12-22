@@ -1,0 +1,3186 @@
+{
+"id": "us_98th_kansas_1902",
+"title": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"years": "1899 to 1902",
+"region": "Kansas, south from the 39th-parallel arc to the Oklahoma line",
+"summary": "The chain runs from the stations Iron Mound, Heath and Wilson of the 39th-parallel arc to the Anthony base. Each triangle in the table on pp. 229-232 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"Baldwin, A. L. (1902). On the measurement of nine base lines along the ninety-eighth meridian. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Loder",
+"Heath",
+"Iron Mound"
+],
+"ang": [
+"93 19 01.17",
+"50 47 21.33",
+"35 53 38.60"
+],
+"raw": 1.1,
+"obs": 1.1,
+"se": 2.54,
+"area": 500240806.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 229",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p229.webp",
+"box": [
+0.1084,
+0.7964,
+0.8916,
+0.8448
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.44,
+"note": "",
+"printed": [
+"93 19 01.84",
+"50 47 22.10",
+"35 53 38.60"
+]
+},
+{
+"id": "2",
+"v": [
+"Sherman",
+"Wilson",
+"Heath"
+],
+"ang": [
+"44 18 20.67",
+"34 03 22.88",
+"101 38 19.39"
+],
+"raw": 2.94,
+"obs": 2.94,
+"se": 2.89,
+"area": 569769464.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 229",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p229.webp",
+"box": [
+0.1084,
+0.8531,
+0.8916,
+0.899
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.05,
+"note": "",
+"printed": [
+"44 18 21.04",
+"34 03 22.61",
+"101 38 19.24"
+]
+},
+{
+"id": "3",
+"v": [
+"Sherman",
+"Heath",
+"Loder"
+],
+"ang": [
+"64 22 01.62",
+"26 13 29.55",
+"89 24 31.30"
+],
+"raw": 2.47,
+"obs": 2.47,
+"se": 0.94,
+"area": 185822123.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 229",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p229.webp",
+"box": [
+0.1084,
+0.9086,
+0.8916,
+0.9554
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.53,
+"note": "",
+"printed": [
+"64 22 01.42",
+"26 13 28.93",
+"89 24 30.59"
+]
+},
+{
+"id": "4",
+"v": [
+"Bossing",
+"Wilson",
+"Heath"
+],
+"ang": [
+"69 52 54.82",
+"59 12 34.44",
+"50 54 34.42"
+],
+"raw": 3.68,
+"obs": 3.68,
+"se": 2.62,
+"area": 515216683.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.1043,
+0.8926,
+0.1512
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.06,
+"note": "",
+"printed": [
+"69 52 54.10",
+"59 12 34.41",
+"50 54 34.11"
+]
+},
+{
+"id": "5",
+"v": [
+"Bossing",
+"Heath",
+"Sherman"
+],
+"ang": [
+"56 43 17.75",
+"50 43 44.97",
+"72 32 58.64"
+],
+"raw": 1.36,
+"obs": 1.36,
+"se": 2.09,
+"area": 412010595.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.158,
+0.8926,
+0.2045
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.73,
+"note": "",
+"printed": [
+"56 43 18.34",
+"50 43 45.13",
+"72 32 58.62"
+]
+},
+{
+"id": "6",
+"v": [
+"Bossing",
+"Wilson",
+"Sherman"
+],
+"ang": [
+"126 36 12.57",
+"25 09 11.56",
+"28 14 37.97"
+],
+"raw": 2.1,
+"obs": 2.1,
+"se": 1.82,
+"area": 357457814.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.2118,
+0.8926,
+0.2583
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.28,
+"note": "",
+"printed": [
+"126 36 12.44",
+"25 09 11.80",
+"28 14 37.58"
+]
+},
+{
+"id": "7",
+"v": [
+"Central",
+"Bossing",
+"Sherman"
+],
+"ang": [
+"84 01 57.85",
+"44 27 51.46",
+"51 30 12.96"
+],
+"raw": 2.27,
+"obs": 2.27,
+"se": 1.12,
+"area": 220442753.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.266,
+0.8926,
+0.3116
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.15,
+"note": "",
+"printed": [
+"84 01 57.52",
+"44 27 50.84",
+"51 30 12.76"
+]
+},
+{
+"id": "8",
+"v": [
+"Little River",
+"Central",
+"Sherman"
+],
+"ang": [
+"70 52 57.92",
+"74 12 33.25",
+"34 54 30.15"
+],
+"raw": 1.32,
+"obs": 1.32,
+"se": 0.59,
+"area": 115610953.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.3189,
+0.8926,
+0.3654
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.73,
+"note": "",
+"printed": [
+"70 52 57.32",
+"74 12 33.07",
+"34 54 30.20"
+]
+},
+{
+"id": "9",
+"v": [
+"Chase",
+"Central",
+"Little River"
+],
+"ang": [
+"18 20 10.78",
+"120 26 59.47",
+"41 12 49.58"
+],
+"raw": -0.17,
+"obs": -0.17,
+"se": 0.67,
+"area": 131381598.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.3731,
+0.8926,
+0.4196
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.84,
+"note": "",
+"printed": [
+"18 20 10.78",
+"120 27 00.08",
+"41 12 49.81"
+]
+},
+{
+"id": "10",
+"v": [
+"Little River",
+"Bossing",
+"Sherman"
+],
+"ang": [
+"56 44 13.58",
+"36 51 05.47",
+"86 24 43.11"
+],
+"raw": 2.16,
+"obs": 2.16,
+"se": 1.45,
+"area": 286290896.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.4264,
+0.8926,
+0.4729
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.71,
+"note": "",
+"printed": [
+"56 44 13.09",
+"36 51 05.41",
+"86 24 42.95"
+]
+},
+{
+"id": "11",
+"v": [
+"Chase",
+"Bossing",
+"Little River"
+],
+"ang": [
+"63 27 47.17",
+"61 10 42.18",
+"55 21 33.92"
+],
+"raw": 3.27,
+"obs": 3.27,
+"se": 2.33,
+"area": 459067272.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.4802,
+0.8926,
+0.5267
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.94,
+"note": "",
+"printed": [
+"63 27 46.58",
+"61 10 41.72",
+"55 21 34.03"
+]
+},
+{
+"id": "12",
+"v": [
+"Bossing",
+"Central",
+"Chase"
+],
+"ang": [
+"53 33 56.19",
+"81 18 29.43",
+"45 07 36.39"
+],
+"raw": 2.01,
+"obs": 2.01,
+"se": 1.41,
+"area": 277922864.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.5344,
+0.8926,
+0.58
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.6,
+"note": "",
+"printed": [
+"53 33 56.29",
+"81 18 29.32",
+"45 07 35.80"
+]
+},
+{
+"id": "13",
+"v": [
+"Gilmore",
+"Chase",
+"Little River"
+],
+"ang": [
+"45 30 39.95",
+"35 03 22.66",
+"99 25 58.91"
+],
+"raw": 1.52,
+"obs": 1.52,
+"se": 2.2,
+"area": 434010301.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.5877,
+0.8926,
+0.6342
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.68,
+"note": "",
+"printed": [
+"45 30 40.04",
+"35 03 23.07",
+"99 25 59.09"
+]
+},
+{
+"id": "14",
+"v": [
+"Savage",
+"Chase",
+"Little River"
+],
+"ang": [
+"68 54 55.64",
+"65 39 46.54",
+"45 25 19.97"
+],
+"raw": 2.15,
+"obs": 2.15,
+"se": 1.93,
+"area": 380078621.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.6415,
+0.8926,
+0.6876
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.22,
+"note": "",
+"printed": [
+"68 54 55.41",
+"65 39 46.71",
+"45 25 19.81"
+]
+},
+{
+"id": "15",
+"v": [
+"Central",
+"Bossing",
+"Little River"
+],
+"ang": [
+"158 14 31.10",
+"7 36 45.99",
+"14 08 44.34"
+],
+"raw": 1.43,
+"obs": 1.43,
+"se": 0.25,
+"area": 49762810.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.6952,
+0.8926,
+0.7417
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.18,
+"note": "",
+"printed": [
+"158 14 30.60",
+"7 36 45.42",
+"14 08 44.23"
+]
+},
+{
+"id": "16",
+"v": [
+"Gilmore",
+"Savage",
+"Little River"
+],
+"ang": [
+"73 40 56.08",
+"52 18 25.98",
+"54 00 38.94"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.77,
+"area": 347622109.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.749,
+0.8926,
+0.7959
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.77,
+"note": "",
+"printed": [
+"73 40 56.37",
+"52 18 26.11",
+"54 00 39.29"
+]
+},
+{
+"id": "17",
+"v": [
+"Savage",
+"Chase",
+"Gilmore"
+],
+"ang": [
+"121 13 21.62",
+"30 36 23.88",
+"28 10 16.13"
+],
+"raw": 1.63,
+"obs": 1.63,
+"se": 1.49,
+"area": 293690429.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.8036,
+0.8926,
+0.8496
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.14,
+"note": "",
+"printed": [
+"121 13 21.52",
+"30 36 23.64",
+"28 10 16.33"
+]
+},
+{
+"id": "18",
+"v": [
+"Partridge",
+"Savage",
+"Gilmore"
+],
+"ang": [
+"70 10 21.62",
+"55 46 16.06",
+"54 03 24.04"
+],
+"raw": 1.72,
+"obs": 1.72,
+"se": 1.34,
+"area": 263538666.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.8569,
+0.8926,
+0.9034
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.38,
+"note": "",
+"printed": [
+"70 10 21.51",
+"55 46 16.29",
+"54 03 23.54"
+]
+},
+{
+"id": "19",
+"v": [
+"Arlington",
+"Savage",
+"Partridge"
+],
+"ang": [
+"44 41 52.28",
+"26 52 39.26",
+"108 25 29.58"
+],
+"raw": 1.12,
+"obs": 1.12,
+"se": 0.85,
+"area": 167276490.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p230.webp",
+"box": [
+0.1074,
+0.9111,
+0.8926,
+0.9572
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.27,
+"note": "",
+"printed": [
+"44 41 52.49",
+"26 52 38.57",
+"108 25 29.79"
+]
+},
+{
+"id": "20",
+"v": [
+"Sunflower",
+"Partridge",
+"Gilmore"
+],
+"ang": [
+"43 10 19.57",
+"89 17 49.74",
+"47 31 53.14"
+],
+"raw": 2.45,
+"obs": 2.45,
+"se": 1.57,
+"area": 308430505.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.104,
+0.8924,
+0.1509
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.88,
+"note": "",
+"printed": [
+"43 10 18.59",
+"89 17 49.74",
+"47 31 53.24"
+]
+},
+{
+"id": "21",
+"v": [
+"Arlington",
+"Partridge",
+"Sunflower"
+],
+"ang": [
+"58 09 49.77",
+"92 06 19.06",
+"29 43 52.29"
+],
+"raw": 1.12,
+"obs": 1.12,
+"se": 0.99,
+"area": 193999278.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.1582,
+0.8924,
+0.2043
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.13,
+"note": "",
+"printed": [
+"58 09 49.21",
+"92 06 18.95",
+"29 43 52.83"
+]
+},
+{
+"id": "22",
+"v": [
+"Pretty Prairie",
+"Arlington",
+"Sunflower"
+],
+"ang": [
+"108 24 36.54",
+"30 50 30.42",
+"40 44 53.79"
+],
+"raw": 0.75,
+"obs": 0.75,
+"se": 0.82,
+"area": 162286342.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.2116,
+0.8924,
+0.2581
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"108 24 36.52",
+"30 50 30.57",
+"40 44 53.73"
+]
+},
+{
+"id": "23",
+"v": [
+"Kingman",
+"Arlington",
+"Pretty Prairie"
+],
+"ang": [
+"40 00 34.76",
+"48 33 17.86",
+"91 26 08.06"
+],
+"raw": 0.68,
+"obs": 0.68,
+"se": 1.29,
+"area": 253823328.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.2654,
+0.8924,
+0.3115
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.61,
+"note": "",
+"printed": [
+"40 00 34.93",
+"48 33 17.78",
+"91 26 08.58"
+]
+},
+{
+"id": "24",
+"v": [
+"Cheney",
+"Pretty Prairie",
+"Sunflower"
+],
+"ang": [
+"49 18 01.07",
+"71 57 42.25",
+"58 44 17.97"
+],
+"raw": 1.29,
+"obs": 1.29,
+"se": 0.73,
+"area": 144021536.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.3192,
+0.8924,
+0.3649
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.56,
+"note": "",
+"printed": [
+"49 18 00.80",
+"71 57 42.38",
+"58 44 17.55"
+]
+},
+{
+"id": "25",
+"v": [
+"Kingman",
+"Pretty Prairie",
+"Cheney"
+],
+"ang": [
+"37 52 33.38",
+"88 11 33.15",
+"53 55 56.36"
+],
+"raw": 2.89,
+"obs": 2.89,
+"se": 1.14,
+"area": 224734050.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.373,
+0.8924,
+0.4191
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.75,
+"note": "",
+"printed": [
+"37 52 32.72",
+"88 11 32.51",
+"53 55 55.91"
+]
+},
+{
+"id": "26",
+"v": [
+"Belmont",
+"Kingman",
+"Cheney"
+],
+"ang": [
+"100 44 27.34",
+"44 04 30.43",
+"35 11 03.90"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 0.94,
+"area": 184651127.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.4264,
+0.8924,
+0.4729
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.73,
+"note": "",
+"printed": [
+"100 44 26.73",
+"44 04 30.45",
+"35 11 03.76"
+]
+},
+{
+"id": "27",
+"v": [
+"Prairie",
+"Kingman",
+"Belmont"
+],
+"ang": [
+"45 48 30.78",
+"60 37 26.97",
+"73 34 03.92"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 0.92,
+"area": 181483969.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.4798,
+0.8924,
+0.5267
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.75,
+"note": "",
+"printed": [
+"45 48 30.13",
+"60 37 26.86",
+"73 34 03.93"
+]
+},
+{
+"id": "28",
+"v": [
+"Sumner",
+"Belmont",
+"Cheney"
+],
+"ang": [
+"44 51 43.61",
+"95 03 12.94",
+"40 05 03.58"
+],
+"raw": 0.13,
+"obs": 0.13,
+"se": 1.05,
+"area": 206303584.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.5348,
+0.8924,
+0.5805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.92,
+"note": "",
+"printed": [
+"44 51 43.63",
+"95 03 13.49",
+"40 05 03.93"
+]
+},
+{
+"id": "29",
+"v": [
+"Sumner",
+"Prairie",
+"Belmont"
+],
+"ang": [
+"47 27 04.54",
+"41 54 40.00",
+"90 38 15.80"
+],
+"raw": 0.34,
+"obs": 0.34,
+"se": 1.06,
+"area": 208494106.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.5882,
+0.8924,
+0.6335
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.72,
+"note": "",
+"printed": [
+"47 27 04.63",
+"41 54 40.59",
+"90 38 15.84"
+]
+},
+{
+"id": "30",
+"v": [
+"Quarry",
+"Prairie",
+"Sumner"
+],
+"ang": [
+"82 23 14.47",
+"53 41 17.84",
+"43 55 30.85"
+],
+"raw": 3.16,
+"obs": 3.16,
+"se": 1.21,
+"area": 238929078.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.6416,
+0.8924,
+0.6877
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.95,
+"note": "",
+"printed": [
+"82 23 13.81",
+"53 41 16.97",
+"43 55 30.43"
+]
+},
+{
+"id": "31",
+"v": [
+"Rutherford",
+"Prairie",
+"Quarry"
+],
+"ang": [
+"54 19 10.37",
+"39 09 32.81",
+"86 31 17.33"
+],
+"raw": 0.51,
+"obs": 0.51,
+"se": 0.82,
+"area": 161034346.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.6946,
+0.8924,
+0.7419
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.31,
+"note": "",
+"printed": [
+"54 19 09.75",
+"39 09 33.10",
+"86 31 17.97"
+]
+},
+{
+"id": "32",
+"v": [
+"Anthony Southeast Base",
+"Rutherford",
+"Quarry"
+],
+"ang": [
+"134 47 36.31",
+"25 20 58.48",
+"19 51 24.84"
+],
+"raw": -0.37,
+"obs": -0.37,
+"se": 0.13,
+"area": 25702154.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.7488,
+0.8924,
+0.7953
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.5,
+"note": "",
+"printed": [
+"134 47 36.43",
+"25 20 59.24",
+"19 51 24.46"
+]
+},
+{
+"id": "33",
+"v": [
+"Anthony Northwest Base",
+"Quarry",
+"Rutherford"
+],
+"ang": [
+"140 56 17.46",
+"17 41 43.64",
+"21 21 59.38"
+],
+"raw": 0.48,
+"obs": 0.48,
+"se": 0.11,
+"area": 22040909.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.8026,
+0.8924,
+0.8483
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.37,
+"note": "",
+"printed": [
+"140 56 17.13",
+"17 41 44.05",
+"21 21 58.93"
+]
+},
+{
+"id": "34",
+"v": [
+"Anthony Southeast Base",
+"Rutherford",
+"Anthony Northwest Base"
+],
+"ang": [
+"67 09 13.62",
+"46 42 57.86",
+"66 07 47.67"
+],
+"raw": -0.85,
+"obs": -0.85,
+"se": 0.11,
+"area": 21079366.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.856,
+0.8924,
+0.9029
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.96,
+"note": "",
+"printed": [
+"67 09 14.24",
+"46 42 58.18",
+"66 07 47.69"
+]
+},
+{
+"id": "35",
+"v": [
+"Anthony Northwest Base",
+"Quarry",
+"Anthony Southeast Base"
+],
+"ang": [
+"74 48 29.79",
+"37 33 08.48",
+"67 38 22.69"
+],
+"raw": 0.96,
+"obs": 0.96,
+"se": 0.14,
+"area": 26663698.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 231",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p231.webp",
+"box": [
+0.1076,
+0.9106,
+0.8924,
+0.9571
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.82,
+"note": "",
+"printed": [
+"74 48 29.43",
+"37 33 08.51",
+"67 38 22.20"
+]
+},
+{
+"id": "36",
+"v": [
+"Fowler",
+"Quarry",
+"Sumner"
+],
+"ang": [
+"49 23 27.16",
+"93 10 35.82",
+"37 25 58.43"
+],
+"raw": 1.41,
+"obs": 1.41,
+"se": 1.14,
+"area": 223840641.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.1368,
+0.8922,
+0.1976
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.27,
+"note": "",
+"printed": [
+"49 23 26.64",
+"93 10 36.24",
+"37 25 58.26"
+]
+},
+{
+"id": "37",
+"v": [
+"Fowler",
+"Rutherford",
+"Quarry"
+],
+"ang": [
+"36 35 35.95",
+"45 29 33.60",
+"97 54 52.38"
+],
+"raw": 1.93,
+"obs": 1.93,
+"se": 0.76,
+"area": 148612547.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.206,
+0.8922,
+0.2657
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.17,
+"note": "",
+"printed": [
+"36 35 36.37",
+"45 29 32.41",
+"97 54 51.98"
+]
+},
+{
+"id": "38",
+"v": [
+"Anthony Southeast Base",
+"Quarry",
+"Fowler"
+],
+"ang": [
+"73 05 33.24",
+"78 03 27.54",
+"28 51 00.45"
+],
+"raw": 1.23,
+"obs": 1.23,
+"se": 0.45,
+"area": 88563042.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.2757,
+0.8922,
+0.3354
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.78,
+"note": "",
+"printed": [
+"73 05 33.23",
+"78 03 27.52",
+"28 50 59.70"
+]
+},
+{
+"id": "39",
+"v": [
+"Anthony Southeast Base",
+"Fowler",
+"Rutherford"
+],
+"ang": [
+"152 06 50.45",
+"7 44 35.50",
+"20 08 35.12"
+],
+"raw": 1.07,
+"obs": 1.07,
+"se": 0.17,
+"area": 34347350.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.3454,
+0.8922,
+0.4051
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.9,
+"note": "",
+"printed": [
+"152 06 50.33",
+"7 44 36.68",
+"20 08 33.16"
+]
+},
+{
+"id": "40",
+"v": [
+"Miller",
+"Rutherford",
+"Fowler"
+],
+"ang": [
+"98 57 05.72",
+"31 56 02.95",
+"49 06 50.06"
+],
+"raw": -1.27,
+"obs": -1.27,
+"se": 0.71,
+"area": 140164728.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.4146,
+0.8922,
+0.4748
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.98,
+"note": "",
+"printed": [
+"98 57 05.86",
+"31 56 04.62",
+"49 06 50.23"
+]
+},
+{
+"id": "41",
+"v": [
+"Miller",
+"Anthony Southeast Base",
+"Fowler"
+],
+"ang": [
+"77 49 49.47",
+"45 18 43.76",
+"56 51 25.56"
+],
+"raw": -1.21,
+"obs": -1.21,
+"se": 0.58,
+"area": 114294522.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.4843,
+0.8922,
+0.544
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.79,
+"note": "",
+"printed": [
+"77 49 49.73",
+"45 18 43.95",
+"56 51 26.90"
+]
+},
+{
+"id": "42",
+"v": [
+"Anthony Southeast Base",
+"Miller",
+"Rutherford"
+],
+"ang": [
+"106 48 06.69",
+"21 07 16.25",
+"52 04 38.07"
+],
+"raw": 1.01,
+"obs": 1.01,
+"se": 0.31,
+"area": 60217556.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.554,
+0.8922,
+0.6137
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.7,
+"note": "",
+"printed": [
+"106 48 06.39",
+"21 07 16.13",
+"52 04 37.79"
+]
+},
+{
+"id": "43",
+"v": [
+"Miller",
+"Rutherford",
+"Quarry"
+],
+"ang": [
+"42 48 09.39",
+"77 25 36.55",
+"59 46 15.14"
+],
+"raw": null,
+"obs": null,
+"se": 0.79,
+"area": 155661189.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.6232,
+0.8922,
+0.6834
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Quarry was not observed: the table prints no correction and no closure.",
+"printed": [
+"42 48 08.62",
+"77 25 37.03",
+"59 46 15.14"
+]
+},
+{
+"id": "44",
+"v": [
+"Miller",
+"Quarry",
+"Fowler"
+],
+"ang": [
+"56 08 56.33",
+"38 08 36.84",
+"85 42 26.01"
+],
+"raw": null,
+"obs": null,
+"se": 0.68,
+"area": 133116086.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.6929,
+0.8922,
+0.7531
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Quarry was not observed: the table prints no correction and no closure.",
+"printed": [
+"56 08 57.24",
+"38 08 36.84",
+"85 42 26.60"
+]
+},
+{
+"id": "45",
+"v": [
+"Anthony Southeast Base",
+"Quarry",
+"Miller"
+],
+"ang": [
+"118 24 17.00",
+"39 54 50.67",
+"21 40 53.14"
+],
+"raw": null,
+"obs": null,
+"se": 0.35,
+"area": 69741478.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.7631,
+0.8922,
+0.8223
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Quarry was not observed: the table prints no correction and no closure.",
+"printed": [
+"118 24 17.18",
+"39 54 50.67",
+"21 40 52.50"
+]
+},
+{
+"id": "46",
+"v": [
+"Anthony Northwest Base",
+"Miller",
+"Rutherford"
+],
+"ang": [
+"61 41 47.14",
+"19 30 39.21",
+"98 47 35.93"
+],
+"raw": null,
+"obs": null,
+"se": 0.39,
+"area": 76024327.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.8328,
+0.8922,
+0.8926
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Anthony Northwest Base was not observed: the table prints no correction and no closure.",
+"printed": [
+"61 41 47.14",
+"19 30 37.28",
+"98 47 35.97"
+]
+},
+{
+"id": "47",
+"v": [
+"Anthony Southeast Base",
+"Miller",
+"Anthony Northwest Base"
+],
+"ang": [
+"173 57 20.31",
+"1 36 37.04",
+"4 26 00.56"
+],
+"raw": null,
+"obs": null,
+"se": 0.03,
+"area": 5272595.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 232",
+"apa": "Hayford, J. F. (1903). Triangulation in Kansas. In Report of the Superintendent of the Coast and Geodetic Survey for 1902 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_1902/p232.webp",
+"box": [
+0.1078,
+0.902,
+0.8922,
+0.9617
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Anthony Northwest Base was not observed: the table prints no correction and no closure.",
+"printed": [
+"173 57 20.63",
+"1 36 38.84",
+"4 26 00.56"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Anthony Northwest Base",
+"lat": 37.209873,
+"lon": -98.067626
+},
+{
+"name": "Anthony Southeast Base",
+"lat": 37.166746,
+"lon": -98.026231
+},
+{
+"name": "Arlington",
+"lat": 37.876052,
+"lon": -98.202041
+},
+{
+"name": "Belmont",
+"lat": 37.520411,
+"lon": -97.971726
+},
+{
+"name": "Bossing",
+"lat": 38.612778,
+"lon": -98.319828
+},
+{
+"name": "Central",
+"lat": 38.451484,
+"lon": -98.168232
+},
+{
+"name": "Chase",
+"lat": 38.345401,
+"lon": -98.424128
+},
+{
+"name": "Cheney",
+"lat": 37.677068,
+"lon": -97.832364
+},
+{
+"name": "Fowler",
+"lat": 37.126626,
+"lon": -97.813992
+},
+{
+"name": "Gilmore",
+"lat": 38.166928,
+"lon": -97.953443
+},
+{
+"name": "Heath",
+"lat": 38.844567,
+"lon": -98.049513
+},
+{
+"name": "Iron Mound",
+"lat": 38.808315,
+"lon": -97.511541
+},
+{
+"name": "Kingman",
+"lat": 37.586228,
+"lon": -98.153504
+},
+{
+"name": "Little River",
+"lat": 38.394073,
+"lon": -98.050936
+},
+{
+"name": "Loder",
+"lat": 38.639885,
+"lon": -97.870572
+},
+{
+"name": "Miller",
+"lat": 37.039156,
+"lon": -97.928863
+},
+{
+"name": "Partridge",
+"lat": 37.987326,
+"lon": -98.104121
+},
+{
+"name": "Prairie",
+"lat": 37.374341,
+"lon": -98.130384
+},
+{
+"name": "Pretty Prairie",
+"lat": 37.771142,
+"lon": -98.005332
+},
+{
+"name": "Quarry",
+"lat": 37.241201,
+"lon": -97.972178
+},
+{
+"name": "Rutherford",
+"lat": 37.149424,
+"lon": -98.108783
+},
+{
+"name": "Savage",
+"lat": 38.156486,
+"lon": -98.263706
+},
+{
+"name": "Sherman",
+"lat": 38.572261,
+"lon": -97.99934
+},
+{
+"name": "Sumner",
+"lat": 37.406961,
+"lon": -97.804235
+},
+{
+"name": "Sunflower",
+"lat": 37.861189,
+"lon": -97.857788
+},
+{
+"name": "Wilson",
+"lat": 38.864142,
+"lon": -98.487641
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Loder",
+"Heath",
+"Iron Mound"
+],
+"angles_printed": [
+"93 19 01.17",
+"50 47 21.33",
+"35 53 38.60"
+],
+"corrections_printed": [
+"+0.67",
+"+0.77",
+"0.00"
+],
+"spherical_excess_printed": "2.54",
+"sides_m": {
+"Loder-Heath": 27537.2,
+"Loder-Iron Mound": 36392.8,
+"Heath-Iron Mound": 46890.3
+},
+"page": 229
+},
+{
+"no": "2",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Sherman",
+"Wilson",
+"Heath"
+],
+"angles_printed": [
+"44 18 20.67",
+"34 03 22.88",
+"101 38 19.39"
+],
+"corrections_printed": [
+"+0.37",
+"-0.27",
+"-0.15"
+],
+"spherical_excess_printed": "2.89",
+"sides_m": {
+"Sherman-Wilson": 53416.9,
+"Sherman-Heath": 30541.6,
+"Wilson-Heath": 38094.1
+},
+"page": 229
+},
+{
+"no": "3",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Sherman",
+"Heath",
+"Loder"
+],
+"angles_printed": [
+"64 22 01.62",
+"26 13 29.55",
+"89 24 31.30"
+],
+"corrections_printed": [
+"-0.20",
+"-0.62",
+"-0.71"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Sherman-Heath": 30541.6,
+"Sherman-Loder": 13496.8,
+"Heath-Loder": 27537.2
+},
+"page": 229
+},
+{
+"no": "4",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Bossing",
+"Wilson",
+"Heath"
+],
+"angles_printed": [
+"69 52 54.82",
+"59 12 34.44",
+"50 54 34.42"
+],
+"corrections_printed": [
+"-0.72",
+"-0.03",
+"-0.31"
+],
+"spherical_excess_printed": "2.62",
+"sides_m": {
+"Bossing-Wilson": 31488.0,
+"Bossing-Heath": 34851.0,
+"Wilson-Heath": 38094.1
+},
+"page": 230
+},
+{
+"no": "5",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Bossing",
+"Heath",
+"Sherman"
+],
+"angles_printed": [
+"56 43 17.75",
+"50 43 44.97",
+"72 32 58.64"
+],
+"corrections_printed": [
+"+0.59",
+"+0.16",
+"-0.02"
+],
+"spherical_excess_printed": "2.09",
+"sides_m": {
+"Bossing-Heath": 34851.0,
+"Bossing-Sherman": 28281.9,
+"Heath-Sherman": 30541.6
+},
+"page": 230
+},
+{
+"no": "6",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Bossing",
+"Wilson",
+"Sherman"
+],
+"angles_printed": [
+"126 36 12.57",
+"25 09 11.56",
+"28 14 37.97"
+],
+"corrections_printed": [
+"-0.13",
+"+0.24",
+"-0.39"
+],
+"spherical_excess_printed": "1.82",
+"sides_m": {
+"Bossing-Wilson": 31488.0,
+"Bossing-Sherman": 28281.9,
+"Wilson-Sherman": 53416.9
+},
+"page": 230
+},
+{
+"no": "7",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Central",
+"Bossing",
+"Sherman"
+],
+"angles_printed": [
+"84 01 57.85",
+"44 27 51.46",
+"51 30 12.96"
+],
+"corrections_printed": [
+"-0.33",
+"-0.62",
+"-0.20"
+],
+"spherical_excess_printed": "1.12",
+"sides_m": {
+"Central-Bossing": 22255.3,
+"Central-Sherman": 19918.3,
+"Bossing-Sherman": 28281.9
+},
+"page": 230
+},
+{
+"no": "8",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Little River",
+"Central",
+"Sherman"
+],
+"angles_printed": [
+"70 52 57.92",
+"74 12 33.25",
+"34 54 30.15"
+],
+"corrections_printed": [
+"-0.60",
+"-0.18",
+"+0.05"
+],
+"spherical_excess_printed": "0.59",
+"sides_m": {
+"Little River-Central": 12063.8,
+"Little River-Sherman": 20285.3,
+"Central-Sherman": 19918.3
+},
+"page": 230
+},
+{
+"no": "9",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Chase",
+"Central",
+"Little River"
+],
+"angles_printed": [
+"18 20 10.78",
+"120 26 59.47",
+"41 12 49.58"
+],
+"corrections_printed": [
+"0.00",
+"+0.61",
+"+0.23"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Chase-Central": 25266.1,
+"Chase-Little River": 33058.3,
+"Central-Little River": 12063.8
+},
+"page": 230
+},
+{
+"no": "10",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Little River",
+"Bossing",
+"Sherman"
+],
+"angles_printed": [
+"56 44 13.58",
+"36 51 05.47",
+"86 24 43.11"
+],
+"corrections_printed": [
+"-0.49",
+"-0.06",
+"-0.16"
+],
+"spherical_excess_printed": "1.45",
+"sides_m": {
+"Little River-Bossing": 33757.1,
+"Little River-Sherman": 20285.3,
+"Bossing-Sherman": 28281.9
+},
+"page": 230
+},
+{
+"no": "11",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Chase",
+"Bossing",
+"Little River"
+],
+"angles_printed": [
+"63 27 47.17",
+"61 10 42.18",
+"55 21 33.92"
+],
+"corrections_printed": [
+"-0.59",
+"-0.46",
+"+0.11"
+],
+"spherical_excess_printed": "2.33",
+"sides_m": {
+"Chase-Bossing": 31043.8,
+"Chase-Little River": 33058.3,
+"Bossing-Little River": 33757.1
+},
+"page": 230
+},
+{
+"no": "12",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Bossing",
+"Central",
+"Chase"
+],
+"angles_printed": [
+"53 33 56.19",
+"81 18 29.43",
+"45 07 36.39"
+],
+"corrections_printed": [
+"+0.10",
+"-0.11",
+"-0.59"
+],
+"spherical_excess_printed": "1.41",
+"sides_m": {
+"Bossing-Central": 22255.3,
+"Bossing-Chase": 31043.8,
+"Central-Chase": 25266.1
+},
+"page": 230
+},
+{
+"no": "13",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Gilmore",
+"Chase",
+"Little River"
+],
+"angles_printed": [
+"45 30 39.95",
+"35 03 22.66",
+"99 25 58.91"
+],
+"corrections_printed": [
+"+0.09",
+"+0.41",
+"+0.18"
+],
+"spherical_excess_printed": "2.20",
+"sides_m": {
+"Gilmore-Chase": 45713.6,
+"Gilmore-Little River": 26617.0,
+"Chase-Little River": 33058.3
+},
+"page": 230
+},
+{
+"no": "14",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Savage",
+"Chase",
+"Little River"
+],
+"angles_printed": [
+"68 54 55.64",
+"65 39 46.54",
+"45 25 19.97"
+],
+"corrections_printed": [
+"-0.23",
+"+0.17",
+"-0.16"
+],
+"spherical_excess_printed": "1.93",
+"sides_m": {
+"Savage-Chase": 25237.0,
+"Savage-Little River": 32282.1,
+"Chase-Little River": 33058.3
+},
+"page": 230
+},
+{
+"no": "15",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Central",
+"Bossing",
+"Little River"
+],
+"angles_printed": [
+"158 14 31.10",
+"7 36 45.99",
+"14 08 44.34"
+],
+"corrections_printed": [
+"-0.50",
+"-0.57",
+"-0.11"
+],
+"spherical_excess_printed": "0.25",
+"sides_m": {
+"Central-Bossing": 22255.3,
+"Central-Little River": 12063.8,
+"Bossing-Little River": 33757.1
+},
+"page": 230
+},
+{
+"no": "16",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Gilmore",
+"Savage",
+"Little River"
+],
+"angles_printed": [
+"73 40 56.08",
+"52 18 25.98",
+"54 00 38.94"
+],
+"corrections_printed": [
+"+0.29",
+"+0.13",
+"+0.35"
+],
+"spherical_excess_printed": "1.77",
+"sides_m": {
+"Gilmore-Savage": 27216.6,
+"Gilmore-Little River": 26617.0,
+"Savage-Little River": 32282.1
+},
+"page": 230
+},
+{
+"no": "17",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Savage",
+"Chase",
+"Gilmore"
+],
+"angles_printed": [
+"121 13 21.62",
+"30 36 23.88",
+"28 10 16.13"
+],
+"corrections_printed": [
+"-0.10",
+"-0.24",
+"+0.20"
+],
+"spherical_excess_printed": "1.49",
+"sides_m": {
+"Savage-Chase": 25237.0,
+"Savage-Gilmore": 27216.6,
+"Chase-Gilmore": 45713.6
+},
+"page": 230
+},
+{
+"no": "18",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Partridge",
+"Savage",
+"Gilmore"
+],
+"angles_printed": [
+"70 10 21.62",
+"55 46 16.06",
+"54 03 24.04"
+],
+"corrections_printed": [
+"-0.11",
+"+0.23",
+"-0.50"
+],
+"spherical_excess_printed": "1.34",
+"sides_m": {
+"Partridge-Savage": 23422.9,
+"Partridge-Gilmore": 23920.6,
+"Savage-Gilmore": 27216.6
+},
+"page": 230
+},
+{
+"no": "19",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Arlington",
+"Savage",
+"Partridge"
+],
+"angles_printed": [
+"44 41 52.28",
+"26 52 39.26",
+"108 25 29.58"
+],
+"corrections_printed": [
+"+0.21",
+"-0.69",
+"+0.21"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"Arlington-Savage": 31594.1,
+"Arlington-Partridge": 15054.8,
+"Savage-Partridge": 23422.9
+},
+"page": 230
+},
+{
+"no": "20",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Sunflower",
+"Partridge",
+"Gilmore"
+],
+"angles_printed": [
+"43 10 19.57",
+"89 17 49.74",
+"47 31 53.14"
+],
+"corrections_printed": [
+"-0.98",
+"0.00",
+"+0.10"
+],
+"spherical_excess_printed": "1.57",
+"sides_m": {
+"Sunflower-Partridge": 25789.7,
+"Sunflower-Gilmore": 34959.5,
+"Partridge-Gilmore": 23920.6
+},
+"page": 231
+},
+{
+"no": "21",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Arlington",
+"Partridge",
+"Sunflower"
+],
+"angles_printed": [
+"58 09 49.77",
+"92 06 19.06",
+"29 43 52.29"
+],
+"corrections_printed": [
+"-0.56",
+"-0.11",
+"+0.54"
+],
+"spherical_excess_printed": "0.99",
+"sides_m": {
+"Arlington-Partridge": 15054.8,
+"Arlington-Sunflower": 30336.1,
+"Partridge-Sunflower": 25789.7
+},
+"page": 231
+},
+{
+"no": "22",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Pretty Prairie",
+"Arlington",
+"Sunflower"
+],
+"angles_printed": [
+"108 24 36.54",
+"30 50 30.42",
+"40 44 53.79"
+],
+"corrections_printed": [
+"-0.02",
+"+0.15",
+"-0.06"
+],
+"spherical_excess_printed": "0.82",
+"sides_m": {
+"Pretty Prairie-Arlington": 20869.6,
+"Pretty Prairie-Sunflower": 16391.3,
+"Arlington-Sunflower": 30336.1
+},
+"page": 231
+},
+{
+"no": "23",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Kingman",
+"Arlington",
+"Pretty Prairie"
+],
+"angles_printed": [
+"40 00 34.76",
+"48 33 17.86",
+"91 26 08.06"
+],
+"corrections_printed": [
+"+0.17",
+"-0.08",
+"+0.52"
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"Kingman-Arlington": 32450.6,
+"Kingman-Pretty Prairie": 24332.3,
+"Arlington-Pretty Prairie": 20869.6
+},
+"page": 231
+},
+{
+"no": "24",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Cheney",
+"Pretty Prairie",
+"Sunflower"
+],
+"angles_printed": [
+"49 18 01.07",
+"71 57 42.25",
+"58 44 17.97"
+],
+"corrections_printed": [
+"-0.27",
+"+0.13",
+"-0.42"
+],
+"spherical_excess_printed": "0.73",
+"sides_m": {
+"Cheney-Pretty Prairie": 18481.3,
+"Cheney-Sunflower": 20557.9,
+"Pretty Prairie-Sunflower": 16391.3
+},
+"page": 231
+},
+{
+"no": "25",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Kingman",
+"Pretty Prairie",
+"Cheney"
+],
+"angles_printed": [
+"37 52 33.38",
+"88 11 33.15",
+"53 55 56.36"
+],
+"corrections_printed": [
+"-0.66",
+"-0.64",
+"-0.45"
+],
+"spherical_excess_printed": "1.14",
+"sides_m": {
+"Kingman-Pretty Prairie": 24332.3,
+"Kingman-Cheney": 30087.3,
+"Pretty Prairie-Cheney": 18481.3
+},
+"page": 231
+},
+{
+"no": "26",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Belmont",
+"Kingman",
+"Cheney"
+],
+"angles_printed": [
+"100 44 27.34",
+"44 04 30.43",
+"35 11 03.90"
+],
+"corrections_printed": [
+"-0.61",
+"+0.02",
+"-0.14"
+],
+"spherical_excess_printed": "0.94",
+"sides_m": {
+"Belmont-Kingman": 17645.7,
+"Belmont-Cheney": 21301.9,
+"Kingman-Cheney": 30087.3
+},
+"page": 231
+},
+{
+"no": "27",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Prairie",
+"Kingman",
+"Belmont"
+],
+"angles_printed": [
+"45 48 30.78",
+"60 37 26.97",
+"73 34 03.92"
+],
+"corrections_printed": [
+"-0.65",
+"-0.11",
+"+0.01"
+],
+"spherical_excess_printed": "0.92",
+"sides_m": {
+"Prairie-Kingman": 23604.8,
+"Prairie-Belmont": 21445.7,
+"Kingman-Belmont": 17645.7
+},
+"page": 231
+},
+{
+"no": "28",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Sumner",
+"Belmont",
+"Cheney"
+],
+"angles_printed": [
+"44 51 43.61",
+"95 03 12.94",
+"40 05 03.58"
+],
+"corrections_printed": [
+"+0.02",
+"+0.55",
+"+0.35"
+],
+"spherical_excess_printed": "1.05",
+"sides_m": {
+"Sumner-Belmont": 19445.1,
+"Sumner-Cheney": 30080.9,
+"Belmont-Cheney": 21301.9
+},
+"page": 231
+},
+{
+"no": "29",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Sumner",
+"Prairie",
+"Belmont"
+],
+"angles_printed": [
+"47 27 04.54",
+"41 54 40.00",
+"90 38 15.80"
+],
+"corrections_printed": [
+"+0.09",
+"+0.59",
+"+0.04"
+],
+"spherical_excess_printed": "1.06",
+"sides_m": {
+"Sumner-Prairie": 29108.6,
+"Sumner-Belmont": 19445.1,
+"Prairie-Belmont": 21445.7
+},
+"page": 231
+},
+{
+"no": "30",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Quarry",
+"Prairie",
+"Sumner"
+],
+"angles_printed": [
+"82 23 14.47",
+"53 41 17.84",
+"43 55 30.85"
+],
+"corrections_printed": [
+"-0.66",
+"-0.87",
+"-0.42"
+],
+"spherical_excess_printed": "1.21",
+"sides_m": {
+"Quarry-Prairie": 20372.7,
+"Quarry-Sumner": 23664.3,
+"Prairie-Sumner": 29108.6
+},
+"page": 231
+},
+{
+"no": "31",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Rutherford",
+"Prairie",
+"Quarry"
+],
+"angles_printed": [
+"54 19 10.37",
+"39 09 32.81",
+"86 31 17.33"
+],
+"corrections_printed": [
+"-0.62",
+"+0.29",
+"+0.64"
+],
+"spherical_excess_printed": "0.82",
+"sides_m": {
+"Rutherford-Prairie": 25034.7,
+"Rutherford-Quarry": 15838.0,
+"Prairie-Quarry": 20372.7
+},
+"page": 231
+},
+{
+"no": "32",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Rutherford",
+"Quarry"
+],
+"angles_printed": [
+"134 47 36.31",
+"25 20 58.48",
+"19 51 24.84"
+],
+"corrections_printed": [
+"+0.12",
+"+0.76",
+"-0.38"
+],
+"spherical_excess_printed": "0.13",
+"sides_m": {
+"Anthony Southeast Base-Rutherford": 7580.7,
+"Anthony Southeast Base-Quarry": 9555.3,
+"Rutherford-Quarry": 15838.0
+},
+"page": 231
+},
+{
+"no": "33",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Northwest Base",
+"Quarry",
+"Rutherford"
+],
+"angles_printed": [
+"140 56 17.46",
+"17 41 43.64",
+"21 21 59.38"
+],
+"corrections_printed": [
+"-0.33",
+"+0.41",
+"-0.45"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Anthony Northwest Base-Quarry": 9156.8,
+"Anthony Northwest Base-Rutherford": 7639.5,
+"Quarry-Rutherford": 15838.0
+},
+"page": 231
+},
+{
+"no": "34",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Rutherford",
+"Anthony Northwest Base"
+],
+"angles_printed": [
+"67 09 13.62",
+"46 42 57.86",
+"66 07 47.67"
+],
+"corrections_printed": [
+"+0.62",
+"+0.32",
+"+0.02"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Anthony Southeast Base-Rutherford": 7580.7,
+"Anthony Southeast Base-Anthony Northwest Base": 6034.7,
+"Rutherford-Anthony Northwest Base": 7639.5
+},
+"page": 231
+},
+{
+"no": "35",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Northwest Base",
+"Quarry",
+"Anthony Southeast Base"
+],
+"angles_printed": [
+"74 48 29.79",
+"37 33 08.48",
+"67 38 22.69"
+],
+"corrections_printed": [
+"-0.36",
+"+0.03",
+"-0.49"
+],
+"spherical_excess_printed": "0.14",
+"sides_m": {
+"Anthony Northwest Base-Quarry": 9156.8,
+"Anthony Northwest Base-Anthony Southeast Base": 6034.7,
+"Quarry-Anthony Southeast Base": 9555.3
+},
+"page": 231
+},
+{
+"no": "36",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Fowler",
+"Quarry",
+"Sumner"
+],
+"angles_printed": [
+"49 23 27.16",
+"93 10 35.82",
+"37 25 58.43"
+],
+"corrections_printed": [
+"-0.52",
+"+0.42",
+"-0.17"
+],
+"spherical_excess_printed": "1.14",
+"sides_m": {
+"Fowler-Quarry": 18947.1,
+"Fowler-Sumner": 31123.7,
+"Quarry-Sumner": 23664.3
+},
+"page": 232
+},
+{
+"no": "37",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Fowler",
+"Rutherford",
+"Quarry"
+],
+"angles_printed": [
+"36 35 35.95",
+"45 29 33.60",
+"97 54 52.38"
+],
+"corrections_printed": [
+"+0.42",
+"-1.19",
+"-0.40"
+],
+"spherical_excess_printed": "0.76",
+"sides_m": {
+"Fowler-Rutherford": 26314.9,
+"Fowler-Quarry": 18947.1,
+"Rutherford-Quarry": 15838.0
+},
+"page": 232
+},
+{
+"no": "38",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Quarry",
+"Fowler"
+],
+"angles_printed": [
+"73 05 33.24",
+"78 03 27.54",
+"28 51 00.45"
+],
+"corrections_printed": [
+"-0.01",
+"-0.02",
+"-0.75"
+],
+"spherical_excess_printed": "0.45",
+"sides_m": {
+"Anthony Southeast Base-Quarry": 9555.3,
+"Anthony Southeast Base-Fowler": 19374.4,
+"Quarry-Fowler": 18947.1
+},
+"page": 232
+},
+{
+"no": "39",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Fowler",
+"Rutherford"
+],
+"angles_printed": [
+"152 06 50.45",
+"7 44 35.50",
+"20 08 35.12"
+],
+"corrections_printed": [
+"-0.12",
+"+1.18",
+"-1.96"
+],
+"spherical_excess_printed": "0.17",
+"sides_m": {
+"Anthony Southeast Base-Fowler": 19374.4,
+"Anthony Southeast Base-Rutherford": 7580.7,
+"Fowler-Rutherford": 26314.9
+},
+"page": 232
+},
+{
+"no": "40",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Miller",
+"Rutherford",
+"Fowler"
+],
+"angles_printed": [
+"98 57 05.72",
+"31 56 02.95",
+"49 06 50.06"
+],
+"corrections_printed": [
+"+0.14",
+"+1.67",
+"+0.17"
+],
+"spherical_excess_printed": "0.71",
+"sides_m": {
+"Miller-Rutherford": 20139.7,
+"Miller-Fowler": 14090.9,
+"Rutherford-Fowler": 26314.9
+},
+"page": 232
+},
+{
+"no": "41",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Miller",
+"Anthony Southeast Base",
+"Fowler"
+],
+"angles_printed": [
+"77 49 49.47",
+"45 18 43.76",
+"56 51 25.56"
+],
+"corrections_printed": [
+"+0.26",
+"+0.19",
+"+1.34"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Miller-Anthony Southeast Base": 16595.4,
+"Miller-Fowler": 14090.9,
+"Anthony Southeast Base-Fowler": 19374.4
+},
+"page": 232
+},
+{
+"no": "42",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Miller",
+"Rutherford"
+],
+"angles_printed": [
+"106 48 06.69",
+"21 07 16.25",
+"52 04 38.07"
+],
+"corrections_printed": [
+"-0.30",
+"-0.12",
+"-0.28"
+],
+"spherical_excess_printed": "0.31",
+"sides_m": {
+"Anthony Southeast Base-Miller": 16595.4,
+"Anthony Southeast Base-Rutherford": 7580.7,
+"Miller-Rutherford": 20139.7
+},
+"page": 232
+},
+{
+"no": "43",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Miller",
+"Rutherford",
+"Quarry"
+],
+"angles_printed": [
+"42 48 09.39",
+"77 25 36.55",
+"59 46 15.14"
+],
+"corrections_printed": [
+"-0.77",
+"+0.48",
+"—"
+],
+"spherical_excess_printed": "0.79",
+"sides_m": {
+"Miller-Rutherford": 20139.7,
+"Miller-Quarry": 22750.3,
+"Rutherford-Quarry": 15838.0
+},
+"page": 232
+},
+{
+"no": "44",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Miller",
+"Quarry",
+"Fowler"
+],
+"angles_printed": [
+"56 08 56.33",
+"38 08 36.84",
+"85 42 26.01"
+],
+"corrections_printed": [
+"+0.91",
+"—",
+"+0.59"
+],
+"spherical_excess_printed": "0.68",
+"sides_m": {
+"Miller-Quarry": 22750.3,
+"Miller-Fowler": 14090.9,
+"Quarry-Fowler": 18947.1
+},
+"page": 232
+},
+{
+"no": "45",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Quarry",
+"Miller"
+],
+"angles_printed": [
+"118 24 17.00",
+"39 54 50.67",
+"21 40 53.14"
+],
+"corrections_printed": [
+"+0.18",
+"—",
+"-0.64"
+],
+"spherical_excess_printed": "0.35",
+"sides_m": {
+"Anthony Southeast Base-Quarry": 9555.3,
+"Anthony Southeast Base-Miller": 16595.4,
+"Quarry-Miller": 22750.3
+},
+"page": 232
+},
+{
+"no": "46",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Northwest Base",
+"Miller",
+"Rutherford"
+],
+"angles_printed": [
+"61 41 47.14",
+"19 30 39.21",
+"98 47 35.93"
+],
+"corrections_printed": [
+"—",
+"-1.93",
+"+0.04"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"Anthony Northwest Base-Miller": 22605.5,
+"Anthony Northwest Base-Rutherford": 7639.5,
+"Miller-Rutherford": 20139.7
+},
+"page": 232
+},
+{
+"no": "47",
+"section": "US ninety-eighth meridian, 39th parallel to the Anthony base",
+"vertices": [
+"Anthony Southeast Base",
+"Miller",
+"Anthony Northwest Base"
+],
+"angles_printed": [
+"173 57 20.31",
+"1 36 37.04",
+"4 26 00.56"
+],
+"corrections_printed": [
+"+0.32",
+"+1.80",
+"—"
+],
+"spherical_excess_printed": "0.03",
+"sides_m": {
+"Anthony Southeast Base-Miller": 16595.4,
+"Anthony Southeast Base-Anthony Northwest Base": 6034.7,
+"Miller-Anthony Northwest Base": 22605.5
+},
+"page": 232
+}
+]
+},
+"bases": [
+{
+"id": "anthony_base",
+"type": "base",
+"survey": "us_98th_kansas_1902",
+"name": "Anthony base",
+"country": "USA",
+"ends": [
+{
+"name": "Anthony Northwest Base",
+"lat": 37.209873,
+"lon": -98.067626
+},
+{
+"name": "Anthony Southeast Base",
+"lat": 37.166746,
+"lon": -98.026231
+}
+],
+"length_printed": "6034.7048 ± 0.0048 m",
+"length_m": 6034.7048,
+"apparatus": "Steel tapes of 50 and 100 metres and duplex base bars",
+"dates": "September 1900",
+"reductions": "reduced to sea level",
+"pages": "Appendix 3, Report for 1901, p. 273"
+}
+]
+}

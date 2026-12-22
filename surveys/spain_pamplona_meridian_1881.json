@@ -1,0 +1,4365 @@
+{
+"id": "spain_pamplona_meridian_1881",
+"title": "Spain, chain of the meridian of Pamplona",
+"years": "1866 to 1876 (published 1881)",
+"region": "Spain, from the French border at the western Pyrenees to the Mediterranean coast near Cartagena, 37.3 to 43.2 N",
+"summary": "The first-order chain along the meridian of Pamplona. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Tetica",
+"Tenerife",
+"Gigante"
+],
+"ang": [
+"51 5 57.370",
+"71 17 59.430",
+"57 36 10.782"
+],
+"raw": 7.582,
+"obs": 7.582,
+"se": 7.706,
+"area": 1515938629.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 59 (Tetica)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p59.webp",
+"box": [
+[
+0.12,
+0.4112,
+0.7605,
+0.4269
+],
+[
+0.12,
+0.4295,
+0.7605,
+0.4452
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tenerife 236 2 9.993, Gigante 184 56 12.623",
+"Tetica 65 43 19.740, Gigante 137 1 19.170",
+"Tetica 0 0 0.000, Tenerife 302 23 49.218"
+],
+"more": [
+[
+"Tenerife, p. 63",
+"spain_pamplona_meridian_1881/v2p63.webp",
+[
+[
+0.12,
+0.5565,
+0.6752,
+0.5722
+],
+[
+0.12,
+0.5747,
+0.6752,
+0.5904
+]
+],
+"Marked: the measured directions from Tenerife to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 63."
+],
+[
+"Gigante, p. 80",
+"spain_pamplona_meridian_1881/v3p80.webp",
+[
+[
+0.2319,
+0.7318,
+0.8414,
+0.7495
+],
+[
+0.2319,
+0.7961,
+0.8414,
+0.8138
+]
+],
+"Marked: the measured directions from Gigante to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Tenerife",
+"Gigante",
+"Talayon"
+],
+"ang": [
+"54 5 0.114",
+"41 18 17.206",
+"84 36 50.226"
+],
+"raw": 7.546,
+"obs": 7.546,
+"se": 4.025,
+"area": 791750523.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 63 (Tenerife)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p63.webp",
+"box": [
+[
+0.12,
+0.5747,
+0.6752,
+0.5904
+],
+[
+0.12,
+0.5929,
+0.6752,
+0.6087
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gigante 137 1 19.170, Talayon 191 6 19.284",
+"Tenerife 302 23 49.218, Talayon 261 5 32.012",
+"Tenerife 0 0 0.000, Gigante 84 36 50.226"
+],
+"more": [
+[
+"Gigante, p. 80",
+"spain_pamplona_meridian_1881/v3p80.webp",
+[
+[
+0.2319,
+0.78,
+0.8414,
+0.7977
+],
+[
+0.2319,
+0.7961,
+0.8414,
+0.8138
+]
+],
+"Marked: the measured directions from Gigante to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+],
+[
+"Talayon, p. 83",
+"spain_pamplona_meridian_1881/v3p83.webp",
+[
+[
+0.1609,
+0.2837,
+0.7462,
+0.3016
+],
+[
+0.1609,
+0.3,
+0.7462,
+0.3178
+]
+],
+"Marked: the measured directions from Talayon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 83."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Roble",
+"Madroño",
+"Chinchilla"
+],
+"ang": [
+"46 1 54.262",
+"50 8 11.399",
+"83 49 56.259"
+],
+"raw": 1.92,
+"obs": 1.92,
+"se": 3.294,
+"area": 647922651.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Roble)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p130.webp",
+"box": [
+[
+0.2372,
+0.2036,
+0.8175,
+0.2237
+],
+[
+0.2372,
+0.2219,
+0.8175,
+0.242
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Madroño 223 16 28.877, Chinchilla 177 14 34.615",
+"Roble 155 25 57.611, Chinchilla 205 34 9.010",
+"Roble 161 23 41.264, Madroño 77 33 45.005"
+],
+"more": [
+[
+"Madroño, p. 136",
+"spain_pamplona_meridian_1881/v2p136.webp",
+[
+[
+0.1779,
+0.4992,
+0.7837,
+0.5193
+],
+[
+0.1779,
+0.5175,
+0.7837,
+0.5376
+]
+],
+"Marked: the measured directions from Madroño to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 136."
+],
+[
+"Chinchilla, pp. 70-71",
+"spain_pamplona_meridian_1881/v3p70_71.webp",
+[
+[
+0.1783,
+0.1936,
+0.7199,
+0.2114
+],
+[
+0.1783,
+0.2098,
+0.7199,
+0.2277
+]
+],
+"Marked: the measured directions from Chinchilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 70-71."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Porron",
+"Cabeza del Asno",
+"Buitre"
+],
+"ang": [
+"66 6 54.426",
+"59 42 8.084",
+"54 10 58.017"
+],
+"raw": 0.527,
+"obs": 0.527,
+"se": 2.739,
+"area": 538731196.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 133 (Porron)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p133.webp",
+"box": [
+[
+0.1762,
+0.2552,
+0.7995,
+0.275
+],
+[
+0.1762,
+0.2732,
+0.7995,
+0.2929
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cabeza del Asno 199 2 18.585, Buitre 265 9 13.011",
+"Porron 115 26 55.041, Buitre 55 44 46.957",
+"Porron 0 0 0.000, Cabeza del Asno 54 10 58.017"
+],
+"more": [
+[
+"Cabeza del Asno, p. 139",
+"spain_pamplona_meridian_1881/v2p139.webp",
+[
+[
+0.1619,
+0.1988,
+0.8455,
+0.2188
+],
+[
+0.1619,
+0.217,
+0.8455,
+0.2369
+]
+],
+"Marked: the measured directions from Cabeza del Asno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+],
+[
+"Buitre, p. 74",
+"spain_pamplona_meridian_1881/v3p74.webp",
+[
+[
+0.2766,
+0.1586,
+0.8031,
+0.1768
+],
+[
+0.2766,
+0.1751,
+0.8031,
+0.1934
+]
+],
+"Marked: the measured directions from Buitre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 74."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Madroño",
+"La Oliva",
+"Molaton"
+],
+"ang": [
+"59 57 29.456",
+"54 17 16.029",
+"65 45 19.918"
+],
+"raw": 5.403,
+"obs": 5.403,
+"se": 4.026,
+"area": 792102397.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 136 (Madroño)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p136.webp",
+"box": [
+[
+0.1779,
+0.5358,
+0.7837,
+0.5559
+],
+[
+0.1779,
+0.5541,
+0.7837,
+0.5742
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"La Oliva 310 11 34.311, Molaton 250 14 4.855",
+"Madroño 57 51 1.295, Molaton 112 8 17.324",
+"Madroño 65 45 19.918, La Oliva 0 0 0.000"
+],
+"more": [
+[
+"La Oliva, p. 146",
+"spain_pamplona_meridian_1881/v2p146.webp",
+[
+[
+0.2877,
+0.2047,
+0.8012,
+0.2248
+],
+[
+0.2877,
+0.223,
+0.8012,
+0.2431
+]
+],
+"Marked: the measured directions from La Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 146."
+],
+[
+"Molaton, p. 61",
+"spain_pamplona_meridian_1881/v3p61.webp",
+[
+[
+0.1076,
+0.7426,
+0.8016,
+0.7604
+],
+[
+0.1076,
+0.7588,
+0.8016,
+0.7766
+]
+],
+"Marked: the measured directions from Molaton to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Madroño",
+"Molaton",
+"Chinchilla"
+],
+"ang": [
+"44 39 55.845",
+"57 46 20.754",
+"77 33 45.005"
+],
+"raw": 1.604,
+"obs": 1.604,
+"se": 2.522,
+"area": 496196043.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 136 (Madroño)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p136.webp",
+"box": [
+[
+0.1779,
+0.5175,
+0.7837,
+0.5376
+],
+[
+0.1779,
+0.5358,
+0.7837,
+0.5559
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Molaton 250 14 4.855, Chinchilla 205 34 9.010",
+"Madroño 65 45 19.918, Chinchilla 123 31 40.672",
+"Madroño 77 33 45.005, Molaton 0 0 0.000"
+],
+"more": [
+[
+"Molaton, p. 61",
+"spain_pamplona_meridian_1881/v3p61.webp",
+[
+[
+0.1076,
+0.7588,
+0.8016,
+0.7766
+],
+[
+0.1076,
+0.775,
+0.8016,
+0.7928
+]
+],
+"Marked: the measured directions from Molaton to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+],
+[
+"Chinchilla, pp. 70-71",
+"spain_pamplona_meridian_1881/v3p70_71.webp",
+[
+[
+0.1783,
+0.1611,
+0.7199,
+0.179
+],
+[
+0.1783,
+0.1936,
+0.7199,
+0.2114
+]
+],
+"Marked: the measured directions from Chinchilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 70-71."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Cabeza del Asno",
+"Buitre",
+"Espuña"
+],
+"ang": [
+"55 44 46.957",
+"78 47 25.939",
+"45 27 51.078"
+],
+"raw": 3.974,
+"obs": 3.974,
+"se": 4.069,
+"area": 800497877.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 139 (Cabeza del Asno)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p139.webp",
+"box": [
+[
+0.1619,
+0.1807,
+0.8455,
+0.2007
+],
+[
+0.1619,
+0.1988,
+0.8455,
+0.2188
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Buitre 55 44 46.957, Espuña 0 0 0.000",
+"Cabeza del Asno 54 10 58.017, Espuña 132 58 23.956",
+"Cabeza del Asno 0 0 0.000, Buitre 314 32 8.922"
+],
+"more": [
+[
+"Buitre, p. 74",
+"spain_pamplona_meridian_1881/v3p74.webp",
+[
+[
+0.2766,
+0.1751,
+0.8031,
+0.1934
+],
+[
+0.2766,
+0.1917,
+0.8031,
+0.2099
+]
+],
+"Marked: the measured directions from Buitre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 74."
+],
+[
+"Espuña, p. 77",
+"spain_pamplona_meridian_1881/v3p77.webp",
+[
+[
+0.1068,
+0.1648,
+0.8144,
+0.1829
+],
+[
+0.1068,
+0.247,
+0.8144,
+0.2651
+]
+],
+"Marked: the measured directions from Espuña to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 77."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Collado Bajo",
+"Javalon",
+"Cuerda"
+],
+"ang": [
+"78 27 33.390",
+"46 44 25.309",
+"54 48 1.996"
+],
+"raw": 0.695,
+"obs": 0.695,
+"se": 1.984,
+"area": 390322370.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230 (Collado Bajo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p230.webp",
+"box": [
+[
+0.1085,
+0.7873,
+0.8586,
+0.8074
+],
+[
+0.1085,
+0.842,
+0.8586,
+0.8621
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalon 158 26 8.457, Cuerda 236 53 41.847",
+"Collado Bajo 0 0 0.000, Cuerda 313 15 34.691",
+"Collado Bajo 0 0 0.000, Javalon 54 48 1.996"
+],
+"more": [
+[
+"Javalon, pp. 240-241",
+"spain_pamplona_meridian_1881/v2p240_241.webp",
+[
+[
+0.1757,
+0.7208,
+0.9693,
+0.7408
+],
+[
+0.1757,
+0.8481,
+0.9693,
+0.8681
+]
+],
+"Marked: the measured directions from Javalon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 240-241."
+],
+[
+"Cuerda, p. 40",
+"spain_pamplona_meridian_1881/v3p40.webp",
+[
+[
+0.1906,
+0.1428,
+0.8786,
+0.161
+],
+[
+0.1906,
+0.1593,
+0.8786,
+0.1775
+]
+],
+"Marked: the measured directions from Cuerda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 40."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Collado Bajo",
+"Cuerda",
+"Pelado"
+],
+"ang": [
+"10 21 56.266",
+"160 44 12.844",
+"8 53 50.480"
+],
+"raw": -0.41,
+"obs": -0.41,
+"se": 0.691,
+"area": 136028121.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230 (Collado Bajo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p230.webp",
+"box": [
+[
+0.1085,
+0.8238,
+0.8586,
+0.8438
+],
+[
+0.1085,
+0.842,
+0.8586,
+0.8621
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cuerda 236 53 41.847, Pelado 226 31 45.581",
+"Collado Bajo 0 0 0.000, Pelado 160 44 12.844",
+"Collado Bajo 133 48 20.250, Cuerda 124 54 29.770"
+],
+"more": [
+[
+"Cuerda, p. 40",
+"spain_pamplona_meridian_1881/v3p40.webp",
+[
+[
+0.1906,
+0.1428,
+0.8786,
+0.161
+],
+[
+0.1906,
+0.1758,
+0.8786,
+0.194
+]
+],
+"Marked: the measured directions from Cuerda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 40."
+],
+[
+"Pelado, p. 43",
+"spain_pamplona_meridian_1881/v3p43.webp",
+[
+[
+0.1035,
+0.4763,
+0.8047,
+0.4942
+],
+[
+0.1035,
+0.4925,
+0.8047,
+0.5104
+]
+],
+"Marked: the measured directions from Pelado to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 43."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Sierra-Alta",
+"Palomera",
+"Valdellosa"
+],
+"ang": [
+"45 28 12.628",
+"89 26 23.344",
+"45 5 28.090"
+],
+"raw": 4.062,
+"obs": 4.062,
+"se": 3.137,
+"area": 617209914.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 234 (Sierra-Alta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p234.webp",
+"box": [
+[
+0.0987,
+0.7279,
+0.8341,
+0.748
+],
+[
+0.0987,
+0.8373,
+0.8341,
+0.8573
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Palomera 0 0 0.000, Valdellosa 314 31 47.372",
+"Sierra-Alta 132 9 44.696, Valdellosa 221 36 8.040",
+"Sierra-Alta 45 5 28.090, Palomera 0 0 0.000"
+],
+"more": [
+[
+"Palomera, p. 246",
+"spain_pamplona_meridian_1881/v2p246.webp",
+[
+[
+0.1777,
+0.6974,
+0.8006,
+0.7172
+],
+[
+0.1777,
+0.7154,
+0.8006,
+0.7352
+]
+],
+"Marked: the measured directions from Palomera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 246."
+],
+[
+"Valdellosa, p. 35",
+"spain_pamplona_meridian_1881/v3p35.webp",
+[
+[
+0.2233,
+0.636,
+0.7484,
+0.6543
+],
+[
+0.2233,
+0.6526,
+0.7484,
+0.6709
+]
+],
+"Marked: the measured directions from Valdellosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 35."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Sierra-Alta",
+"Valdellosa",
+"Aguila"
+],
+"ang": [
+"42 34 47.311",
+"62 39 43.342",
+"74 45 33.737"
+],
+"raw": 4.39,
+"obs": 4.39,
+"se": 3.886,
+"area": 764518641.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 234 (Sierra-Alta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p234.webp",
+"box": [
+[
+0.0987,
+0.8191,
+0.8341,
+0.8391
+],
+[
+0.0987,
+0.8373,
+0.8341,
+0.8573
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdellosa 314 31 47.372, Aguila 271 57 0.061",
+"Sierra-Alta 45 5 28.090, Aguila 107 45 11.432",
+"Sierra-Alta 128 3 27.499, Valdellosa 53 17 53.762"
+],
+"more": [
+[
+"Valdellosa, p. 35",
+"spain_pamplona_meridian_1881/v3p35.webp",
+[
+[
+0.2233,
+0.6526,
+0.7484,
+0.6709
+],
+[
+0.2233,
+0.6692,
+0.7484,
+0.6875
+]
+],
+"Marked: the measured directions from Valdellosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 35."
+],
+[
+"Aguila, p. 38",
+"spain_pamplona_meridian_1881/v3p38.webp",
+[
+[
+0.2235,
+0.1997,
+0.8418,
+0.2178
+],
+[
+0.2235,
+0.2161,
+0.8418,
+0.2342
+]
+],
+"Marked: the measured directions from Aguila to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 38."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Javalon",
+"Cuerda",
+"Pelado"
+],
+"ang": [
+"33 53 35.798",
+"105 56 10.848",
+"40 10 15.457"
+],
+"raw": 2.103,
+"obs": 2.103,
+"se": 2.717,
+"area": 534435373.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 240-241 (Javalon)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p240_241.webp",
+"box": [
+[
+0.1757,
+0.8299,
+0.9693,
+0.8499
+],
+[
+0.1757,
+0.8481,
+0.9693,
+0.8681
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cuerda 313 15 34.691, Pelado 279 21 58.893",
+"Javalon 54 48 1.996, Pelado 160 44 12.844",
+"Javalon 165 4 45.227, Cuerda 124 54 29.770"
+],
+"more": [
+[
+"Cuerda, p. 40",
+"spain_pamplona_meridian_1881/v3p40.webp",
+[
+[
+0.1906,
+0.1593,
+0.8786,
+0.1775
+],
+[
+0.1906,
+0.1758,
+0.8786,
+0.194
+]
+],
+"Marked: the measured directions from Cuerda to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 40."
+],
+[
+"Pelado, p. 43",
+"spain_pamplona_meridian_1881/v3p43.webp",
+[
+[
+0.1035,
+0.4763,
+0.8047,
+0.4942
+],
+[
+0.1035,
+0.5088,
+0.8047,
+0.5267
+]
+],
+"Marked: the measured directions from Pelado to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 43."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Irumugarrieta",
+"Ecaitza",
+"Beriain"
+],
+"ang": [
+"111 23 45.079",
+"20 10 40.865",
+"48 25 29.281"
+],
+"raw": -4.775,
+"obs": -4.775,
+"se": 0.862,
+"area": 169478678.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347 (Irumugarrieta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p347.webp",
+"box": [
+[
+0.0295,
+0.8501,
+0.7574,
+0.8697
+],
+[
+0.0295,
+0.8679,
+0.7574,
+0.8875
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Ecaitza 152 27 10.475, Beriain 263 50 55.554",
+"Irumugarrieta 0 0 0.000, Beriain 339 49 19.135",
+"Irumugarrieta 311 34 30.719, Ecaitza 0 0 0.000"
+],
+"more": [
+[
+"Ecaitza, pp. 362-363",
+"spain_pamplona_meridian_1881/v2p362_363.webp",
+[
+[
+0.1753,
+0.1794,
+0.9496,
+0.1993
+],
+[
+0.1753,
+0.3245,
+0.9496,
+0.3444
+]
+],
+"Marked: the measured directions from Ecaitza to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 362-363."
+],
+[
+"Beriain, p. 8",
+"spain_pamplona_meridian_1881/v3p8.webp",
+[
+[
+0.2587,
+0.165,
+0.8002,
+0.1828
+],
+[
+0.2587,
+0.2296,
+0.8002,
+0.2474
+]
+],
+"Marked: the measured directions from Beriain to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 8."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Ecaitza",
+"Beriain",
+"Higa"
+],
+"ang": [
+"51 32 55.047",
+"88 17 4.883",
+"40 10 5.850"
+],
+"raw": 5.78,
+"obs": 5.78,
+"se": 3.779,
+"area": 743429856.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 362-363 (Ecaitza)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p362_363.webp",
+"box": [
+[
+0.1753,
+0.3063,
+0.9496,
+0.3263
+],
+[
+0.1753,
+0.3245,
+0.9496,
+0.3444
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Beriain 339 49 19.135, Higa 288 16 24.088",
+"Ecaitza 0 0 0.000, Higa 88 17 4.883",
+"Ecaitza 166 30 38.504, Beriain 126 20 32.654"
+],
+"more": [
+[
+"Beriain, p. 8",
+"spain_pamplona_meridian_1881/v3p8.webp",
+[
+[
+0.2587,
+0.165,
+0.8002,
+0.1828
+],
+[
+0.2587,
+0.1811,
+0.8002,
+0.1989
+]
+],
+"Marked: the measured directions from Beriain to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 8."
+],
+[
+"Higa, p. 11",
+"spain_pamplona_meridian_1881/v3p11.webp",
+[
+[
+0.1612,
+0.5738,
+0.7761,
+0.5917
+],
+[
+0.1612,
+0.59,
+0.7761,
+0.6079
+]
+],
+"Marked: the measured directions from Higa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 11."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Matute",
+"Moncayo",
+"Yerga"
+],
+"ang": [
+"69 53 27.809",
+"65 46 42.958",
+"44 19 48.694"
+],
+"raw": -0.539,
+"obs": -0.539,
+"se": 2.909,
+"area": 572328544.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 442 (Matute)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p442.webp",
+"box": [
+[
+0.1353,
+0.1939,
+0.7847,
+0.2141
+],
+[
+0.1353,
+0.2123,
+0.7847,
+0.2325
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 442 prints 162° 36′ 24.853″ (Moncayo) and 224° 38′ 40.880″ (Alto-Cruz) for Matute. The measured directions and the reduction data on p. 441 (3.570 m, 101° 23′ 51.15″) give a reduction to the centre of −40.6″ and −27.6″. The printed values are each 60″ larger than that. This row uses 162° 35′ 24.853″ and 224° 37′ 40.880″.",
+"printed": [
+"Moncayo 162 36 24.853, Yerga 92 41 57.044",
+"Matute 294 13 17.042, Yerga 0 0 0.000",
+"Matute 205 9 19.280, Moncayo 160 49 30.586"
+],
+"more": [
+[
+"Moncayo, pp. 454-455",
+"spain_pamplona_meridian_1881/v2p454_455.webp",
+[
+[
+0.1746,
+0.6961,
+0.9661,
+0.716
+],
+[
+0.1746,
+0.8411,
+0.9661,
+0.8611
+]
+],
+"Marked: the measured directions from Moncayo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 454-455."
+],
+[
+"Yerga, p. 20",
+"spain_pamplona_meridian_1881/v3p20.webp",
+[
+[
+0.2235,
+0.2292,
+0.8838,
+0.2474
+],
+[
+0.2235,
+0.2458,
+0.8838,
+0.264
+]
+],
+"Marked: the measured directions from Yerga to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 20."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Alto-Cruz",
+"Mores",
+"Santa Cruz"
+],
+"ang": [
+"38 54 27.603",
+"104 3 9.530",
+"37 2 26.591"
+],
+"raw": 3.724,
+"obs": 3.724,
+"se": 3.551,
+"area": 698585259.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 445 (Alto-Cruz)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p445.webp",
+"box": [
+[
+0.1576,
+0.2343,
+0.9228,
+0.254
+],
+[
+0.1576,
+0.2522,
+0.9228,
+0.2719
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mores 168 7 8.942, Santa Cruz 207 1 36.545",
+"Alto-Cruz 0 0 0.000, Santa Cruz 255 56 50.470",
+"Alto-Cruz 236 13 16.194, Mores 273 15 42.785"
+],
+"more": [
+[
+"Mores, p. 460",
+"spain_pamplona_meridian_1881/v2p460.webp",
+[
+[
+0.0797,
+0.4226,
+0.8503,
+0.4424
+],
+[
+0.0797,
+0.4948,
+0.8503,
+0.5146
+]
+],
+"Marked: the measured directions from Mores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 460."
+],
+[
+"Santa Cruz, pp. 32-33",
+"spain_pamplona_meridian_1881/v3p32_33.webp",
+[
+[
+0.179,
+0.5241,
+0.9046,
+0.5423
+],
+[
+0.179,
+0.5406,
+0.9046,
+0.5588
+]
+],
+"Marked: the measured directions from Santa Cruz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 32-33."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Moncayo",
+"Loma-Negra",
+"Yerga"
+],
+"ang": [
+"66 33 29.957",
+"47 46 10.123",
+"65 40 25.982"
+],
+"raw": 6.062,
+"obs": 6.062,
+"se": 4.841,
+"area": 952403886.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 454-455 (Moncayo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p454_455.webp",
+"box": [
+[
+0.1746,
+0.6961,
+0.9661,
+0.716
+],
+[
+0.1746,
+0.7323,
+0.9661,
+0.7523
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Loma-Negra 66 33 29.957, Yerga 0 0 0.000",
+"Moncayo 117 22 43.399, Yerga 165 8 53.522",
+"Moncayo 160 49 30.586, Loma-Negra 95 9 4.604"
+],
+"more": [
+[
+"Loma-Negra, pp. 472-473",
+"spain_pamplona_meridian_1881/v2p472_473.webp",
+[
+[
+0.1743,
+0.4934,
+0.9222,
+0.5131
+],
+[
+0.1743,
+0.5113,
+0.9222,
+0.5309
+]
+],
+"Marked: the measured directions from Loma-Negra to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 472-473."
+],
+[
+"Yerga, p. 20",
+"spain_pamplona_meridian_1881/v3p20.webp",
+[
+[
+0.2235,
+0.2127,
+0.8838,
+0.2309
+],
+[
+0.2235,
+0.2292,
+0.8838,
+0.2474
+]
+],
+"Marked: the measured directions from Yerga to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 20."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Mores",
+"Montolar",
+"Herrera"
+],
+"ang": [
+"69 31 14.076",
+"69 13 22.862",
+"41 15 26.423"
+],
+"raw": 3.361,
+"obs": 3.361,
+"se": 4.793,
+"area": 942854131.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 460 (Mores)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p460.webp",
+"box": [
+[
+0.0797,
+0.4587,
+0.8503,
+0.4785
+],
+[
+0.0797,
+0.4767,
+0.8503,
+0.4966
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montolar 139 32 39.445, Herrera 209 3 53.521",
+"Mores 69 13 22.862, Herrera 0 0 0.000",
+"Mores 92 40 55.249, Montolar 133 56 21.672"
+],
+"more": [
+[
+"Montolar, p. 464",
+"spain_pamplona_meridian_1881/v2p464.webp",
+[
+[
+0.2782,
+0.5966,
+0.8536,
+0.6167
+],
+[
+0.2782,
+0.6149,
+0.8536,
+0.635
+]
+],
+"Marked: the measured directions from Montolar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 464."
+],
+[
+"Herrera, p. 24",
+"spain_pamplona_meridian_1881/v3p24.webp",
+[
+[
+0.2087,
+0.4658,
+0.8808,
+0.4842
+],
+[
+0.2087,
+0.4825,
+0.8808,
+0.501
+]
+],
+"Marked: the measured directions from Herrera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Mores",
+"Herrera",
+"Santa Cruz"
+],
+"ang": [
+"46 52 56.949",
+"46 22 48.717",
+"86 44 17.215"
+],
+"raw": 2.881,
+"obs": 2.881,
+"se": 3.841,
+"area": 755705021.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 460 (Mores)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p460.webp",
+"box": [
+[
+0.0797,
+0.4767,
+0.8503,
+0.4966
+],
+[
+0.0797,
+0.4948,
+0.8503,
+0.5146
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Herrera 209 3 53.521, Santa Cruz 255 56 50.470",
+"Mores 92 40 55.249, Santa Cruz 46 18 6.532",
+"Mores 273 15 42.785, Herrera 0 0 0.000"
+],
+"more": [
+[
+"Herrera, p. 24",
+"spain_pamplona_meridian_1881/v3p24.webp",
+[
+[
+0.2087,
+0.449,
+0.8808,
+0.4674
+],
+[
+0.2087,
+0.4658,
+0.8808,
+0.4842
+]
+],
+"Marked: the measured directions from Herrera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Santa Cruz, pp. 32-33",
+"spain_pamplona_meridian_1881/v3p32_33.webp",
+[
+[
+0.179,
+0.4413,
+0.9046,
+0.4595
+],
+[
+0.179,
+0.5406,
+0.9046,
+0.5588
+]
+],
+"Marked: the measured directions from Santa Cruz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 32-33."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Loma-Negra",
+"Vigas",
+"Yerga"
+],
+"ang": [
+"65 52 16.614",
+"66 27 34.310",
+"47 40 14.301"
+],
+"raw": 5.225,
+"obs": 5.225,
+"se": 4.845,
+"area": 953078494.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 472-473 (Loma-Negra)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_pamplona_meridian_1881/v2p472_473.webp",
+"box": [
+[
+0.1743,
+0.5113,
+0.9222,
+0.5309
+],
+[
+0.1743,
+0.547,
+0.9222,
+0.5666
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Vigas 231 1 10.136, Yerga 165 8 53.522",
+"Loma-Negra 0 0 0.000, Yerga 66 27 34.310",
+"Loma-Negra 95 9 4.604, Vigas 47 28 50.303"
+],
+"more": [
+[
+"Vigas, p. 17",
+"spain_pamplona_meridian_1881/v3p17.webp",
+[
+[
+0.1175,
+0.1768,
+0.7639,
+0.1948
+],
+[
+0.1175,
+0.1932,
+0.7639,
+0.2112
+]
+],
+"Marked: the measured directions from Vigas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 17."
+],
+[
+"Yerga, p. 20",
+"spain_pamplona_meridian_1881/v3p20.webp",
+[
+[
+0.2235,
+0.1961,
+0.8838,
+0.2143
+],
+[
+0.2235,
+0.2127,
+0.8838,
+0.2309
+]
+],
+"Marked: the measured directions from Yerga to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 20."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Beriain",
+"Higa",
+"San Bartolomé"
+],
+"ang": [
+"54 17 59.177",
+"54 6 6.553",
+"71 36 0.364"
+],
+"raw": 6.094,
+"obs": 6.094,
+"se": 3.182,
+"area": 625935759.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 8 (Beriain)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p8.webp",
+"box": [
+[
+0.2587,
+0.1811,
+0.8002,
+0.1989
+],
+[
+0.2587,
+0.1973,
+0.8002,
+0.2151
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Higa 88 17 4.883, San Bartolomé 142 35 4.060",
+"Beriain 126 20 32.654, San Bartolomé 72 14 26.101",
+"Beriain 0 0 0.000, Higa 71 36 0.364"
+],
+"more": [
+[
+"Higa, p. 11",
+"spain_pamplona_meridian_1881/v3p11.webp",
+[
+[
+0.1612,
+0.5575,
+0.7761,
+0.5754
+],
+[
+0.1612,
+0.5738,
+0.7761,
+0.5917
+]
+],
+"Marked: the measured directions from Higa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 11."
+],
+[
+"San Bartolomé, p. 13",
+"spain_pamplona_meridian_1881/v3p13.webp",
+[
+[
+0.134,
+0.7768,
+0.7993,
+0.7953
+],
+[
+0.134,
+0.7936,
+0.7993,
+0.8122
+]
+],
+"Marked: the measured directions from San Bartolomé to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 13."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Higa",
+"San Bartolomé",
+"Vigas"
+],
+"ang": [
+"72 14 26.101",
+"46 9 55.068",
+"61 35 45.055"
+],
+"raw": 6.224,
+"obs": 6.224,
+"se": 2.627,
+"area": 516781475.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 11 (Higa)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p11.webp",
+"box": [
+[
+0.1612,
+0.5413,
+0.7761,
+0.5591
+],
+[
+0.1612,
+0.5575,
+0.7761,
+0.5754
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"San Bartolomé 72 14 26.101, Vigas 0 0 0.000",
+"Higa 71 36 0.364, Vigas 117 45 55.432",
+"Higa 189 3 4.215, San Bartolomé 127 27 19.160"
+],
+"more": [
+[
+"San Bartolomé, p. 13",
+"spain_pamplona_meridian_1881/v3p13.webp",
+[
+[
+0.134,
+0.7936,
+0.7993,
+0.8122
+],
+[
+0.134,
+0.8105,
+0.7993,
+0.829
+]
+],
+"Marked: the measured directions from San Bartolomé to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 13."
+],
+[
+"Vigas, p. 17",
+"spain_pamplona_meridian_1881/v3p17.webp",
+[
+[
+0.1175,
+0.2095,
+0.7639,
+0.2276
+],
+[
+0.1175,
+0.2259,
+0.7639,
+0.2439
+]
+],
+"Marked: the measured directions from Vigas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 17."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"San Bartolomé",
+"Vigas",
+"Yerga"
+],
+"ang": [
+"71 31 26.896",
+"60 59 44.850",
+"47 28 50.303"
+],
+"raw": 2.049,
+"obs": 2.049,
+"se": 4.437,
+"area": 872794936.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 13 (San Bartolomé)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p13.webp",
+"box": [
+[
+0.134,
+0.8105,
+0.7993,
+0.829
+],
+[
+0.134,
+0.8273,
+0.7993,
+0.8459
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Vigas 117 45 55.432, Yerga 189 17 22.328",
+"San Bartolomé 127 27 19.160, Yerga 66 27 34.310",
+"San Bartolomé 0 0 0.000, Vigas 47 28 50.303"
+],
+"more": [
+[
+"Vigas, p. 17",
+"spain_pamplona_meridian_1881/v3p17.webp",
+[
+[
+0.1175,
+0.1932,
+0.7639,
+0.2112
+],
+[
+0.1175,
+0.2095,
+0.7639,
+0.2276
+]
+],
+"Marked: the measured directions from Vigas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 17."
+],
+[
+"Yerga, p. 20",
+"spain_pamplona_meridian_1881/v3p20.webp",
+[
+[
+0.2235,
+0.1796,
+0.8838,
+0.1978
+],
+[
+0.2235,
+0.1961,
+0.8838,
+0.2143
+]
+],
+"Marked: the measured directions from Yerga to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 20."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"Herrera",
+"Santa Cruz",
+"Aguila"
+],
+"ang": [
+"21 40 33.374",
+"131 32 34.906",
+"26 46 53.115"
+],
+"raw": 1.395,
+"obs": 1.395,
+"se": 2.378,
+"area": 467876239.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24 (Herrera)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p24.webp",
+"box": [
+[
+0.2087,
+0.4322,
+0.8808,
+0.4507
+],
+[
+0.2087,
+0.449,
+0.8808,
+0.4674
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Cruz 46 18 6.532, Aguila 24 37 33.158",
+"Herrera 0 0 0.000, Aguila 131 32 34.906",
+"Herrera 26 46 53.115, Santa Cruz 0 0 0.000"
+],
+"more": [
+[
+"Santa Cruz, pp. 32-33",
+"spain_pamplona_meridian_1881/v3p32_33.webp",
+[
+[
+0.179,
+0.4413,
+0.9046,
+0.4595
+],
+[
+0.179,
+0.5075,
+0.9046,
+0.5257
+]
+],
+"Marked: the measured directions from Santa Cruz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 32-33."
+],
+[
+"Aguila, p. 38",
+"spain_pamplona_meridian_1881/v3p38.webp",
+[
+[
+0.2235,
+0.1669,
+0.8418,
+0.1849
+],
+[
+0.2235,
+0.1833,
+0.8418,
+0.2013
+]
+],
+"Marked: the measured directions from Aguila to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 38."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Herrera",
+"Valdellosa",
+"Aguila"
+],
+"ang": [
+"24 37 33.158",
+"128 51 26.203",
+"26 31 0.647"
+],
+"raw": 0.008,
+"obs": 0.008,
+"se": 2.56,
+"area": 503657573.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24 (Herrera)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p24.webp",
+"box": [
+[
+0.2087,
+0.4155,
+0.8808,
+0.4339
+],
+[
+0.2087,
+0.4322,
+0.8808,
+0.4507
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The church tower at Herrera blocks the line to Valdellosa, so a temporary pillar was built 37.910 m from the station (p. 21). The sight from Valdellosa to Herrera ends at that pillar. This row moves it to the station with the reduction data on p. 23 (37.910 m, 174° 38′ 16″): +19.64″ on the direction printed on p. 35. Ferrero (1899, p. 68) lists the closing error of Herrera, Santa Cruz, Valdellosa as −0.249″, which is the value with this reduction.",
+"printed": [
+"Valdellosa 0 0 0.000, Aguila 24 37 33.158",
+"Herrera 236 36 17.994, Aguila 107 45 11.432",
+"Herrera 26 46 53.115, Valdellosa 53 17 53.762"
+],
+"more": [
+[
+"Valdellosa, p. 35",
+"spain_pamplona_meridian_1881/v3p35.webp",
+[
+[
+0.2233,
+0.6692,
+0.7484,
+0.6875
+],
+[
+0.2233,
+0.7025,
+0.7484,
+0.7208
+]
+],
+"Marked: the measured directions from Valdellosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 35."
+],
+[
+"Aguila, p. 38",
+"spain_pamplona_meridian_1881/v3p38.webp",
+[
+[
+0.2235,
+0.1833,
+0.8418,
+0.2013
+],
+[
+0.2235,
+0.1997,
+0.8418,
+0.2178
+]
+],
+"Marked: the measured directions from Aguila to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 38."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Santa Cruz",
+"Valdellosa",
+"Aguila"
+],
+"ang": [
+"67 57 41.736",
+"58 44 23.497",
+"53 17 53.762"
+],
+"raw": -1.005,
+"obs": -1.005,
+"se": 2.267,
+"area": 445959781.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 32-33 (Santa Cruz)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p32_33.webp",
+"box": [
+[
+0.179,
+0.4579,
+0.9046,
+0.4761
+],
+[
+0.179,
+0.5075,
+0.9046,
+0.5257
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdellosa 63 34 53.170, Aguila 131 32 34.906",
+"Santa Cruz 166 29 34.929, Aguila 107 45 11.432",
+"Santa Cruz 0 0 0.000, Valdellosa 53 17 53.762"
+],
+"more": [
+[
+"Valdellosa, p. 35",
+"spain_pamplona_meridian_1881/v3p35.webp",
+[
+[
+0.2233,
+0.6692,
+0.7484,
+0.6875
+],
+[
+0.2233,
+0.6859,
+0.7484,
+0.7041
+]
+],
+"Marked: the measured directions from Valdellosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 35."
+],
+[
+"Aguila, p. 38",
+"spain_pamplona_meridian_1881/v3p38.webp",
+[
+[
+0.2235,
+0.1669,
+0.8418,
+0.1849
+],
+[
+0.2235,
+0.1997,
+0.8418,
+0.2178
+]
+],
+"Marked: the measured directions from Aguila to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 38."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Cuerda",
+"Pelado",
+"Callejas"
+],
+"ang": [
+"68 51 57.658",
+"65 43 18.933",
+"45 24 49.423"
+],
+"raw": 6.014,
+"obs": 6.014,
+"se": 2.918,
+"area": 573951648.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40 (Cuerda)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p40.webp",
+"box": [
+[
+0.1906,
+0.1758,
+0.8786,
+0.194
+],
+[
+0.1906,
+0.1924,
+0.8786,
+0.2105
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pelado 160 44 12.844, Callejas 229 36 10.502",
+"Cuerda 124 54 29.770, Callejas 59 11 10.837",
+"Cuerda 0 0 0.000, Pelado 45 24 49.423"
+],
+"more": [
+[
+"Pelado, p. 43",
+"spain_pamplona_meridian_1881/v3p43.webp",
+[
+[
+0.1035,
+0.46,
+0.8047,
+0.4779
+],
+[
+0.1035,
+0.4763,
+0.8047,
+0.4942
+]
+],
+"Marked: the measured directions from Pelado to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 43."
+],
+[
+"Callejas, p. 47",
+"spain_pamplona_meridian_1881/v3p47.webp",
+[
+[
+0.0817,
+0.1642,
+0.8082,
+0.1824
+],
+[
+0.0817,
+0.1808,
+0.8082,
+0.199
+]
+],
+"Marked: the measured directions from Callejas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 47."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Pelado",
+"Callejas",
+"Moluengo"
+],
+"ang": [
+"59 11 10.837",
+"44 51 53.627",
+"75 56 58.333"
+],
+"raw": 2.797,
+"obs": 2.797,
+"se": 2.618,
+"area": 515104636.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43 (Pelado)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p43.webp",
+"box": [
+[
+0.1035,
+0.4275,
+0.8047,
+0.4454
+],
+[
+0.1035,
+0.46,
+0.8047,
+0.4779
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Callejas 59 11 10.837, Moluengo 0 0 0.000",
+"Pelado 45 24 49.423, Moluengo 90 16 43.050",
+"Pelado 213 44 42.574, Callejas 137 47 44.241"
+],
+"more": [
+[
+"Callejas, p. 47",
+"spain_pamplona_meridian_1881/v3p47.webp",
+[
+[
+0.0817,
+0.1808,
+0.8082,
+0.199
+],
+[
+0.0817,
+0.1974,
+0.8082,
+0.2156
+]
+],
+"Marked: the measured directions from Callejas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 47."
+],
+[
+"Moluengo, p. 51",
+"spain_pamplona_meridian_1881/v3p51.webp",
+[
+[
+0.1335,
+0.2294,
+0.7975,
+0.2474
+],
+[
+0.1335,
+0.2457,
+0.7975,
+0.2637
+]
+],
+"Marked: the measured directions from Moluengo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Pelado",
+"Moluengo",
+"Asomadilla"
+],
+"ang": [
+"10 35 39.494",
+"159 45 21.084",
+"9 38 58.673"
+],
+"raw": -0.749,
+"obs": -0.749,
+"se": 0.841,
+"area": 165488918.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43 (Pelado)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p43.webp",
+"box": [
+[
+0.1035,
+0.4275,
+0.8047,
+0.4454
+],
+[
+0.1035,
+0.4438,
+0.8047,
+0.4617
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Moluengo 0 0 0.000, Asomadilla 10 35 39.494",
+"Pelado 213 44 42.574, Asomadilla 53 59 21.490",
+"Pelado 41 46 17.067, Moluengo 51 25 15.740"
+],
+"more": [
+[
+"Moluengo, p. 51",
+"spain_pamplona_meridian_1881/v3p51.webp",
+[
+[
+0.1335,
+0.213,
+0.7975,
+0.231
+],
+[
+0.1335,
+0.2457,
+0.7975,
+0.2637
+]
+],
+"Marked: the measured directions from Moluengo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+],
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4549,
+0.9002,
+0.4728
+],
+[
+0.1928,
+0.4712,
+0.9002,
+0.4891
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Callejas",
+"Moluengo",
+"Asomadilla"
+],
+"ang": [
+"44 46 23.868",
+"83 48 22.751",
+"51 25 15.740"
+],
+"raw": 2.359,
+"obs": 2.359,
+"se": 2.939,
+"area": 578139456.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 47 (Callejas)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p47.webp",
+"box": [
+[
+0.0817,
+0.1974,
+0.8082,
+0.2156
+],
+[
+0.0817,
+0.214,
+0.8082,
+0.2322
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Moluengo 90 16 43.050, Asomadilla 135 3 6.918",
+"Callejas 137 47 44.241, Asomadilla 53 59 21.490",
+"Callejas 0 0 0.000, Moluengo 51 25 15.740"
+],
+"more": [
+[
+"Moluengo, p. 51",
+"spain_pamplona_meridian_1881/v3p51.webp",
+[
+[
+0.1335,
+0.213,
+0.7975,
+0.231
+],
+[
+0.1335,
+0.2294,
+0.7975,
+0.2474
+]
+],
+"Marked: the measured directions from Moluengo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+],
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4386,
+0.9002,
+0.4565
+],
+[
+0.1928,
+0.4712,
+0.9002,
+0.4891
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Callejas",
+"Asomadilla",
+"Chinchilla"
+],
+"ang": [
+"14 13 12.781",
+"147 46 43.453",
+"18 0 5.885"
+],
+"raw": 2.119,
+"obs": 2.119,
+"se": 2.253,
+"area": 443156536.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 47 (Callejas)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p47.webp",
+"box": [
+[
+0.0817,
+0.214,
+0.8082,
+0.2322
+],
+[
+0.0817,
+0.2306,
+0.8082,
+0.2488
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Asomadilla 135 3 6.918, Chinchilla 149 16 19.699",
+"Callejas 0 0 0.000, Chinchilla 212 13 16.547",
+"Callejas 280 5 59.656, Asomadilla 298 6 5.541"
+],
+"more": [
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4386,
+0.9002,
+0.4565
+],
+[
+0.1928,
+0.5201,
+0.9002,
+0.538
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+],
+[
+"Chinchilla, pp. 70-71",
+"spain_pamplona_meridian_1881/v3p70_71.webp",
+[
+[
+0.1783,
+0.2261,
+0.7199,
+0.2439
+],
+[
+0.1783,
+0.2423,
+0.7199,
+0.2602
+]
+],
+"Marked: the measured directions from Chinchilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 70-71."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Moluengo",
+"Ceja",
+"Asomadilla"
+],
+"ang": [
+"53 59 21.490",
+"73 9 1.434",
+"52 51 39.236"
+],
+"raw": 2.16,
+"obs": 2.16,
+"se": 1.795,
+"area": 353204158.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Moluengo)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p51.webp",
+"box": [
+[
+0.1335,
+0.164,
+0.7975,
+0.182
+],
+[
+0.1335,
+0.213,
+0.7975,
+0.231
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Ceja 0 0 0.000, Asomadilla 53 59 21.490",
+"Moluengo 144 27 47.523, Asomadilla 71 18 46.089",
+"Moluengo 51 25 15.740, Ceja 104 16 54.976"
+],
+"more": [
+[
+"Ceja, p. 54",
+"spain_pamplona_meridian_1881/v3p54.webp",
+[
+[
+0.1965,
+0.1931,
+0.8792,
+0.2117
+],
+[
+0.1965,
+0.21,
+0.8792,
+0.2287
+]
+],
+"Marked: the measured directions from Ceja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 54."
+],
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4712,
+0.9002,
+0.4891
+],
+[
+0.1928,
+0.4875,
+0.9002,
+0.5054
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Moluengo",
+"Ceja",
+"Molaton"
+],
+"ang": [
+"19 4 1.432",
+"144 27 47.523",
+"16 28 11.123"
+],
+"raw": 0.078,
+"obs": 0.078,
+"se": 1.239,
+"area": 243821599.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Moluengo)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p51.webp",
+"box": [
+[
+0.1335,
+0.164,
+0.7975,
+0.182
+],
+[
+0.1335,
+0.1803,
+0.7975,
+0.1983
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Ceja 0 0 0.000, Molaton 19 4 1.432",
+"Moluengo 144 27 47.523, Molaton 0 0 0.000",
+"Moluengo 225 54 32.397, Ceja 242 22 43.520"
+],
+"more": [
+[
+"Ceja, p. 54",
+"spain_pamplona_meridian_1881/v3p54.webp",
+[
+[
+0.1965,
+0.1762,
+0.8792,
+0.1948
+],
+[
+0.1965,
+0.21,
+0.8792,
+0.2287
+]
+],
+"Marked: the measured directions from Ceja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 54."
+],
+[
+"Molaton, p. 61",
+"spain_pamplona_meridian_1881/v3p61.webp",
+[
+[
+0.1076,
+0.8073,
+0.8016,
+0.8252
+],
+[
+0.1076,
+0.8235,
+0.8016,
+0.8413
+]
+],
+"Marked: the measured directions from Molaton to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Moluengo",
+"Asomadilla",
+"Chinchilla"
+],
+"ang": [
+"10 9 25.142",
+"160 48 0.807",
+"9 2 34.462"
+],
+"raw": 0.411,
+"obs": 0.411,
+"se": 0.983,
+"area": 193435599.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Moluengo)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p51.webp",
+"box": [
+[
+0.1335,
+0.1967,
+0.7975,
+0.2147
+],
+[
+0.1335,
+0.213,
+0.7975,
+0.231
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Asomadilla 53 59 21.490, Chinchilla 43 49 56.348",
+"Moluengo 51 25 15.740, Chinchilla 212 13 16.547",
+"Moluengo 307 8 40.003, Asomadilla 298 6 5.541"
+],
+"more": [
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4712,
+0.9002,
+0.4891
+],
+[
+0.1928,
+0.5201,
+0.9002,
+0.538
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+],
+[
+"Chinchilla, pp. 70-71",
+"spain_pamplona_meridian_1881/v3p70_71.webp",
+[
+[
+0.1783,
+0.2423,
+0.7199,
+0.2602
+],
+[
+0.1783,
+0.2585,
+0.7199,
+0.2764
+]
+],
+"Marked: the measured directions from Chinchilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 70-71."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Ceja",
+"Asomadilla",
+"Molaton"
+],
+"ang": [
+"71 18 46.089",
+"59 23 49.766",
+"49 17 28.093"
+],
+"raw": 3.948,
+"obs": 3.948,
+"se": 2.049,
+"area": 403002208.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 54 (Ceja)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p54.webp",
+"box": [
+[
+0.1965,
+0.1762,
+0.8792,
+0.1948
+],
+[
+0.1965,
+0.1931,
+0.8792,
+0.2117
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Asomadilla 71 18 46.089, Molaton 0 0 0.000",
+"Ceja 104 16 54.976, Molaton 163 40 44.742",
+"Ceja 242 22 43.520, Asomadilla 193 5 15.427"
+],
+"more": [
+[
+"Asomadilla, p. 58",
+"spain_pamplona_meridian_1881/v3p58.webp",
+[
+[
+0.1928,
+0.4875,
+0.9002,
+0.5054
+],
+[
+0.1928,
+0.5038,
+0.9002,
+0.5217
+]
+],
+"Marked: the measured directions from Asomadilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+],
+[
+"Molaton, p. 61",
+"spain_pamplona_meridian_1881/v3p61.webp",
+[
+[
+0.1076,
+0.7912,
+0.8016,
+0.809
+],
+[
+0.1076,
+0.8235,
+0.8016,
+0.8413
+]
+],
+"Marked: the measured directions from Molaton to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Asomadilla",
+"Molaton",
+"Chinchilla"
+],
+"ang": [
+"48 32 31.805",
+"69 33 34.755",
+"61 53 54.459"
+],
+"raw": 1.019,
+"obs": 1.019,
+"se": 2.369,
+"area": 466130176.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 58 (Asomadilla)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p58.webp",
+"box": [
+[
+0.1928,
+0.5038,
+0.9002,
+0.5217
+],
+[
+0.1928,
+0.5201,
+0.9002,
+0.538
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Molaton 163 40 44.742, Chinchilla 212 13 16.547",
+"Asomadilla 193 5 15.427, Chinchilla 123 31 40.672",
+"Asomadilla 298 6 5.541, Molaton 0 0 0.000"
+],
+"more": [
+[
+"Molaton, p. 61",
+"spain_pamplona_meridian_1881/v3p61.webp",
+[
+[
+0.1076,
+0.775,
+0.8016,
+0.7928
+],
+[
+0.1076,
+0.7912,
+0.8016,
+0.809
+]
+],
+"Marked: the measured directions from Molaton to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 61."
+],
+[
+"Chinchilla, pp. 70-71",
+"spain_pamplona_meridian_1881/v3p70_71.webp",
+[
+[
+0.1783,
+0.1611,
+0.7199,
+0.179
+],
+[
+0.1783,
+0.2423,
+0.7199,
+0.2602
+]
+],
+"Marked: the measured directions from Chinchilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 70-71."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"Buitre",
+"Espuña",
+"Gigante"
+],
+"ang": [
+"50 30 18.063",
+"68 35 25.853",
+"60 54 18.837"
+],
+"raw": 2.753,
+"obs": 2.753,
+"se": 3.955,
+"area": 778000972.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 74 (Buitre)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p74.webp",
+"box": [
+[
+0.2766,
+0.1917,
+0.8031,
+0.2099
+],
+[
+0.2766,
+0.2083,
+0.8031,
+0.2265
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espuña 132 58 23.956, Gigante 183 28 42.019",
+"Buitre 314 32 8.922, Gigante 245 56 43.069",
+"Buitre 152 53 23.981, Espuña 213 47 42.818"
+],
+"more": [
+[
+"Espuña, p. 77",
+"spain_pamplona_meridian_1881/v3p77.webp",
+[
+[
+0.1068,
+0.2306,
+0.8144,
+0.2487
+],
+[
+0.1068,
+0.247,
+0.8144,
+0.2651
+]
+],
+"Marked: the measured directions from Espuña to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 77."
+],
+[
+"Gigante, p. 80",
+"spain_pamplona_meridian_1881/v3p80.webp",
+[
+[
+0.2319,
+0.7479,
+0.8414,
+0.7655
+],
+[
+0.2319,
+0.7639,
+0.8414,
+0.7816
+]
+],
+"Marked: the measured directions from Gigante to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Espuña",
+"Gigante",
+"Talayon"
+],
+"ang": [
+"75 26 18.891",
+"47 17 49.194",
+"57 15 54.223"
+],
+"raw": 2.308,
+"obs": 2.308,
+"se": 3.17,
+"area": 623672222.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77 (Espuña)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_pamplona_meridian_1881/v3p77.webp",
+"box": [
+[
+0.1068,
+0.2141,
+0.8144,
+0.2322
+],
+[
+0.1068,
+0.2306,
+0.8144,
+0.2487
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gigante 245 56 43.069, Talayon 170 30 24.178",
+"Espuña 213 47 42.818, Talayon 261 5 32.012",
+"Espuña 141 52 44.449, Gigante 84 36 50.226"
+],
+"more": [
+[
+"Gigante, p. 80",
+"spain_pamplona_meridian_1881/v3p80.webp",
+[
+[
+0.2319,
+0.7639,
+0.8414,
+0.7816
+],
+[
+0.2319,
+0.78,
+0.8414,
+0.7977
+]
+],
+"Marked: the measured directions from Gigante to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+],
+[
+"Talayon, p. 83",
+"spain_pamplona_meridian_1881/v3p83.webp",
+[
+[
+0.1609,
+0.3,
+0.7462,
+0.3178
+],
+[
+0.1609,
+0.3162,
+0.7462,
+0.3341
+]
+],
+"Marked: the measured directions from Talayon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 83."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Tetica",
+"lat": 37.2525,
+"lon": -2.40306
+},
+{
+"name": "Tenerife",
+"lat": 37.28722,
+"lon": -1.74
+},
+{
+"name": "Roble",
+"lat": 38.7275,
+"lon": -2.07167
+},
+{
+"name": "Porron",
+"lat": 38.47139,
+"lon": -1.86556
+},
+{
+"name": "Madroño",
+"lat": 38.64194,
+"lon": -1.52722
+},
+{
+"name": "Cabeza del Asno",
+"lat": 38.3275,
+"lon": -1.53139
+},
+{
+"name": "La Oliva",
+"lat": 38.73778,
+"lon": -1.02056
+},
+{
+"name": "Collado Bajo",
+"lat": 40.16806,
+"lon": -1.75083
+},
+{
+"name": "Sierra-Alta",
+"lat": 40.48333,
+"lon": -1.57833
+},
+{
+"name": "Javalon",
+"lat": 40.22972,
+"lon": -1.40889
+},
+{
+"name": "Palomera",
+"lat": 40.59806,
+"lon": -1.19389
+},
+{
+"name": "Irumugarrieta",
+"lat": 43.0,
+"lon": -2.01611
+},
+{
+"name": "Ecaitza",
+"lat": 43.15611,
+"lon": -1.74417
+},
+{
+"name": "Matute",
+"lat": 41.82833,
+"lon": -2.19361
+},
+{
+"name": "Alto-Cruz",
+"lat": 41.50806,
+"lon": -2.04306
+},
+{
+"name": "Moncayo",
+"lat": 41.78694,
+"lon": -1.83
+},
+{
+"name": "Mores",
+"lat": 41.46111,
+"lon": -1.6025
+},
+{
+"name": "Montolar",
+"lat": 41.64139,
+"lon": -1.22
+},
+{
+"name": "Loma-Negra",
+"lat": 42.07194,
+"lon": -1.35472
+},
+{
+"name": "Beriain",
+"lat": 42.88833,
+"lon": -1.97056
+},
+{
+"name": "Higa",
+"lat": 42.69611,
+"lon": -1.52139
+},
+{
+"name": "San Bartolomé",
+"lat": 42.56333,
+"lon": -1.92667
+},
+{
+"name": "Vigas",
+"lat": 42.42889,
+"lon": -1.48333
+},
+{
+"name": "Yerga",
+"lat": 42.14333,
+"lon": -1.9625
+},
+{
+"name": "Herrera",
+"lat": 41.16833,
+"lon": -1.09611
+},
+{
+"name": "Santa Cruz",
+"lat": 41.11389,
+"lon": -1.55583
+},
+{
+"name": "Valdellosa",
+"lat": 40.89333,
+"lon": -1.34889
+},
+{
+"name": "Aguila",
+"lat": 40.87056,
+"lon": -1.76
+},
+{
+"name": "Cuerda",
+"lat": 39.95028,
+"lon": -1.61972
+},
+{
+"name": "Pelado",
+"lat": 39.74917,
+"lon": -1.36833
+},
+{
+"name": "Callejas",
+"lat": 39.62556,
+"lon": -1.81389
+},
+{
+"name": "Moluengo",
+"lat": 39.48806,
+"lon": -1.43528
+},
+{
+"name": "Ceja",
+"lat": 39.26361,
+"lon": -1.31528
+},
+{
+"name": "Asomadilla",
+"lat": 39.23917,
+"lon": -1.63083
+},
+{
+"name": "Molaton",
+"lat": 38.99083,
+"lon": -1.39639
+},
+{
+"name": "Chinchilla",
+"lat": 38.91889,
+"lon": -1.71889
+},
+{
+"name": "Buitre",
+"lat": 38.15333,
+"lon": -1.89861
+},
+{
+"name": "Espuña",
+"lat": 37.86306,
+"lon": -1.56556
+},
+{
+"name": "Gigante",
+"lat": 37.74,
+"lon": -1.97333
+},
+{
+"name": "Talayon",
+"lat": 37.5625,
+"lon": -1.525
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Tetica",
+"Tenerife",
+"Gigante"
+],
+"angles_printed": [
+"Tenerife 236 2 9.993, Gigante 184 56 12.623",
+"Tetica 65 43 19.740, Gigante 137 1 19.170",
+"Tetica 0 0 0.000, Tenerife 302 23 49.218"
+],
+"sum_minus_180_printed": 7.582,
+"corrections_printed": null,
+"sides_m": {
+"Tetica-Tenerife": 58929,
+"Tenerife-Gigante": 54316,
+"Tetica-Gigante": 66110
+},
+"page": "Tetica p. 59; Tenerife p. 63; Gigante p. 80"
+},
+{
+"no": "2",
+"vertices": [
+"Tenerife",
+"Gigante",
+"Talayon"
+],
+"angles_printed": [
+"Gigante 137 1 19.170, Talayon 191 6 19.284",
+"Tenerife 302 23 49.218, Talayon 261 5 32.012",
+"Tenerife 0 0 0.000, Gigante 84 36 50.226"
+],
+"sum_minus_180_printed": 7.546,
+"corrections_printed": null,
+"sides_m": {
+"Tenerife-Gigante": 54316,
+"Gigante-Talayon": 44192,
+"Tenerife-Talayon": 35990
+},
+"page": "Tenerife p. 63; Gigante p. 80; Talayon p. 83"
+},
+{
+"no": "3",
+"vertices": [
+"Roble",
+"Madroño",
+"Chinchilla"
+],
+"angles_printed": [
+"Madroño 223 16 28.877, Chinchilla 177 14 34.615",
+"Roble 155 25 57.611, Chinchilla 205 34 9.010",
+"Roble 161 23 41.264, Madroño 77 33 45.005"
+],
+"sum_minus_180_printed": 1.92,
+"corrections_printed": null,
+"sides_m": {
+"Roble-Madroño": 48309,
+"Madroño-Chinchilla": 34961,
+"Roble-Chinchilla": 37278
+},
+"page": "Roble p. 130; Madroño p. 136; Chinchilla pp. 70-71"
+},
+{
+"no": "4",
+"vertices": [
+"Porron",
+"Cabeza del Asno",
+"Buitre"
+],
+"angles_printed": [
+"Cabeza del Asno 199 2 18.585, Buitre 265 9 13.011",
+"Porron 115 26 55.041, Buitre 55 44 46.957",
+"Porron 0 0 0.000, Cabeza del Asno 54 10 58.017"
+],
+"sum_minus_180_printed": 0.527,
+"corrections_printed": null,
+"sides_m": {
+"Porron-Cabeza del Asno": 33271,
+"Cabeza del Asno-Buitre": 37509,
+"Porron-Buitre": 35419
+},
+"page": "Porron p. 133; Cabeza del Asno p. 139; Buitre p. 74"
+},
+{
+"no": "5",
+"vertices": [
+"Madroño",
+"La Oliva",
+"Molaton"
+],
+"angles_printed": [
+"La Oliva 310 11 34.311, Molaton 250 14 4.855",
+"Madroño 57 51 1.295, Molaton 112 8 17.324",
+"Madroño 65 45 19.918, La Oliva 0 0 0.000"
+],
+"sum_minus_180_printed": 5.403,
+"corrections_printed": null,
+"sides_m": {
+"Madroño-La Oliva": 45342,
+"La Oliva-Molaton": 43044,
+"Madroño-Molaton": 40359
+},
+"page": "Madroño p. 136; La Oliva p. 146; Molaton p. 61"
+},
+{
+"no": "6",
+"vertices": [
+"Madroño",
+"Molaton",
+"Chinchilla"
+],
+"angles_printed": [
+"Molaton 250 14 4.855, Chinchilla 205 34 9.010",
+"Madroño 65 45 19.918, Chinchilla 123 31 40.672",
+"Madroño 77 33 45.005, Molaton 0 0 0.000"
+],
+"sum_minus_180_printed": 1.604,
+"corrections_printed": null,
+"sides_m": {
+"Madroño-Molaton": 40359,
+"Molaton-Chinchilla": 29070,
+"Madroño-Chinchilla": 34961
+},
+"page": "Madroño p. 136; Molaton p. 61; Chinchilla pp. 70-71"
+},
+{
+"no": "7",
+"vertices": [
+"Cabeza del Asno",
+"Buitre",
+"Espuña"
+],
+"angles_printed": [
+"Buitre 55 44 46.957, Espuña 0 0 0.000",
+"Cabeza del Asno 54 10 58.017, Espuña 132 58 23.956",
+"Cabeza del Asno 0 0 0.000, Buitre 314 32 8.922"
+],
+"sum_minus_180_printed": 3.974,
+"corrections_printed": null,
+"sides_m": {
+"Cabeza del Asno-Buitre": 37509,
+"Buitre-Espuña": 43511,
+"Cabeza del Asno-Espuña": 51634
+},
+"page": "Cabeza del Asno p. 139; Buitre p. 74; Espuña p. 77"
+},
+{
+"no": "8",
+"vertices": [
+"Collado Bajo",
+"Javalon",
+"Cuerda"
+],
+"angles_printed": [
+"Javalon 158 26 8.457, Cuerda 236 53 41.847",
+"Collado Bajo 0 0 0.000, Cuerda 313 15 34.691",
+"Collado Bajo 0 0 0.000, Javalon 54 48 1.996"
+],
+"sum_minus_180_printed": 0.695,
+"corrections_printed": null,
+"sides_m": {
+"Collado Bajo-Javalon": 29906,
+"Javalon-Cuerda": 35858,
+"Collado Bajo-Cuerda": 26640
+},
+"page": "Collado Bajo p. 230; Javalon pp. 240-241; Cuerda p. 40"
+},
+{
+"no": "9",
+"vertices": [
+"Collado Bajo",
+"Cuerda",
+"Pelado"
+],
+"angles_printed": [
+"Cuerda 236 53 41.847, Pelado 226 31 45.581",
+"Collado Bajo 0 0 0.000, Pelado 160 44 12.844",
+"Collado Bajo 133 48 20.250, Cuerda 124 54 29.770"
+],
+"sum_minus_180_printed": -0.41,
+"corrections_printed": null,
+"sides_m": {
+"Collado Bajo-Cuerda": 26640,
+"Cuerda-Pelado": 31004,
+"Collado Bajo-Pelado": 56839
+},
+"page": "Collado Bajo p. 230; Cuerda p. 40; Pelado p. 43"
+},
+{
+"no": "10",
+"vertices": [
+"Sierra-Alta",
+"Palomera",
+"Valdellosa"
+],
+"angles_printed": [
+"Palomera 0 0 0.000, Valdellosa 314 31 47.372",
+"Sierra-Alta 132 9 44.696, Valdellosa 221 36 8.040",
+"Sierra-Alta 45 5 28.090, Palomera 0 0 0.000"
+],
+"sum_minus_180_printed": 4.062,
+"corrections_printed": null,
+"sides_m": {
+"Sierra-Alta-Palomera": 34967,
+"Palomera-Valdellosa": 35303,
+"Sierra-Alta-Valdellosa": 49483
+},
+"page": "Sierra-Alta p. 234; Palomera p. 246; Valdellosa p. 35"
+},
+{
+"no": "11",
+"vertices": [
+"Sierra-Alta",
+"Valdellosa",
+"Aguila"
+],
+"angles_printed": [
+"Valdellosa 314 31 47.372, Aguila 271 57 0.061",
+"Sierra-Alta 45 5 28.090, Aguila 107 45 11.432",
+"Sierra-Alta 128 3 27.499, Valdellosa 53 17 53.762"
+],
+"sum_minus_180_printed": 4.39,
+"corrections_printed": null,
+"sides_m": {
+"Sierra-Alta-Valdellosa": 49483,
+"Valdellosa-Aguila": 34739,
+"Sierra-Alta-Aguila": 45656
+},
+"page": "Sierra-Alta p. 234; Valdellosa p. 35; Aguila p. 38"
+},
+{
+"no": "12",
+"vertices": [
+"Javalon",
+"Cuerda",
+"Pelado"
+],
+"angles_printed": [
+"Cuerda 313 15 34.691, Pelado 279 21 58.893",
+"Javalon 54 48 1.996, Pelado 160 44 12.844",
+"Javalon 165 4 45.227, Cuerda 124 54 29.770"
+],
+"sum_minus_180_printed": 2.103,
+"corrections_printed": null,
+"sides_m": {
+"Javalon-Cuerda": 35858,
+"Cuerda-Pelado": 31004,
+"Javalon-Pelado": 53465
+},
+"page": "Javalon pp. 240-241; Cuerda p. 40; Pelado p. 43"
+},
+{
+"no": "13",
+"vertices": [
+"Irumugarrieta",
+"Ecaitza",
+"Beriain"
+],
+"angles_printed": [
+"Ecaitza 152 27 10.475, Beriain 263 50 55.554",
+"Irumugarrieta 0 0 0.000, Beriain 339 49 19.135",
+"Irumugarrieta 311 34 30.719, Ecaitza 0 0 0.000"
+],
+"sum_minus_180_printed": -4.775,
+"corrections_printed": null,
+"sides_m": {
+"Irumugarrieta-Ecaitza": 28126,
+"Ecaitza-Beriain": 35003,
+"Irumugarrieta-Beriain": 12949
+},
+"page": "Irumugarrieta p. 347; Ecaitza pp. 362-363; Beriain p. 8"
+},
+{
+"no": "14",
+"vertices": [
+"Ecaitza",
+"Beriain",
+"Higa"
+],
+"angles_printed": [
+"Beriain 339 49 19.135, Higa 288 16 24.088",
+"Ecaitza 0 0 0.000, Higa 88 17 4.883",
+"Ecaitza 166 30 38.504, Beriain 126 20 32.654"
+],
+"sum_minus_180_printed": 5.78,
+"corrections_printed": null,
+"sides_m": {
+"Ecaitza-Beriain": 35003,
+"Beriain-Higa": 42497,
+"Ecaitza-Higa": 54236
+},
+"page": "Ecaitza pp. 362-363; Beriain p. 8; Higa p. 11"
+},
+{
+"no": "15",
+"vertices": [
+"Matute",
+"Moncayo",
+"Yerga"
+],
+"angles_printed": [
+"Moncayo 162 36 24.853, Yerga 92 41 57.044",
+"Matute 294 13 17.042, Yerga 0 0 0.000",
+"Matute 205 9 19.280, Moncayo 160 49 30.586"
+],
+"sum_minus_180_printed": -0.539,
+"corrections_printed": null,
+"sides_m": {
+"Matute-Moncayo": 30560,
+"Moncayo-Yerga": 41076,
+"Matute-Yerga": 39882
+},
+"page": "Matute p. 442; Moncayo pp. 454-455; Yerga p. 20"
+},
+{
+"no": "16",
+"vertices": [
+"Alto-Cruz",
+"Mores",
+"Santa Cruz"
+],
+"angles_printed": [
+"Mores 168 7 8.942, Santa Cruz 207 1 36.545",
+"Alto-Cruz 0 0 0.000, Santa Cruz 255 56 50.470",
+"Alto-Cruz 236 13 16.194, Mores 273 15 42.785"
+],
+"sum_minus_180_printed": 3.724,
+"corrections_printed": null,
+"sides_m": {
+"Alto-Cruz-Mores": 37156,
+"Mores-Santa Cruz": 38756,
+"Alto-Cruz-Santa Cruz": 59834
+},
+"page": "Alto-Cruz p. 445; Mores p. 460; Santa Cruz pp. 32-33"
+},
+{
+"no": "17",
+"vertices": [
+"Moncayo",
+"Loma-Negra",
+"Yerga"
+],
+"angles_printed": [
+"Loma-Negra 66 33 29.957, Yerga 0 0 0.000",
+"Moncayo 117 22 43.399, Yerga 165 8 53.522",
+"Moncayo 160 49 30.586, Loma-Negra 95 9 4.604"
+],
+"sum_minus_180_printed": 6.062,
+"corrections_printed": null,
+"sides_m": {
+"Moncayo-Loma-Negra": 50551,
+"Loma-Negra-Yerga": 50885,
+"Moncayo-Yerga": 41076
+},
+"page": "Moncayo pp. 454-455; Loma-Negra pp. 472-473; Yerga p. 20"
+},
+{
+"no": "18",
+"vertices": [
+"Mores",
+"Montolar",
+"Herrera"
+],
+"angles_printed": [
+"Montolar 139 32 39.445, Herrera 209 3 53.521",
+"Mores 69 13 22.862, Herrera 0 0 0.000",
+"Mores 92 40 55.249, Montolar 133 56 21.672"
+],
+"sum_minus_180_printed": 3.361,
+"corrections_printed": null,
+"sides_m": {
+"Mores-Montolar": 37669,
+"Montolar-Herrera": 53544,
+"Mores-Herrera": 53428
+},
+"page": "Mores p. 460; Montolar p. 464; Herrera p. 24"
+},
+{
+"no": "19",
+"vertices": [
+"Mores",
+"Herrera",
+"Santa Cruz"
+],
+"angles_printed": [
+"Herrera 209 3 53.521, Santa Cruz 255 56 50.470",
+"Mores 92 40 55.249, Santa Cruz 46 18 6.532",
+"Mores 273 15 42.785, Herrera 0 0 0.000"
+],
+"sum_minus_180_printed": 2.881,
+"corrections_printed": null,
+"sides_m": {
+"Mores-Herrera": 53428,
+"Herrera-Santa Cruz": 39062,
+"Mores-Santa Cruz": 38756
+},
+"page": "Mores p. 460; Herrera p. 24; Santa Cruz pp. 32-33"
+},
+{
+"no": "20",
+"vertices": [
+"Loma-Negra",
+"Vigas",
+"Yerga"
+],
+"angles_printed": [
+"Vigas 231 1 10.136, Yerga 165 8 53.522",
+"Loma-Negra 0 0 0.000, Yerga 66 27 34.310",
+"Loma-Negra 95 9 4.604, Vigas 47 28 50.303"
+],
+"sum_minus_180_printed": 5.225,
+"corrections_printed": null,
+"sides_m": {
+"Loma-Negra-Vigas": 41040,
+"Vigas-Yerga": 50670,
+"Loma-Negra-Yerga": 50885
+},
+"page": "Loma-Negra pp. 472-473; Vigas p. 17; Yerga p. 20"
+},
+{
+"no": "21",
+"vertices": [
+"Beriain",
+"Higa",
+"San Bartolomé"
+],
+"angles_printed": [
+"Higa 88 17 4.883, San Bartolomé 142 35 4.060",
+"Beriain 126 20 32.654, San Bartolomé 72 14 26.101",
+"Beriain 0 0 0.000, Higa 71 36 0.364"
+],
+"sum_minus_180_printed": 6.094,
+"corrections_printed": null,
+"sides_m": {
+"Beriain-Higa": 42497,
+"Higa-San Bartolomé": 36365,
+"Beriain-San Bartolomé": 36278
+},
+"page": "Beriain p. 8; Higa p. 11; San Bartolomé p. 13"
+},
+{
+"no": "22",
+"vertices": [
+"Higa",
+"San Bartolomé",
+"Vigas"
+],
+"angles_printed": [
+"San Bartolomé 72 14 26.101, Vigas 0 0 0.000",
+"Higa 71 36 0.364, Vigas 117 45 55.432",
+"Higa 189 3 4.215, San Bartolomé 127 27 19.160"
+],
+"sum_minus_180_printed": 6.224,
+"corrections_printed": null,
+"sides_m": {
+"Higa-San Bartolomé": 36365,
+"San Bartolomé-Vigas": 39380,
+"Higa-Vigas": 29845
+},
+"page": "Higa p. 11; San Bartolomé p. 13; Vigas p. 17"
+},
+{
+"no": "23",
+"vertices": [
+"San Bartolomé",
+"Vigas",
+"Yerga"
+],
+"angles_printed": [
+"Vigas 117 45 55.432, Yerga 189 17 22.328",
+"San Bartolomé 127 27 19.160, Yerga 66 27 34.310",
+"San Bartolomé 0 0 0.000, Vigas 47 28 50.303"
+],
+"sum_minus_180_printed": 2.049,
+"corrections_printed": null,
+"sides_m": {
+"San Bartolomé-Vigas": 39380,
+"Vigas-Yerga": 50670,
+"San Bartolomé-Yerga": 46742
+},
+"page": "San Bartolomé p. 13; Vigas p. 17; Yerga p. 20"
+},
+{
+"no": "24",
+"vertices": [
+"Herrera",
+"Santa Cruz",
+"Aguila"
+],
+"angles_printed": [
+"Santa Cruz 46 18 6.532, Aguila 24 37 33.158",
+"Herrera 0 0 0.000, Aguila 131 32 34.906",
+"Herrera 26 46 53.115, Santa Cruz 0 0 0.000"
+],
+"sum_minus_180_printed": 1.395,
+"corrections_printed": null,
+"sides_m": {
+"Herrera-Santa Cruz": 39062,
+"Santa Cruz-Aguila": 32018,
+"Herrera-Aguila": 64890
+},
+"page": "Herrera p. 24; Santa Cruz pp. 32-33; Aguila p. 38"
+},
+{
+"no": "25",
+"vertices": [
+"Herrera",
+"Valdellosa",
+"Aguila"
+],
+"angles_printed": [
+"Valdellosa 0 0 0.000, Aguila 24 37 33.158",
+"Herrera 236 36 17.994, Aguila 107 45 11.432",
+"Herrera 26 46 53.115, Valdellosa 53 17 53.762"
+],
+"sum_minus_180_printed": 0.008,
+"corrections_printed": null,
+"sides_m": {
+"Herrera-Valdellosa": 37206,
+"Valdellosa-Aguila": 34739,
+"Herrera-Aguila": 64890
+},
+"page": "Herrera p. 24; Valdellosa p. 35; Aguila p. 38"
+},
+{
+"no": "26",
+"vertices": [
+"Santa Cruz",
+"Valdellosa",
+"Aguila"
+],
+"angles_printed": [
+"Valdellosa 63 34 53.170, Aguila 131 32 34.906",
+"Santa Cruz 166 29 34.929, Aguila 107 45 11.432",
+"Santa Cruz 0 0 0.000, Valdellosa 53 17 53.762"
+],
+"sum_minus_180_printed": -1.005,
+"corrections_printed": null,
+"sides_m": {
+"Santa Cruz-Valdellosa": 30047,
+"Valdellosa-Aguila": 34739,
+"Santa Cruz-Aguila": 32018
+},
+"page": "Santa Cruz pp. 32-33; Valdellosa p. 35; Aguila p. 38"
+},
+{
+"no": "27",
+"vertices": [
+"Cuerda",
+"Pelado",
+"Callejas"
+],
+"angles_printed": [
+"Pelado 160 44 12.844, Callejas 229 36 10.502",
+"Cuerda 124 54 29.770, Callejas 59 11 10.837",
+"Cuerda 0 0 0.000, Pelado 45 24 49.423"
+],
+"sum_minus_180_printed": 6.014,
+"corrections_printed": null,
+"sides_m": {
+"Cuerda-Pelado": 31004,
+"Pelado-Callejas": 40605,
+"Cuerda-Callejas": 39701
+},
+"page": "Cuerda p. 40; Pelado p. 43; Callejas p. 47"
+},
+{
+"no": "28",
+"vertices": [
+"Pelado",
+"Callejas",
+"Moluengo"
+],
+"angles_printed": [
+"Callejas 59 11 10.837, Moluengo 0 0 0.000",
+"Pelado 45 24 49.423, Moluengo 90 16 43.050",
+"Pelado 213 44 42.574, Callejas 137 47 44.241"
+],
+"sum_minus_180_printed": 2.797,
+"corrections_printed": null,
+"sides_m": {
+"Pelado-Callejas": 40605,
+"Callejas-Moluengo": 35938,
+"Pelado-Moluengo": 29552
+},
+"page": "Pelado p. 43; Callejas p. 47; Moluengo p. 51"
+},
+{
+"no": "29",
+"vertices": [
+"Pelado",
+"Moluengo",
+"Asomadilla"
+],
+"angles_printed": [
+"Moluengo 0 0 0.000, Asomadilla 10 35 39.494",
+"Pelado 213 44 42.574, Asomadilla 53 59 21.490",
+"Pelado 41 46 17.067, Moluengo 51 25 15.740"
+],
+"sum_minus_180_printed": -0.749,
+"corrections_printed": null,
+"sides_m": {
+"Pelado-Moluengo": 29552,
+"Moluengo-Asomadilla": 32363,
+"Pelado-Asomadilla": 60952
+},
+"page": "Pelado p. 43; Moluengo p. 51; Asomadilla p. 58"
+},
+{
+"no": "30",
+"vertices": [
+"Callejas",
+"Moluengo",
+"Asomadilla"
+],
+"angles_printed": [
+"Moluengo 90 16 43.050, Asomadilla 135 3 6.918",
+"Callejas 137 47 44.241, Asomadilla 53 59 21.490",
+"Callejas 0 0 0.000, Moluengo 51 25 15.740"
+],
+"sum_minus_180_printed": 2.359,
+"corrections_printed": null,
+"sides_m": {
+"Callejas-Moluengo": 35938,
+"Moluengo-Asomadilla": 32363,
+"Callejas-Asomadilla": 45697
+},
+"page": "Callejas p. 47; Moluengo p. 51; Asomadilla p. 58"
+},
+{
+"no": "31",
+"vertices": [
+"Callejas",
+"Asomadilla",
+"Chinchilla"
+],
+"angles_printed": [
+"Asomadilla 135 3 6.918, Chinchilla 149 16 19.699",
+"Callejas 0 0 0.000, Chinchilla 212 13 16.547",
+"Callejas 280 5 59.656, Asomadilla 298 6 5.541"
+],
+"sum_minus_180_printed": 2.119,
+"corrections_printed": null,
+"sides_m": {
+"Callejas-Asomadilla": 45697,
+"Asomadilla-Chinchilla": 36360,
+"Callejas-Chinchilla": 78873
+},
+"page": "Callejas p. 47; Asomadilla p. 58; Chinchilla pp. 70-71"
+},
+{
+"no": "32",
+"vertices": [
+"Moluengo",
+"Ceja",
+"Asomadilla"
+],
+"angles_printed": [
+"Ceja 0 0 0.000, Asomadilla 53 59 21.490",
+"Moluengo 144 27 47.523, Asomadilla 71 18 46.089",
+"Moluengo 51 25 15.740, Ceja 104 16 54.976"
+],
+"sum_minus_180_printed": 2.16,
+"corrections_printed": null,
+"sides_m": {
+"Moluengo-Ceja": 26976,
+"Ceja-Asomadilla": 27370,
+"Moluengo-Asomadilla": 32363
+},
+"page": "Moluengo p. 51; Ceja p. 54; Asomadilla p. 58"
+},
+{
+"no": "33",
+"vertices": [
+"Moluengo",
+"Ceja",
+"Molaton"
+],
+"angles_printed": [
+"Ceja 0 0 0.000, Molaton 19 4 1.432",
+"Moluengo 144 27 47.523, Molaton 0 0 0.000",
+"Moluengo 225 54 32.397, Ceja 242 22 43.520"
+],
+"sum_minus_180_printed": 0.078,
+"corrections_printed": null,
+"sides_m": {
+"Moluengo-Ceja": 26976,
+"Ceja-Molaton": 31081,
+"Moluengo-Molaton": 55298
+},
+"page": "Moluengo p. 51; Ceja p. 54; Molaton p. 61"
+},
+{
+"no": "34",
+"vertices": [
+"Moluengo",
+"Asomadilla",
+"Chinchilla"
+],
+"angles_printed": [
+"Asomadilla 53 59 21.490, Chinchilla 43 49 56.348",
+"Moluengo 51 25 15.740, Chinchilla 212 13 16.547",
+"Moluengo 307 8 40.003, Asomadilla 298 6 5.541"
+],
+"sum_minus_180_printed": 0.411,
+"corrections_printed": null,
+"sides_m": {
+"Moluengo-Asomadilla": 32363,
+"Asomadilla-Chinchilla": 36360,
+"Moluengo-Chinchilla": 67764
+},
+"page": "Moluengo p. 51; Asomadilla p. 58; Chinchilla pp. 70-71"
+},
+{
+"no": "35",
+"vertices": [
+"Ceja",
+"Asomadilla",
+"Molaton"
+],
+"angles_printed": [
+"Asomadilla 71 18 46.089, Molaton 0 0 0.000",
+"Ceja 104 16 54.976, Molaton 163 40 44.742",
+"Ceja 242 22 43.520, Asomadilla 193 5 15.427"
+],
+"sum_minus_180_printed": 3.948,
+"corrections_printed": null,
+"sides_m": {
+"Ceja-Asomadilla": 27370,
+"Asomadilla-Molaton": 34219,
+"Ceja-Molaton": 31081
+},
+"page": "Ceja p. 54; Asomadilla p. 58; Molaton p. 61"
+},
+{
+"no": "36",
+"vertices": [
+"Asomadilla",
+"Molaton",
+"Chinchilla"
+],
+"angles_printed": [
+"Molaton 163 40 44.742, Chinchilla 212 13 16.547",
+"Asomadilla 193 5 15.427, Chinchilla 123 31 40.672",
+"Asomadilla 298 6 5.541, Molaton 0 0 0.000"
+],
+"sum_minus_180_printed": 1.019,
+"corrections_printed": null,
+"sides_m": {
+"Asomadilla-Molaton": 34219,
+"Molaton-Chinchilla": 29070,
+"Asomadilla-Chinchilla": 36360
+},
+"page": "Asomadilla p. 58; Molaton p. 61; Chinchilla pp. 70-71"
+},
+{
+"no": "37",
+"vertices": [
+"Buitre",
+"Espuña",
+"Gigante"
+],
+"angles_printed": [
+"Espuña 132 58 23.956, Gigante 183 28 42.019",
+"Buitre 314 32 8.922, Gigante 245 56 43.069",
+"Buitre 152 53 23.981, Espuña 213 47 42.818"
+],
+"sum_minus_180_printed": 2.753,
+"corrections_printed": null,
+"sides_m": {
+"Buitre-Espuña": 43511,
+"Espuña-Gigante": 38417,
+"Buitre-Gigante": 46341
+},
+"page": "Buitre p. 74; Espuña p. 77; Gigante p. 80"
+},
+{
+"no": "38",
+"vertices": [
+"Espuña",
+"Gigante",
+"Talayon"
+],
+"angles_printed": [
+"Gigante 245 56 43.069, Talayon 170 30 24.178",
+"Espuña 213 47 42.818, Talayon 261 5 32.012",
+"Espuña 141 52 44.449, Gigante 84 36 50.226"
+],
+"sum_minus_180_printed": 2.308,
+"corrections_printed": null,
+"sides_m": {
+"Espuña-Gigante": 38417,
+"Gigante-Talayon": 44192,
+"Espuña-Talayon": 33546
+},
+"page": "Espuña p. 77; Gigante p. 80; Talayon p. 83"
+}
+]
+},
+"bases": []
+}

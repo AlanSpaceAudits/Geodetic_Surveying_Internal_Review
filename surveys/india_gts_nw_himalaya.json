@@ -1,0 +1,3958 @@
+{
+"id": "india_gts_nw_himalaya",
+"title": "India, North-West Himalaya Series",
+"years": "1848 to 1852 (printed 1873)",
+"region": "Dehra Dun north-west along the foot of the Himalaya to the Chach plain near Attock, 30 to 34 N",
+"summary": "This chain starts from the Dehra Dun base-line and ends at the Chach base-line, 408 miles away. The Chach base-line was measured afterwards, in 1853-54. Its measured length was about 10 inches less than the length carried through the triangles from Dehra Dun, or 21 millionths of the length (p. IX-c).",
+"angle_status": "The angles are printed as corrected plane angles, with the spherical excess and the total correction beside each one. The observed angle is put back together here from these three numbers.",
+"excess_formula": "The spherical excess is printed for each angle and is computed from the size of the triangle.",
+"refs": [
+"Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon."
+],
+"rows": [
+{
+"id": "52",
+"v": [
+"(X) Banog",
+"(XI) Amsot",
+"II Júin"
+],
+"ang": [
+"50 01 24.320",
+"85 05 05.710",
+"44 53 33.180"
+],
+"raw": 3.21,
+"obs": 3.21,
+"se": 3.06,
+"area": 600821059.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 14-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p14c.webp",
+"box": [
+0.1369,
+0.5909,
+0.9029,
+0.6379
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.15,
+"note": "",
+"printed": [
+"50 01 23.113",
+"85 05 04.912",
+"44 53 31.975"
+]
+},
+{
+"id": "53",
+"v": [
+"(XI) Amsot",
+"II Júin",
+"I Rámpúr"
+],
+"ang": [
+"60 10 22.560",
+"55 28 05.420",
+"64 21 36.710"
+],
+"raw": 4.69,
+"obs": 4.69,
+"se": 2.64,
+"area": 519044536.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 14-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p14c.webp",
+"box": [
+0.1369,
+0.6485,
+0.9029,
+0.697
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -2.05,
+"note": "",
+"printed": [
+"60 10 21.184",
+"55 28 03.585",
+"64 21 35.231"
+]
+},
+{
+"id": "586",
+"v": [
+"(X) Banog",
+"(XI) Amsot",
+"I Rámpúr"
+],
+"ang": [
+"17 18 02.980",
+"145 15 28.270",
+"17 26 30.980"
+],
+"raw": 2.23,
+"obs": 2.23,
+"se": 1.6,
+"area": 314038871.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 14-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p14c.webp",
+"box": [
+0.1369,
+0.7076,
+0.9029,
+0.7558
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.63,
+"note": "",
+"printed": [
+"17 18 02.189",
+"145 15 27.456",
+"17 26 30.355"
+]
+},
+{
+"id": "54",
+"v": [
+"I Rámpúr",
+"II Júin",
+"III Dádú"
+],
+"ang": [
+"70 23 56.170",
+"40 26 28.440",
+"69 09 37.930"
+],
+"raw": 2.54,
+"obs": 2.54,
+"se": 2.02,
+"area": 396420781.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 14-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p14c.webp",
+"box": [
+0.1369,
+0.7679,
+0.9029,
+0.8145
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.52,
+"note": "",
+"printed": [
+"70 23 55.454",
+"40 26 27.202",
+"69 09 37.344"
+]
+},
+{
+"id": "55",
+"v": [
+"II Júin",
+"III Dádú",
+"V Shí"
+],
+"ang": [
+"53 53 21.460",
+"47 30 56.070",
+"78 35 46.200"
+],
+"raw": 3.73,
+"obs": 3.73,
+"se": 1.91,
+"area": 374401640.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 14-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p14c.webp",
+"box": [
+0.1369,
+0.8269,
+0.9029,
+0.8739
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.82,
+"note": "",
+"printed": [
+"53 53 19.772",
+"47 30 55.072",
+"78 35 45.156"
+]
+},
+{
+"id": "56",
+"v": [
+"III Dádú",
+"V Shí",
+"VII Kasáolí"
+],
+"ang": [
+"77 16 05.570",
+"59 17 40.960",
+"43 26 14.510"
+],
+"raw": 1.04,
+"obs": 1.04,
+"se": 2.6,
+"area": 510365351.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.2279,
+0.8487,
+0.2836
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.56,
+"note": "",
+"printed": [
+"77 16 05.341",
+"59 17 40.671",
+"43 26 13.988"
+]
+},
+{
+"id": "57",
+"v": [
+"V Shí",
+"VII Kasáolí",
+"IX Bárádeví"
+],
+"ang": [
+"33 10 26.710",
+"106 54 04.700",
+"39 55 32.440"
+],
+"raw": 3.85,
+"obs": 3.85,
+"se": 3.5,
+"area": 686955982.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.2872,
+0.8487,
+0.3428
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.35,
+"note": "",
+"printed": [
+"33 10 25.897",
+"106 54 03.220",
+"39 55 30.883"
+]
+},
+{
+"id": "58",
+"v": [
+"VII Kasáolí",
+"IX Bárádeví",
+"VIII Gochá"
+],
+"ang": [
+"75 07 45.600",
+"39 19 27.890",
+"65 32 50.520"
+],
+"raw": 4.01,
+"obs": 4.01,
+"se": 2.1,
+"area": 411862768.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.3469,
+0.8487,
+0.4011
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.91,
+"note": "",
+"printed": [
+"75 07 44.740",
+"39 19 26.180",
+"65 32 49.080"
+]
+},
+{
+"id": "587",
+"v": [
+"I Rámpúr",
+"III Dádú",
+"IV Chitán"
+],
+"ang": [
+"58 23 27.420",
+"74 27 48.930",
+"47 08 45.190"
+],
+"raw": 1.54,
+"obs": 1.54,
+"se": 1.66,
+"area": 326903951.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.406,
+0.8487,
+0.4615
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"58 23 26.718",
+"74 27 48.477",
+"47 08 44.805"
+]
+},
+{
+"id": "588",
+"v": [
+"III Dádú",
+"IV Chitán",
+"VI Nádá"
+],
+"ang": [
+"52 04 08.960",
+"70 57 40.020",
+"56 58 12.040"
+],
+"raw": 1.02,
+"obs": 1.02,
+"se": 1.78,
+"area": 350554912.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.4655,
+0.8487,
+0.5205
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.76,
+"note": "",
+"printed": [
+"52 04 08.728",
+"70 57 39.560",
+"56 58 11.712"
+]
+},
+{
+"id": "589",
+"v": [
+"III Dádú",
+"VI Nádá",
+"VII Kasáolí"
+],
+"ang": [
+"39 31 22.320",
+"80 44 20.950",
+"59 44 19.660"
+],
+"raw": 2.93,
+"obs": 2.93,
+"se": 1.85,
+"area": 364401499.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.524,
+0.8487,
+0.5796
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.08,
+"note": "",
+"printed": [
+"39 31 21.108",
+"80 44 20.146",
+"59 44 18.746"
+]
+},
+{
+"id": "590",
+"v": [
+"VI Nádá",
+"VII Kasáolí",
+"VIII Gochá"
+],
+"ang": [
+"54 13 33.550",
+"74 47 35.470",
+"50 58 50.040"
+],
+"raw": -0.94,
+"obs": -0.94,
+"se": 1.4,
+"area": 274129342.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.5838,
+0.8487,
+0.6385
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 2.34,
+"note": "",
+"printed": [
+"54 13 34.247",
+"74 47 35.486",
+"50 58 50.267"
+]
+},
+{
+"id": "591",
+"v": [
+"VI Nádá",
+"VII Kasáolí",
+"IX Bárádeví"
+],
+"ang": [
+"18 06 53.090",
+"149 55 21.070",
+"11 57 45.960"
+],
+"raw": 0.12,
+"obs": 0.12,
+"se": 1.04,
+"area": 204512753.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.641,
+0.8487,
+0.6979
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.92,
+"note": "",
+"printed": [
+"18 06 53.747",
+"149 55 21.046",
+"11 57 45.207"
+]
+},
+{
+"id": "59",
+"v": [
+"VIII Gochá",
+"IX Bárádeví",
+"X Baráol"
+],
+"ang": [
+"79 58 05.450",
+"43 28 52.380",
+"56 33 03.950"
+],
+"raw": 1.78,
+"obs": 1.78,
+"se": 2.85,
+"area": 560387966.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.7019,
+0.8487,
+0.7569
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.07,
+"note": "",
+"printed": [
+"79 58 05.398",
+"43 28 51.843",
+"56 33 02.759"
+]
+},
+{
+"id": "146",
+"v": [
+"IX Bárádeví",
+"X Baráol",
+"XI Nainádeví"
+],
+"ang": [
+"41 38 51.990",
+"53 44 09.820",
+"84 36 59.560"
+],
+"raw": 1.37,
+"obs": 1.37,
+"se": 2.63,
+"area": 517277027.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.7608,
+0.8487,
+0.8161
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.26,
+"note": "",
+"printed": [
+"41 38 51.968",
+"53 44 08.817",
+"84 36 59.215"
+]
+},
+{
+"id": "592",
+"v": [
+"VIII Gochá",
+"IX Bárádeví",
+"XI Nainádeví"
+],
+"ang": [
+"46 01 31.980",
+"85 07 44.370",
+"48 50 43.660"
+],
+"raw": 0.01,
+"obs": 0.01,
+"se": 3.34,
+"area": 657167807.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 15-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p15c.webp",
+"box": [
+0.0781,
+0.8196,
+0.8487,
+0.8746
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 3.33,
+"note": "",
+"printed": [
+"46 01 32.171",
+"85 07 44.511",
+"48 50 43.318"
+]
+},
+{
+"id": "145",
+"v": [
+"X Baráol",
+"XI Nainádeví",
+"XII Medwání"
+],
+"ang": [
+"57 19 35.530",
+"72 41 11.080",
+"49 59 15.380"
+],
+"raw": 1.99,
+"obs": 1.99,
+"se": 2.29,
+"area": 449312734.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.2247,
+0.9187,
+0.2791
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.3,
+"note": "",
+"printed": [
+"57 19 34.806",
+"72 41 10.426",
+"49 59 14.768"
+]
+},
+{
+"id": "147",
+"v": [
+"XI Nainádeví",
+"XII Medwání",
+"XVI Solásinghí"
+],
+"ang": [
+"69 00 34.680",
+"63 08 43.970",
+"47 50 45.560"
+],
+"raw": 4.21,
+"obs": 4.21,
+"se": 2.96,
+"area": 581169039.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.283,
+0.9187,
+0.3381
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.25,
+"note": "",
+"printed": [
+"69 00 33.246",
+"63 08 42.778",
+"47 50 43.976"
+]
+},
+{
+"id": "148",
+"v": [
+"XII Medwání",
+"XVI Solásinghí",
+"XV Mangí"
+],
+"ang": [
+"49 47 35.120",
+"57 40 13.490",
+"72 32 14.090"
+],
+"raw": 2.7,
+"obs": 2.7,
+"se": 2.82,
+"area": 555006147.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.3432,
+0.9187,
+0.397
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"49 47 34.353",
+"57 40 12.504",
+"72 32 13.143"
+]
+},
+{
+"id": "144",
+"v": [
+"X Baráol",
+"XII Medwání",
+"XIII Rahún"
+],
+"ang": [
+"47 15 24.100",
+"57 44 36.410",
+"75 00 01.920"
+],
+"raw": 2.43,
+"obs": 2.43,
+"se": 2.18,
+"area": 427794487.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.401,
+0.9187,
+0.4564
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.25,
+"note": "",
+"printed": [
+"47 15 23.298",
+"57 44 35.889",
+"75 00 00.813"
+]
+},
+{
+"id": "639",
+"v": [
+"X Baráol",
+"XIII Rahún",
+"XIV Híú"
+],
+"ang": [
+"20 55 19.400",
+"126 59 26.210",
+"32 05 15.720"
+],
+"raw": 1.33,
+"obs": 1.33,
+"se": 1.39,
+"area": 273826274.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.461,
+0.9187,
+0.5156
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.06,
+"note": "",
+"printed": [
+"20 55 19.213",
+"126 59 25.742",
+"32 05 15.045"
+]
+},
+{
+"id": "640",
+"v": [
+"XIII Rahún",
+"XIV Híú",
+"XII Medwání"
+],
+"ang": [
+"51 59 24.290",
+"78 38 29.460",
+"49 22 06.820"
+],
+"raw": 0.57,
+"obs": 0.57,
+"se": 1.19,
+"area": 234571727.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.5201,
+0.9187,
+0.575
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.62,
+"note": "",
+"printed": [
+"51 59 24.269",
+"78 38 29.093",
+"49 22 06.638"
+]
+},
+{
+"id": "641",
+"v": [
+"XIV Híú",
+"XII Medwání",
+"XV Mangí"
+],
+"ang": [
+"58 10 48.050",
+"89 57 41.670",
+"31 51 32.880"
+],
+"raw": 2.6,
+"obs": 2.6,
+"se": 2.03,
+"area": 399875338.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.5787,
+0.9187,
+0.6344
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.57,
+"note": "",
+"printed": [
+"58 10 47.142",
+"89 57 41.084",
+"31 51 31.774"
+]
+},
+{
+"id": "149",
+"v": [
+"XV Mangí",
+"XVI Solásinghí",
+"XVII Tiprí"
+],
+"ang": [
+"75 51 40.570",
+"47 10 28.330",
+"56 57 53.860"
+],
+"raw": 2.76,
+"obs": 2.76,
+"se": 2.27,
+"area": 446120813.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.6384,
+0.9187,
+0.6937
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.49,
+"note": "",
+"printed": [
+"75 51 39.618",
+"47 10 27.590",
+"56 57 52.792"
+]
+},
+{
+"id": "150",
+"v": [
+"XVI Solásinghí",
+"XVII Tiprí",
+"XIX Gúmbar"
+],
+"ang": [
+"37 55 30.830",
+"61 39 19.020",
+"80 25 11.740"
+],
+"raw": 1.59,
+"obs": 1.59,
+"se": 1.96,
+"area": 385980171.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.6977,
+0.9187,
+0.7526
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.37,
+"note": "",
+"printed": [
+"37 55 30.172",
+"61 39 18.526",
+"80 25 11.302"
+]
+},
+{
+"id": "151",
+"v": [
+"XIX Gúmbar",
+"XVII Tiprí",
+"XXI Lipíáná"
+],
+"ang": [
+"83 51 11.950",
+"54 26 18.860",
+"41 42 31.120"
+],
+"raw": 1.93,
+"obs": 1.93,
+"se": 1.69,
+"area": 332315960.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.7553,
+0.9187,
+0.8115
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.24,
+"note": "",
+"printed": [
+"83 51 11.256",
+"54 26 18.126",
+"41 42 30.618"
+]
+},
+{
+"id": "152",
+"v": [
+"XVII Tiprí",
+"XXI Lipíáná",
+"XX Dinaládh"
+],
+"ang": [
+"46 11 38.970",
+"73 02 45.910",
+"60 45 37.560"
+],
+"raw": 2.44,
+"obs": 2.44,
+"se": 2.46,
+"area": 482937138.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p16c.webp",
+"box": [
+0.1464,
+0.8146,
+0.9187,
+0.8705
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.02,
+"note": "",
+"printed": [
+"46 11 38.091",
+"73 02 45.100",
+"60 45 36.809"
+]
+},
+{
+"id": "642",
+"v": [
+"XV Mangí",
+"XVII Tiprí",
+"XVIII Kotí"
+],
+"ang": [
+"38 53 46.970",
+"83 11 17.330",
+"57 54 55.610"
+],
+"raw": -0.09,
+"obs": -0.09,
+"se": 1.51,
+"area": 296176940.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.2292,
+0.8451,
+0.2842
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.6,
+"note": "",
+"printed": [
+"38 53 47.436",
+"83 11 17.349",
+"57 54 55.215"
+]
+},
+{
+"id": "643",
+"v": [
+"XVII Tiprí",
+"XVIII Kotí",
+"XX Dinaládh"
+],
+"ang": [
+"57 33 31.840",
+"89 09 00.630",
+"33 17 29.680"
+],
+"raw": 2.15,
+"obs": 2.15,
+"se": 1.73,
+"area": 339848815.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.2882,
+0.8451,
+0.3432
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.42,
+"note": "",
+"printed": [
+"57 33 31.236",
+"89 09 00.029",
+"33 17 28.735"
+]
+},
+{
+"id": "153",
+"v": [
+"XXI Lipíáná",
+"XX Dinaládh",
+"XXII Hátídhár"
+],
+"ang": [
+"62 15 14.220",
+"55 04 34.640",
+"62 40 13.900"
+],
+"raw": 2.76,
+"obs": 2.76,
+"se": 1.73,
+"area": 341074162.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.3467,
+0.8451,
+0.4022
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.03,
+"note": "",
+"printed": [
+"62 15 13.343",
+"55 04 33.558",
+"62 40 13.099"
+]
+},
+{
+"id": "154",
+"v": [
+"XX Dinaládh",
+"XXII Hátídhár",
+"XXIII Pagwánsir"
+],
+"ang": [
+"96 28 36.420",
+"45 42 48.230",
+"37 48 38.220"
+],
+"raw": 2.87,
+"obs": 2.87,
+"se": 2.45,
+"area": 480763091.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.4052,
+0.8451,
+0.4609
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.42,
+"note": "",
+"printed": [
+"96 28 35.656",
+"45 42 47.447",
+"37 48 36.897"
+]
+},
+{
+"id": "155",
+"v": [
+"XXII Hátídhár",
+"XXIII Pagwánsir",
+"XXIV Dálá"
+],
+"ang": [
+"33 14 07.840",
+"28 15 26.730",
+"118 30 26.529 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.63,
+"area": 321432871.3,
+"ab": "printed positions",
+"use": 0,
+"why": "the angle at XXIV Dálá is computed (no correction is printed for it)",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.4646,
+0.8451,
+0.5196
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": null,
+"note": "",
+"printed": [
+"33 14 07.825",
+"28 15 26.196",
+"118 30 25.979"
+]
+},
+{
+"id": "156",
+"v": [
+"XXIV Dálá",
+"XXIII Pagwánsir",
+"XXV Sámnábanj"
+],
+"ang": [
+"87 54 13.210",
+"58 52 28.920",
+"33 13 22.090"
+],
+"raw": 4.22,
+"obs": 4.22,
+"se": 3.36,
+"area": 661142750.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.5235,
+0.8451,
+0.5786
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.86,
+"note": "",
+"printed": [
+"87 54 11.740",
+"58 52 27.484",
+"33 13 20.776"
+]
+},
+{
+"id": "644",
+"v": [
+"XXI Lipíáná",
+"XX Dinaládh",
+"XXIV Dálá"
+],
+"ang": [
+"43 39 11.970",
+"100 54 11.650",
+"35 26 38.990"
+],
+"raw": 2.61,
+"obs": 2.61,
+"se": 2.48,
+"area": 488081841.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.5825,
+0.8451,
+0.6373
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.13,
+"note": "",
+"printed": [
+"43 39 11.291",
+"100 54 10.613",
+"35 26 38.096"
+]
+},
+{
+"id": "645",
+"v": [
+"XX Dinaládh",
+"XXIV Dálá",
+"XXIII Pagwánsir"
+],
+"ang": [
+"50 38 59.410",
+"63 16 58.666 ..",
+"66 04 04.950"
+],
+"raw": null,
+"obs": null,
+"se": 2.27,
+"area": 447040592.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the angle at XXIV Dálá is computed (no correction is printed for it)",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.6409,
+0.8451,
+0.6959
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": null,
+"note": "",
+"printed": [
+"50 38 58.411",
+"63 16 57.906",
+"66 04 03.683"
+]
+},
+{
+"id": "646",
+"v": [
+"XXII Hátídhár",
+"XXIV Dálá",
+"XXV Sámnábanj"
+],
+"ang": [
+"17 04 16.481",
+"153 35 20.980",
+"9 20 24.949"
+],
+"raw": 2.41,
+"obs": 2.41,
+"se": 1.29,
+"area": 254226988.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.7005,
+0.8451,
+0.7552
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.12,
+"note": "",
+"printed": [
+"17 04 15.380",
+"153 35 20.181",
+"9 20 24.439"
+]
+},
+{
+"id": "157",
+"v": [
+"XXIII Pagwánsir",
+"XXV Sámnábanj",
+"XXVII Gurhágarh"
+],
+"ang": [
+"37 03 55.190",
+"84 43 25.580",
+"58 12 41.010"
+],
+"raw": 1.78,
+"obs": 1.78,
+"se": 5.06,
+"area": 994808757.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.7594,
+0.8451,
+0.8144
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 3.28,
+"note": "",
+"printed": [
+"37 03 54.772",
+"84 43 24.884",
+"58 12 40.344"
+]
+},
+{
+"id": "647",
+"v": [
+"XXIII Pagwánsir",
+"XXV Sámnábanj",
+"XXVI Bán"
+],
+"ang": [
+"32 02 59.100",
+"61 42 47.780",
+"86 14 15.620"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 3.36,
+"area": 659808083.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 17-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p17c.webp",
+"box": [
+0.0755,
+0.818,
+0.8451,
+0.8728
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.86,
+"note": "",
+"printed": [
+"32 02 58.663",
+"61 42 47.015",
+"86 14 14.322"
+]
+},
+{
+"id": "648",
+"v": [
+"XXV Sámnábanj",
+"XXVI Bán",
+"XXVII Gurhágarh"
+],
+"ang": [
+"23 00 37.800",
+"113 33 36.870",
+"43 25 44.770"
+],
+"raw": -0.56,
+"obs": -0.56,
+"se": 1.06,
+"area": 207678777.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.2244,
+0.9257,
+0.2803
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.62,
+"note": "",
+"printed": [
+"23 00 38.088",
+"113 33 36.912",
+"43 25 45.000"
+]
+},
+{
+"id": "256",
+"v": [
+"XXV Sámnábanj",
+"XXVII Gurhágarh",
+"XXIX Shegálá"
+],
+"ang": [
+"37 55 37.320",
+"59 34 23.040",
+"82 30 02.530"
+],
+"raw": 2.89,
+"obs": 2.89,
+"se": 1.93,
+"area": 378686483.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.2839,
+0.9257,
+0.3389
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.96,
+"note": "",
+"printed": [
+"37 55 35.789",
+"59 34 22.158",
+"82 30 02.053"
+]
+},
+{
+"id": "255",
+"v": [
+"XXVII Gurhágarh",
+"XXIX Shegálá",
+"XXVIII Derá"
+],
+"ang": [
+"81 43 17.690",
+"66 14 38.730",
+"32 02 05.350"
+],
+"raw": 1.77,
+"obs": 1.77,
+"se": 2.36,
+"area": 464903553.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.3414,
+0.9257,
+0.3975
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.59,
+"note": "",
+"printed": [
+"81 43 16.816",
+"66 14 38.877",
+"32 02 04.307"
+]
+},
+{
+"id": "675",
+"v": [
+"XXV Sámnábanj",
+"XXVII Gurhágarh",
+"XXVIII Derá"
+],
+"ang": [
+"20 01 53.770",
+"141 17 40.730",
+"18 40 29.220"
+],
+"raw": 3.72,
+"obs": 3.72,
+"se": 2.41,
+"area": 473866056.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.4008,
+0.9257,
+0.4562
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.31,
+"note": "",
+"printed": [
+"20 01 51.403",
+"141 17 39.594",
+"18 40 29.003"
+]
+},
+{
+"id": "257",
+"v": [
+"XXIX Shegálá",
+"XXVIII Derá",
+"XXXI Tárákot"
+],
+"ang": [
+"59 23 10.310",
+"33 29 27.750",
+"87 07 24.750"
+],
+"raw": 2.81,
+"obs": 2.81,
+"se": 2.29,
+"area": 450582733.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.461,
+0.9257,
+0.515
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.52,
+"note": "",
+"printed": [
+"59 23 09.375",
+"33 29 26.582",
+"87 07 24.043"
+]
+},
+{
+"id": "258",
+"v": [
+"XXVIII Derá",
+"XXXI Tárákot",
+"XXX Kalidhar"
+],
+"ang": [
+"84 16 14.080",
+"41 53 32.460",
+"53 50 16.030"
+],
+"raw": 2.57,
+"obs": 2.57,
+"se": 2.95,
+"area": 579047173.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.518,
+0.9257,
+0.5737
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.38,
+"note": "",
+"printed": [
+"84 16 12.980",
+"41 53 31.836",
+"53 50 15.184"
+]
+},
+{
+"id": "676",
+"v": [
+"XXIX Shegálá",
+"XXVIII Derá",
+"XXX Kalidhar"
+],
+"ang": [
+"25 20 12.660",
+"117 45 41.830",
+"36 54 08.990"
+],
+"raw": 3.48,
+"obs": 3.48,
+"se": 3.04,
+"area": 597618540.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.5781,
+0.9257,
+0.634
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.44,
+"note": "",
+"printed": [
+"25 20 11.501",
+"117 45 40.302",
+"36 54 08.197"
+]
+},
+{
+"id": "259",
+"v": [
+"XXXI Tárákot",
+"XXX Kalidhar",
+"XXXII Pír-Badesar"
+],
+"ang": [
+"25 31 47.280",
+"126 48 04.270",
+"27 40 12.920"
+],
+"raw": 4.47,
+"obs": 4.47,
+"se": 4.04,
+"area": 794226705.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.6379,
+0.9257,
+0.6924
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"25 31 45.227",
+"126 48 02.593",
+"27 40 12.180"
+]
+},
+{
+"id": "677",
+"v": [
+"XXXI Tárákot",
+"XXX Kalidhar",
+"XXXIII Chorúsirá"
+],
+"ang": [
+"51 28 44.470",
+"56 02 55.240",
+"72 28 25.020"
+],
+"raw": 4.73,
+"obs": 4.73,
+"se": 3.7,
+"area": 727380662.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.6959,
+0.9257,
+0.7521
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -1.03,
+"note": "",
+"printed": [
+"51 28 42.072",
+"56 02 54.025",
+"72 28 23.903"
+]
+},
+{
+"id": "678",
+"v": [
+"XXXI Tárákot",
+"XXXIII Chorúsirá",
+"XXXII Pír-Badesar"
+],
+"ang": [
+"25 56 57.190",
+"132 03 04.790",
+"22 00 01.960"
+],
+"raw": 3.94,
+"obs": 3.94,
+"se": 3.57,
+"area": 701464554.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.7555,
+0.9257,
+0.8104
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.37,
+"note": "",
+"printed": [
+"25 56 55.545",
+"132 03 03.398",
+"22 00 01.057"
+]
+},
+{
+"id": "260",
+"v": [
+"XXX Kalidhar",
+"XXXII Pír-Badesar",
+"XXXIV Kudiálí"
+],
+"ang": [
+"36 28 14.590",
+"58 48 34.420",
+"84 43 12.280"
+],
+"raw": 1.29,
+"obs": 1.29,
+"se": 2.39,
+"area": 470069536.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 18-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p18c.webp",
+"box": [
+0.152,
+0.8141,
+0.9257,
+0.869
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.1,
+"note": "",
+"printed": [
+"36 28 14.011",
+"58 48 34.349",
+"84 43 11.640"
+]
+},
+{
+"id": "261",
+"v": [
+"XXXII Pír-Badesar",
+"XXXIV Kudiálí",
+"XXXVII Kandi"
+],
+"ang": [
+"72 32 42.260",
+"51 23 05.130",
+"56 04 14.700"
+],
+"raw": 2.09,
+"obs": 2.09,
+"se": 1.5,
+"area": 294671472.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.227,
+0.8502,
+0.2817
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.59,
+"note": "",
+"printed": [
+"72 32 41.640",
+"51 23 04.115",
+"56 04 14.245"
+]
+},
+{
+"id": "262",
+"v": [
+"XXXIV Kudiálí",
+"XXXVII Kandi",
+"XXXVI Jogí-Tílá"
+],
+"ang": [
+"82 04 45.570",
+"71 26 19.240",
+"26 28 58.580"
+],
+"raw": 3.39,
+"obs": 3.39,
+"se": 4.64,
+"area": 912973446.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.2852,
+0.8502,
+0.3405
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.25,
+"note": "",
+"printed": [
+"82 04 43.829",
+"71 26 18.159",
+"26 28 58.012"
+]
+},
+{
+"id": "679",
+"v": [
+"XXX Kalidhar",
+"XXXIV Kudiálí",
+"XXXV Dáolatnagar"
+],
+"ang": [
+"54 54 45.600",
+"71 06 08.360",
+"53 59 09.460"
+],
+"raw": 3.42,
+"obs": 3.42,
+"se": 3.31,
+"area": 650235550.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.3466,
+0.8502,
+0.3993
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.11,
+"note": "",
+"printed": [
+"54 54 44.094",
+"71 06 07.202",
+"53 59 08.704"
+]
+},
+{
+"id": "680",
+"v": [
+"XXXIV Kudiálí",
+"XXXV Dáolatnagar",
+"XXXVI Jogí-Tílá"
+],
+"ang": [
+"70 42 49.560",
+"74 17 50.730",
+"34 59 24.940"
+],
+"raw": 5.23,
+"obs": 5.23,
+"se": 5.6,
+"area": 1101713926.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.4041,
+0.8502,
+0.4593
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.37,
+"note": "",
+"printed": [
+"70 42 47.384",
+"74 17 48.866",
+"34 59 23.750"
+]
+},
+{
+"id": "446",
+"v": [
+"XXXVII Kandi",
+"XXXVI Jogí-Tílá",
+"XXXVIII Jáolí"
+],
+"ang": [
+"47 02 23.980",
+"68 04 45.310",
+"64 52 59.720"
+],
+"raw": 9.01,
+"obs": 9.01,
+"se": 8.16,
+"area": 1603896773.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.4636,
+0.8502,
+0.5186
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.85,
+"note": "",
+"printed": [
+"47 02 20.726",
+"68 04 42.363",
+"64 52 56.911"
+]
+},
+{
+"id": "447",
+"v": [
+"XXXVI Jogí-Tílá",
+"XXXVIII Jáolí",
+"XXXIX Mongrí"
+],
+"ang": [
+"67 51 58.280",
+"62 19 08.280",
+"49 49 00.660"
+],
+"raw": 7.22,
+"obs": 7.22,
+"se": 7.63,
+"area": 1500359457.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.5228,
+0.8502,
+0.5774
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.41,
+"note": "",
+"printed": [
+"67 51 55.671",
+"62 19 05.833",
+"49 48 58.496"
+]
+},
+{
+"id": "448",
+"v": [
+"XXXIX Mongrí",
+"XXXVIII Jáolí",
+"(XIX) Súrlá"
+],
+"ang": [
+"47 51 45.460",
+"69 00 23.090",
+"63 08 00.030"
+],
+"raw": 8.58,
+"obs": 8.58,
+"se": 8.11,
+"area": 1594267915.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.5821,
+0.8502,
+0.6364
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.47,
+"note": "",
+"printed": [
+"47 51 42.318",
+"69 00 20.202",
+"63 07 57.480"
+]
+},
+{
+"id": "449",
+"v": [
+"XXXVIII Jáolí",
+"(XIX) Súrlá",
+"(XVIII) Khagríáná"
+],
+"ang": [
+"55 24 21.170",
+"63 23 14.540",
+"61 12 30.070"
+],
+"raw": 5.78,
+"obs": 5.78,
+"se": 6.06,
+"area": 1192063155.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.6408,
+0.8502,
+0.6956
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 0.28,
+"note": "",
+"printed": [
+"55 24 19.118",
+"63 23 12.473",
+"61 12 28.409"
+]
+},
+{
+"id": "785",
+"v": [
+"XXXVII Kandi",
+"XXXVIII Jáolí",
+"XL Nerh"
+],
+"ang": [
+"58 11 47.640",
+"52 35 13.470",
+"69 13 05.900"
+],
+"raw": 7.01,
+"obs": 7.01,
+"se": 8.24,
+"area": 1621256410.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.6999,
+0.8502,
+0.7546
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": 1.23,
+"note": "",
+"printed": [
+"58 11 45.277",
+"52 35 10.937",
+"69 13 03.786"
+]
+},
+{
+"id": "786",
+"v": [
+"XXXVIII Jáolí",
+"XL Nerh",
+"(XVIII) Khagríáná"
+],
+"ang": [
+"55 47 54.540",
+"55 57 59.890",
+"68 14 12.760"
+],
+"raw": 7.19,
+"obs": 7.19,
+"se": 6.96,
+"area": 1369299165.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19-c",
+"apa": "Walker, J. T. (1873). Account of the operations of the Great Trigonometrical Survey of India, Volume III: The principal triangulation, the base-line figures, the Karachi Longitudinal, N. W. Himalaya, and Great Indus series of the North-West Quadrilateral. Office of the Great Trigonometrical Survey of India, Dehra Doon.",
+"img": "india_gts_nw_himalaya/p19c.webp",
+"box": [
+0.0802,
+0.7596,
+0.8502,
+0.8136
+],
+"src": "R",
+"how": "Observed angle = printed corrected plane angle + printed spherical excess − printed total correction.",
+"pc": -0.23,
+"note": "",
+"printed": [
+"55 47 51.949",
+"55 57 57.544",
+"68 14 10.507"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "(X) Banog",
+"lat": 30.476919444444444,
+"lon": 78.05642777777777
+},
+{
+"name": "(XI) Amsot",
+"lat": 30.37912777777778,
+"lon": 77.72831944444445
+},
+{
+"name": "I Rámpúr",
+"lat": 30.459325,
+"lon": 77.39677222222222
+},
+{
+"name": "II Júin",
+"lat": 30.695641666666667,
+"lon": 77.63598055555556
+},
+{
+"name": "III Dádú",
+"lat": 30.6495,
+"lon": 77.27355555555556
+},
+{
+"name": "V Shí",
+"lat": 30.865697222222224,
+"lon": 77.44277777777778
+},
+{
+"name": "IV Chitán",
+"lat": 30.47070833333333,
+"lon": 77.066225
+},
+{
+"name": "VII Kasáolí",
+"lat": 30.886908333333334,
+"lon": 77.01426944444444
+},
+{
+"name": "IX Bárádeví",
+"lat": 31.19348611111111,
+"lon": 76.92714722222223
+},
+{
+"name": "VI Nádá",
+"lat": 30.68498888888889,
+"lon": 76.94572777777778
+},
+{
+"name": "VIII Gochá",
+"lat": 30.891047222222223,
+"lon": 76.75952777777778
+},
+{
+"name": "X Baráol",
+"lat": 31.051261111111113,
+"lon": 76.49817777777778
+},
+{
+"name": "XIII Rahún",
+"lat": 31.053305555555557,
+"lon": 76.16355277777778
+},
+{
+"name": "XIV Híú",
+"lat": 31.20856388888889,
+"lon": 76.02899166666667
+},
+{
+"name": "XII Medwání",
+"lat": 31.294569444444445,
+"lon": 76.24052777777779
+},
+{
+"name": "XI Nainádeví",
+"lat": 31.306130555555555,
+"lon": 76.57814722222221
+},
+{
+"name": "XVI Solásinghí",
+"lat": 31.62696111111111,
+"lon": 76.41749444444444
+},
+{
+"name": "XV Mangí",
+"lat": 31.587044444444444,
+"lon": 76.07888888888888
+},
+{
+"name": "XVII Tiprí",
+"lat": 31.841441666666665,
+"lon": 76.11130277777777
+},
+{
+"name": "XIX Gúmbar",
+"lat": 31.92158611111111,
+"lon": 76.33992777777777
+},
+{
+"name": "XVIII Kotí",
+"lat": 31.839302777777778,
+"lon": 75.88915
+},
+{
+"name": "XXI Lipíáná",
+"lat": 32.148269444444445,
+"lon": 76.19567222222223
+},
+{
+"name": "XX Dinaládh",
+"lat": 32.13088333333334,
+"lon": 75.89001666666667
+},
+{
+"name": "XXII Hátídhár",
+"lat": 32.35330277777778,
+"lon": 76.04764444444444
+},
+{
+"name": "XXIII Pagwánsir",
+"lat": 32.256394444444446,
+"lon": 75.56548888888888
+},
+{
+"name": "XXIV Dálá",
+"lat": 32.43078333333333,
+"lon": 75.79651388888888
+},
+{
+"name": "XXV Sámnábanj",
+"lat": 32.72693888888889,
+"lon": 75.46150555555556
+},
+{
+"name": "XXVI Bán",
+"lat": 32.56679722222223,
+"lon": 75.22758333333333
+},
+{
+"name": "XXVII Gurhágarh",
+"lat": 32.633316666666666,
+"lon": 75.07568888888889
+},
+{
+"name": "XXVIII Derá",
+"lat": 32.77218055555556,
+"lon": 74.67884722222223
+},
+{
+"name": "XXIX Shegálá",
+"lat": 32.837208333333336,
+"lon": 75.13731111111112
+},
+{
+"name": "XXX Kalidhar",
+"lat": 32.99422777777778,
+"lon": 74.47709166666667
+},
+{
+"name": "XXXI Tárákot",
+"lat": 33.00319722222222,
+"lon": 74.9717611111111
+},
+{
+"name": "XXXII Pír-Badesar",
+"lat": 33.29809722222222,
+"lon": 74.19235833333333
+},
+{
+"name": "XXXIII Chorúsirá",
+"lat": 33.28225555555556,
+"lon": 74.6964138888889
+},
+{
+"name": "XXXIV Kudiálí",
+"lat": 33.081700000000005,
+"lon": 74.09633888888888
+},
+{
+"name": "XXXVII Kandi",
+"lat": 33.309327777777774,
+"lon": 73.93368055555555
+},
+{
+"name": "XXXV Dáolatnagar",
+"lat": 32.74614166666667,
+"lon": 74.12232499999999
+},
+{
+"name": "XXXVI Jogí-Tílá",
+"lat": 32.859322222222225,
+"lon": 73.4807388888889
+},
+{
+"name": "XL Nerh",
+"lat": 33.732597222222225,
+"lon": 73.58686388888889
+},
+{
+"name": "XXXIX Mongrí",
+"lat": 32.80183888888889,
+"lon": 72.82974444444444
+},
+{
+"name": "XXXVIII Jáolí",
+"lat": 33.28023611111111,
+"lon": 73.21491111111112
+},
+{
+"name": "(XIX) Súrlá",
+"lat": 33.389125,
+"lon": 72.65741111111112
+},
+{
+"name": "(XVIII) Khagríáná",
+"lat": 33.73657222222222,
+"lon": 73.00141111111111
+}
+],
+"triangles": [
+{
+"no": "52",
+"vertices": [
+"(X) Banog",
+"(XI) Amsot",
+"II Júin"
+],
+"angles_printed": [
+"50 01 23.113",
+"85 05 04.912",
+"44 53 31.975"
+],
+"corrections_printed": [
+-0.187,
+0.222,
+-0.185
+],
+"spherical_excess_printed": "3.06",
+"sides_m": {
+"(X) Banog-(XI) Amsot": 33328.8,
+"(X) Banog-II Júin": 47049.3,
+"(XI) Amsot-II Júin": 36187.1
+},
+"page": "p. 14-c"
+},
+{
+"no": "53",
+"vertices": [
+"(XI) Amsot",
+"II Júin",
+"I Rámpúr"
+],
+"angles_printed": [
+"60 10 21.184",
+"55 28 03.585",
+"64 21 35.231"
+],
+"corrections_printed": [
+-0.496,
+-0.955,
+-0.599
+],
+"spherical_excess_printed": "2.64",
+"sides_m": {
+"(XI) Amsot-II Júin": 36187.1,
+"(XI) Amsot-I Rámpúr": 33067.3,
+"II Júin-I Rámpúr": 34822.3
+},
+"page": "p. 14-c"
+},
+{
+"no": "586",
+"vertices": [
+"(X) Banog",
+"(XI) Amsot",
+"I Rámpúr"
+],
+"angles_printed": [
+"17 18 02.189",
+"145 15 27.456",
+"17 26 30.355"
+],
+"corrections_printed": [
+-0.261,
+-0.274,
+-0.095
+],
+"spherical_excess_printed": "1.6",
+"sides_m": {
+"(X) Banog-(XI) Amsot": 33328.8,
+"(X) Banog-I Rámpúr": 63367.9,
+"(XI) Amsot-I Rámpúr": 33067.3
+},
+"page": "p. 14-c"
+},
+{
+"no": "54",
+"vertices": [
+"I Rámpúr",
+"II Júin",
+"III Dádú"
+],
+"angles_printed": [
+"70 23 55.454",
+"40 26 27.202",
+"69 09 37.344"
+],
+"corrections_printed": [
+-0.036,
+-0.568,
+0.084
+],
+"spherical_excess_printed": "2.02",
+"sides_m": {
+"I Rámpúr-II Júin": 34822.3,
+"I Rámpúr-III Dádú": 24169.1,
+"II Júin-III Dádú": 35100.6
+},
+"page": "p. 14-c"
+},
+{
+"no": "55",
+"vertices": [
+"II Júin",
+"III Dádú",
+"V Shí"
+],
+"angles_printed": [
+"53 53 19.772",
+"47 30 55.072",
+"78 35 45.156"
+],
+"corrections_printed": [
+-1.048,
+-0.368,
+-0.404
+],
+"spherical_excess_printed": "1.91",
+"sides_m": {
+"II Júin-III Dádú": 35100.6,
+"II Júin-V Shí": 26406.6,
+"III Dádú-V Shí": 28928.0
+},
+"page": "p. 14-c"
+},
+{
+"no": "56",
+"vertices": [
+"III Dádú",
+"V Shí",
+"VII Kasáolí"
+],
+"angles_printed": [
+"77 16 05.341",
+"59 17 40.671",
+"43 26 13.988"
+],
+"corrections_printed": [
+0.641,
+0.581,
+0.338
+],
+"spherical_excess_printed": "2.6",
+"sides_m": {
+"III Dádú-V Shí": 28928.0,
+"III Dádú-VII Kasáolí": 36175.0,
+"V Shí-VII Kasáolí": 41039.0
+},
+"page": "p. 15-c"
+},
+{
+"no": "57",
+"vertices": [
+"V Shí",
+"VII Kasáolí",
+"IX Bárádeví"
+],
+"angles_printed": [
+"33 10 25.897",
+"106 54 03.220",
+"39 55 30.883"
+],
+"corrections_printed": [
+0.347,
+-0.31,
+-0.387
+],
+"spherical_excess_printed": "3.5",
+"sides_m": {
+"V Shí-VII Kasáolí": 41039.0,
+"V Shí-IX Bárádeví": 61183.0,
+"VII Kasáolí-IX Bárádeví": 34989.4
+},
+"page": "p. 15-c"
+},
+{
+"no": "58",
+"vertices": [
+"VII Kasáolí",
+"IX Bárádeví",
+"VIII Gochá"
+],
+"angles_printed": [
+"75 07 44.740",
+"39 19 26.180",
+"65 32 49.080"
+],
+"corrections_printed": [
+-0.16,
+-1.01,
+-0.74
+],
+"spherical_excess_printed": "2.1",
+"sides_m": {
+"VII Kasáolí-IX Bárádeví": 34989.4,
+"VII Kasáolí-VIII Gochá": 24357.8,
+"IX Bárádeví-VIII Gochá": 37149.8
+},
+"page": "p. 15-c"
+},
+{
+"no": "587",
+"vertices": [
+"I Rámpúr",
+"III Dádú",
+"IV Chitán"
+],
+"angles_printed": [
+"58 23 26.718",
+"74 27 48.477",
+"47 08 44.805"
+],
+"corrections_printed": [
+-0.152,
+0.107,
+0.165
+],
+"spherical_excess_printed": "1.66",
+"sides_m": {
+"I Rámpúr-III Dádú": 24169.1,
+"I Rámpúr-IV Chitán": 31764.2,
+"III Dádú-IV Chitán": 28077.7
+},
+"page": "p. 15-c"
+},
+{
+"no": "588",
+"vertices": [
+"III Dádú",
+"IV Chitán",
+"VI Nádá"
+],
+"angles_printed": [
+"52 04 08.728",
+"70 57 39.560",
+"56 58 11.712"
+],
+"corrections_printed": [
+0.358,
+0.14,
+0.262
+],
+"spherical_excess_printed": "1.78",
+"sides_m": {
+"III Dádú-IV Chitán": 28077.7,
+"III Dádú-VI Nádá": 31658.2,
+"IV Chitán-VI Nádá": 26415.5
+},
+"page": "p. 15-c"
+},
+{
+"no": "589",
+"vertices": [
+"III Dádú",
+"VI Nádá",
+"VII Kasáolí"
+],
+"angles_printed": [
+"39 31 21.108",
+"80 44 20.146",
+"59 44 18.746"
+],
+"corrections_printed": [
+-0.602,
+-0.184,
+-0.294
+],
+"spherical_excess_printed": "1.85",
+"sides_m": {
+"III Dádú-VI Nádá": 31658.2,
+"III Dádú-VII Kasáolí": 36175.0,
+"VI Nádá-VII Kasáolí": 23325.1
+},
+"page": "p. 15-c"
+},
+{
+"no": "590",
+"vertices": [
+"VI Nádá",
+"VII Kasáolí",
+"VIII Gochá"
+],
+"angles_printed": [
+"54 13 34.247",
+"74 47 35.486",
+"50 58 50.267"
+],
+"corrections_printed": [
+1.167,
+0.486,
+0.687
+],
+"spherical_excess_printed": "1.4",
+"sides_m": {
+"VI Nádá-VII Kasáolí": 23325.1,
+"VI Nádá-VIII Gochá": 28970.8,
+"VII Kasáolí-VIII Gochá": 24357.8
+},
+"page": "p. 15-c"
+},
+{
+"no": "591",
+"vertices": [
+"VI Nádá",
+"VII Kasáolí",
+"IX Bárádeví"
+],
+"angles_printed": [
+"18 06 53.747",
+"149 55 21.046",
+"11 57 45.207"
+],
+"corrections_printed": [
+1.007,
+0.326,
+-0.413
+],
+"spherical_excess_printed": "1.04",
+"sides_m": {
+"VI Nádá-VII Kasáolí": 23325.1,
+"VI Nádá-IX Bárádeví": 56398.6,
+"VII Kasáolí-IX Bárádeví": 34989.4
+},
+"page": "p. 15-c"
+},
+{
+"no": "59",
+"vertices": [
+"VIII Gochá",
+"IX Bárádeví",
+"X Baráol"
+],
+"angles_printed": [
+"79 58 05.398",
+"43 28 51.843",
+"56 33 02.759"
+],
+"corrections_printed": [
+0.898,
+0.413,
+-0.241
+],
+"spherical_excess_printed": "2.85",
+"sides_m": {
+"VIII Gochá-IX Bárádeví": 37149.8,
+"VIII Gochá-X Baráol": 30637.7,
+"IX Bárádeví-X Baráol": 43843.4
+},
+"page": "p. 15-c"
+},
+{
+"no": "146",
+"vertices": [
+"IX Bárádeví",
+"X Baráol",
+"XI Nainádeví"
+],
+"angles_printed": [
+"41 38 51.968",
+"53 44 08.817",
+"84 36 59.215"
+],
+"corrections_printed": [
+0.848,
+-0.123,
+0.535
+],
+"spherical_excess_printed": "2.63",
+"sides_m": {
+"IX Bárádeví-X Baráol": 43843.4,
+"IX Bárádeví-XI Nainádeví": 35507.5,
+"X Baráol-XI Nainádeví": 29265.2
+},
+"page": "p. 15-c"
+},
+{
+"no": "592",
+"vertices": [
+"VIII Gochá",
+"IX Bárádeví",
+"XI Nainádeví"
+],
+"angles_printed": [
+"46 01 32.171",
+"85 07 44.511",
+"48 50 43.318"
+],
+"corrections_printed": [
+1.301,
+1.2610000000000001,
+0.768
+],
+"spherical_excess_printed": "3.34",
+"sides_m": {
+"VIII Gochá-IX Bárádeví": 37149.8,
+"VIII Gochá-XI Nainádeví": 49161.7,
+"IX Bárádeví-XI Nainádeví": 35507.5
+},
+"page": "p. 15-c"
+},
+{
+"no": "145",
+"vertices": [
+"X Baráol",
+"XI Nainádeví",
+"XII Medwání"
+],
+"angles_printed": [
+"57 19 34.806",
+"72 41 10.426",
+"49 59 14.768"
+],
+"corrections_printed": [
+0.036,
+0.116,
+0.148
+],
+"spherical_excess_printed": "2.29",
+"sides_m": {
+"X Baráol-XI Nainádeví": 29265.2,
+"X Baráol-XII Medwání": 36478.7,
+"XI Nainádeví-XII Medwání": 32163.7
+},
+"page": "p. 16-c"
+},
+{
+"no": "147",
+"vertices": [
+"XI Nainádeví",
+"XII Medwání",
+"XVI Solásinghí"
+],
+"angles_printed": [
+"69 00 33.246",
+"63 08 42.778",
+"47 50 43.976"
+],
+"corrections_printed": [
+-0.444,
+-0.202,
+-0.604
+],
+"spherical_excess_printed": "2.96",
+"sides_m": {
+"XI Nainádeví-XII Medwání": 32163.7,
+"XI Nainádeví-XVI Solásinghí": 38707.0,
+"XII Medwání-XVI Solásinghí": 40506.8
+},
+"page": "p. 16-c"
+},
+{
+"no": "148",
+"vertices": [
+"XII Medwání",
+"XVI Solásinghí",
+"XV Mangí"
+],
+"angles_printed": [
+"49 47 34.353",
+"57 40 12.504",
+"72 32 13.143"
+],
+"corrections_printed": [
+0.173,
+-0.046,
+-0.007
+],
+"spherical_excess_printed": "2.82",
+"sides_m": {
+"XII Medwání-XVI Solásinghí": 40506.8,
+"XII Medwání-XV Mangí": 35881.3,
+"XVI Solásinghí-XV Mangí": 32430.4
+},
+"page": "p. 16-c"
+},
+{
+"no": "144",
+"vertices": [
+"X Baráol",
+"XII Medwání",
+"XIII Rahún"
+],
+"angles_printed": [
+"47 15 23.298",
+"57 44 35.889",
+"75 00 00.813"
+],
+"corrections_printed": [
+-0.082,
+0.209,
+-0.377
+],
+"spherical_excess_printed": "2.18",
+"sides_m": {
+"X Baráol-XII Medwání": 36478.7,
+"X Baráol-XIII Rahún": 31937.0,
+"XII Medwání-XIII Rahún": 27735.0
+},
+"page": "p. 16-c"
+},
+{
+"no": "639",
+"vertices": [
+"X Baráol",
+"XIII Rahún",
+"XIV Híú"
+],
+"angles_printed": [
+"20 55 19.213",
+"126 59 25.742",
+"32 05 15.045"
+],
+"corrections_printed": [
+0.273,
+0.002,
+-0.215
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"X Baráol-XIII Rahún": 31937.0,
+"X Baráol-XIV Híú": 48020.6,
+"XIII Rahún-XIV Híú": 21468.9
+},
+"page": "p. 16-c"
+},
+{
+"no": "640",
+"vertices": [
+"XIII Rahún",
+"XIV Híú",
+"XII Medwání"
+],
+"angles_printed": [
+"51 59 24.269",
+"78 38 29.093",
+"49 22 06.638"
+],
+"corrections_printed": [
+0.379,
+0.033,
+0.208
+],
+"spherical_excess_printed": "1.19",
+"sides_m": {
+"XIII Rahún-XIV Híú": 21468.9,
+"XIII Rahún-XII Medwání": 27735.0,
+"XIV Híú-XII Medwání": 22289.1
+},
+"page": "p. 16-c"
+},
+{
+"no": "641",
+"vertices": [
+"XIV Híú",
+"XII Medwání",
+"XV Mangí"
+],
+"angles_printed": [
+"58 10 47.142",
+"89 57 41.084",
+"31 51 31.774"
+],
+"corrections_printed": [
+-0.228,
+0.094,
+-0.436
+],
+"spherical_excess_printed": "2.03",
+"sides_m": {
+"XIV Híú-XII Medwání": 22289.1,
+"XIV Híú-XV Mangí": 42227.9,
+"XII Medwání-XV Mangí": 35881.3
+},
+"page": "p. 16-c"
+},
+{
+"no": "149",
+"vertices": [
+"XV Mangí",
+"XVI Solásinghí",
+"XVII Tiprí"
+],
+"angles_printed": [
+"75 51 39.618",
+"47 10 27.590",
+"56 57 52.792"
+],
+"corrections_printed": [
+-0.192,
+0.01,
+-0.308
+],
+"spherical_excess_printed": "2.27",
+"sides_m": {
+"XV Mangí-XVI Solásinghí": 32430.4,
+"XV Mangí-XVII Tiprí": 28372.0,
+"XVI Solásinghí-XVII Tiprí": 37512.4
+},
+"page": "p. 16-c"
+},
+{
+"no": "150",
+"vertices": [
+"XVI Solásinghí",
+"XVII Tiprí",
+"XIX Gúmbar"
+],
+"angles_printed": [
+"37 55 30.172",
+"61 39 18.526",
+"80 25 11.302"
+],
+"corrections_printed": [
+-0.008,
+0.156,
+0.222
+],
+"spherical_excess_printed": "1.96",
+"sides_m": {
+"XVI Solásinghí-XVII Tiprí": 37512.4,
+"XVI Solásinghí-XIX Gúmbar": 33481.8,
+"XVII Tiprí-XIX Gúmbar": 23382.3
+},
+"page": "p. 16-c"
+},
+{
+"no": "151",
+"vertices": [
+"XIX Gúmbar",
+"XVII Tiprí",
+"XXI Lipíáná"
+],
+"angles_printed": [
+"83 51 11.256",
+"54 26 18.126",
+"41 42 30.618"
+],
+"corrections_printed": [
+-0.124,
+-0.174,
+0.058
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"XIX Gúmbar-XVII Tiprí": 23382.3,
+"XIX Gúmbar-XXI Lipíáná": 28588.8,
+"XVII Tiprí-XXI Lipíáná": 34941.3
+},
+"page": "p. 16-c"
+},
+{
+"no": "152",
+"vertices": [
+"XVII Tiprí",
+"XXI Lipíáná",
+"XX Dinaládh"
+],
+"angles_printed": [
+"46 11 38.091",
+"73 02 45.100",
+"60 45 36.809"
+],
+"corrections_printed": [
+-0.059,
+0.01,
+0.069
+],
+"spherical_excess_printed": "2.46",
+"sides_m": {
+"XVII Tiprí-XXI Lipíáná": 34941.3,
+"XVII Tiprí-XX Dinaládh": 38303.2,
+"XXI Lipíáná-XX Dinaládh": 28898.9
+},
+"page": "p. 16-c"
+},
+{
+"no": "642",
+"vertices": [
+"XV Mangí",
+"XVII Tiprí",
+"XVIII Kotí"
+],
+"angles_printed": [
+"38 53 47.436",
+"83 11 17.349",
+"57 54 55.215"
+],
+"corrections_printed": [
+0.966,
+0.529,
+0.105
+],
+"spherical_excess_printed": "1.51",
+"sides_m": {
+"XV Mangí-XVII Tiprí": 28372.0,
+"XV Mangí-XVIII Kotí": 33250.3,
+"XVII Tiprí-XVIII Kotí": 21026.8
+},
+"page": "p. 17-c"
+},
+{
+"no": "643",
+"vertices": [
+"XVII Tiprí",
+"XVIII Kotí",
+"XX Dinaládh"
+],
+"angles_printed": [
+"57 33 31.236",
+"89 09 00.029",
+"33 17 28.735"
+],
+"corrections_printed": [
+-0.024,
+-0.021,
+-0.375
+],
+"spherical_excess_printed": "1.73",
+"sides_m": {
+"XVII Tiprí-XVIII Kotí": 21026.8,
+"XVII Tiprí-XX Dinaládh": 38303.2,
+"XVIII Kotí-XX Dinaládh": 32329.2
+},
+"page": "p. 17-c"
+},
+{
+"no": "153",
+"vertices": [
+"XXI Lipíáná",
+"XX Dinaládh",
+"XXII Hátídhár"
+],
+"angles_printed": [
+"62 15 13.343",
+"55 04 33.558",
+"62 40 13.099"
+],
+"corrections_printed": [
+-0.297,
+-0.512,
+-0.221
+],
+"spherical_excess_printed": "1.73",
+"sides_m": {
+"XXI Lipíáná-XX Dinaládh": 28898.9,
+"XXI Lipíáná-XXII Hátídhár": 26671.6,
+"XX Dinaládh-XXII Hátídhár": 28789.5
+},
+"page": "p. 17-c"
+},
+{
+"no": "154",
+"vertices": [
+"XX Dinaládh",
+"XXII Hátídhár",
+"XXIII Pagwánsir"
+],
+"angles_printed": [
+"96 28 35.656",
+"45 42 47.447",
+"37 48 36.897"
+],
+"corrections_printed": [
+0.056,
+0.037,
+-0.513
+],
+"spherical_excess_printed": "2.45",
+"sides_m": {
+"XX Dinaládh-XXII Hátídhár": 28789.5,
+"XX Dinaládh-XXIII Pagwánsir": 33617.4,
+"XXII Hátídhár-XXIII Pagwánsir": 46661.6
+},
+"page": "p. 17-c"
+},
+{
+"no": "155",
+"vertices": [
+"XXII Hátídhár",
+"XXIII Pagwánsir",
+"XXIV Dálá"
+],
+"angles_printed": [
+"33 14 07.825",
+"28 15 26.196",
+"118 30 25.979"
+],
+"corrections_printed": [
+0.525,
+0.006,
+null
+],
+"spherical_excess_printed": "1.63",
+"sides_m": {
+"XXII Hátídhár-XXIII Pagwánsir": 46661.6,
+"XXII Hátídhár-XXIV Dálá": 25139.0,
+"XXIII Pagwánsir-XXIV Dálá": 29102.9
+},
+"page": "p. 17-c"
+},
+{
+"no": "156",
+"vertices": [
+"XXIV Dálá",
+"XXIII Pagwánsir",
+"XXV Sámnábanj"
+],
+"angles_printed": [
+"87 54 11.740",
+"58 52 27.484",
+"33 13 20.776"
+],
+"corrections_printed": [
+-0.35,
+-0.316,
+-0.194
+],
+"spherical_excess_printed": "3.36",
+"sides_m": {
+"XXIV Dálá-XXIII Pagwánsir": 29102.9,
+"XXIV Dálá-XXV Sámnábanj": 45470.9,
+"XXIII Pagwánsir-XXV Sámnábanj": 53082.4
+},
+"page": "p. 17-c"
+},
+{
+"no": "644",
+"vertices": [
+"XXI Lipíáná",
+"XX Dinaládh",
+"XXIV Dálá"
+],
+"angles_printed": [
+"43 39 11.291",
+"100 54 10.613",
+"35 26 38.096"
+],
+"corrections_printed": [
+0.151,
+-0.207,
+-0.074
+],
+"spherical_excess_printed": "2.48",
+"sides_m": {
+"XXI Lipíáná-XX Dinaládh": 28898.9,
+"XXI Lipíáná-XXIV Dálá": 48934.2,
+"XX Dinaládh-XXIV Dálá": 34399.8
+},
+"page": "p. 17-c"
+},
+{
+"no": "645",
+"vertices": [
+"XX Dinaládh",
+"XXIV Dálá",
+"XXIII Pagwánsir"
+],
+"angles_printed": [
+"50 38 58.411",
+"63 16 57.906",
+"66 04 03.683"
+],
+"corrections_printed": [
+-0.249,
+null,
+-0.507
+],
+"spherical_excess_printed": "2.27",
+"sides_m": {
+"XX Dinaládh-XXIV Dálá": 34399.8,
+"XX Dinaládh-XXIII Pagwánsir": 33617.4,
+"XXIV Dálá-XXIII Pagwánsir": 29102.9
+},
+"page": "p. 17-c"
+},
+{
+"no": "646",
+"vertices": [
+"XXII Hátídhár",
+"XXIV Dálá",
+"XXV Sámnábanj"
+],
+"angles_printed": [
+"17 04 15.380",
+"153 35 20.181",
+"9 20 24.439"
+],
+"corrections_printed": [
+-0.671,
+-0.369,
+-0.08
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"XXII Hátídhár-XXIV Dálá": 25139.0,
+"XXII Hátídhár-XXV Sámnábanj": 68899.5,
+"XXIV Dálá-XXV Sámnábanj": 45470.9
+},
+"page": "p. 17-c"
+},
+{
+"no": "157",
+"vertices": [
+"XXIII Pagwánsir",
+"XXV Sámnábanj",
+"XXVII Gurhágarh"
+],
+"angles_printed": [
+"37 03 54.772",
+"84 43 24.884",
+"58 12 40.344"
+],
+"corrections_printed": [
+1.262,
+0.994,
+1.024
+],
+"spherical_excess_printed": "5.06",
+"sides_m": {
+"XXIII Pagwánsir-XXV Sámnábanj": 53082.4,
+"XXIII Pagwánsir-XXVII Gurhágarh": 62185.6,
+"XXV Sámnábanj-XXVII Gurhágarh": 37640.2
+},
+"page": "p. 17-c"
+},
+{
+"no": "647",
+"vertices": [
+"XXIII Pagwánsir",
+"XXV Sámnábanj",
+"XXVI Bán"
+],
+"angles_printed": [
+"32 02 58.663",
+"61 42 47.015",
+"86 14 14.322"
+],
+"corrections_printed": [
+0.683,
+0.355,
+-0.178
+],
+"spherical_excess_printed": "3.36",
+"sides_m": {
+"XXIII Pagwánsir-XXV Sámnábanj": 53082.4,
+"XXIII Pagwánsir-XXVI Bán": 46844.6,
+"XXV Sámnábanj-XXVI Bán": 28229.2
+},
+"page": "p. 17-c"
+},
+{
+"no": "648",
+"vertices": [
+"XXV Sámnábanj",
+"XXVI Bán",
+"XXVII Gurhágarh"
+],
+"angles_printed": [
+"23 00 38.088",
+"113 33 36.912",
+"43 25 45.000"
+],
+"corrections_printed": [
+0.638,
+0.402,
+0.58
+],
+"spherical_excess_printed": "1.06",
+"sides_m": {
+"XXV Sámnábanj-XXVI Bán": 28229.2,
+"XXV Sámnábanj-XXVII Gurhágarh": 37640.2,
+"XXVI Bán-XXVII Gurhágarh": 16051.7
+},
+"page": "p. 18-c"
+},
+{
+"no": "256",
+"vertices": [
+"XXV Sámnábanj",
+"XXVII Gurhágarh",
+"XXIX Shegálá"
+],
+"angles_printed": [
+"37 55 35.789",
+"59 34 22.158",
+"82 30 02.053"
+],
+"corrections_printed": [
+-0.891,
+-0.242,
+0.173
+],
+"spherical_excess_printed": "1.93",
+"sides_m": {
+"XXV Sámnábanj-XXVII Gurhágarh": 37640.2,
+"XXV Sámnábanj-XXIX Shegálá": 32736.2,
+"XXVII Gurhágarh-XXIX Shegálá": 23335.2
+},
+"page": "p. 18-c"
+},
+{
+"no": "255",
+"vertices": [
+"XXVII Gurhágarh",
+"XXIX Shegálá",
+"XXVIII Derá"
+],
+"angles_printed": [
+"81 43 16.816",
+"66 14 38.877",
+"32 02 04.307"
+],
+"corrections_printed": [
+-0.084,
+0.937,
+-0.263
+],
+"spherical_excess_printed": "2.36",
+"sides_m": {
+"XXVII Gurhágarh-XXIX Shegálá": 23335.2,
+"XXVII Gurhágarh-XXVIII Derá": 40265.5,
+"XXIX Shegálá-XXVIII Derá": 43534.6
+},
+"page": "p. 18-c"
+},
+{
+"no": "675",
+"vertices": [
+"XXV Sámnábanj",
+"XXVII Gurhágarh",
+"XXVIII Derá"
+],
+"angles_printed": [
+"20 01 51.403",
+"141 17 39.594",
+"18 40 29.003"
+],
+"corrections_printed": [
+-1.567,
+-0.326,
+0.583
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"XXV Sámnábanj-XXVII Gurhágarh": 37640.2,
+"XXV Sámnábanj-XXVIII Derá": 73508.9,
+"XXVII Gurhágarh-XXVIII Derá": 40265.5
+},
+"page": "p. 18-c"
+},
+{
+"no": "257",
+"vertices": [
+"XXIX Shegálá",
+"XXVIII Derá",
+"XXXI Tárákot"
+],
+"angles_printed": [
+"59 23 09.375",
+"33 29 26.582",
+"87 07 24.043"
+],
+"corrections_printed": [
+-0.175,
+-0.408,
+0.063
+],
+"spherical_excess_printed": "2.29",
+"sides_m": {
+"XXIX Shegálá-XXVIII Derá": 43534.6,
+"XXIX Shegálá-XXXI Tárákot": 24052.8,
+"XXVIII Derá-XXXI Tárákot": 37513.9
+},
+"page": "p. 18-c"
+},
+{
+"no": "258",
+"vertices": [
+"XXVIII Derá",
+"XXXI Tárákot",
+"XXX Kalidhar"
+],
+"angles_printed": [
+"84 16 12.980",
+"41 53 31.836",
+"53 50 15.184"
+],
+"corrections_printed": [
+-0.11,
+0.356,
+0.134
+],
+"spherical_excess_printed": "2.95",
+"sides_m": {
+"XXVIII Derá-XXXI Tárákot": 37513.9,
+"XXVIII Derá-XXX Kalidhar": 31026.5,
+"XXXI Tárákot-XXX Kalidhar": 46233.5
+},
+"page": "p. 18-c"
+},
+{
+"no": "676",
+"vertices": [
+"XXIX Shegálá",
+"XXVIII Derá",
+"XXX Kalidhar"
+],
+"angles_printed": [
+"25 20 11.501",
+"117 45 40.302",
+"36 54 08.197"
+],
+"corrections_printed": [
+-0.149,
+-0.508,
+0.217
+],
+"spherical_excess_printed": "3.04",
+"sides_m": {
+"XXIX Shegálá-XXVIII Derá": 43534.6,
+"XXIX Shegálá-XXX Kalidhar": 64157.8,
+"XXVIII Derá-XXX Kalidhar": 31026.6
+},
+"page": "p. 18-c"
+},
+{
+"no": "259",
+"vertices": [
+"XXXI Tárákot",
+"XXX Kalidhar",
+"XXXII Pír-Badesar"
+],
+"angles_printed": [
+"25 31 45.227",
+"126 48 02.593",
+"27 40 12.180"
+],
+"corrections_printed": [
+-0.713,
+-0.327,
+0.61
+],
+"spherical_excess_printed": "4.04",
+"sides_m": {
+"XXXI Tárákot-XXX Kalidhar": 46233.5,
+"XXXI Tárákot-XXXII Pír-Badesar": 79719.9,
+"XXX Kalidhar-XXXII Pír-Badesar": 42907.4
+},
+"page": "p. 18-c"
+},
+{
+"no": "677",
+"vertices": [
+"XXXI Tárákot",
+"XXX Kalidhar",
+"XXXIII Chorúsirá"
+],
+"angles_printed": [
+"51 28 42.072",
+"56 02 54.025",
+"72 28 23.903"
+],
+"corrections_printed": [
+-1.168,
+0.015,
+0.123
+],
+"spherical_excess_printed": "3.7",
+"sides_m": {
+"XXXI Tárákot-XXX Kalidhar": 46233.5,
+"XXXI Tárákot-XXXIII Chorúsirá": 40218.1,
+"XXX Kalidhar-XXXIII Chorúsirá": 37932.8
+},
+"page": "p. 18-c"
+},
+{
+"no": "678",
+"vertices": [
+"XXXI Tárákot",
+"XXXIII Chorúsirá",
+"XXXII Pír-Badesar"
+],
+"angles_printed": [
+"25 56 55.545",
+"132 03 03.398",
+"22 00 01.057"
+],
+"corrections_printed": [
+-0.455,
+-0.202,
+0.287
+],
+"spherical_excess_printed": "3.57",
+"sides_m": {
+"XXXI Tárákot-XXXIII Chorúsirá": 40218.1,
+"XXXI Tárákot-XXXII Pír-Badesar": 79719.9,
+"XXXIII Chorúsirá-XXXII Pír-Badesar": 46977.1
+},
+"page": "p. 18-c"
+},
+{
+"no": "260",
+"vertices": [
+"XXX Kalidhar",
+"XXXII Pír-Badesar",
+"XXXIV Kudiálí"
+],
+"angles_printed": [
+"36 28 14.011",
+"58 48 34.349",
+"84 43 11.640"
+],
+"corrections_printed": [
+0.211,
+0.729,
+0.16
+],
+"spherical_excess_printed": "2.39",
+"sides_m": {
+"XXX Kalidhar-XXXII Pír-Badesar": 42907.4,
+"XXX Kalidhar-XXXIV Kudiálí": 36861.6,
+"XXXII Pír-Badesar-XXXIV Kudiálí": 25613.3
+},
+"page": "p. 18-c"
+},
+{
+"no": "261",
+"vertices": [
+"XXXII Pír-Badesar",
+"XXXIV Kudiálí",
+"XXXVII Kandi"
+],
+"angles_printed": [
+"72 32 41.640",
+"51 23 04.115",
+"56 04 14.245"
+],
+"corrections_printed": [
+-0.12,
+-0.515,
+0.045
+],
+"spherical_excess_printed": "1.5",
+"sides_m": {
+"XXXII Pír-Badesar-XXXIV Kudiálí": 25613.3,
+"XXXII Pír-Badesar-XXXVII Kandi": 24120.0,
+"XXXIV Kudiálí-XXXVII Kandi": 29448.1
+},
+"page": "p. 19-c"
+},
+{
+"no": "262",
+"vertices": [
+"XXXIV Kudiálí",
+"XXXVII Kandi",
+"XXXVI Jogí-Tílá"
+],
+"angles_printed": [
+"82 04 43.829",
+"71 26 18.159",
+"26 28 58.012"
+],
+"corrections_printed": [
+-0.191,
+0.469,
+0.972
+],
+"spherical_excess_printed": "4.64",
+"sides_m": {
+"XXXIV Kudiálí-XXXVII Kandi": 29448.1,
+"XXXIV Kudiálí-XXXVI Jogí-Tílá": 62602.4,
+"XXXVII Kandi-XXXVI Jogí-Tílá": 65407.5
+},
+"page": "p. 19-c"
+},
+{
+"no": "679",
+"vertices": [
+"XXX Kalidhar",
+"XXXIV Kudiálí",
+"XXXV Dáolatnagar"
+],
+"angles_printed": [
+"54 54 44.094",
+"71 06 07.202",
+"53 59 08.704"
+],
+"corrections_printed": [
+-0.406,
+-0.048,
+0.344
+],
+"spherical_excess_printed": "3.31",
+"sides_m": {
+"XXX Kalidhar-XXXIV Kudiálí": 36861.6,
+"XXX Kalidhar-XXXV Dáolatnagar": 43115.2,
+"XXXIV Kudiálí-XXXV Dáolatnagar": 37290.0
+},
+"page": "p. 19-c"
+},
+{
+"no": "680",
+"vertices": [
+"XXXIV Kudiálí",
+"XXXV Dáolatnagar",
+"XXXVI Jogí-Tílá"
+],
+"angles_printed": [
+"70 42 47.384",
+"74 17 48.866",
+"34 59 23.750"
+],
+"corrections_printed": [
+-0.306,
+0.006,
+0.67
+],
+"spherical_excess_printed": "5.6",
+"sides_m": {
+"XXXIV Kudiálí-XXXV Dáolatnagar": 37290.0,
+"XXXIV Kudiálí-XXXVI Jogí-Tílá": 62602.4,
+"XXXV Dáolatnagar-XXXVI Jogí-Tílá": 61379.9
+},
+"page": "p. 19-c"
+},
+{
+"no": "446",
+"vertices": [
+"XXXVII Kandi",
+"XXXVI Jogí-Tílá",
+"XXXVIII Jáolí"
+],
+"angles_printed": [
+"47 02 20.726",
+"68 04 42.363",
+"64 52 56.911"
+],
+"corrections_printed": [
+-0.534,
+-0.227,
+-0.089
+],
+"spherical_excess_printed": "8.16",
+"sides_m": {
+"XXXVII Kandi-XXXVI Jogí-Tílá": 65407.5,
+"XXXVII Kandi-XXXVIII Jáolí": 67015.3,
+"XXXVI Jogí-Tílá-XXXVIII Jáolí": 52865.4
+},
+"page": "p. 19-c"
+},
+{
+"no": "447",
+"vertices": [
+"XXXVI Jogí-Tílá",
+"XXXVIII Jáolí",
+"XXXIX Mongrí"
+],
+"angles_printed": [
+"67 51 55.671",
+"62 19 05.833",
+"49 48 58.496"
+],
+"corrections_printed": [
+-0.059,
+0.093,
+0.376
+],
+"spherical_excess_printed": "7.63",
+"sides_m": {
+"XXXVI Jogí-Tílá-XXXVIII Jáolí": 52865.4,
+"XXXVI Jogí-Tílá-XXXIX Mongrí": 61277.3,
+"XXXVIII Jáolí-XXXIX Mongrí": 64097.8
+},
+"page": "p. 19-c"
+},
+{
+"no": "448",
+"vertices": [
+"XXXIX Mongrí",
+"XXXVIII Jáolí",
+"(XIX) Súrlá"
+],
+"angles_printed": [
+"47 51 42.318",
+"69 00 20.202",
+"63 07 57.480"
+],
+"corrections_printed": [
+-0.442,
+-0.178,
+0.15
+],
+"spherical_excess_printed": "8.11",
+"sides_m": {
+"XXXIX Mongrí-XXXVIII Jáolí": 64097.8,
+"XXXIX Mongrí-(XIX) Súrlá": 67084.1,
+"XXXVIII Jáolí-(XIX) Súrlá": 53281.8
+},
+"page": "p. 19-c"
+},
+{
+"no": "449",
+"vertices": [
+"XXXVIII Jáolí",
+"(XIX) Súrlá",
+"(XVIII) Khagríáná"
+],
+"angles_printed": [
+"55 24 19.118",
+"63 23 12.473",
+"61 12 28.409"
+],
+"corrections_printed": [
+-0.032,
+-0.047,
+0.359
+],
+"spherical_excess_printed": "6.06",
+"sides_m": {
+"XXXVIII Jáolí-(XIX) Súrlá": 53281.8,
+"XXXVIII Jáolí-(XVIII) Khagríáná": 54356.6,
+"(XIX) Súrlá-(XVIII) Khagríáná": 50048.3
+},
+"page": "p. 19-c"
+},
+{
+"no": "785",
+"vertices": [
+"XXXVII Kandi",
+"XXXVIII Jáolí",
+"XL Nerh"
+],
+"angles_printed": [
+"58 11 45.277",
+"52 35 10.937",
+"69 13 03.786"
+],
+"corrections_printed": [
+0.387,
+0.207,
+0.636
+],
+"spherical_excess_printed": "8.24",
+"sides_m": {
+"XXXVII Kandi-XXXVIII Jáolí": 67015.3,
+"XXXVII Kandi-XL Nerh": 56932.5,
+"XXXVIII Jáolí-XL Nerh": 60916.8
+},
+"page": "p. 19-c"
+},
+{
+"no": "786",
+"vertices": [
+"XXXVIII Jáolí",
+"XL Nerh",
+"(XVIII) Khagríáná"
+],
+"angles_printed": [
+"55 47 51.949",
+"55 57 57.544",
+"68 14 10.507"
+],
+"corrections_printed": [
+-0.271,
+-0.026,
+0.067
+],
+"spherical_excess_printed": "6.96",
+"sides_m": {
+"XXXVIII Jáolí-XL Nerh": 60916.8,
+"XXXVIII Jáolí-(XVIII) Khagríáná": 54356.6,
+"XL Nerh-(XVIII) Khagríáná": 54248.6
+},
+"page": "p. 19-c"
+}
+]
+},
+"bases": []
+}

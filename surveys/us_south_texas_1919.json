@@ -1,0 +1,4553 @@
+{
+"id": "us_south_texas_1919",
+"title": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"years": "1913 to 1916",
+"region": "South Texas, from the Alice base south to the Rio Grande, with two stations in Mexico, near 97.8 W",
+"summary": "The arc runs from the Alice base to the Rio Grande, east to the Point Isabel base, and joins the Mexican stations Tenacitas and Colombres. Each triangle in the table on pp. 26-28 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle. The directions were reduced to center and to sea level (p. 20).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"King",
+"Alice west base",
+"Wood"
+],
+"ang": [
+"47 07 55.39",
+"83 14 23.34",
+"49 37 42.96"
+],
+"raw": 1.69,
+"obs": 1.69,
+"se": 0.54,
+"area": 107237632.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.6892,
+0.4994,
+0.7305
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.15,
+"note": "",
+"printed": [
+"47 07 55.00",
+"83 14 22.50",
+"49 37 43.04"
+]
+},
+{
+"id": "2",
+"v": [
+"Bishop",
+"King",
+"Alice west base"
+],
+"ang": [
+"23 30 01.08",
+"129 52 55.52",
+"26 37 05.11"
+],
+"raw": 1.71,
+"obs": 1.71,
+"se": 0.49,
+"area": 96786378.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.7378,
+0.4994,
+0.7791
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.22,
+"note": "",
+"printed": [
+"23 30 00.59",
+"129 52 54.94",
+"26 37 04.96"
+]
+},
+{
+"id": "3",
+"v": [
+"Bishop",
+"King",
+"Wood"
+],
+"ang": [
+"53 26 01.16",
+"82 45 00.13",
+"43 49 00.61"
+],
+"raw": 1.9,
+"obs": 1.9,
+"se": 0.83,
+"area": 163086637.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.7867,
+0.4994,
+0.8184
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.07,
+"note": "",
+"printed": [
+"53 26 01.04",
+"82 44 59.94",
+"43 48 59.85"
+]
+},
+{
+"id": "4",
+"v": [
+"Bishop",
+"Alice west base",
+"Wood"
+],
+"ang": [
+"29 56 00.08",
+"56 37 18.23",
+"93 26 43.57"
+],
+"raw": 1.88,
+"obs": 1.88,
+"se": 0.88,
+"area": 173537891.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.8257,
+0.4994,
+0.867
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.0,
+"note": "",
+"printed": [
+"29 56 00.45",
+"56 37 17.54",
+"93 26 42.89"
+]
+},
+{
+"id": "5",
+"v": [
+"Ricardo",
+"King",
+"Bishop"
+],
+"ang": [
+"41 55 02.38",
+"96 58 08.42",
+"41 06 50.29"
+],
+"raw": 1.09,
+"obs": 1.09,
+"se": 0.7,
+"area": 138460715.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.8742,
+0.4994,
+0.906
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.39,
+"note": "",
+"printed": [
+"41 55 02.31",
+"96 58 08.14",
+"41 06 50.25"
+]
+},
+{
+"id": "6",
+"v": [
+"Kleberg ecc.",
+"Ricardo",
+"King"
+],
+"ang": [
+"53 16 01.02",
+"87 17 31.56",
+"39 26 28.65"
+],
+"raw": 1.23,
+"obs": 1.23,
+"se": 0.55,
+"area": 108713739.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.0871,
+0.9136,
+0.4994,
+0.945
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.68,
+"note": "",
+"printed": [
+"53 16 01.12",
+"87 17 31.42",
+"39 26 28.01"
+]
+},
+{
+"id": "7",
+"v": [
+"Kleberg ecc.",
+"Ricardo",
+"Bishop"
+],
+"ang": [
+"103 59 32.64",
+"45 22 29.18",
+"30 37 58.71"
+],
+"raw": 0.53,
+"obs": 0.53,
+"se": 0.6,
+"area": 116928724.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.6896,
+0.9105,
+0.7232
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"103 59 32.68",
+"45 22 29.11",
+"30 37 58.81"
+]
+},
+{
+"id": "8",
+"v": [
+"Kleberg ecc.",
+"King",
+"Bishop"
+],
+"ang": [
+"50 43 31.62",
+"57 31 39.77",
+"71 44 49.00"
+],
+"raw": 0.39,
+"obs": 0.39,
+"se": 0.75,
+"area": 146675701.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.7278,
+0.9105,
+0.7626
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"50 43 31.56",
+"57 31 40.13",
+"71 44 49.06"
+]
+},
+{
+"id": "9",
+"v": [
+"Riviera",
+"Ricardo",
+"Kleberg ecc."
+],
+"ang": [
+"55 47 01.66",
+"68 16 01.32",
+"55 56 57.57"
+],
+"raw": 0.55,
+"obs": 0.55,
+"se": 0.41,
+"area": 80297111.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.7668,
+0.9105,
+0.8016
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.14,
+"note": "",
+"printed": [
+"55 47 01.74",
+"68 16 01.13",
+"55 56 57.54"
+]
+},
+{
+"id": "10",
+"v": [
+"Robbins",
+"Riviera",
+"Ricardo"
+],
+"ang": [
+"33 20 21.92",
+"109 09 55.44",
+"37 29 43.36"
+],
+"raw": 0.72,
+"obs": 0.72,
+"se": 0.46,
+"area": 90607678.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.802,
+0.9105,
+0.8387
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.26,
+"note": "",
+"printed": [
+"33 20 21.97",
+"109 09 55.24",
+"37 29 43.25"
+]
+},
+{
+"id": "11",
+"v": [
+"Robbins",
+"Riviera",
+"Kleberg ecc."
+],
+"ang": [
+"64 00 20.18",
+"53 22 53.78",
+"62 36 46.92"
+],
+"raw": 0.88,
+"obs": 0.88,
+"se": 0.44,
+"area": 86318665.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.8444,
+0.9105,
+0.8796
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.44,
+"note": "",
+"printed": [
+"64 00 20.13",
+"53 22 53.50",
+"62 36 46.81"
+]
+},
+{
+"id": "12",
+"v": [
+"Robbins",
+"Ricardo",
+"Kleberg ecc."
+],
+"ang": [
+"30 39 58.26",
+"30 46 17.96",
+"118 33 44.49"
+],
+"raw": 0.71,
+"obs": 0.71,
+"se": 0.39,
+"area": 76008098.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.8796,
+0.9105,
+0.9136
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.32,
+"note": "",
+"printed": [
+"30 39 58.16",
+"30 46 17.88",
+"118 33 44.35"
+]
+},
+{
+"id": "13",
+"v": [
+"Roza",
+"Riviera",
+"Robbins"
+],
+"ang": [
+"49 15 57.94",
+"85 32 01.52",
+"45 12 00.69"
+],
+"raw": 0.15,
+"obs": 0.15,
+"se": 0.51,
+"area": 99182785.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p26.webp",
+"box": [
+0.5018,
+0.9136,
+0.9105,
+0.9472
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"49 15 58.04",
+"85 32 01.53",
+"45 12 00.94"
+]
+},
+{
+"id": "14",
+"v": [
+"Sarita",
+"Roza",
+"Riviera"
+],
+"ang": [
+"37 00 23.92",
+"108 14 00.16",
+"34 45 37.16"
+],
+"raw": 1.24,
+"obs": 1.24,
+"se": 0.43,
+"area": 83813057.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.2507,
+0.4696,
+0.2839
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.81,
+"note": "",
+"printed": [
+"37 00 23.68",
+"108 14 00.09",
+"34 45 36.66"
+]
+},
+{
+"id": "15",
+"v": [
+"Sarita",
+"Roza",
+"Robbins"
+],
+"ang": [
+"79 30 38.46",
+"58 58 02.22",
+"41 31 19.74"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 0.54,
+"area": 106238509.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.2892,
+0.4696,
+0.3209
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"79 30 38.79",
+"58 58 02.05",
+"41 31 19.70"
+]
+},
+{
+"id": "16",
+"v": [
+"Sarita",
+"Riviera",
+"Robbins"
+],
+"ang": [
+"42 30 14.54",
+"50 46 24.36",
+"86 43 20.43"
+],
+"raw": -0.67,
+"obs": -0.67,
+"se": 0.62,
+"area": 121608237.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.3277,
+0.4696,
+0.3594
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.29,
+"note": "",
+"printed": [
+"42 30 15.11",
+"50 46 24.87",
+"86 43 20.64"
+]
+},
+{
+"id": "17",
+"v": [
+"Turcotte",
+"Roza",
+"Sarita"
+],
+"ang": [
+"45 17 23.71",
+"78 03 44.40",
+"56 38 52.43"
+],
+"raw": 0.54,
+"obs": 0.54,
+"se": 0.49,
+"area": 96120926.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.3663,
+0.4696,
+0.3998
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.05,
+"note": "",
+"printed": [
+"45 17 23.84",
+"78 03 44.19",
+"56 38 52.46"
+]
+},
+{
+"id": "18",
+"v": [
+"Kenedy",
+"Turcotte",
+"Roza"
+],
+"ang": [
+"46 42 23.90",
+"104 59 36.80",
+"28 18 00.26"
+],
+"raw": 0.96,
+"obs": 0.96,
+"se": 0.37,
+"area": 72654288.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.4048,
+0.4696,
+0.4388
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.59,
+"note": "",
+"printed": [
+"46 42 23.73",
+"104 59 36.72",
+"28 17 59.92"
+]
+},
+{
+"id": "19",
+"v": [
+"Kenedy",
+"Turcotte",
+"Sarita"
+],
+"ang": [
+"86 34 40.57",
+"59 42 13.09",
+"33 43 07.21"
+],
+"raw": 0.87,
+"obs": 0.87,
+"se": 0.39,
+"area": 76065568.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.4433,
+0.4696,
+0.4754
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.48,
+"note": "",
+"printed": [
+"86 34 40.42",
+"59 42 12.88",
+"33 43 07.09"
+]
+},
+{
+"id": "20",
+"v": [
+"Kenedy",
+"Roza",
+"Sarita"
+],
+"ang": [
+"39 52 16.67",
+"49 45 44.14",
+"90 21 59.64"
+],
+"raw": 0.45,
+"obs": 0.45,
+"se": 0.51,
+"area": 99532206.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.4834,
+0.4696,
+0.5147
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.06,
+"note": "",
+"printed": [
+"39 52 16.69",
+"49 45 44.27",
+"90 21 59.55"
+]
+},
+{
+"id": "21",
+"v": [
+"Katherine",
+"Turcotte",
+"Kenedy"
+],
+"ang": [
+"35 13 14.31",
+"82 33 58.28",
+"62 12 47.18"
+],
+"raw": -0.23,
+"obs": -0.23,
+"se": 0.38,
+"area": 74520485.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.5219,
+0.4696,
+0.5548
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.61,
+"note": "",
+"printed": [
+"35 13 14.22",
+"82 33 58.44",
+"62 12 47.72"
+]
+},
+{
+"id": "22",
+"v": [
+"Armstrong",
+"Katherine",
+"Turcotte"
+],
+"ang": [
+"56 34 25.44",
+"86 03 31.57",
+"37 22 03.45"
+],
+"raw": 0.46,
+"obs": 0.46,
+"se": 0.43,
+"area": 83636297.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.5601,
+0.4696,
+0.5925
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"56 34 25.12",
+"86 03 31.76",
+"37 22 03.55"
+]
+},
+{
+"id": "23",
+"v": [
+"Armstrong",
+"Katherine",
+"Kenedy"
+],
+"ang": [
+"88 43 19.00",
+"50 50 17.26",
+"40 26 23.39"
+],
+"raw": -0.35,
+"obs": -0.35,
+"se": 0.37,
+"area": 72857283.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.5975,
+0.4696,
+0.6284
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.72,
+"note": "",
+"printed": [
+"88 43 19.68",
+"50 50 17.54",
+"40 26 23.15"
+]
+},
+{
+"id": "24",
+"v": [
+"Armstrong",
+"Turcotte",
+"Kenedy"
+],
+"ang": [
+"32 08 53.56",
+"45 11 54.83",
+"102 39 10.57"
+],
+"raw": -1.04,
+"obs": -1.04,
+"se": 0.32,
+"area": 63741471.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.6356,
+0.4696,
+0.6673
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.36,
+"note": "",
+"printed": [
+"32 08 54.56",
+"45 11 54.89",
+"102 39 10.87"
+]
+},
+{
+"id": "25",
+"v": [
+"Vinson",
+"Katherine",
+"Armstrong"
+],
+"ang": [
+"32 58 04.49",
+"95 40 41.90",
+"51 21 14.03"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 0.44,
+"area": 87070706.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.6749,
+0.4696,
+0.7093
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.02,
+"note": "",
+"printed": [
+"32 58 05.01",
+"95 40 41.66",
+"51 21 13.77"
+]
+},
+{
+"id": "26",
+"v": [
+"Norias",
+"Vinson",
+"Katherine"
+],
+"ang": [
+"52 35 18.41",
+"92 56 22.77",
+"34 28 18.29"
+],
+"raw": -0.53,
+"obs": -0.53,
+"se": 0.45,
+"area": 89371090.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.7138,
+0.4696,
+0.7478
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.98,
+"note": "",
+"printed": [
+"52 35 18.84",
+"92 56 23.26",
+"34 28 18.35"
+]
+},
+{
+"id": "27",
+"v": [
+"Norias",
+"Vinson",
+"Armstrong"
+],
+"ang": [
+"86 06 39.64",
+"59 58 18.28",
+"33 55 02.25"
+],
+"raw": 0.17,
+"obs": 0.17,
+"se": 0.5,
+"area": 98714043.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.7524,
+0.4696,
+0.7844
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.33,
+"note": "",
+"printed": [
+"86 06 39.82",
+"59 58 18.25",
+"33 55 02.43"
+]
+},
+{
+"id": "28",
+"v": [
+"Norias",
+"Katherine",
+"Armstrong"
+],
+"ang": [
+"33 31 21.23",
+"61 12 23.61",
+"85 16 16.28"
+],
+"raw": 1.12,
+"obs": 1.12,
+"se": 0.49,
+"area": 96413660.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.7917,
+0.4696,
+0.8237
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.63,
+"note": "",
+"printed": [
+"33 31 20.98",
+"61 12 23.31",
+"85 16 16.20"
+]
+},
+{
+"id": "29",
+"v": [
+"Stillman",
+"Vinson",
+"Norias"
+],
+"ang": [
+"36 04 47.76",
+"88 43 46.11",
+"55 11 25.69"
+],
+"raw": -0.44,
+"obs": -0.44,
+"se": 0.45,
+"area": 88882880.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.8302,
+0.4696,
+0.8649
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.89,
+"note": "",
+"printed": [
+"36 04 48.20",
+"88 43 46.09",
+"55 11 26.16"
+]
+},
+{
+"id": "30",
+"v": [
+"Yturria",
+"Stillman",
+"Vinson"
+],
+"ang": [
+"50 40 16.59",
+"83 59 54.20",
+"45 19 50.22"
+],
+"raw": 1.01,
+"obs": 1.01,
+"se": 0.58,
+"area": 113334715.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.8695,
+0.4696,
+0.9031
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"50 40 15.95",
+"83 59 54.27",
+"45 19 50.36"
+]
+},
+{
+"id": "31",
+"v": [
+"Yturria",
+"Stillman",
+"Norias"
+],
+"ang": [
+"83 28 34.42",
+"47 55 06.44",
+"48 36 20.90"
+],
+"raw": 1.76,
+"obs": 1.76,
+"se": 0.53,
+"area": 102987843.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.059,
+0.9077,
+0.4696,
+0.942
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.23,
+"note": "",
+"printed": [
+"83 28 34.27",
+"47 55 06.07",
+"48 36 20.19"
+]
+},
+{
+"id": "32",
+"v": [
+"Yturria",
+"Vinson",
+"Norias"
+],
+"ang": [
+"32 48 17.83",
+"43 23 55.89",
+"103 47 46.59"
+],
+"raw": 0.31,
+"obs": 0.31,
+"se": 0.4,
+"area": 78536007.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.2484,
+0.8791,
+0.2816
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.09,
+"note": "",
+"printed": [
+"32 48 18.32",
+"43 23 55.73",
+"103 47 46.35"
+]
+},
+{
+"id": "33",
+"v": [
+"Brenner",
+"Stillman",
+"Yturria"
+],
+"ang": [
+"49 40 20.35",
+"75 54 09.68",
+"54 25 29.73"
+],
+"raw": -0.24,
+"obs": -0.24,
+"se": 0.55,
+"area": 108416887.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.2873,
+0.8791,
+0.3201
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.79,
+"note": "",
+"printed": [
+"49 40 20.44",
+"75 54 09.87",
+"54 25 30.24"
+]
+},
+{
+"id": "34",
+"v": [
+"Raymond",
+"Brenner",
+"Stillman"
+],
+"ang": [
+"43 51 16.55",
+"101 31 42.54",
+"34 37 00.34"
+],
+"raw": -0.57,
+"obs": -0.57,
+"se": 0.49,
+"area": 95815403.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.3258,
+0.8791,
+0.359
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.06,
+"note": "",
+"printed": [
+"43 51 16.70",
+"101 31 43.06",
+"34 37 00.73"
+]
+},
+{
+"id": "35",
+"v": [
+"Raymond",
+"Brenner",
+"Yturria"
+],
+"ang": [
+"84 54 54.01",
+"51 51 22.19",
+"43 13 43.52"
+],
+"raw": -0.28,
+"obs": -0.28,
+"se": 0.47,
+"area": 91707387.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.3647,
+0.8791,
+0.3979
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.75,
+"note": "",
+"printed": [
+"84 54 54.51",
+"51 51 22.62",
+"43 13 43.34"
+]
+},
+{
+"id": "36",
+"v": [
+"Raymond",
+"Stillman",
+"Yturria"
+],
+"ang": [
+"41 03 37.46",
+"41 17 09.34",
+"97 39 13.25"
+],
+"raw": 0.05,
+"obs": 0.05,
+"se": 0.53,
+"area": 104308871.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.4037,
+0.8791,
+0.4365
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"41 03 37.81",
+"41 17 09.14",
+"97 39 13.58"
+]
+},
+{
+"id": "37",
+"v": [
+"Hidalgo",
+"Brenner",
+"Raymond"
+],
+"ang": [
+"38 01 49.50",
+"89 36 58.39",
+"52 21 13.39"
+],
+"raw": 1.28,
+"obs": 1.28,
+"se": 0.53,
+"area": 103048260.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.4422,
+0.8791,
+0.475
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.75,
+"note": "",
+"printed": [
+"38 01 49.18",
+"89 36 57.91",
+"52 21 13.44"
+]
+},
+{
+"id": "38",
+"v": [
+"Sebastian",
+"Hidalgo",
+"Brenner"
+],
+"ang": [
+"59 42 54.91",
+"91 16 22.66",
+"29 00 42.73"
+],
+"raw": 0.3,
+"obs": 0.3,
+"se": 0.38,
+"area": 74366352.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.4807,
+0.8791,
+0.5139
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"59 42 54.82",
+"91 16 22.88",
+"29 00 42.68"
+]
+},
+{
+"id": "39",
+"v": [
+"Sebastian",
+"Hidalgo",
+"Raymond"
+],
+"ang": [
+"100 51 38.85",
+"53 14 33.16",
+"25 53 47.75"
+],
+"raw": -0.24,
+"obs": -0.24,
+"se": 0.38,
+"area": 75264350.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.5196,
+0.8791,
+0.5525
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.62,
+"note": "",
+"printed": [
+"100 51 39.31",
+"53 14 33.70",
+"25 53 47.37"
+]
+},
+{
+"id": "40",
+"v": [
+"Sebastian",
+"Brenner",
+"Raymond"
+],
+"ang": [
+"41 08 43.94",
+"60 36 15.66",
+"78 15 01.14"
+],
+"raw": 0.74,
+"obs": 0.74,
+"se": 0.53,
+"area": 103946258.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.5582,
+0.8791,
+0.591
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.21,
+"note": "",
+"printed": [
+"41 08 44.49",
+"60 36 15.23",
+"78 15 00.81"
+]
+},
+{
+"id": "41",
+"v": [
+"Mercedes",
+"Hidalgo",
+"Sebastian"
+],
+"ang": [
+"32 23 40.54",
+"92 09 19.26",
+"55 27 00.96"
+],
+"raw": 0.76,
+"obs": 0.76,
+"se": 0.33,
+"area": 64181243.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.5952,
+0.8791,
+0.6291
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"32 23 40.42",
+"92 09 18.61",
+"55 27 01.30"
+]
+},
+{
+"id": "42",
+"v": [
+"Harlingen",
+"Mercedes",
+"Hidalgo"
+],
+"ang": [
+"44 54 59.34",
+"99 47 08.55",
+"35 17 53.87"
+],
+"raw": 1.76,
+"obs": 1.76,
+"se": 0.41,
+"area": 79630278.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.6345,
+0.8791,
+0.6673
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.35,
+"note": "",
+"printed": [
+"44 54 58.84",
+"99 47 08.04",
+"35 17 53.53"
+]
+},
+{
+"id": "43",
+"v": [
+"Harlingen",
+"Mercedes",
+"Sebastian"
+],
+"ang": [
+"72 33 21.66",
+"67 23 28.01",
+"40 03 12.16"
+],
+"raw": 1.83,
+"obs": 1.83,
+"se": 0.46,
+"area": 90505169.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.673,
+0.8791,
+0.7062
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.37,
+"note": "",
+"printed": [
+"72 33 21.60",
+"67 23 27.62",
+"40 03 11.24"
+]
+},
+{
+"id": "44",
+"v": [
+"Harlingen",
+"Hidalgo",
+"Sebastian"
+],
+"ang": [
+"27 38 22.32",
+"56 51 25.39",
+"95 30 13.12"
+],
+"raw": 0.83,
+"obs": 0.83,
+"se": 0.38,
+"area": 75056135.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.7116,
+0.8791,
+0.7448
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.45,
+"note": "",
+"printed": [
+"27 38 22.76",
+"56 51 25.08",
+"95 30 12.54"
+]
+},
+{
+"id": "45",
+"v": [
+"Maria",
+"Mercedes",
+"Harlingen"
+],
+"ang": [
+"45 37 44.36",
+"77 59 44.01",
+"56 22 31.18"
+],
+"raw": -0.45,
+"obs": -0.45,
+"se": 0.38,
+"area": 75347716.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.7505,
+0.8791,
+0.7837
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.83,
+"note": "",
+"printed": [
+"45 37 44.86",
+"77 59 44.28",
+"56 22 31.24"
+]
+},
+{
+"id": "46",
+"v": [
+"Mitla",
+"Maria",
+"Mercedes"
+],
+"ang": [
+"50 12 26.37",
+"87 59 12.58",
+"41 48 22.19"
+],
+"raw": 1.14,
+"obs": 1.14,
+"se": 0.4,
+"area": 77801599.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.789,
+0.8791,
+0.8226
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.74,
+"note": "",
+"printed": [
+"50 12 25.82",
+"87 59 12.91",
+"41 48 21.67"
+]
+},
+{
+"id": "47",
+"v": [
+"Mitla",
+"Maria",
+"Harlingen"
+],
+"ang": [
+"90 01 59.03",
+"42 21 28.22",
+"47 36 32.78"
+],
+"raw": 0.03,
+"obs": 0.03,
+"se": 0.32,
+"area": 61613769.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.8275,
+0.8791,
+0.8611
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.29,
+"note": "",
+"printed": [
+"90 01 59.20",
+"42 21 28.05",
+"47 36 33.07"
+]
+},
+{
+"id": "48",
+"v": [
+"Mitla",
+"Mercedes",
+"Harlingen"
+],
+"ang": [
+"39 49 32.66",
+"36 11 21.82",
+"103 59 03.96"
+],
+"raw": -1.56,
+"obs": -1.56,
+"se": 0.3,
+"area": 59159886.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.8665,
+0.8791,
+0.9
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.86,
+"note": "",
+"printed": [
+"39 49 33.38",
+"36 11 22.61",
+"103 59 04.31"
+]
+},
+{
+"id": "49",
+"v": [
+"Benito",
+"Mitla",
+"Harlingen"
+],
+"ang": [
+"36 45 11.60",
+"98 37 54.29",
+"44 36 54.73"
+],
+"raw": 0.62,
+"obs": 0.62,
+"se": 0.33,
+"area": 65226400.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p27.webp",
+"box": [
+0.472,
+0.9054,
+0.8791,
+0.9367
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.29,
+"note": "",
+"printed": [
+"36 45 11.86",
+"98 37 54.39",
+"44 36 54.08"
+]
+},
+{
+"id": "50",
+"v": [
+"Cowgill",
+"Benito",
+"Mitla"
+],
+"ang": [
+"40 09 55.15",
+"101 48 30.98",
+"38 01 33.48"
+],
+"raw": -0.39,
+"obs": -0.39,
+"se": 0.37,
+"area": 72392790.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.2407,
+0.516,
+0.2718
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.76,
+"note": "",
+"printed": [
+"40 09 55.41",
+"101 48 31.36",
+"38 01 33.60"
+]
+},
+{
+"id": "51",
+"v": [
+"Cowgill",
+"Benito",
+"Harlingen"
+],
+"ang": [
+"74 11 28.25",
+"65 03 19.38",
+"40 45 13.11"
+],
+"raw": 0.74,
+"obs": 0.74,
+"se": 0.48,
+"area": 94397793.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.2783,
+0.516,
+0.3106
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.26,
+"note": "",
+"printed": [
+"74 11 27.77",
+"65 03 19.50",
+"40 45 13.21"
+]
+},
+{
+"id": "52",
+"v": [
+"Cowgill",
+"Mitla",
+"Harlingen"
+],
+"ang": [
+"34 01 33.10",
+"60 36 20.81",
+"85 22 07.84"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 0.44,
+"area": 87231403.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.317,
+0.516,
+0.3493
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.31,
+"note": "",
+"printed": [
+"34 01 32.36",
+"60 36 20.79",
+"85 22 07.29"
+]
+},
+{
+"id": "53",
+"v": [
+"Olmito",
+"Benito",
+"Cowgill"
+],
+"ang": [
+"51 02 35.41",
+"87 03 38.57",
+"41 53 46.60"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 0.31,
+"area": 60578350.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.355,
+0.516,
+0.3876
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.27,
+"note": "",
+"printed": [
+"51 02 35.24",
+"87 03 38.86",
+"41 53 46.21"
+]
+},
+{
+"id": "54",
+"v": [
+"Resaca",
+"Olmito",
+"Benito"
+],
+"ang": [
+"34 30 21.91",
+"104 09 43.16",
+"41 19 54.49"
+],
+"raw": -0.44,
+"obs": -0.44,
+"se": 0.3,
+"area": 58881251.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.3941,
+0.516,
+0.4282
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.74,
+"note": "",
+"printed": [
+"34 30 22.00",
+"104 09 43.62",
+"41 19 54.68"
+]
+},
+{
+"id": "55",
+"v": [
+"Resaca",
+"Olmito",
+"Cowgill"
+],
+"ang": [
+"77 21 38.54",
+"53 07 07.75",
+"49 31 13.18"
+],
+"raw": -0.53,
+"obs": -0.53,
+"se": 0.37,
+"area": 72644318.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.4328,
+0.516,
+0.4662
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.9,
+"note": "",
+"printed": [
+"77 21 38.65",
+"53 07 08.38",
+"49 31 13.34"
+]
+},
+{
+"id": "56",
+"v": [
+"Resaca",
+"Benito",
+"Cowgill"
+],
+"ang": [
+"42 51 16.63",
+"45 43 44.08",
+"91 24 59.78"
+],
+"raw": 0.49,
+"obs": 0.49,
+"se": 0.38,
+"area": 74341417.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.4711,
+0.516,
+0.5046
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.11,
+"note": "",
+"printed": [
+"42 51 16.65",
+"45 43 44.18",
+"91 24 59.55"
+]
+},
+{
+"id": "57",
+"v": [
+"Arista",
+"Olmito",
+"Resaca"
+],
+"ang": [
+"37 07 23.70",
+"78 04 43.06",
+"64 47 55.10"
+],
+"raw": 1.86,
+"obs": 1.86,
+"se": 0.53,
+"area": 103847911.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.5095,
+0.516,
+0.5433
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.33,
+"note": "",
+"printed": [
+"37 07 23.46",
+"78 04 42.72",
+"64 47 54.35"
+]
+},
+{
+"id": "58",
+"v": [
+"Point Isabel west base",
+"Arista",
+"Olmito"
+],
+"ang": [
+"56 00 17.09",
+"90 32 00.07",
+"33 27 44.48"
+],
+"raw": 1.64,
+"obs": 1.64,
+"se": 0.54,
+"area": 105820179.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.1111,
+0.5433,
+0.516,
+0.5862
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.1,
+"note": "",
+"printed": [
+"56 00 16.31",
+"90 32 00.25",
+"33 27 43.98"
+]
+},
+{
+"id": "59",
+"v": [
+"Point Isabel west base",
+"Arista",
+"Resaca"
+],
+"ang": [
+"88 38 57.66",
+"53 24 36.37",
+"37 56 26.99"
+],
+"raw": 1.02,
+"obs": 1.02,
+"se": 0.47,
+"area": 91882405.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.2418,
+0.9197,
+0.2749
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.55,
+"note": "",
+"printed": [
+"88 38 56.49",
+"53 24 36.79",
+"37 56 27.19"
+]
+},
+{
+"id": "60",
+"v": [
+"Point Isabel west base",
+"Olmito",
+"Resaca"
+],
+"ang": [
+"32 38 40.57",
+"44 36 58.58",
+"102 44 22.09"
+],
+"raw": 1.24,
+"obs": 1.24,
+"se": 0.46,
+"area": 89910138.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.2749,
+0.9197,
+0.3181
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.78,
+"note": "",
+"printed": [
+"32 38 40.18",
+"44 36 58.74",
+"102 44 21.54"
+]
+},
+{
+"id": "61",
+"v": [
+"Donna",
+"Mercedes",
+"Maria"
+],
+"ang": [
+"40 36 15.28",
+"74 43 10.78",
+"64 40 35.59"
+],
+"raw": 1.65,
+"obs": 1.65,
+"se": 0.61,
+"area": 120219654.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.3185,
+0.9197,
+0.3516
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.04,
+"note": "",
+"printed": [
+"40 36 15.22",
+"74 43 10.01",
+"64 40 35.38"
+]
+},
+{
+"id": "62",
+"v": [
+"Rio",
+"Donna",
+"Mercedes"
+],
+"ang": [
+"74 06 17.20",
+"59 43 29.00",
+"46 10 14.49"
+],
+"raw": 0.69,
+"obs": 0.69,
+"se": 0.57,
+"area": 112122130.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.3519,
+0.9197,
+0.3853
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.12,
+"note": "",
+"printed": [
+"74 06 18.19",
+"59 43 28.25",
+"46 10 14.13"
+]
+},
+{
+"id": "63",
+"v": [
+"Rio",
+"Donna",
+"Maria"
+],
+"ang": [
+"126 27 18.10",
+"19 07 13.72",
+"34 25 28.62"
+],
+"raw": 0.44,
+"obs": 0.44,
+"se": 0.23,
+"area": 45383583.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.3857,
+0.9197,
+0.4191
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.21,
+"note": "",
+"printed": [
+"126 27 18.65",
+"19 07 13.03",
+"34 25 28.55"
+]
+},
+{
+"id": "64",
+"v": [
+"Rio",
+"Mercedes",
+"Maria"
+],
+"ang": [
+"52 21 00.90",
+"28 32 56.29",
+"99 06 04.21"
+],
+"raw": 1.4,
+"obs": 1.4,
+"se": 0.27,
+"area": 53481106.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.4195,
+0.9197,
+0.4533
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.13,
+"note": "",
+"printed": [
+"52 21 00.46",
+"28 32 55.88",
+"99 06 03.93"
+]
+},
+{
+"id": "65",
+"v": [
+"Tenacitas",
+"Donna",
+"Rio"
+],
+"ang": [
+"47 03 53.62",
+"43 46 31.39",
+"89 09 34.82"
+],
+"raw": -0.17,
+"obs": -0.17,
+"se": 0.47,
+"area": 92013540.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.4541,
+0.9197,
+0.4867
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.64,
+"note": "",
+"printed": [
+"47 03 54.27",
+"43 46 32.11",
+"89 09 34.09"
+]
+},
+{
+"id": "66",
+"v": [
+"Colombres",
+"Donna",
+"Rio"
+],
+"ang": [
+"42 21 15.43",
+"62 49 16.25",
+"74 49 29.32"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 0.63,
+"area": 124102829.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.4863,
+0.9197,
+0.5207
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.37,
+"note": "",
+"printed": [
+"42 21 15.14",
+"62 49 16.39",
+"74 49 29.10"
+]
+},
+{
+"id": "67",
+"v": [
+"Colombres",
+"Donna",
+"Tenacitas"
+],
+"ang": [
+"72 22 32.14",
+"19 02 44.86",
+"88 34 43.60"
+],
+"raw": 0.6,
+"obs": 0.6,
+"se": 0.31,
+"area": 62173520.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.5169,
+0.9197,
+0.5498
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.29,
+"note": "",
+"printed": [
+"72 22 32.54",
+"19 02 44.28",
+"88 34 43.49"
+]
+},
+{
+"id": "68",
+"v": [
+"Colombres",
+"Rio",
+"Tenacitas"
+],
+"ang": [
+"30 01 16.71",
+"14 20 05.50",
+"135 38 37.22"
+],
+"raw": -0.57,
+"obs": -0.57,
+"se": 0.15,
+"area": 30084230.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Bowie, W. (1919). Report on the connection of the arcs of primary triangulation along the ninety-eighth meridian in the United States and in Mexico and on triangulation in southern Texas (Special Publication No. 54). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_south_texas_1919/p28.webp",
+"box": [
+0.5183,
+0.546,
+0.9197,
+0.5789
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.72,
+"note": "",
+"printed": [
+"30 01 17.40",
+"14 20 04.99",
+"135 38 37.76"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Wood",
+"lat": 27.728121,
+"lon": -97.940131
+},
+{
+"name": "Alice west base",
+"lat": 27.644156,
+"lon": -98.051734
+},
+{
+"name": "King",
+"lat": 27.551872,
+"lon": -97.940805
+},
+{
+"name": "Bishop",
+"lat": 27.57043,
+"lon": -97.771611
+},
+{
+"name": "Ricardo",
+"lat": 27.402323,
+"lon": -97.940552
+},
+{
+"name": "Kleberg ecc.",
+"lat": 27.408039,
+"lon": -97.807887
+},
+{
+"name": "Riviera",
+"lat": 27.294251,
+"lon": -97.885363
+},
+{
+"name": "Robbins",
+"lat": 27.306409,
+"lon": -97.738742
+},
+{
+"name": "Roza",
+"lat": 27.172856,
+"lon": -97.861913
+},
+{
+"name": "Sarita",
+"lat": 27.155667,
+"lon": -97.732882
+},
+{
+"name": "Turcotte",
+"lat": 27.035954,
+"lon": -97.852573
+},
+{
+"name": "Kenedy",
+"lat": 27.018107,
+"lon": -97.754833
+},
+{
+"name": "Katherine",
+"lat": 26.899254,
+"lon": -97.863415
+},
+{
+"name": "Armstrong",
+"lat": 26.898999,
+"lon": -97.752265
+},
+{
+"name": "Vinson",
+"lat": 26.756946,
+"lon": -97.879516
+},
+{
+"name": "Norias",
+"lat": 26.741427,
+"lon": -97.767313
+},
+{
+"name": "Stillman",
+"lat": 26.616039,
+"lon": -97.900047
+},
+{
+"name": "Yturria",
+"lat": 26.612656,
+"lon": -97.754746
+},
+{
+"name": "Brenner",
+"lat": 26.480019,
+"lon": -97.866136
+},
+{
+"name": "Raymond",
+"lat": 26.482161,
+"lon": -97.739154
+},
+{
+"name": "Hidalgo",
+"lat": 26.333165,
+"lon": -97.861908
+},
+{
+"name": "Sebastian",
+"lat": 26.333441,
+"lon": -97.770349
+},
+{
+"name": "Mercedes",
+"lat": 26.206394,
+"lon": -97.866677
+},
+{
+"name": "Harlingen",
+"lat": 26.185251,
+"lon": -97.754031
+},
+{
+"name": "Maria",
+"lat": 26.085473,
+"lon": -97.866029
+},
+{
+"name": "Mitla",
+"lat": 26.089618,
+"lon": -97.749948
+},
+{
+"name": "Donna",
+"lat": 26.161239,
+"lon": -98.045948
+},
+{
+"name": "Rio",
+"lat": 26.073557,
+"lon": -97.945764
+},
+{
+"name": "Tenacitas",
+"lat": 25.989312,
+"lon": -98.038851
+},
+{
+"name": "Colombres",
+"lat": 25.988565,
+"lon": -98.104022
+},
+{
+"name": "Benito",
+"lat": 26.076993,
+"lon": -97.626349
+},
+{
+"name": "Cowgill",
+"lat": 26.178855,
+"lon": -97.589038
+},
+{
+"name": "Olmito",
+"lat": 26.052571,
+"lon": -97.527994
+},
+{
+"name": "Resaca",
+"lat": 26.145992,
+"lon": -97.469298
+},
+{
+"name": "Arista",
+"lat": 26.003691,
+"lon": -97.358181
+},
+{
+"name": "Point Isabel west base",
+"lat": 26.105397,
+"lon": -97.321054
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"King",
+"Alice west base",
+"Wood"
+],
+"angles_printed": [
+"47 07 55.39",
+"83 14 23.34",
+"49 37 42.96"
+],
+"corrections_printed": [
+"-0.39",
+"-0.84",
+"+0.08"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"King-Alice west base": 14983.5,
+"King-Wood": 19530.2,
+"Alice west base-Wood": 14414.3
+},
+"page": 26
+},
+{
+"no": "2",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Bishop",
+"King",
+"Alice west base"
+],
+"angles_printed": [
+"23 30 01.08",
+"129 52 55.52",
+"26 37 05.11"
+],
+"corrections_printed": [
+"-0.49",
+"-0.58",
+"-0.15"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Bishop-King": 16835.6,
+"Bishop-Alice west base": 28834.7,
+"King-Alice west base": 14983.5
+},
+"page": 26
+},
+{
+"no": "3",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Bishop",
+"King",
+"Wood"
+],
+"angles_printed": [
+"53 26 01.16",
+"82 45 00.13",
+"43 49 00.61"
+],
+"corrections_printed": [
+"-0.12",
+"-0.19",
+"-0.76"
+],
+"spherical_excess_printed": "0.83",
+"sides_m": {
+"Bishop-King": 16835.6,
+"Bishop-Wood": 24122.1,
+"King-Wood": 19530.2
+},
+"page": 26
+},
+{
+"no": "4",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Bishop",
+"Alice west base",
+"Wood"
+],
+"angles_printed": [
+"29 56 00.08",
+"56 37 18.23",
+"93 26 43.57"
+],
+"corrections_printed": [
+"+0.37",
+"-0.69",
+"-0.68"
+],
+"spherical_excess_printed": "0.88",
+"sides_m": {
+"Bishop-Alice west base": 28834.7,
+"Bishop-Wood": 24122.1,
+"Alice west base-Wood": 14414.3
+},
+"page": 26
+},
+{
+"no": "5",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Ricardo",
+"King",
+"Bishop"
+],
+"angles_printed": [
+"41 55 02.38",
+"96 58 08.42",
+"41 06 50.29"
+],
+"corrections_printed": [
+"-0.07",
+"-0.28",
+"-0.04"
+],
+"spherical_excess_printed": "0.70",
+"sides_m": {
+"Ricardo-King": 16571.0,
+"Ricardo-Bishop": 25014.6,
+"King-Bishop": 16835.6
+},
+"page": 26
+},
+{
+"no": "6",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kleberg ecc.",
+"Ricardo",
+"King"
+],
+"angles_printed": [
+"53 16 01.02",
+"87 17 31.56",
+"39 26 28.65"
+],
+"corrections_printed": [
+"+0.10",
+"-0.14",
+"-0.64"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Kleberg ecc.-Ricardo": 13135.6,
+"Kleberg ecc.-King": 20653.7,
+"Ricardo-King": 16571.0
+},
+"page": 26
+},
+{
+"no": "7",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kleberg ecc.",
+"Ricardo",
+"Bishop"
+],
+"angles_printed": [
+"103 59 32.64",
+"45 22 29.18",
+"30 37 58.71"
+],
+"corrections_printed": [
+"+0.04",
+"-0.07",
+"+0.10"
+],
+"spherical_excess_printed": "0.60",
+"sides_m": {
+"Kleberg ecc.-Ricardo": 13135.6,
+"Kleberg ecc.-Bishop": 18347.7,
+"Ricardo-Bishop": 25014.6
+},
+"page": 26
+},
+{
+"no": "8",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kleberg ecc.",
+"King",
+"Bishop"
+],
+"angles_printed": [
+"50 43 31.62",
+"57 31 39.77",
+"71 44 49.00"
+],
+"corrections_printed": [
+"-0.06",
+"+0.36",
+"+0.06"
+],
+"spherical_excess_printed": "0.75",
+"sides_m": {
+"Kleberg ecc.-King": 20653.7,
+"Kleberg ecc.-Bishop": 18347.7,
+"King-Bishop": 16835.6
+},
+"page": 26
+},
+{
+"no": "9",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Riviera",
+"Ricardo",
+"Kleberg ecc."
+],
+"angles_printed": [
+"55 47 01.66",
+"68 16 01.32",
+"55 56 57.57"
+],
+"corrections_printed": [
+"+0.08",
+"-0.19",
+"-0.03"
+],
+"spherical_excess_printed": "0.41",
+"sides_m": {
+"Riviera-Ricardo": 13161.4,
+"Riviera-Kleberg ecc.": 14755.9,
+"Ricardo-Kleberg ecc.": 13135.6
+},
+"page": 26
+},
+{
+"no": "10",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Robbins",
+"Riviera",
+"Ricardo"
+],
+"angles_printed": [
+"33 20 21.92",
+"109 09 55.44",
+"37 29 43.36"
+],
+"corrections_printed": [
+"+0.05",
+"-0.20",
+"-0.11"
+],
+"spherical_excess_printed": "0.46",
+"sides_m": {
+"Robbins-Riviera": 14576.6,
+"Robbins-Ricardo": 22620.0,
+"Riviera-Ricardo": 13161.4
+},
+"page": 26
+},
+{
+"no": "11",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Robbins",
+"Riviera",
+"Kleberg ecc."
+],
+"angles_printed": [
+"64 00 20.18",
+"53 22 53.78",
+"62 36 46.92"
+],
+"corrections_printed": [
+"-0.05",
+"-0.28",
+"-0.11"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Robbins-Riviera": 14576.6,
+"Robbins-Kleberg ecc.": 13176.4,
+"Riviera-Kleberg ecc.": 14755.9
+},
+"page": 26
+},
+{
+"no": "12",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Robbins",
+"Ricardo",
+"Kleberg ecc."
+],
+"angles_printed": [
+"30 39 58.26",
+"30 46 17.96",
+"118 33 44.49"
+],
+"corrections_printed": [
+"-0.10",
+"-0.08",
+"-0.14"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"Robbins-Ricardo": 22620.0,
+"Robbins-Kleberg ecc.": 13176.4,
+"Ricardo-Kleberg ecc.": 13135.6
+},
+"page": 26
+},
+{
+"no": "13",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Roza",
+"Riviera",
+"Robbins"
+],
+"angles_printed": [
+"49 15 57.94",
+"85 32 01.52",
+"45 12 00.69"
+],
+"corrections_printed": [
+"+0.10",
+"+0.01",
+"+0.25"
+],
+"spherical_excess_printed": "0.51",
+"sides_m": {
+"Roza-Riviera": 13649.9,
+"Roza-Robbins": 19178.4,
+"Riviera-Robbins": 14576.6
+},
+"page": 26
+},
+{
+"no": "14",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sarita",
+"Roza",
+"Riviera"
+],
+"angles_printed": [
+"37 00 23.92",
+"108 14 00.16",
+"34 45 37.16"
+],
+"corrections_printed": [
+"-0.24",
+"-0.07",
+"-0.50"
+],
+"spherical_excess_printed": "0.43",
+"sides_m": {
+"Sarita-Roza": 12929.6,
+"Sarita-Riviera": 21539.2,
+"Roza-Riviera": 13649.9
+},
+"page": 27
+},
+{
+"no": "15",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sarita",
+"Roza",
+"Robbins"
+],
+"angles_printed": [
+"79 30 38.46",
+"58 58 02.22",
+"41 31 19.74"
+],
+"corrections_printed": [
+"+0.33",
+"-0.17",
+"-0.04"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Sarita-Roza": 12929.6,
+"Sarita-Robbins": 16712.7,
+"Roza-Robbins": 19178.4
+},
+"page": 27
+},
+{
+"no": "16",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sarita",
+"Riviera",
+"Robbins"
+],
+"angles_printed": [
+"42 30 14.54",
+"50 46 24.36",
+"86 43 20.43"
+],
+"corrections_printed": [
+"+0.57",
+"+0.51",
+"+0.21"
+],
+"spherical_excess_printed": "0.62",
+"sides_m": {
+"Sarita-Riviera": 21539.2,
+"Sarita-Robbins": 16712.7,
+"Riviera-Robbins": 14576.6
+},
+"page": 27
+},
+{
+"no": "17",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Turcotte",
+"Roza",
+"Sarita"
+],
+"angles_printed": [
+"45 17 23.71",
+"78 03 44.40",
+"56 38 52.43"
+],
+"corrections_printed": [
+"+0.13",
+"-0.21",
+"+0.03"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Turcotte-Roza": 15197.0,
+"Turcotte-Sarita": 17799.9,
+"Roza-Sarita": 12929.6
+},
+"page": 27
+},
+{
+"no": "18",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kenedy",
+"Turcotte",
+"Roza"
+],
+"angles_printed": [
+"46 42 23.90",
+"104 59 36.80",
+"28 18 00.26"
+],
+"corrections_printed": [
+"-0.17",
+"-0.08",
+"-0.34"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Kenedy-Turcotte": 9898.6,
+"Kenedy-Roza": 20168.5,
+"Turcotte-Roza": 15197.0
+},
+"page": 27
+},
+{
+"no": "19",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kenedy",
+"Turcotte",
+"Sarita"
+],
+"angles_printed": [
+"86 34 40.57",
+"59 42 13.09",
+"33 43 07.21"
+],
+"corrections_printed": [
+"-0.15",
+"-0.21",
+"-0.12"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"Kenedy-Turcotte": 9898.6,
+"Kenedy-Sarita": 15396.4,
+"Turcotte-Sarita": 17799.9
+},
+"page": 27
+},
+{
+"no": "20",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Kenedy",
+"Roza",
+"Sarita"
+],
+"angles_printed": [
+"39 52 16.67",
+"49 45 44.14",
+"90 21 59.64"
+],
+"corrections_printed": [
+"+0.02",
+"+0.13",
+"-0.09"
+],
+"spherical_excess_printed": "0.51",
+"sides_m": {
+"Kenedy-Roza": 20168.5,
+"Kenedy-Sarita": 15396.4,
+"Roza-Sarita": 12929.6
+},
+"page": 27
+},
+{
+"no": "21",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Katherine",
+"Turcotte",
+"Kenedy"
+],
+"angles_printed": [
+"35 13 14.31",
+"82 33 58.28",
+"62 12 47.18"
+],
+"corrections_printed": [
+"-0.09",
+"+0.16",
+"+0.54"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Katherine-Turcotte": 15184.4,
+"Katherine-Kenedy": 17019.2,
+"Turcotte-Kenedy": 9898.6
+},
+"page": 27
+},
+{
+"no": "22",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Armstrong",
+"Katherine",
+"Turcotte"
+],
+"angles_printed": [
+"56 34 25.44",
+"86 03 31.57",
+"37 22 03.45"
+],
+"corrections_printed": [
+"-0.32",
+"+0.19",
+"+0.10"
+],
+"spherical_excess_printed": "0.43",
+"sides_m": {
+"Armstrong-Katherine": 11042.2,
+"Armstrong-Turcotte": 18150.7,
+"Katherine-Turcotte": 15184.4
+},
+"page": 27
+},
+{
+"no": "23",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Armstrong",
+"Katherine",
+"Kenedy"
+],
+"angles_printed": [
+"88 43 19.00",
+"50 50 17.26",
+"40 26 23.39"
+],
+"corrections_printed": [
+"+0.68",
+"+0.28",
+"-0.24"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Armstrong-Katherine": 11042.2,
+"Armstrong-Kenedy": 13199.4,
+"Katherine-Kenedy": 17019.2
+},
+"page": 27
+},
+{
+"no": "24",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Armstrong",
+"Turcotte",
+"Kenedy"
+],
+"angles_printed": [
+"32 08 53.56",
+"45 11 54.83",
+"102 39 10.57"
+],
+"corrections_printed": [
+"+1.00",
+"+0.06",
+"+0.30"
+],
+"spherical_excess_printed": "0.32",
+"sides_m": {
+"Armstrong-Turcotte": 18150.7,
+"Armstrong-Kenedy": 13199.4,
+"Turcotte-Kenedy": 9898.6
+},
+"page": 27
+},
+{
+"no": "25",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Vinson",
+"Katherine",
+"Armstrong"
+],
+"angles_printed": [
+"32 58 04.49",
+"95 40 41.90",
+"51 21 14.03"
+],
+"corrections_printed": [
+"+0.52",
+"-0.24",
+"-0.26"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Vinson-Katherine": 15848.3,
+"Vinson-Armstrong": 20192.3,
+"Katherine-Armstrong": 11042.2
+},
+"page": 27
+},
+{
+"no": "26",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Norias",
+"Vinson",
+"Katherine"
+],
+"angles_printed": [
+"52 35 18.41",
+"92 56 22.77",
+"34 28 18.29"
+],
+"corrections_printed": [
+"+0.43",
+"+0.49",
+"+0.06"
+],
+"spherical_excess_printed": "0.45",
+"sides_m": {
+"Norias-Vinson": 11293.2,
+"Norias-Katherine": 19926.4,
+"Vinson-Katherine": 15848.3
+},
+"page": 27
+},
+{
+"no": "27",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Norias",
+"Vinson",
+"Armstrong"
+],
+"angles_printed": [
+"86 06 39.64",
+"59 58 18.28",
+"33 55 02.25"
+],
+"corrections_printed": [
+"+0.18",
+"-0.03",
+"+0.18"
+],
+"spherical_excess_printed": "0.50",
+"sides_m": {
+"Norias-Vinson": 11293.2,
+"Norias-Armstrong": 17522.4,
+"Vinson-Armstrong": 20192.3
+},
+"page": 27
+},
+{
+"no": "28",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Norias",
+"Katherine",
+"Armstrong"
+],
+"angles_printed": [
+"33 31 21.23",
+"61 12 23.61",
+"85 16 16.28"
+],
+"corrections_printed": [
+"-0.25",
+"-0.30",
+"-0.08"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Norias-Katherine": 19926.4,
+"Norias-Armstrong": 17522.4,
+"Katherine-Armstrong": 11042.2
+},
+"page": 27
+},
+{
+"no": "29",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Stillman",
+"Vinson",
+"Norias"
+],
+"angles_printed": [
+"36 04 47.76",
+"88 43 46.11",
+"55 11 25.69"
+],
+"corrections_printed": [
+"+0.44",
+"-0.02",
+"+0.47"
+],
+"spherical_excess_printed": "0.45",
+"sides_m": {
+"Stillman-Vinson": 15744.8,
+"Stillman-Norias": 19171.6,
+"Vinson-Norias": 11293.2
+},
+"page": 27
+},
+{
+"no": "30",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Yturria",
+"Stillman",
+"Vinson"
+],
+"angles_printed": [
+"50 40 16.59",
+"83 59 54.20",
+"45 19 50.22"
+],
+"corrections_printed": [
+"-0.64",
+"+0.07",
+"+0.14"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Yturria-Stillman": 14475.8,
+"Yturria-Vinson": 20243.2,
+"Stillman-Vinson": 15744.8
+},
+"page": 27
+},
+{
+"no": "31",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Yturria",
+"Stillman",
+"Norias"
+],
+"angles_printed": [
+"83 28 34.42",
+"47 55 06.44",
+"48 36 20.90"
+],
+"corrections_printed": [
+"-0.15",
+"-0.37",
+"-0.71"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Yturria-Stillman": 14475.8,
+"Yturria-Norias": 14321.7,
+"Stillman-Norias": 19171.6
+},
+"page": 27
+},
+{
+"no": "32",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Yturria",
+"Vinson",
+"Norias"
+],
+"angles_printed": [
+"32 48 17.83",
+"43 23 55.89",
+"103 47 46.59"
+],
+"corrections_printed": [
+"+0.49",
+"-0.16",
+"-0.24"
+],
+"spherical_excess_printed": "0.40",
+"sides_m": {
+"Yturria-Vinson": 20243.2,
+"Yturria-Norias": 14321.7,
+"Vinson-Norias": 11293.2
+},
+"page": 27
+},
+{
+"no": "33",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Brenner",
+"Stillman",
+"Yturria"
+],
+"angles_printed": [
+"49 40 20.35",
+"75 54 09.68",
+"54 25 29.73"
+],
+"corrections_printed": [
+"+0.09",
+"+0.19",
+"+0.51"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Brenner-Stillman": 15444.2,
+"Brenner-Yturria": 18416.4,
+"Stillman-Yturria": 14475.8
+},
+"page": 27
+},
+{
+"no": "34",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Raymond",
+"Brenner",
+"Stillman"
+],
+"angles_printed": [
+"43 51 16.55",
+"101 31 42.54",
+"34 37 00.34"
+],
+"corrections_printed": [
+"+0.15",
+"+0.52",
+"+0.39"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Raymond-Brenner": 12663.4,
+"Raymond-Stillman": 21841.7,
+"Brenner-Stillman": 15444.2
+},
+"page": 27
+},
+{
+"no": "35",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Raymond",
+"Brenner",
+"Yturria"
+],
+"angles_printed": [
+"84 54 54.01",
+"51 51 22.19",
+"43 13 43.52"
+],
+"corrections_printed": [
+"+0.50",
+"+0.43",
+"-0.18"
+],
+"spherical_excess_printed": "0.47",
+"sides_m": {
+"Raymond-Brenner": 12663.4,
+"Raymond-Yturria": 14541.0,
+"Brenner-Yturria": 18416.4
+},
+"page": 27
+},
+{
+"no": "36",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Raymond",
+"Stillman",
+"Yturria"
+],
+"angles_printed": [
+"41 03 37.46",
+"41 17 09.34",
+"97 39 13.25"
+],
+"corrections_printed": [
+"+0.35",
+"-0.20",
+"+0.33"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Raymond-Stillman": 21841.7,
+"Raymond-Yturria": 14541.0,
+"Stillman-Yturria": 14475.8
+},
+"page": 27
+},
+{
+"no": "37",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Hidalgo",
+"Brenner",
+"Raymond"
+],
+"angles_printed": [
+"38 01 49.50",
+"89 36 58.39",
+"52 21 13.39"
+],
+"corrections_printed": [
+"-0.32",
+"-0.48",
+"+0.05"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Hidalgo-Brenner": 16275.3,
+"Hidalgo-Raymond": 20554.5,
+"Brenner-Raymond": 12663.4
+},
+"page": 27
+},
+{
+"no": "38",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sebastian",
+"Hidalgo",
+"Brenner"
+],
+"angles_printed": [
+"59 42 54.91",
+"91 16 22.66",
+"29 00 42.73"
+],
+"corrections_printed": [
+"-0.09",
+"+0.22",
+"-0.05"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Sebastian-Hidalgo": 9140.8,
+"Sebastian-Brenner": 18842.8,
+"Hidalgo-Brenner": 16275.3
+},
+"page": 27
+},
+{
+"no": "39",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sebastian",
+"Hidalgo",
+"Raymond"
+],
+"angles_printed": [
+"100 51 38.85",
+"53 14 33.16",
+"25 53 47.75"
+],
+"corrections_printed": [
+"+0.46",
+"+0.54",
+"-0.38"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Sebastian-Hidalgo": 9140.8,
+"Sebastian-Raymond": 16768.1,
+"Hidalgo-Raymond": 20554.5
+},
+"page": 27
+},
+{
+"no": "40",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Sebastian",
+"Brenner",
+"Raymond"
+],
+"angles_printed": [
+"41 08 43.94",
+"60 36 15.66",
+"78 15 01.14"
+],
+"corrections_printed": [
+"+0.55",
+"-0.43",
+"-0.33"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Sebastian-Brenner": 18842.8,
+"Sebastian-Raymond": 16768.1,
+"Brenner-Raymond": 12663.4
+},
+"page": 27
+},
+{
+"no": "41",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Mercedes",
+"Hidalgo",
+"Sebastian"
+],
+"angles_printed": [
+"32 23 40.54",
+"92 09 19.26",
+"55 27 00.96"
+],
+"corrections_printed": [
+"-0.12",
+"-0.65",
+"+0.34"
+],
+"spherical_excess_printed": "0.33",
+"sides_m": {
+"Mercedes-Hidalgo": 14052.7,
+"Mercedes-Sebastian": 17049.8,
+"Hidalgo-Sebastian": 9140.8
+},
+"page": 27
+},
+{
+"no": "42",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Harlingen",
+"Mercedes",
+"Hidalgo"
+],
+"angles_printed": [
+"44 54 59.34",
+"99 47 08.55",
+"35 17 53.87"
+],
+"corrections_printed": [
+"-0.50",
+"-0.51",
+"-0.34"
+],
+"spherical_excess_printed": "0.41",
+"sides_m": {
+"Harlingen-Mercedes": 11500.4,
+"Harlingen-Hidalgo": 19613.1,
+"Mercedes-Hidalgo": 14052.7
+},
+"page": 27
+},
+{
+"no": "43",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Harlingen",
+"Mercedes",
+"Sebastian"
+],
+"angles_printed": [
+"72 33 21.66",
+"67 23 28.01",
+"40 03 12.16"
+],
+"corrections_printed": [
+"-0.06",
+"-0.39",
+"-0.92"
+],
+"spherical_excess_printed": "0.46",
+"sides_m": {
+"Harlingen-Mercedes": 11500.4,
+"Harlingen-Sebastian": 16498.3,
+"Mercedes-Sebastian": 17049.8
+},
+"page": 27
+},
+{
+"no": "44",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Harlingen",
+"Hidalgo",
+"Sebastian"
+],
+"angles_printed": [
+"27 38 22.32",
+"56 51 25.39",
+"95 30 13.12"
+],
+"corrections_printed": [
+"+0.44",
+"-0.31",
+"-0.58"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Harlingen-Hidalgo": 19613.1,
+"Harlingen-Sebastian": 16498.3,
+"Hidalgo-Sebastian": 9140.8
+},
+"page": 27
+},
+{
+"no": "45",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Maria",
+"Mercedes",
+"Harlingen"
+],
+"angles_printed": [
+"45 37 44.36",
+"77 59 44.01",
+"56 22 31.18"
+],
+"corrections_printed": [
+"+0.50",
+"+0.27",
+"+0.06"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Maria-Mercedes": 13396.5,
+"Maria-Harlingen": 15736.5,
+"Mercedes-Harlingen": 11500.4
+},
+"page": 27
+},
+{
+"no": "46",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Mitla",
+"Maria",
+"Mercedes"
+],
+"angles_printed": [
+"50 12 26.37",
+"87 59 12.58",
+"41 48 22.19"
+],
+"corrections_printed": [
+"-0.55",
+"+0.33",
+"-0.52"
+],
+"spherical_excess_printed": "0.40",
+"sides_m": {
+"Mitla-Maria": 11622.4,
+"Mitla-Mercedes": 17424.3,
+"Maria-Mercedes": 13396.5
+},
+"page": 27
+},
+{
+"no": "47",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Mitla",
+"Maria",
+"Harlingen"
+],
+"angles_printed": [
+"90 01 59.03",
+"42 21 28.22",
+"47 36 32.78"
+],
+"corrections_printed": [
+"+0.17",
+"-0.17",
+"+0.29"
+],
+"spherical_excess_printed": "0.32",
+"sides_m": {
+"Mitla-Maria": 11622.4,
+"Mitla-Harlingen": 10602.6,
+"Maria-Harlingen": 15736.5
+},
+"page": 27
+},
+{
+"no": "48",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Mitla",
+"Mercedes",
+"Harlingen"
+],
+"angles_printed": [
+"39 49 32.66",
+"36 11 21.82",
+"103 59 03.96"
+],
+"corrections_printed": [
+"+0.72",
+"+0.79",
+"+0.35"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Mitla-Mercedes": 17424.3,
+"Mitla-Harlingen": 10602.6,
+"Mercedes-Harlingen": 11500.4
+},
+"page": 27
+},
+{
+"no": "49",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Benito",
+"Mitla",
+"Harlingen"
+],
+"angles_printed": [
+"36 45 11.60",
+"98 37 54.29",
+"44 36 54.73"
+],
+"corrections_printed": [
+"+0.26",
+"+0.10",
+"-0.65"
+],
+"spherical_excess_printed": "0.33",
+"sides_m": {
+"Benito-Mitla": 12444.8,
+"Benito-Harlingen": 17518.4,
+"Mitla-Harlingen": 10602.6
+},
+"page": 27
+},
+{
+"no": "50",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Cowgill",
+"Benito",
+"Mitla"
+],
+"angles_printed": [
+"40 09 55.15",
+"101 48 30.98",
+"38 01 33.48"
+],
+"corrections_printed": [
+"+0.26",
+"+0.38",
+"+0.12"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Cowgill-Benito": 11885.7,
+"Cowgill-Mitla": 18886.1,
+"Benito-Mitla": 12444.8
+},
+"page": 28
+},
+{
+"no": "51",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Cowgill",
+"Benito",
+"Harlingen"
+],
+"angles_printed": [
+"74 11 28.25",
+"65 03 19.38",
+"40 45 13.11"
+],
+"corrections_printed": [
+"-0.48",
+"+0.12",
+"+0.10"
+],
+"spherical_excess_printed": "0.48",
+"sides_m": {
+"Cowgill-Benito": 11885.7,
+"Cowgill-Harlingen": 16508.6,
+"Benito-Harlingen": 17518.4
+},
+"page": 28
+},
+{
+"no": "52",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Cowgill",
+"Mitla",
+"Harlingen"
+],
+"angles_printed": [
+"34 01 33.10",
+"60 36 20.81",
+"85 22 07.84"
+],
+"corrections_printed": [
+"-0.74",
+"-0.02",
+"-0.55"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Cowgill-Mitla": 18886.1,
+"Cowgill-Harlingen": 16508.6,
+"Mitla-Harlingen": 10602.6
+},
+"page": 28
+},
+{
+"no": "53",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Olmito",
+"Benito",
+"Cowgill"
+],
+"angles_printed": [
+"51 02 35.41",
+"87 03 38.57",
+"41 53 46.60"
+],
+"corrections_printed": [
+"-0.17",
+"+0.29",
+"-0.39"
+],
+"spherical_excess_printed": "0.31",
+"sides_m": {
+"Olmito-Benito": 10206.9,
+"Olmito-Cowgill": 15264.6,
+"Benito-Cowgill": 11885.7
+},
+"page": 28
+},
+{
+"no": "54",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Resaca",
+"Olmito",
+"Benito"
+],
+"angles_printed": [
+"34 30 21.91",
+"104 09 43.16",
+"41 19 54.49"
+],
+"corrections_printed": [
+"+0.09",
+"+0.46",
+"+0.19"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Resaca-Olmito": 11899.2,
+"Resaca-Benito": 17470.1,
+"Olmito-Benito": 10206.9
+},
+"page": 28
+},
+{
+"no": "55",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Resaca",
+"Olmito",
+"Cowgill"
+],
+"angles_printed": [
+"77 21 38.54",
+"53 07 07.75",
+"49 31 13.18"
+],
+"corrections_printed": [
+"+0.11",
+"+0.63",
+"+0.16"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Resaca-Olmito": 11899.2,
+"Resaca-Cowgill": 12513.2,
+"Olmito-Cowgill": 15264.6
+},
+"page": 28
+},
+{
+"no": "56",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Resaca",
+"Benito",
+"Cowgill"
+],
+"angles_printed": [
+"42 51 16.63",
+"45 43 44.08",
+"91 24 59.78"
+],
+"corrections_printed": [
+"+0.02",
+"+0.10",
+"-0.23"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Resaca-Benito": 17470.1,
+"Resaca-Cowgill": 12513.2,
+"Benito-Cowgill": 11885.7
+},
+"page": 28
+},
+{
+"no": "57",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Arista",
+"Olmito",
+"Resaca"
+],
+"angles_printed": [
+"37 07 23.70",
+"78 04 43.06",
+"64 47 55.10"
+],
+"corrections_printed": [
+"-0.24",
+"-0.34",
+"-0.75"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Arista-Olmito": 17839.3,
+"Arista-Resaca": 19290.8,
+"Olmito-Resaca": 11899.2
+},
+"page": 28
+},
+{
+"no": "58",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Point Isabel west base",
+"Arista",
+"Olmito"
+],
+"angles_printed": [
+"56 00 17.09",
+"90 32 00.07",
+"33 27 44.48"
+],
+"corrections_printed": [
+"-0.78",
+"+0.18",
+"-0.50"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Point Isabel west base-Arista": 11864.2,
+"Point Isabel west base-Olmito": 21516.1,
+"Arista-Olmito": 17839.3
+},
+"page": 28
+},
+{
+"no": "59",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Point Isabel west base",
+"Arista",
+"Resaca"
+],
+"angles_printed": [
+"88 38 57.66",
+"53 24 36.37",
+"37 56 26.99"
+],
+"corrections_printed": [
+"-1.17",
+"+0.42",
+"+0.20"
+],
+"spherical_excess_printed": "0.47",
+"sides_m": {
+"Point Isabel west base-Arista": 11864.2,
+"Point Isabel west base-Resaca": 15493.3,
+"Arista-Resaca": 19290.8
+},
+"page": 28
+},
+{
+"no": "60",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Point Isabel west base",
+"Olmito",
+"Resaca"
+],
+"angles_printed": [
+"32 38 40.57",
+"44 36 58.58",
+"102 44 22.09"
+],
+"corrections_printed": [
+"-0.39",
+"+0.16",
+"-0.55"
+],
+"spherical_excess_printed": "0.46",
+"sides_m": {
+"Point Isabel west base-Olmito": 21516.1,
+"Point Isabel west base-Resaca": 15493.3,
+"Olmito-Resaca": 11899.2
+},
+"page": 28
+},
+{
+"no": "61",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Donna",
+"Mercedes",
+"Maria"
+],
+"angles_printed": [
+"40 36 15.28",
+"74 43 10.78",
+"64 40 35.59"
+],
+"corrections_printed": [
+"-0.06",
+"-0.77",
+"-0.21"
+],
+"spherical_excess_printed": "0.61",
+"sides_m": {
+"Donna-Mercedes": 18605.7,
+"Donna-Maria": 19856.0,
+"Mercedes-Maria": 13396.5
+},
+"page": 28
+},
+{
+"no": "62",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Rio",
+"Donna",
+"Mercedes"
+],
+"angles_printed": [
+"74 06 17.20",
+"59 43 29.00",
+"46 10 14.49"
+],
+"corrections_printed": [
+"+0.99",
+"-0.75",
+"-0.36"
+],
+"spherical_excess_printed": "0.57",
+"sides_m": {
+"Rio-Donna": 13955.8,
+"Rio-Mercedes": 16706.9,
+"Donna-Mercedes": 18605.7
+},
+"page": 28
+},
+{
+"no": "63",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Rio",
+"Donna",
+"Maria"
+],
+"angles_printed": [
+"126 27 18.10",
+"19 07 13.72",
+"34 25 28.62"
+],
+"corrections_printed": [
+"+0.55",
+"-0.69",
+"-0.07"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Rio-Donna": 13955.8,
+"Rio-Maria": 8086.2,
+"Donna-Maria": 19856.0
+},
+"page": 28
+},
+{
+"no": "64",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Rio",
+"Mercedes",
+"Maria"
+],
+"angles_printed": [
+"52 21 00.90",
+"28 32 56.29",
+"99 06 04.21"
+],
+"corrections_printed": [
+"-0.44",
+"-0.41",
+"-0.28"
+],
+"spherical_excess_printed": "0.27",
+"sides_m": {
+"Rio-Mercedes": 16706.9,
+"Rio-Maria": 8086.2,
+"Mercedes-Maria": 13396.5
+},
+"page": 28
+},
+{
+"no": "65",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Tenacitas",
+"Donna",
+"Rio"
+],
+"angles_printed": [
+"47 03 53.62",
+"43 46 31.39",
+"89 09 34.82"
+],
+"corrections_printed": [
+"+0.65",
+"+0.72",
+"-0.73"
+],
+"spherical_excess_printed": "0.47",
+"sides_m": {
+"Tenacitas-Donna": 19060.0,
+"Tenacitas-Rio": 13187.8,
+"Donna-Rio": 13955.8
+},
+"page": 28
+},
+{
+"no": "66",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Colombres",
+"Donna",
+"Rio"
+],
+"angles_printed": [
+"42 21 15.43",
+"62 49 16.25",
+"74 49 29.32"
+],
+"corrections_printed": [
+"-0.29",
+"+0.14",
+"-0.22"
+],
+"spherical_excess_printed": "0.63",
+"sides_m": {
+"Colombres-Donna": 19992.5,
+"Colombres-Rio": 18427.6,
+"Donna-Rio": 13955.8
+},
+"page": 28
+},
+{
+"no": "67",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Colombres",
+"Donna",
+"Tenacitas"
+],
+"angles_printed": [
+"72 22 32.14",
+"19 02 44.86",
+"88 34 43.60"
+],
+"corrections_printed": [
+"+0.40",
+"-0.58",
+"-0.11"
+],
+"spherical_excess_printed": "0.31",
+"sides_m": {
+"Colombres-Donna": 19992.5,
+"Colombres-Tenacitas": 6526.0,
+"Donna-Tenacitas": 19060.0
+},
+"page": 28
+},
+{
+"no": "68",
+"section": "US ninety-eighth meridian, Alice to the Rio Grande and Point Isabel",
+"vertices": [
+"Colombres",
+"Rio",
+"Tenacitas"
+],
+"angles_printed": [
+"30 01 16.71",
+"14 20 05.50",
+"135 38 37.22"
+],
+"corrections_printed": [
+"+0.69",
+"-0.51",
+"+0.54"
+],
+"spherical_excess_printed": "0.15",
+"sides_m": {
+"Colombres-Rio": 18427.6,
+"Colombres-Tenacitas": 6526.0,
+"Rio-Tenacitas": 13187.8
+},
+"page": 28
+}
+]
+},
+"bases": []
+}

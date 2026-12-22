@@ -1,0 +1,1091 @@
+{
+"id": "france_mediterranean_chain_1832",
+"title": "France, Mediterranean chain (Delcros)",
+"years": "1832",
+"region": "France, Provence to the Pyrenees, 42.8 to 44.0 N",
+"summary": "Delcros and Pissis measured this chain in 1832 to join the Aix base to the Perpignan base. For each triangle the book prints the spherical angles, the error of closure, the mean angles and the sides. The error put back into the angles gives the observed sum.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "5",
+"v": [
+"Les Saintes-Maries",
+"Les Houpies",
+"Tabouret"
+],
+"ang": [
+"43 49 02.543",
+"67 47 21.368",
+"68 23 44.480"
+],
+"raw": 8.392,
+"obs": 8.392,
+"se": 4.99,
+"area": 980897706.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.2146,
+0.995,
+0.2822
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.402,
+"note": "",
+"printed": [
+"48. 6856. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 3210. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 9948. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "6",
+"v": [
+"Baguet",
+"Les Saintes-Maries",
+"Les Houpies"
+],
+"ang": [
+"87 51 01.789",
+"56 05 58.607",
+"36 03 02.682"
+],
+"raw": 3.078,
+"obs": 3.078,
+"se": 3.532,
+"area": 695470062.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.2793,
+0.995,
+0.3469
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.454,
+"note": "",
+"printed": [
+"97. 6117. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 3329. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"40. 0564. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "7",
+"v": [
+"Baguet",
+"Les Houpies",
+"Montagné"
+],
+"ang": [
+"48 13 05.387",
+"55 59 26.383",
+"75 47 29.623"
+],
+"raw": 1.393,
+"obs": 1.393,
+"se": 3.175,
+"area": 625898978.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.346,
+0.995,
+0.4136
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.782,
+"note": "",
+"printed": [
+"53. 5759. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 2120. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 2130. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "9",
+"v": [
+"Aigues-Mortes",
+"Baguet",
+"Les Saintes-Maries"
+],
+"ang": [
+"77 04 44.119",
+"46 07 43.500",
+"56 47 31.668"
+],
+"raw": -0.713,
+"obs": -0.713,
+"se": 1.555,
+"area": 305370991.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.4765,
+0.995,
+0.5441
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.268,
+"note": "",
+"printed": [
+"85. 6434. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 2544. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"63. 1026. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "10",
+"v": [
+"Pic Saint-Loup",
+"Aigues-Mortes",
+"Baguet"
+],
+"ang": [
+"31 54 08.302",
+"99 13 11.845",
+"48 52 42.316"
+],
+"raw": 2.462,
+"obs": 2.462,
+"se": 2.592,
+"area": 511661451.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.5432,
+0.995,
+0.6108
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.13,
+"note": "",
+"printed": [
+"35. 4470. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"110. 2444. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 3093. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "11",
+"v": [
+"Calvisson",
+"Aigues-Mortes",
+"Baguet"
+],
+"ang": [
+"74 17 10.216",
+"47 57 43.618",
+"57 45 06.491"
+],
+"raw": 0.324,
+"obs": 0.324,
+"se": 1.199,
+"area": 237290448.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.6085,
+0.995,
+0.6761
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.875,
+"note": "",
+"printed": [
+"82. 5402. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"53. 2913. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 1687. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "12",
+"v": [
+"Pic Saint-Loup",
+"Aigues-Mortes",
+"Calvisson"
+],
+"ang": [
+"38 02 46.626",
+"51 15 30.992",
+"90 41 44.876"
+],
+"raw": 2.495,
+"obs": 2.495,
+"se": 1.814,
+"area": 355221459.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.6742,
+0.995,
+0.7418
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.68,
+"note": "",
+"printed": [
+"42. 2735. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 9539. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"100. 7730. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "13",
+"v": [
+"Cette (Pilier Saint-Clair)",
+"Pic Saint-Loup",
+"Aigues-Mortes"
+],
+"ang": [
+"51 49 21.727",
+"66 27 32.551",
+"61 43 09.286"
+],
+"raw": 3.564,
+"obs": 3.564,
+"se": 3.856,
+"area": 758881393.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.7404,
+0.995,
+0.808
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.292,
+"note": "",
+"printed": [
+"57. 5808. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 8434. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 5769. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "14",
+"v": [
+"Roc de Cabrières",
+"Cette (Pilier Saint-Clair)",
+"Pic Saint-Loup"
+],
+"ang": [
+"68 08 52.541",
+"64 15 32.468",
+"47 35 41.665"
+],
+"raw": 6.674,
+"obs": 6.674,
+"se": 3.37,
+"area": 664525953.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 453",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p453.webp",
+"box": [
+[
+0.005,
+0.8066,
+0.995,
+0.8742
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.305,
+"note": "",
+"printed": [
+"75. 7195. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"71. 3985. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 8828. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "15",
+"v": [
+"Béziers",
+"Roc de Cabrières",
+"Cette (Pilier Saint-Clair)"
+],
+"ang": [
+"57 18 29.527",
+"73 27 18.821",
+"49 14 13.175"
+],
+"raw": 1.523,
+"obs": 1.523,
+"se": 2.592,
+"area": 506341243.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.1502,
+0.995,
+0.2178
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.069,
+"note": "",
+"printed": [
+"63. 6758. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 6170. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 7078. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "16",
+"v": [
+"Saint-Pons",
+"Béziers",
+"Roc de Cabrières"
+],
+"ang": [
+"36 54 08.305",
+"84 34 42.089",
+"58 31 12.392"
+],
+"raw": 2.786,
+"obs": 2.786,
+"se": 3.434,
+"area": 672168363.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.2164,
+0.995,
+0.284
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.648,
+"note": "",
+"printed": [
+"41. 0026. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 9760. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 0224. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "17",
+"v": [
+"Alaric",
+"Saint-Pons",
+"Béziers"
+],
+"ang": [
+"54 00 44.539",
+"73 43 31.944",
+"52 15 48.539"
+],
+"raw": 5.022,
+"obs": 5.022,
+"se": 4.568,
+"area": 899714350.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.2817,
+0.995,
+0.3493
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.454,
+"note": "",
+"printed": [
+"60. 0137. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 9172. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 0704. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "18",
+"v": [
+"Narbonne",
+"Alaric",
+"Saint-Pons"
+],
+"ang": [
+"67 26 26.797",
+"70 50 42.551",
+"41 42 55.350"
+],
+"raw": 4.698,
+"obs": 4.698,
+"se": 3.175,
+"area": 623526455.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.3469,
+0.995,
+0.4146
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.523,
+"note": "",
+"printed": [
+"74. 9340. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 7166. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 3502. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "19",
+"v": [
+"Tauch",
+"Alaric",
+"Narbonne"
+],
+"ang": [
+"49 48 35.932",
+"88 45 12.740",
+"41 26 16.285"
+],
+"raw": 4.957,
+"obs": 4.957,
+"se": 2.106,
+"area": 411948867.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.4127,
+0.995,
+0.4803
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.851,
+"note": "",
+"printed": [
+"55. 3441. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"98. 6147. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 0417. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "20",
+"v": [
+"Pic de Bugarach",
+"Tauch",
+"Alaric"
+],
+"ang": [
+"45 21 06.311",
+"92 45 00.943",
+"41 53 54.528"
+],
+"raw": 1.782,
+"obs": 1.782,
+"se": 1.717,
+"area": 334701156.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 454",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_mediterranean_chain_1832/p454.webp",
+"box": [
+[
+0.005,
+0.4784,
+0.995,
+0.546
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.065,
+"note": "",
+"printed": [
+"50. 3908. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"103. 0558. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 5538. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Les Houpies",
+"lat": 43.712382,
+"lon": 4.983193
+},
+{
+"name": "Tabouret",
+"lat": 43.360715,
+"lon": 5.072123
+},
+{
+"name": "Montagné",
+"lat": 43.976163,
+"lon": 4.766768
+},
+{
+"name": "Les Saintes-Maries",
+"lat": 43.451863,
+"lon": 4.428223
+},
+{
+"name": "Baguet",
+"lat": 43.734607,
+"lon": 4.434031
+},
+{
+"name": "Aigues-Mortes",
+"lat": 43.568752,
+"lon": 4.189879
+},
+{
+"name": "Calvisson",
+"lat": 43.781985,
+"lon": 4.183993
+},
+{
+"name": "Pic Saint-Loup",
+"lat": 43.77924,
+"lon": 3.811423
+},
+{
+"name": "Cette (Pilier Saint-Clair)",
+"lat": 43.402697,
+"lon": 3.68464
+},
+{
+"name": "Roc de Cabrières",
+"lat": 43.598181,
+"lon": 3.356903
+},
+{
+"name": "Béziers",
+"lat": 43.341984,
+"lon": 3.210263
+},
+{
+"name": "Saint-Pons",
+"lat": 43.526052,
+"lon": 2.731816
+},
+{
+"name": "Alaric",
+"lat": 43.148291,
+"lon": 2.627839
+},
+{
+"name": "Narbonne",
+"lat": 43.18551,
+"lon": 3.003778
+},
+{
+"name": "Tauch",
+"lat": 42.910753,
+"lon": 2.679482
+},
+{
+"name": "Pic de Bugarach",
+"lat": 42.864208,
+"lon": 2.378966
+}
+],
+"triangles": [
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Les Saintes-Maries",
+"Les Houpies",
+"Tabouret"
+],
+"angles_printed": [
+"48.68562 gr",
+"75.32106 gr",
+"75.99486 gr"
+],
+"corrections_printed": [
+"-1.134″",
+"-1.134″",
+"-1.134″"
+],
+"spherical_excess_printed": "15.4 centesimal seconds",
+"sides_m": {
+"Les Houpies-Tabouret": 39726.86,
+"Les Saintes-Maries-Tabouret": 53120.36,
+"Les Saintes-Maries-Les Houpies": 53346.95
+},
+"page": "p. 453"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Baguet",
+"Les Saintes-Maries",
+"Les Houpies"
+],
+"angles_printed": [
+"97.61171 gr",
+"62.33295 gr",
+"40.05643 gr"
+],
+"corrections_printed": [
+"+0.151″",
+"+0.151″",
+"+0.151″"
+],
+"spherical_excess_printed": "10.9 centesimal seconds",
+"sides_m": {
+"Les Saintes-Maries-Les Houpies": 53346.95,
+"Baguet-Les Houpies": 44309.47,
+"Baguet-Les Saintes-Maries": 31416.66
+},
+"page": "p. 453"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Baguet",
+"Les Houpies",
+"Montagné"
+],
+"angles_printed": [
+"53.57592 gr",
+"62.21203 gr",
+"84.21303 gr"
+],
+"corrections_printed": [
+"+0.594″",
+"+0.594″",
+"+0.594″"
+],
+"spherical_excess_printed": "9.8 centesimal seconds",
+"sides_m": {
+"Les Houpies-Montagné": 34083.39,
+"Baguet-Montagné": 37888.94,
+"Baguet-Les Houpies": 44309.18
+},
+"page": "p. 453"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Aigues-Mortes",
+"Baguet",
+"Les Saintes-Maries"
+],
+"angles_printed": [
+"85.64348 gr",
+"51.25440 gr",
+"63.10260 gr"
+],
+"corrections_printed": [
+"+0.756″",
+"+0.756″",
+"+0.756″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Baguet-Les Saintes-Maries": 31416.56,
+"Aigues-Mortes-Les Saintes-Maries": 23236.55,
+"Aigues-Mortes-Baguet": 26968.78
+},
+"page": "p. 453"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"Pic Saint-Loup",
+"Aigues-Mortes",
+"Baguet"
+],
+"angles_printed": [
+"35.44702 gr",
+"110.24441 gr",
+"54.30937 gr"
+],
+"corrections_printed": [
+"+0.043″",
+"+0.043″",
+"+0.043″"
+],
+"spherical_excess_printed": "8.0 centesimal seconds",
+"sides_m": {
+"Aigues-Mortes-Baguet": 26968.78,
+"Pic Saint-Loup-Baguet": 50372.61,
+"Pic Saint-Loup-Aigues-Mortes": 38443.0
+},
+"page": "p. 453"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"Calvisson",
+"Aigues-Mortes",
+"Baguet"
+],
+"angles_printed": [
+"82.54028 gr",
+"53.29133 gr",
+"64.16876 gr"
+],
+"corrections_printed": [
+"+0.292″",
+"+0.292″",
+"+0.292″"
+],
+"spherical_excess_printed": "3.7 centesimal seconds",
+"sides_m": {
+"Aigues-Mortes-Baguet": 26968.78,
+"Calvisson-Baguet": 20807.41,
+"Calvisson-Aigues-Mortes": 23694.23
+},
+"page": "p. 453"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Pic Saint-Loup",
+"Aigues-Mortes",
+"Calvisson"
+],
+"angles_printed": [
+"42.27358 gr",
+"56.95394 gr",
+"100.77304 gr"
+],
+"corrections_printed": [
+"-0.227″",
+"-0.227″",
+"-0.227″"
+],
+"spherical_excess_printed": "5.6 centesimal seconds",
+"sides_m": {
+"Aigues-Mortes-Calvisson": 23694.23,
+"Pic Saint-Loup-Calvisson": 29987.17,
+"Pic Saint-Loup-Aigues-Mortes": 38443.44
+},
+"page": "p. 453"
+},
+{
+"no": "13",
+"section": "",
+"vertices": [
+"Cette (Pilier Saint-Clair)",
+"Pic Saint-Loup",
+"Aigues-Mortes"
+],
+"angles_printed": [
+"57.58081 gr",
+"73.84341 gr",
+"68.57697 gr"
+],
+"corrections_printed": [
+"+0.097″",
+"+0.097″",
+"+0.097″"
+],
+"spherical_excess_printed": "11.9 centesimal seconds",
+"sides_m": {
+"Pic Saint-Loup-Aigues-Mortes": 38443.22,
+"Cette (Pilier Saint-Clair)-Aigues-Mortes": 44833.69,
+"Cette (Pilier Saint-Clair)-Pic Saint-Loup": 43066.38
+},
+"page": "p. 453"
+},
+{
+"no": "14",
+"section": "",
+"vertices": [
+"Roc de Cabrières",
+"Cette (Pilier Saint-Clair)",
+"Pic Saint-Loup"
+],
+"angles_printed": [
+"75.71958 gr",
+"71.39857 gr",
+"52.88289 gr"
+],
+"corrections_printed": [
+"-1.102″",
+"-1.102″",
+"-1.102″"
+],
+"spherical_excess_printed": "10.4 centesimal seconds",
+"sides_m": {
+"Cette (Pilier Saint-Clair)-Pic Saint-Loup": 43066.36,
+"Roc de Cabrières-Pic Saint-Loup": 41795.84,
+"Roc de Cabrières-Cette (Pilier Saint-Clair)": 34261.61
+},
+"page": "p. 453"
+},
+{
+"no": "15",
+"section": "",
+"vertices": [
+"Béziers",
+"Roc de Cabrières",
+"Cette (Pilier Saint-Clair)"
+],
+"angles_printed": [
+"63.67589 gr",
+"81.61703 gr",
+"54.70788 gr"
+],
+"corrections_printed": [
+"+0.356″",
+"+0.356″",
+"+0.356″"
+],
+"spherical_excess_printed": "8.0 centesimal seconds",
+"sides_m": {
+"Roc de Cabrières-Cette (Pilier Saint-Clair)": 34261.61,
+"Béziers-Cette (Pilier Saint-Clair)": 39025.17,
+"Béziers-Roc de Cabrières": 30834.91
+},
+"page": "p. 454"
+},
+{
+"no": "16",
+"section": "",
+"vertices": [
+"Saint-Pons",
+"Béziers",
+"Roc de Cabrières"
+],
+"angles_printed": [
+"41.00263 gr",
+"93.97602 gr",
+"65.02241 gr"
+],
+"corrections_printed": [
+"+0.216″",
+"+0.216″",
+"+0.216″"
+],
+"spherical_excess_printed": "10.6 centesimal seconds",
+"sides_m": {
+"Béziers-Roc de Cabrières": 30834.91,
+"Saint-Pons-Roc de Cabrières": 51123.36,
+"Saint-Pons-Béziers": 43795.02
+},
+"page": "p. 454"
+},
+{
+"no": "17",
+"section": "",
+"vertices": [
+"Alaric",
+"Saint-Pons",
+"Béziers"
+],
+"angles_printed": [
+"60.01370 gr",
+"81.91722 gr",
+"58.07049 gr"
+],
+"corrections_printed": [
+"-0.151″",
+"-0.151″",
+"-0.151″"
+],
+"spherical_excess_printed": "14.1 centesimal seconds",
+"sides_m": {
+"Saint-Pons-Béziers": 43795.02,
+"Alaric-Béziers": 51956.52,
+"Alaric-Saint-Pons": 42803.95
+},
+"page": "p. 454"
+},
+{
+"no": "18",
+"section": "",
+"vertices": [
+"Narbonne",
+"Alaric",
+"Saint-Pons"
+],
+"angles_printed": [
+"74.93404 gr",
+"78.71668 gr",
+"46.35026 gr"
+],
+"corrections_printed": [
+"-0.508″",
+"-0.508″",
+"-0.508″"
+],
+"spherical_excess_printed": "9.8 centesimal seconds",
+"sides_m": {
+"Alaric-Saint-Pons": 42803.95,
+"Narbonne-Saint-Pons": 43784.37,
+"Narbonne-Alaric": 30842.91
+},
+"page": "p. 454"
+},
+{
+"no": "19",
+"section": "",
+"vertices": [
+"Tauch",
+"Alaric",
+"Narbonne"
+],
+"angles_printed": [
+"55.34413 gr",
+"98.61475 gr",
+"46.04177 gr"
+],
+"corrections_printed": [
+"-0.950″",
+"-0.950″",
+"-0.950″"
+],
+"spherical_excess_printed": "6.5 centesimal seconds",
+"sides_m": {
+"Alaric-Narbonne": 30842.91,
+"Tauch-Narbonne": 40365.85,
+"Tauch-Alaric": 26720.49
+},
+"page": "p. 454"
+},
+{
+"no": "20",
+"section": "",
+"vertices": [
+"Pic de Bugarach",
+"Tauch",
+"Alaric"
+],
+"angles_printed": [
+"50.39083 gr",
+"103.05584 gr",
+"46.55386 gr"
+],
+"corrections_printed": [
+"-0.022″",
+"-0.022″",
+"-0.022″"
+],
+"spherical_excess_printed": "5.3 centesimal seconds",
+"sides_m": {
+"Tauch-Alaric": 26720.49,
+"Pic de Bugarach-Alaric": 37515.46,
+"Pic de Bugarach-Tauch": 25082.11
+},
+"page": "p. 454"
+}
+]
+},
+"bases": []
+}

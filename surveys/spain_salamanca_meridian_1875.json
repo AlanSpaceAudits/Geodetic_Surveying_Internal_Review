@@ -1,0 +1,5693 @@
+{
+"id": "spain_salamanca_meridian_1875",
+"title": "Spain, chain of the meridian of Salamanca",
+"years": "1860 to 1872 (published 1875)",
+"region": "Spain, from the Bay of Biscay to the Strait of Gibraltar, 36.1 to 43.7 N",
+"summary": "The first-order chain along the meridian of Salamanca. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Alcornocosa",
+"Asperillo",
+"Cejo"
+],
+"ang": [
+"88 56 15.240",
+"39 27 23.564",
+"51 36 25.043"
+],
+"raw": 3.847,
+"obs": 3.847,
+"se": 4.402,
+"area": 865966769.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21 (Alcornocosa)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p21.webp",
+"box": [
+[
+0.12,
+0.6963,
+0.6091,
+0.712
+],
+[
+0.12,
+0.7147,
+0.6091,
+0.7305
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Asperillo 274 21 27.402, Cejo 185 25 12.162",
+"Alcornocosa 48 3 33.687, Cejo 87 30 57.251",
+"Alcornocosa 250 47 52.310, Asperillo 199 11 27.267"
+],
+"more": [
+[
+"Asperillo, p. 26",
+"spain_salamanca_meridian_1875/v2p26.webp",
+[
+[
+0.12,
+0.6279,
+0.6912,
+0.6435
+],
+[
+0.12,
+0.646,
+0.6912,
+0.6617
+]
+],
+"Marked: the measured directions from Asperillo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+],
+[
+"Cejo, p. 126",
+"spain_salamanca_meridian_1875/v1p126.webp",
+[
+[
+0.0693,
+0.7167,
+0.9105,
+0.7341
+],
+[
+0.0693,
+0.7325,
+0.9105,
+0.7499
+]
+],
+"Marked: the measured directions from Cejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 126."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Asperillo",
+"Cejo",
+"Regatero"
+],
+"ang": [
+"46 1 50.046",
+"34 55 24.664",
+"99 2 47.939"
+],
+"raw": 2.649,
+"obs": 2.649,
+"se": 3.684,
+"area": 724799980.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26 (Asperillo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p26.webp",
+"box": [
+[
+0.12,
+0.646,
+0.6912,
+0.6617
+],
+[
+0.12,
+0.6642,
+0.6912,
+0.6798
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cejo 87 30 57.251, Regatero 133 32 47.297",
+"Asperillo 199 11 27.267, Regatero 164 16 2.603",
+"Asperillo 260 57 12.061, Cejo 0 0 0.000"
+],
+"more": [
+[
+"Cejo, p. 126",
+"spain_salamanca_meridian_1875/v1p126.webp",
+[
+[
+0.0693,
+0.7009,
+0.9105,
+0.7183
+],
+[
+0.0693,
+0.7167,
+0.9105,
+0.7341
+]
+],
+"Marked: the measured directions from Cejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 126."
+],
+[
+"Regatero, p. 133",
+"spain_salamanca_meridian_1875/v1p133.webp",
+[
+[
+0.2185,
+0.7101,
+0.8487,
+0.7278
+],
+[
+0.2185,
+0.7583,
+0.8487,
+0.776
+]
+],
+"Marked: the measured directions from Regatero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Reales",
+"Torrecilla",
+"Pinar"
+],
+"ang": [
+"73 9 32.303",
+"62 57 55.885",
+"43 52 34.608"
+],
+"raw": 2.796,
+"obs": 2.796,
+"se": 2.539,
+"area": 499558388.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p29.webp",
+"box": [
+[
+0.12,
+0.5039,
+0.646,
+0.5197
+],
+[
+0.12,
+0.5224,
+0.646,
+0.5381
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrecilla 185 10 47.378, Pinar 112 1 15.075",
+"Reales 173 51 44.947, Pinar 236 49 40.832",
+"Reales 43 52 34.608, Torrecilla 0 0 0.000"
+],
+"more": [
+[
+"Torrecilla, p. 32",
+"spain_salamanca_meridian_1875/v2p32.webp",
+[
+[
+0.12,
+0.4901,
+0.7384,
+0.5057
+],
+[
+0.12,
+0.5265,
+0.7384,
+0.5422
+]
+],
+"Marked: the measured directions from Torrecilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 32."
+],
+[
+"Pinar, pp. 148-149",
+"spain_salamanca_meridian_1875/v1p148_149.webp",
+[
+[
+0.1741,
+0.4425,
+0.8691,
+0.4602
+],
+[
+0.1741,
+0.4586,
+0.8691,
+0.4763
+]
+],
+"Marked: the measured directions from Pinar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 148-149."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Reales",
+"Torrecilla",
+"Aljibe"
+],
+"ang": [
+"126 59 4.174",
+"29 47 45.143",
+"23 13 12.229"
+],
+"raw": 1.546,
+"obs": 1.546,
+"se": 2.079,
+"area": 408997461.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p29.webp",
+"box": [
+[
+0.12,
+0.4855,
+0.646,
+0.5012
+],
+[
+0.12,
+0.5224,
+0.646,
+0.5381
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrecilla 185 10 47.378, Aljibe 58 11 43.204",
+"Reales 173 51 44.947, Aljibe 203 39 30.090",
+"Reales 64 11 12.149, Torrecilla 40 57 59.920"
+],
+"more": [
+[
+"Torrecilla, p. 32",
+"spain_salamanca_meridian_1875/v2p32.webp",
+[
+[
+0.12,
+0.4901,
+0.7384,
+0.5057
+],
+[
+0.12,
+0.5083,
+0.7384,
+0.524
+]
+],
+"Marked: the measured directions from Torrecilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 32."
+],
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5813,
+0.7641,
+0.5987
+],
+[
+0.1108,
+0.5971,
+0.7641,
+0.6145
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Reales",
+"Pinar",
+"Aljibe"
+],
+"ang": [
+"53 49 31.871",
+"61 59 16.944",
+"64 11 12.149"
+],
+"raw": 0.964,
+"obs": 0.964,
+"se": 2.697,
+"area": 530545356.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p29.webp",
+"box": [
+[
+0.12,
+0.4855,
+0.646,
+0.5012
+],
+[
+0.12,
+0.5039,
+0.646,
+0.5197
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pinar 112 1 15.075, Aljibe 58 11 43.204",
+"Reales 43 52 34.608, Aljibe 105 51 51.552",
+"Reales 64 11 12.149, Pinar 0 0 0.000"
+],
+"more": [
+[
+"Pinar, pp. 148-149",
+"spain_salamanca_meridian_1875/v1p148_149.webp",
+[
+[
+0.1741,
+0.4586,
+0.8691,
+0.4763
+],
+[
+0.1741,
+0.4907,
+0.8691,
+0.5084
+]
+],
+"Marked: the measured directions from Pinar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 148-149."
+],
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5656,
+0.7641,
+0.5829
+],
+[
+0.1108,
+0.5971,
+0.7641,
+0.6145
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Reales",
+"Aljibe",
+"Veger"
+],
+"ang": [
+"25 2 42.709",
+"134 25 0.362",
+"20 32 20.116"
+],
+"raw": 3.187,
+"obs": 3.187,
+"se": 2.828,
+"area": 556260670.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p29.webp",
+"box": [
+[
+0.12,
+0.467,
+0.646,
+0.4827
+],
+[
+0.12,
+0.4855,
+0.646,
+0.5012
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aljibe 58 11 43.204, Veger 33 9 0.495",
+"Reales 64 11 12.149, Veger 198 36 12.511",
+"Reales 110 51 13.429, Aljibe 90 18 53.313"
+],
+"more": [
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5971,
+0.7641,
+0.6145
+],
+[
+0.1108,
+0.6287,
+0.7641,
+0.646
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.2007,
+0.9657,
+0.2182
+],
+[
+0.0731,
+0.2166,
+0.9657,
+0.2341
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Reales",
+"Aljibe",
+"Luna"
+],
+"ang": [
+"58 11 43.204",
+"78 8 21.072",
+"43 39 58.317"
+],
+"raw": 2.593,
+"obs": 2.593,
+"se": 3.949,
+"area": 776774430.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29 (Reales)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_salamanca_meridian_1875/v2p29.webp",
+"box": [
+[
+0.12,
+0.4485,
+0.646,
+0.4642
+],
+[
+0.12,
+0.4855,
+0.646,
+0.5012
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aljibe 58 11 43.204, Luna 0 0 0.000",
+"Reales 64 11 12.149, Luna 142 19 33.221",
+"Reales 104 27 55.211, Aljibe 60 47 56.894"
+],
+"more": [
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5971,
+0.7641,
+0.6145
+],
+[
+0.1108,
+0.6129,
+0.7641,
+0.6302
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Luna, p. 165",
+"spain_salamanca_meridian_1875/v1p165.webp",
+[
+[
+0.1472,
+0.2078,
+0.6755,
+0.2256
+],
+[
+0.1472,
+0.2239,
+0.6755,
+0.2417
+]
+],
+"Marked: the measured directions from Luna to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 165."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Peñas",
+"Gamonal",
+"Trigueiro"
+],
+"ang": [
+"43 40 55.291",
+"72 2 30.582",
+"64 16 37.026"
+],
+"raw": 2.899,
+"obs": 2.899,
+"se": 4.262,
+"area": 838334125.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Peñas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p10.webp",
+"box": [
+[
+0.032,
+0.5536,
+0.9572,
+0.571
+],
+[
+0.032,
+0.5695,
+0.9572,
+0.5869
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gamonal 81 10 54.402, Trigueiro 37 29 59.111",
+"Peñas 120 51 36.195, Trigueiro 192 54 6.777",
+"Peñas 188 48 44.928, Gamonal 124 32 7.902"
+],
+"more": [
+[
+"Gamonal, p. 16",
+"spain_salamanca_meridian_1875/v1p16.webp",
+[
+[
+0.084,
+0.5866,
+0.853,
+0.6041
+],
+[
+0.084,
+0.6184,
+0.853,
+0.6359
+]
+],
+"Marked: the measured directions from Gamonal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 16."
+],
+[
+"Trigueiro, p. 19",
+"spain_salamanca_meridian_1875/v1p19.webp",
+[
+[
+0.1983,
+0.5653,
+0.9709,
+0.5827
+],
+[
+0.1983,
+0.5811,
+0.9709,
+0.5985
+]
+],
+"Marked: the measured directions from Trigueiro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Gamonal",
+"Trigueiro",
+"Braña-Caballo"
+],
+"ang": [
+"53 38 18.060",
+"60 43 2.489",
+"65 38 44.088"
+],
+"raw": 4.637,
+"obs": 4.637,
+"se": 2.647,
+"area": 520813910.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Gamonal)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p16.webp",
+"box": [
+[
+0.084,
+0.6184,
+0.853,
+0.6359
+],
+[
+0.084,
+0.6502,
+0.853,
+0.6676
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Trigueiro 192 54 6.777, Braña-Caballo 246 32 24.837",
+"Gamonal 124 32 7.902, Braña-Caballo 63 49 5.413",
+"Gamonal 0 0 0.000, Trigueiro 65 38 44.088"
+],
+"more": [
+[
+"Trigueiro, p. 19",
+"spain_salamanca_meridian_1875/v1p19.webp",
+[
+[
+0.1983,
+0.5495,
+0.9709,
+0.5669
+],
+[
+0.1983,
+0.5653,
+0.9709,
+0.5827
+]
+],
+"Marked: the measured directions from Trigueiro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+],
+[
+"Braña-Caballo, p. 26",
+"spain_salamanca_meridian_1875/v1p26.webp",
+[
+[
+0.0629,
+0.5631,
+0.8015,
+0.5807
+],
+[
+0.0629,
+0.5791,
+0.8015,
+0.5968
+]
+],
+"Marked: the measured directions from Braña-Caballo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Gamonal",
+"Braña-Caballo",
+"Mampodre"
+],
+"ang": [
+"25 46 39.462",
+"129 46 12.795",
+"24 27 5.486"
+],
+"raw": -2.257,
+"obs": -2.257,
+"se": 2.543,
+"area": 500354734.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Gamonal)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p16.webp",
+"box": [
+[
+0.084,
+0.6343,
+0.853,
+0.6517
+],
+[
+0.084,
+0.6502,
+0.853,
+0.6676
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Braña-Caballo 246 32 24.837, Mampodre 220 45 45.375",
+"Gamonal 0 0 0.000, Mampodre 129 46 12.795",
+"Gamonal 98 23 19.403, Braña-Caballo 73 56 13.917"
+],
+"more": [
+[
+"Braña-Caballo, p. 26",
+"spain_salamanca_meridian_1875/v1p26.webp",
+[
+[
+0.0629,
+0.5631,
+0.8015,
+0.5807
+],
+[
+0.0629,
+0.5952,
+0.8015,
+0.6129
+]
+],
+"Marked: the measured directions from Braña-Caballo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+],
+[
+"Mampodre, p. 34",
+"spain_salamanca_meridian_1875/v1p34.webp",
+[
+[
+0.0917,
+0.6092,
+0.9272,
+0.627
+],
+[
+0.0917,
+0.6253,
+0.9272,
+0.6431
+]
+],
+"Marked: the measured directions from Mampodre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Trigueiro",
+"Braña-Caballo",
+"Mampodre"
+],
+"ang": [
+"63 49 5.413",
+"64 7 28.707",
+"52 3 26.763"
+],
+"raw": 0.883,
+"obs": 0.883,
+"se": 2.749,
+"area": 540724886.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19 (Trigueiro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p19.webp",
+"box": [
+[
+0.1983,
+0.5337,
+0.9709,
+0.5511
+],
+[
+0.1983,
+0.5495,
+0.9709,
+0.5669
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Braña-Caballo 63 49 5.413, Mampodre 0 0 0.000",
+"Trigueiro 65 38 44.088, Mampodre 129 46 12.795",
+"Trigueiro 125 59 40.680, Braña-Caballo 73 56 13.917"
+],
+"more": [
+[
+"Braña-Caballo, p. 26",
+"spain_salamanca_meridian_1875/v1p26.webp",
+[
+[
+0.0629,
+0.5791,
+0.8015,
+0.5968
+],
+[
+0.0629,
+0.5952,
+0.8015,
+0.6129
+]
+],
+"Marked: the measured directions from Braña-Caballo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 26."
+],
+[
+"Mampodre, p. 34",
+"spain_salamanca_meridian_1875/v1p34.webp",
+[
+[
+0.0917,
+0.6092,
+0.9272,
+0.627
+],
+[
+0.0917,
+0.6415,
+0.9272,
+0.6592
+]
+],
+"Marked: the measured directions from Mampodre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Braña-Caballo",
+"Mampodre",
+"Vegas"
+],
+"ang": [
+"59 52 2.248",
+"67 50 41.242",
+"52 17 20.041"
+],
+"raw": 3.531,
+"obs": 3.531,
+"se": 3.519,
+"area": 692176135.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26 (Braña-Caballo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p26.webp",
+"box": [
+[
+0.0629,
+0.5952,
+0.8015,
+0.6129
+],
+[
+0.0629,
+0.6274,
+0.8015,
+0.645
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mampodre 129 46 12.795, Vegas 189 38 15.043",
+"Braña-Caballo 73 56 13.917, Vegas 6 5 32.675",
+"Braña-Caballo 140 4 6.528, Mampodre 192 21 26.569"
+],
+"more": [
+[
+"Mampodre, p. 34",
+"spain_salamanca_meridian_1875/v1p34.webp",
+[
+[
+0.0917,
+0.5931,
+0.9272,
+0.6108
+],
+[
+0.0917,
+0.6092,
+0.9272,
+0.627
+]
+],
+"Marked: the measured directions from Mampodre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+],
+[
+"Vegas, p. 36",
+"spain_salamanca_meridian_1875/v1p36.webp",
+[
+[
+0.0407,
+0.8436,
+0.9005,
+0.8616
+],
+[
+0.0407,
+0.86,
+0.9005,
+0.878
+]
+],
+"Marked: the measured directions from Vegas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 36."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Braña-Caballo",
+"Vegas",
+"Velilla"
+],
+"ang": [
+"46 33 37.803",
+"72 10 47.923",
+"61 15 36.390"
+],
+"raw": 2.116,
+"obs": 2.116,
+"se": 3.756,
+"area": 738894797.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26 (Braña-Caballo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p26.webp",
+"box": [
+[
+0.0629,
+0.6274,
+0.8015,
+0.645
+],
+[
+0.0629,
+0.6595,
+0.8015,
+0.6772
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Vegas 189 38 15.043, Velilla 236 11 52.846",
+"Braña-Caballo 140 4 6.528, Velilla 67 53 18.605",
+"Braña-Caballo 298 44 23.610, Vegas 0 0 0.000"
+],
+"more": [
+[
+"Vegas, p. 36",
+"spain_salamanca_meridian_1875/v1p36.webp",
+[
+[
+0.0407,
+0.8272,
+0.9005,
+0.8453
+],
+[
+0.0407,
+0.8436,
+0.9005,
+0.8616
+]
+],
+"Marked: the measured directions from Vegas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 36."
+],
+[
+"Velilla, p. 39",
+"spain_salamanca_meridian_1875/v1p39.webp",
+[
+[
+0.1267,
+0.7702,
+0.7259,
+0.7876
+],
+[
+0.1267,
+0.8334,
+0.7259,
+0.8508
+]
+],
+"Marked: the measured directions from Velilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Vegas",
+"Velilla",
+"Matadeon"
+],
+"ang": [
+"67 53 18.605",
+"59 57 59.285",
+"52 8 46.052"
+],
+"raw": 3.942,
+"obs": 3.942,
+"se": 3.321,
+"area": 653361449.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 36 (Vegas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p36.webp",
+"box": [
+[
+0.0407,
+0.8109,
+0.9005,
+0.8289
+],
+[
+0.0407,
+0.8272,
+0.9005,
+0.8453
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Velilla 67 53 18.605, Matadeon 0 0 0.000",
+"Vegas 0 0 0.000, Matadeon 59 57 59.285",
+"Vegas 184 7 2.568, Velilla 131 58 16.516"
+],
+"more": [
+[
+"Velilla, p. 39",
+"spain_salamanca_meridian_1875/v1p39.webp",
+[
+[
+0.1267,
+0.7702,
+0.7259,
+0.7876
+],
+[
+0.1267,
+0.786,
+0.7259,
+0.8034
+]
+],
+"Marked: the measured directions from Velilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"Matadeon, p. 42",
+"spain_salamanca_meridian_1875/v1p42.webp",
+[
+[
+0.3163,
+0.8072,
+0.9147,
+0.825
+],
+[
+0.3163,
+0.8233,
+0.9147,
+0.8411
+]
+],
+"Marked: the measured directions from Matadeon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 42."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Velilla",
+"Matadeon",
+"Casas-Viejas"
+],
+"ang": [
+"66 47 29.431",
+"58 27 55.781",
+"54 44 37.980"
+],
+"raw": 3.192,
+"obs": 3.192,
+"se": 4.316,
+"area": 849067680.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 39 (Velilla)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p39.webp",
+"box": [
+[
+0.1267,
+0.786,
+0.7259,
+0.8034
+],
+[
+0.1267,
+0.8018,
+0.7259,
+0.8192
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Matadeon 59 57 59.285, Casas-Viejas 126 45 28.716",
+"Velilla 131 58 16.516, Casas-Viejas 73 30 20.735",
+"Velilla 188 54 26.450, Matadeon 243 39 4.430"
+],
+"more": [
+[
+"Matadeon, p. 42",
+"spain_salamanca_meridian_1875/v1p42.webp",
+[
+[
+0.3163,
+0.791,
+0.9147,
+0.8088
+],
+[
+0.3163,
+0.8072,
+0.9147,
+0.825
+]
+],
+"Marked: the measured directions from Matadeon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 42."
+],
+[
+"Casas-Viejas, p. 46",
+"spain_salamanca_meridian_1875/v1p46.webp",
+[
+[
+0.3304,
+0.5866,
+0.864,
+0.6037
+],
+[
+0.3304,
+0.6022,
+0.864,
+0.6193
+]
+],
+"Marked: the measured directions from Casas-Viejas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 46."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Matadeon",
+"Casas-Viejas",
+"San Vicente"
+],
+"ang": [
+"73 30 20.735",
+"41 2 46.779",
+"65 26 55.960"
+],
+"raw": 3.474,
+"obs": 3.474,
+"se": 3.943,
+"area": 775669082.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42 (Matadeon)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p42.webp",
+"box": [
+[
+0.3163,
+0.7748,
+0.9147,
+0.7926
+],
+[
+0.3163,
+0.791,
+0.9147,
+0.8088
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Casas-Viejas 73 30 20.735, San Vicente 0 0 0.000",
+"Matadeon 243 39 4.430, San Vicente 284 41 51.209",
+"Matadeon 0 0 0.000, Casas-Viejas 294 33 4.040"
+],
+"more": [
+[
+"Casas-Viejas, p. 46",
+"spain_salamanca_meridian_1875/v1p46.webp",
+[
+[
+0.3304,
+0.6022,
+0.864,
+0.6193
+],
+[
+0.3304,
+0.6178,
+0.864,
+0.6349
+]
+],
+"Marked: the measured directions from Casas-Viejas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 46."
+],
+[
+"San Vicente, p. 49",
+"spain_salamanca_meridian_1875/v1p49.webp",
+[
+[
+0.2218,
+0.1468,
+0.6927,
+0.165
+],
+[
+0.2218,
+0.2296,
+0.6927,
+0.2479
+]
+],
+"Marked: the measured directions from San Vicente to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 49."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Casas-Viejas",
+"San Vicente",
+"Campanario"
+],
+"ang": [
+"75 18 8.791",
+"48 38 55.878",
+"56 2 59.256"
+],
+"raw": 3.925,
+"obs": 3.925,
+"se": 5.545,
+"area": 1090756781.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46 (Casas-Viejas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p46.webp",
+"box": [
+[
+0.3304,
+0.5397,
+0.864,
+0.5569
+],
+[
+0.3304,
+0.6178,
+0.864,
+0.6349
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"San Vicente 284 41 51.209, Campanario 0 0 0.000",
+"Casas-Viejas 294 33 4.040, Campanario 245 54 8.162",
+"Casas-Viejas 200 32 47.489, San Vicente 256 35 46.745"
+],
+"more": [
+[
+"San Vicente, p. 49",
+"spain_salamanca_meridian_1875/v1p49.webp",
+[
+[
+0.2218,
+0.2131,
+0.6927,
+0.2313
+],
+[
+0.2218,
+0.2296,
+0.6927,
+0.2479
+]
+],
+"Marked: the measured directions from San Vicente to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 49."
+],
+[
+"Campanario, p. 51",
+"spain_salamanca_meridian_1875/v1p51.webp",
+[
+[
+0.153,
+0.4355,
+0.8779,
+0.4529
+],
+[
+0.153,
+0.4513,
+0.8779,
+0.4688
+]
+],
+"Marked: the measured directions from Campanario to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"San Vicente",
+"Campanario",
+"Fuentes"
+],
+"ang": [
+"57 38 50.179",
+"47 29 34.731",
+"74 51 43.206"
+],
+"raw": 8.116,
+"obs": 8.116,
+"se": 5.559,
+"area": 1093528784.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 49 (San Vicente)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p49.webp",
+"box": [
+[
+0.2218,
+0.1965,
+0.6927,
+0.2147
+],
+[
+0.2218,
+0.2131,
+0.6927,
+0.2313
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Campanario 245 54 8.162, Fuentes 188 15 17.983",
+"San Vicente 256 35 46.745, Fuentes 304 5 21.476",
+"San Vicente 188 6 43.507, Campanario 113 15 0.301"
+],
+"more": [
+[
+"Campanario, p. 51",
+"spain_salamanca_meridian_1875/v1p51.webp",
+[
+[
+0.153,
+0.4513,
+0.8779,
+0.4688
+],
+[
+0.153,
+0.4672,
+0.8779,
+0.4846
+]
+],
+"Marked: the measured directions from Campanario to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 51."
+],
+[
+"Fuentes, p. 53",
+"spain_salamanca_meridian_1875/v1p53.webp",
+[
+[
+0.1439,
+0.8681,
+0.7112,
+0.8854
+],
+[
+0.1439,
+0.8839,
+0.7112,
+0.9012
+]
+],
+"Marked: the measured directions from Fuentes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 53."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Campanario",
+"Fuentes",
+"Teso-Santo"
+],
+"ang": [
+"55 54 38.524",
+"75 2 24.394",
+"49 3 1.217"
+],
+"raw": 4.135,
+"obs": 4.135,
+"se": 6.989,
+"area": 1374845152.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51 (Campanario)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p51.webp",
+"box": [
+[
+0.153,
+0.3879,
+0.8779,
+0.4054
+],
+[
+0.153,
+0.4672,
+0.8779,
+0.4846
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Fuentes 304 5 21.476, Teso-Santo 0 0 0.000",
+"Campanario 113 15 0.301, Teso-Santo 38 12 35.907",
+"Campanario 147 0 26.576, Fuentes 196 3 27.793"
+],
+"more": [
+[
+"Fuentes, p. 53",
+"spain_salamanca_meridian_1875/v1p53.webp",
+[
+[
+0.1439,
+0.8524,
+0.7112,
+0.8697
+],
+[
+0.1439,
+0.8681,
+0.7112,
+0.8854
+]
+],
+"Marked: the measured directions from Fuentes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 53."
+],
+[
+"Teso-Santo, p. 56",
+"spain_salamanca_meridian_1875/v1p56.webp",
+[
+[
+0.0181,
+0.1663,
+0.8569,
+0.1835
+],
+[
+0.0181,
+0.182,
+0.8569,
+0.1992
+]
+],
+"Marked: the measured directions from Teso-Santo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 56."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Fuentes",
+"Teso-Santo",
+"Castillejo"
+],
+"ang": [
+"38 12 35.907",
+"62 0 0.459",
+"79 47 27.901"
+],
+"raw": 4.267,
+"obs": 4.267,
+"se": 4.4,
+"area": 865650953.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 53 (Fuentes)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p53.webp",
+"box": [
+[
+0.1439,
+0.8366,
+0.7112,
+0.8539
+],
+[
+0.1439,
+0.8524,
+0.7112,
+0.8697
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Teso-Santo 38 12 35.907, Castillejo 0 0 0.000",
+"Fuentes 196 3 27.793, Castillejo 258 3 28.252",
+"Fuentes 79 47 27.901, Teso-Santo 0 0 0.000"
+],
+"more": [
+[
+"Teso-Santo, p. 56",
+"spain_salamanca_meridian_1875/v1p56.webp",
+[
+[
+0.0181,
+0.182,
+0.8569,
+0.1992
+],
+[
+0.0181,
+0.1976,
+0.8569,
+0.2148
+]
+],
+"Marked: the measured directions from Teso-Santo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 56."
+],
+[
+"Castillejo, p. 58",
+"spain_salamanca_meridian_1875/v1p58.webp",
+[
+[
+0.2675,
+0.1496,
+0.7652,
+0.1667
+],
+[
+0.2675,
+0.1652,
+0.7652,
+0.1823
+]
+],
+"Marked: the measured directions from Castillejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Teso-Santo",
+"Castillejo",
+"Corral"
+],
+"ang": [
+"52 3 5.927",
+"86 5 46.523",
+"41 51 9.876"
+],
+"raw": 2.326,
+"obs": 2.326,
+"se": 3.695,
+"area": 726845518.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 56 (Teso-Santo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p56.webp",
+"box": [
+[
+0.0181,
+0.1976,
+0.8569,
+0.2148
+],
+[
+0.0181,
+0.2132,
+0.8569,
+0.2304
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Castillejo 258 3 28.252, Corral 310 6 34.179",
+"Teso-Santo 0 0 0.000, Corral 273 54 13.477",
+"Teso-Santo 205 30 3.960, Castillejo 247 21 13.836"
+],
+"more": [
+[
+"Castillejo, p. 58",
+"spain_salamanca_meridian_1875/v1p58.webp",
+[
+[
+0.2675,
+0.1496,
+0.7652,
+0.1667
+],
+[
+0.2675,
+0.1963,
+0.7652,
+0.2134
+]
+],
+"Marked: the measured directions from Castillejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 58."
+],
+[
+"Corral, p. 64",
+"spain_salamanca_meridian_1875/v1p64.webp",
+[
+[
+0.0825,
+0.6226,
+0.9071,
+0.64
+],
+[
+0.0825,
+0.6385,
+0.9071,
+0.6559
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 64."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Teso-Santo",
+"Corral",
+"Diego-Gomez"
+],
+"ang": [
+"49 53 25.821",
+"45 23 56.729",
+"84 42 42.619"
+],
+"raw": 5.169,
+"obs": 5.169,
+"se": 3.83,
+"area": 753458331.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 56 (Teso-Santo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p56.webp",
+"box": [
+[
+0.0181,
+0.1507,
+0.8569,
+0.1679
+],
+[
+0.0181,
+0.2132,
+0.8569,
+0.2304
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 310 6 34.179, Diego-Gomez 0 0 0.000",
+"Teso-Santo 205 30 3.960, Diego-Gomez 160 6 7.231",
+"Teso-Santo 0 0 0.000, Corral 84 42 42.619"
+],
+"more": [
+[
+"Corral, p. 64",
+"spain_salamanca_meridian_1875/v1p64.webp",
+[
+[
+0.0825,
+0.6068,
+0.9071,
+0.6242
+],
+[
+0.0825,
+0.6226,
+0.9071,
+0.64
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 64."
+],
+[
+"Diego-Gomez, p. 67",
+"spain_salamanca_meridian_1875/v1p67.webp",
+[
+[
+0.217,
+0.3526,
+0.9598,
+0.3704
+],
+[
+0.217,
+0.3688,
+0.9598,
+0.3866
+]
+],
+"Marked: the measured directions from Diego-Gomez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 67."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"Corral",
+"Diego-Gomez",
+"Francia"
+],
+"ang": [
+"53 27 24.538",
+"82 44 23.656",
+"43 48 17.328"
+],
+"raw": 5.522,
+"obs": 5.522,
+"se": 4.757,
+"area": 935883195.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 64 (Corral)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p64.webp",
+"box": [
+[
+0.0825,
+0.5909,
+0.9071,
+0.6083
+],
+[
+0.0825,
+0.6068,
+0.9071,
+0.6242
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Diego-Gomez 160 6 7.231, Francia 106 38 42.693",
+"Corral 84 42 42.619, Francia 167 27 6.275",
+"Corral 242 48 17.468, Diego-Gomez 199 0 0.140"
+],
+"more": [
+[
+"Diego-Gomez, p. 67",
+"spain_salamanca_meridian_1875/v1p67.webp",
+[
+[
+0.217,
+0.3688,
+0.9598,
+0.3866
+],
+[
+0.217,
+0.4012,
+0.9598,
+0.419
+]
+],
+"Marked: the measured directions from Diego-Gomez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 67."
+],
+[
+"Francia, p. 72",
+"spain_salamanca_meridian_1875/v1p72.webp",
+[
+[
+0.1698,
+0.6411,
+0.9735,
+0.6586
+],
+[
+0.1698,
+0.657,
+0.9735,
+0.6745
+]
+],
+"Marked: the measured directions from Francia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 72."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"Corral",
+"Francia",
+"Calvitero"
+],
+"ang": [
+"43 55 22.695",
+"69 48 15.965",
+"66 16 26.333"
+],
+"raw": 4.993,
+"obs": 4.993,
+"se": 6.036,
+"area": 1187406910.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 64 (Corral)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p64.webp",
+"box": [
+[
+0.0825,
+0.5751,
+0.9071,
+0.5925
+],
+[
+0.0825,
+0.5909,
+0.9071,
+0.6083
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Francia 106 38 42.693, Calvitero 62 43 19.998",
+"Corral 242 48 17.468, Calvitero 312 36 33.433",
+"Corral 66 16 26.333, Francia 0 0 0.000"
+],
+"more": [
+[
+"Francia, p. 72",
+"spain_salamanca_meridian_1875/v1p72.webp",
+[
+[
+0.1698,
+0.657,
+0.9735,
+0.6745
+],
+[
+0.1698,
+0.6889,
+0.9735,
+0.7064
+]
+],
+"Marked: the measured directions from Francia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 72."
+],
+[
+"Calvitero, p. 75",
+"spain_salamanca_meridian_1875/v1p75.webp",
+[
+[
+0.2263,
+0.1497,
+0.689,
+0.1676
+],
+[
+0.2263,
+0.1659,
+0.689,
+0.1837
+]
+],
+"Marked: the measured directions from Calvitero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 75."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Francia",
+"Calvitero",
+"Santa Bárbara"
+],
+"ang": [
+"47 23 26.567",
+"81 52 16.571",
+"50 44 19.581"
+],
+"raw": 2.719,
+"obs": 2.719,
+"se": 4.586,
+"area": 902099264.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 72 (Francia)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p72.webp",
+"box": [
+[
+0.1698,
+0.5773,
+0.9735,
+0.5948
+],
+[
+0.1698,
+0.6889,
+0.9735,
+0.7064
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Calvitero 312 36 33.433, Santa Bárbara 0 0 0.000",
+"Francia 0 0 0.000, Santa Bárbara 278 7 43.429",
+"Francia 169 44 46.913, Calvitero 220 29 6.494"
+],
+"more": [
+[
+"Calvitero, p. 75",
+"spain_salamanca_meridian_1875/v1p75.webp",
+[
+[
+0.2263,
+0.1497,
+0.689,
+0.1676
+],
+[
+0.2263,
+0.2145,
+0.689,
+0.2323
+]
+],
+"Marked: the measured directions from Calvitero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 75."
+],
+[
+"Santa Bárbara, p. 77",
+"spain_salamanca_meridian_1875/v1p77.webp",
+[
+[
+0.2397,
+0.4779,
+0.7233,
+0.4954
+],
+[
+0.2397,
+0.4938,
+0.7233,
+0.5113
+]
+],
+"Marked: the measured directions from Santa Bárbara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 77."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Calvitero",
+"Santa Bárbara",
+"Miravete"
+],
+"ang": [
+"41 48 6.748",
+"98 20 22.743",
+"39 51 36.417"
+],
+"raw": 5.908,
+"obs": 5.908,
+"se": 4.527,
+"area": 890639669.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 75 (Calvitero)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p75.webp",
+"box": [
+[
+0.2263,
+0.1983,
+0.689,
+0.2161
+],
+[
+0.2263,
+0.2145,
+0.689,
+0.2323
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Bárbara 278 7 43.429, Miravete 236 19 36.681",
+"Calvitero 220 29 6.494, Miravete 318 49 29.237",
+"Calvitero 0 0 0.000, Santa Bárbara 320 8 23.583"
+],
+"more": [
+[
+"Santa Bárbara, p. 77",
+"spain_salamanca_meridian_1875/v1p77.webp",
+[
+[
+0.2397,
+0.4938,
+0.7233,
+0.5113
+],
+[
+0.2397,
+0.5098,
+0.7233,
+0.5273
+]
+],
+"Marked: the measured directions from Santa Bárbara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 77."
+],
+[
+"Miravete, p. 80",
+"spain_salamanca_meridian_1875/v1p80.webp",
+[
+[
+0.2579,
+0.1489,
+0.8315,
+0.1667
+],
+[
+0.2579,
+0.2136,
+0.8315,
+0.2313
+]
+],
+"Marked: the measured directions from Miravete to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Santa Bárbara",
+"Miravete",
+"Valdegamas"
+],
+"ang": [
+"41 10 30.763",
+"78 7 54.153",
+"60 41 37.047"
+],
+"raw": 1.963,
+"obs": 1.963,
+"se": 3.515,
+"area": 691398606.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77 (Santa Bárbara)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p77.webp",
+"box": [
+[
+0.2397,
+0.4619,
+0.7233,
+0.4795
+],
+[
+0.2397,
+0.5098,
+0.7233,
+0.5273
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Miravete 318 49 29.237, Valdegamas 0 0 0.000",
+"Santa Bárbara 320 8 23.583, Valdegamas 242 0 29.430",
+"Santa Bárbara 176 33 29.618, Miravete 237 15 6.665"
+],
+"more": [
+[
+"Miravete, p. 80",
+"spain_salamanca_meridian_1875/v1p80.webp",
+[
+[
+0.2579,
+0.1974,
+0.8315,
+0.2152
+],
+[
+0.2579,
+0.2136,
+0.8315,
+0.2313
+]
+],
+"Marked: the measured directions from Miravete to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 80."
+],
+[
+"Valdegamas, p. 82",
+"spain_salamanca_meridian_1875/v1p82.webp",
+[
+[
+0.108,
+0.4768,
+0.7964,
+0.4941
+],
+[
+0.108,
+0.4925,
+0.7964,
+0.5098
+]
+],
+"Marked: the measured directions from Valdegamas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Miravete",
+"Valdegamas",
+"Pedro-Gomez"
+],
+"ang": [
+"66 17 35.859",
+"60 36 31.599",
+"53 5 59.852"
+],
+"raw": 7.31,
+"obs": 7.31,
+"se": 2.706,
+"area": 532414651.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 80 (Miravete)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p80.webp",
+"box": [
+[
+0.2579,
+0.165,
+0.8315,
+0.1828
+],
+[
+0.2579,
+0.1974,
+0.8315,
+0.2152
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdegamas 242 0 29.430, Pedro-Gomez 175 42 53.571",
+"Miravete 237 15 6.665, Pedro-Gomez 297 51 38.264",
+"Miravete 53 5 59.852, Valdegamas 0 0 0.000"
+],
+"more": [
+[
+"Valdegamas, p. 82",
+"spain_salamanca_meridian_1875/v1p82.webp",
+[
+[
+0.108,
+0.4925,
+0.7964,
+0.5098
+],
+[
+0.108,
+0.5083,
+0.7964,
+0.5256
+]
+],
+"Marked: the measured directions from Valdegamas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+],
+[
+"Pedro-Gomez, p. 85",
+"spain_salamanca_meridian_1875/v1p85.webp",
+[
+[
+0.2173,
+0.3783,
+0.7541,
+0.3958
+],
+[
+0.2173,
+0.3942,
+0.7541,
+0.4117
+]
+],
+"Marked: the measured directions from Pedro-Gomez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 85."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Valdegamas",
+"Pedro-Gomez",
+"Montanchez"
+],
+"ang": [
+"62 8 21.736",
+"62 29 44.422",
+"55 21 57.139"
+],
+"raw": 3.297,
+"obs": 3.297,
+"se": 3.39,
+"area": 666879908.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 82 (Valdegamas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p82.webp",
+"box": [
+[
+0.108,
+0.461,
+0.7964,
+0.4784
+],
+[
+0.108,
+0.5083,
+0.7964,
+0.5256
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pedro-Gomez 297 51 38.264, Montanchez 0 0 0.000",
+"Valdegamas 0 0 0.000, Montanchez 297 30 15.578",
+"Valdegamas 0 0 0.000, Pedro-Gomez 55 21 57.139"
+],
+"more": [
+[
+"Pedro-Gomez, p. 85",
+"spain_salamanca_meridian_1875/v1p85.webp",
+[
+[
+0.2173,
+0.3783,
+0.7541,
+0.3958
+],
+[
+0.2173,
+0.4578,
+0.7541,
+0.4753
+]
+],
+"Marked: the measured directions from Pedro-Gomez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 85."
+],
+[
+"Montanchez, p. 88",
+"spain_salamanca_meridian_1875/v1p88.webp",
+[
+[
+0.298,
+0.6063,
+0.9168,
+0.6238
+],
+[
+0.298,
+0.6222,
+0.9168,
+0.6396
+]
+],
+"Marked: the measured directions from Montanchez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 88."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Pedro-Gomez",
+"Montanchez",
+"Magacela"
+],
+"ang": [
+"58 44 38.654",
+"76 18 16.474",
+"44 57 6.843"
+],
+"raw": 1.971,
+"obs": 1.971,
+"se": 4.828,
+"area": 949776670.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 85 (Pedro-Gomez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p85.webp",
+"box": [
+[
+0.2173,
+0.426,
+0.7541,
+0.4435
+],
+[
+0.2173,
+0.4578,
+0.7541,
+0.4753
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montanchez 297 30 15.578, Magacela 238 45 36.924",
+"Pedro-Gomez 55 21 57.139, Magacela 131 40 13.613",
+"Pedro-Gomez 238 4 39.711, Montanchez 193 7 32.868"
+],
+"more": [
+[
+"Montanchez, p. 88",
+"spain_salamanca_meridian_1875/v1p88.webp",
+[
+[
+0.298,
+0.6222,
+0.9168,
+0.6396
+],
+[
+0.298,
+0.6381,
+0.9168,
+0.6555
+]
+],
+"Marked: the measured directions from Montanchez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 88."
+],
+[
+"Magacela, p. 94",
+"spain_salamanca_meridian_1875/v1p94.webp",
+[
+[
+0.2026,
+0.6134,
+0.7995,
+0.6308
+],
+[
+0.2026,
+0.6292,
+0.7995,
+0.6466
+]
+],
+"Marked: the measured directions from Magacela to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Pedro-Gomez",
+"Montanchez",
+"Oliva"
+],
+"ang": [
+"32 17 11.043",
+"122 12 28.078",
+"25 30 20.884"
+],
+"raw": 0.005,
+"obs": 0.005,
+"se": 4.311,
+"area": 848092761.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 85 (Pedro-Gomez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p85.webp",
+"box": [
+[
+0.2173,
+0.4419,
+0.7541,
+0.4594
+],
+[
+0.2173,
+0.4578,
+0.7541,
+0.4753
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montanchez 297 30 15.578, Oliva 265 13 4.535",
+"Pedro-Gomez 55 21 57.139, Oliva 177 34 25.217",
+"Pedro-Gomez 320 8 30.562, Montanchez 294 38 9.678"
+],
+"more": [
+[
+"Montanchez, p. 88",
+"spain_salamanca_meridian_1875/v1p88.webp",
+[
+[
+0.298,
+0.6222,
+0.9168,
+0.6396
+],
+[
+0.298,
+0.6539,
+0.9168,
+0.6714
+]
+],
+"Marked: the measured directions from Montanchez to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 88."
+],
+[
+"Oliva, pp. 100-101",
+"spain_salamanca_meridian_1875/v1p100_101.webp",
+[
+[
+0.1764,
+0.3105,
+0.9511,
+0.3281
+],
+[
+0.1764,
+0.3265,
+0.9511,
+0.3441
+]
+],
+"Marked: the measured directions from Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Montanchez",
+"Magacela",
+"Oliva"
+],
+"ang": [
+"45 54 11.604",
+"68 44 2.350",
+"65 21 50.322"
+],
+"raw": 4.276,
+"obs": 4.276,
+"se": 4.428,
+"area": 871039225.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88 (Montanchez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p88.webp",
+"box": [
+[
+0.298,
+0.6381,
+0.9168,
+0.6555
+],
+[
+0.298,
+0.6539,
+0.9168,
+0.6714
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Magacela 131 40 13.613, Oliva 177 34 25.217",
+"Montanchez 193 7 32.868, Oliva 124 23 30.518",
+"Montanchez 294 38 9.678, Magacela 0 0 0.000"
+],
+"more": [
+[
+"Magacela, p. 94",
+"spain_salamanca_meridian_1875/v1p94.webp",
+[
+[
+0.2026,
+0.5976,
+0.7995,
+0.615
+],
+[
+0.2026,
+0.6134,
+0.7995,
+0.6308
+]
+],
+"Marked: the measured directions from Magacela to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+],
+[
+"Oliva, pp. 100-101",
+"spain_salamanca_meridian_1875/v1p100_101.webp",
+[
+[
+0.1764,
+0.1505,
+0.9511,
+0.1681
+],
+[
+0.1764,
+0.3105,
+0.9511,
+0.3281
+]
+],
+"Marked: the measured directions from Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Oliva",
+"Santa Inés",
+"Bienvenida S"
+],
+"ang": [
+"61 22 32.041",
+"60 36 58.229",
+"58 0 37.091"
+],
+"raw": 7.361,
+"obs": 7.361,
+"se": 6.475,
+"area": 1273744736.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.1985,
+0.9511,
+0.2161
+],
+[
+0.1764,
+0.2145,
+0.9511,
+0.2321
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Inés 51 56 57.621, Bienvenida S 113 19 29.662",
+"Oliva 247 26 25.164, Bienvenida S 186 49 26.935",
+"Oliva 55 42 54.965, Santa Inés 113 43 32.056"
+],
+"more": [
+[
+"Santa Inés, pp. 106-107",
+"spain_salamanca_meridian_1875/v1p106_107.webp",
+[
+[
+0.1752,
+0.2083,
+0.7385,
+0.2259
+],
+[
+0.1752,
+0.2243,
+0.7385,
+0.2418
+]
+],
+"Marked: the measured directions from Santa Inés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 106-107."
+],
+[
+"Bienvenida S, p. 109",
+"spain_salamanca_meridian_1875/v1p109.webp",
+[
+[
+0.2045,
+0.1556,
+0.74,
+0.1732
+],
+[
+0.2045,
+0.1716,
+0.74,
+0.1891
+]
+],
+"Marked: the measured directions from Bienvenida S to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 109."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Santa Inés",
+"Bienvenida S",
+"Hamapega"
+],
+"ang": [
+"44 51 29.603",
+"66 22 33.841",
+"68 46 2.888"
+],
+"raw": 6.332,
+"obs": 6.332,
+"se": 5.33,
+"area": 1048615343.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 106-107 (Santa Inés)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p106_107.webp",
+"box": [
+[
+0.1752,
+0.1764,
+0.7385,
+0.1939
+],
+[
+0.1752,
+0.2083,
+0.7385,
+0.2259
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bienvenida S 186 49 26.935, Hamapega 141 57 57.332",
+"Santa Inés 113 43 32.056, Hamapega 180 6 5.897",
+"Santa Inés 177 52 44.708, Bienvenida S 109 6 41.820"
+],
+"more": [
+[
+"Bienvenida S, p. 109",
+"spain_salamanca_meridian_1875/v1p109.webp",
+[
+[
+0.2045,
+0.1716,
+0.74,
+0.1891
+],
+[
+0.2045,
+0.1875,
+0.74,
+0.205
+]
+],
+"Marked: the measured directions from Bienvenida S to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 109."
+],
+[
+"Hamapega, p. 111",
+"spain_salamanca_meridian_1875/v1p111.webp",
+[
+[
+0.1153,
+0.4836,
+0.6936,
+0.5015
+],
+[
+0.1153,
+0.4998,
+0.6936,
+0.5177
+]
+],
+"Marked: the measured directions from Hamapega to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 111."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Bienvenida S",
+"Hamapega",
+"Tentudia"
+],
+"ang": [
+"86 58 52.897",
+"35 46 1.404",
+"57 15 9.132"
+],
+"raw": 3.433,
+"obs": 3.433,
+"se": 3.054,
+"area": 600732507.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 109 (Bienvenida S)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p109.webp",
+"box": [
+[
+0.2045,
+0.1875,
+0.74,
+0.205
+],
+[
+0.2045,
+0.2034,
+0.74,
+0.221
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Hamapega 180 6 5.897, Tentudia 267 4 58.794",
+"Bienvenida S 109 6 41.820, Tentudia 73 20 40.416",
+"Bienvenida S 53 49 30.797, Hamapega 111 4 39.929"
+],
+"more": [
+[
+"Hamapega, p. 111",
+"spain_salamanca_meridian_1875/v1p111.webp",
+[
+[
+0.1153,
+0.4674,
+0.6936,
+0.4852
+],
+[
+0.1153,
+0.4836,
+0.6936,
+0.5015
+]
+],
+"Marked: the measured directions from Hamapega to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 111."
+],
+[
+"Tentudia, p. 114",
+"spain_salamanca_meridian_1875/v1p114.webp",
+[
+[
+0.0241,
+0.1741,
+0.8124,
+0.1916
+],
+[
+0.0241,
+0.19,
+0.8124,
+0.2075
+]
+],
+"Marked: the measured directions from Tentudia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 114."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Hamapega",
+"Tentudia",
+"Cebrón"
+],
+"ang": [
+"73 20 40.416",
+"50 30 7.613",
+"56 9 17.952"
+],
+"raw": 5.981,
+"obs": 5.981,
+"se": 5.524,
+"area": 1086783514.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 111 (Hamapega)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p111.webp",
+"box": [
+[
+0.1153,
+0.4512,
+0.6936,
+0.469
+],
+[
+0.1153,
+0.4674,
+0.6936,
+0.4852
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tentudia 73 20 40.416, Cebrón 0 0 0.000",
+"Hamapega 111 4 39.929, Cebrón 161 34 47.542",
+"Hamapega 204 29 47.635, Tentudia 148 20 29.683"
+],
+"more": [
+[
+"Tentudia, p. 114",
+"spain_salamanca_meridian_1875/v1p114.webp",
+[
+[
+0.0241,
+0.19,
+0.8124,
+0.2075
+],
+[
+0.0241,
+0.2059,
+0.8124,
+0.2234
+]
+],
+"Marked: the measured directions from Tentudia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 114."
+],
+[
+"Cebrón, p. 116",
+"spain_salamanca_meridian_1875/v1p116.webp",
+[
+[
+0.0189,
+0.3706,
+0.9729,
+0.3881
+],
+[
+0.0189,
+0.3865,
+0.9729,
+0.404
+]
+],
+"Marked: the measured directions from Cebrón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 116."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"Tentudia",
+"Cebrón",
+"Cejo"
+],
+"ang": [
+"44 31 12.076",
+"67 7 8.189",
+"68 21 44.653"
+],
+"raw": 4.918,
+"obs": 4.918,
+"se": 5.738,
+"area": 1128791715.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 114 (Tentudia)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p114.webp",
+"box": [
+[
+0.0241,
+0.2059,
+0.8124,
+0.2234
+],
+[
+0.0241,
+0.2218,
+0.8124,
+0.2393
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cebrón 161 34 47.542, Cejo 206 5 59.618",
+"Tentudia 148 20 29.683, Cejo 81 13 21.494",
+"Tentudia 0 0 0.000, Cebrón 68 21 44.653"
+],
+"more": [
+[
+"Cebrón, p. 116",
+"spain_salamanca_meridian_1875/v1p116.webp",
+[
+[
+0.0189,
+0.3547,
+0.9729,
+0.3722
+],
+[
+0.0189,
+0.3706,
+0.9729,
+0.3881
+]
+],
+"Marked: the measured directions from Cebrón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 116."
+],
+[
+"Cejo, p. 126",
+"spain_salamanca_meridian_1875/v1p126.webp",
+[
+[
+0.0693,
+0.6376,
+0.9105,
+0.655
+],
+[
+0.0693,
+0.6534,
+0.9105,
+0.6708
+]
+],
+"Marked: the measured directions from Cejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 126."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Cebrón",
+"Cejo",
+"Bujadillos"
+],
+"ang": [
+"81 13 21.494",
+"51 47 8.541",
+"46 59 38.115"
+],
+"raw": 8.15,
+"obs": 8.15,
+"se": 4.988,
+"area": 981153699.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 116 (Cebrón)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p116.webp",
+"box": [
+[
+0.0189,
+0.3388,
+0.9729,
+0.3563
+],
+[
+0.0189,
+0.3547,
+0.9729,
+0.3722
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cejo 81 13 21.494, Bujadillos 0 0 0.000",
+"Cebrón 68 21 44.653, Bujadillos 120 8 53.194",
+"Cebrón 234 19 41.881, Cejo 187 20 3.766"
+],
+"more": [
+[
+"Cejo, p. 126",
+"spain_salamanca_meridian_1875/v1p126.webp",
+[
+[
+0.0693,
+0.6534,
+0.9105,
+0.6708
+],
+[
+0.0693,
+0.6693,
+0.9105,
+0.6866
+]
+],
+"Marked: the measured directions from Cejo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 126."
+],
+[
+"Bujadillos, p. 130",
+"spain_salamanca_meridian_1875/v1p130.webp",
+[
+[
+0.0125,
+0.195,
+0.8,
+0.2123
+],
+[
+0.0125,
+0.2108,
+0.8,
+0.2281
+]
+],
+"Marked: the measured directions from Bujadillos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 130."
+]
+]
+},
+{
+"id": "39",
+"v": [
+"Cejo",
+"Bujadillos",
+"Regatero"
+],
+"ang": [
+"44 7 9.409",
+"47 38 54.621",
+"88 13 58.767"
+],
+"raw": 2.797,
+"obs": 2.797,
+"se": 4.418,
+"area": 869091202.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 126 (Cejo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p126.webp",
+"box": [
+[
+0.0693,
+0.6693,
+0.9105,
+0.6866
+],
+[
+0.0693,
+0.7009,
+0.9105,
+0.7183
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bujadillos 120 8 53.194, Regatero 164 16 2.603",
+"Cejo 187 20 3.766, Regatero 139 41 9.145",
+"Cejo 0 0 0.000, Bujadillos 88 13 58.767"
+],
+"more": [
+[
+"Bujadillos, p. 130",
+"spain_salamanca_meridian_1875/v1p130.webp",
+[
+[
+0.0125,
+0.1793,
+0.8,
+0.1966
+],
+[
+0.0125,
+0.195,
+0.8,
+0.2123
+]
+],
+"Marked: the measured directions from Bujadillos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 130."
+],
+[
+"Regatero, p. 133",
+"spain_salamanca_meridian_1875/v1p133.webp",
+[
+[
+0.2185,
+0.7101,
+0.8487,
+0.7278
+],
+[
+0.2185,
+0.7262,
+0.8487,
+0.7438
+]
+],
+"Marked: the measured directions from Regatero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+]
+]
+},
+{
+"id": "40",
+"v": [
+"Bujadillos",
+"Regatero",
+"Gibalbin"
+],
+"ang": [
+"66 11 34.235",
+"63 23 19.622",
+"50 25 13.175"
+],
+"raw": 7.032,
+"obs": 7.032,
+"se": 4.42,
+"area": 869606730.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Bujadillos)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p130.webp",
+"box": [
+[
+0.0125,
+0.1636,
+0.8,
+0.1809
+],
+[
+0.0125,
+0.1793,
+0.8,
+0.1966
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Regatero 139 41 9.145, Gibalbin 73 29 34.910",
+"Bujadillos 88 13 58.767, Gibalbin 151 37 18.389",
+"Bujadillos 50 25 13.175, Regatero 0 0 0.000"
+],
+"more": [
+[
+"Regatero, p. 133",
+"spain_salamanca_meridian_1875/v1p133.webp",
+[
+[
+0.2185,
+0.7262,
+0.8487,
+0.7438
+],
+[
+0.2185,
+0.7422,
+0.8487,
+0.7599
+]
+],
+"Marked: the measured directions from Regatero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+],
+[
+"Gibalbin, pp. 138-139",
+"spain_salamanca_meridian_1875/v1p138_139.webp",
+[
+[
+0.1751,
+0.4251,
+0.9848,
+0.4427
+],
+[
+0.1751,
+0.4411,
+0.9848,
+0.4587
+]
+],
+"Marked: the measured directions from Gibalbin to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 138-139."
+]
+]
+},
+{
+"id": "41",
+"v": [
+"Bujadillos",
+"Gibalbin",
+"Esparteros"
+],
+"ang": [
+"73 29 34.910",
+"44 42 53.262",
+"61 47 34.024"
+],
+"raw": 2.196,
+"obs": 2.196,
+"se": 4.29,
+"area": 843846992.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Bujadillos)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p130.webp",
+"box": [
+[
+0.0125,
+0.1321,
+0.8,
+0.1494
+],
+[
+0.0125,
+0.1636,
+0.8,
+0.1809
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gibalbin 73 29 34.910, Esparteros 0 0 0.000",
+"Bujadillos 50 25 13.175, Esparteros 95 8 6.437",
+"Bujadillos 126 11 11.477, Gibalbin 64 23 37.453"
+],
+"more": [
+[
+"Gibalbin, pp. 138-139",
+"spain_salamanca_meridian_1875/v1p138_139.webp",
+[
+[
+0.1751,
+0.4411,
+0.9848,
+0.4587
+],
+[
+0.1751,
+0.4571,
+0.9848,
+0.4748
+]
+],
+"Marked: the measured directions from Gibalbin to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 138-139."
+],
+[
+"Esparteros, p. 142",
+"spain_salamanca_meridian_1875/v1p142.webp",
+[
+[
+0.2151,
+0.3205,
+0.7271,
+0.3385
+],
+[
+0.2151,
+0.3369,
+0.7271,
+0.3549
+]
+],
+"Marked: the measured directions from Esparteros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+]
+]
+},
+{
+"id": "42",
+"v": [
+"Bujadillos",
+"Esparteros",
+"Pinar"
+],
+"ang": [
+"26 24 9.275",
+"126 11 11.477",
+"27 24 43.209"
+],
+"raw": 3.961,
+"obs": 3.961,
+"se": 2.786,
+"area": 547980841.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Bujadillos)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p130.webp",
+"box": [
+[
+0.0125,
+0.1321,
+0.8,
+0.1494
+],
+[
+0.0125,
+0.1479,
+0.8,
+0.1652
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Esparteros 0 0 0.000, Pinar 26 24 9.275",
+"Bujadillos 126 11 11.477, Pinar 0 0 0.000",
+"Bujadillos 219 55 32.556, Esparteros 247 20 15.765"
+],
+"more": [
+[
+"Esparteros, p. 142",
+"spain_salamanca_meridian_1875/v1p142.webp",
+[
+[
+0.2151,
+0.304,
+0.7271,
+0.3221
+],
+[
+0.2151,
+0.3369,
+0.7271,
+0.3549
+]
+],
+"Marked: the measured directions from Esparteros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+],
+[
+"Pinar, pp. 148-149",
+"spain_salamanca_meridian_1875/v1p148_149.webp",
+[
+[
+0.1741,
+0.5549,
+0.8691,
+0.5726
+],
+[
+0.1741,
+0.571,
+0.8691,
+0.5887
+]
+],
+"Marked: the measured directions from Pinar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 148-149."
+]
+]
+},
+{
+"id": "43",
+"v": [
+"Gibalbin",
+"Esparteros",
+"Pinar"
+],
+"ang": [
+"42 39 29.514",
+"64 23 37.453",
+"72 56 58.758"
+],
+"raw": 5.725,
+"obs": 5.725,
+"se": 4.24,
+"area": 834058320.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 138-139 (Gibalbin)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p138_139.webp",
+"box": [
+[
+0.1751,
+0.4571,
+0.9848,
+0.4748
+],
+[
+0.1751,
+0.4732,
+0.9848,
+0.4908
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Esparteros 95 8 6.437, Pinar 137 47 35.951",
+"Gibalbin 64 23 37.453, Pinar 0 0 0.000",
+"Gibalbin 174 23 17.007, Esparteros 247 20 15.765"
+],
+"more": [
+[
+"Esparteros, p. 142",
+"spain_salamanca_meridian_1875/v1p142.webp",
+[
+[
+0.2151,
+0.304,
+0.7271,
+0.3221
+],
+[
+0.2151,
+0.3205,
+0.7271,
+0.3385
+]
+],
+"Marked: the measured directions from Esparteros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+],
+[
+"Pinar, pp. 148-149",
+"spain_salamanca_meridian_1875/v1p148_149.webp",
+[
+[
+0.1741,
+0.5389,
+0.8691,
+0.5566
+],
+[
+0.1741,
+0.571,
+0.8691,
+0.5887
+]
+],
+"Marked: the measured directions from Pinar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 148-149."
+]
+]
+},
+{
+"id": "44",
+"v": [
+"Gibalbin",
+"Pinar",
+"Aljibe"
+],
+"ang": [
+"40 12 25.041",
+"68 31 25.455",
+"71 16 12.396"
+],
+"raw": 2.892,
+"obs": 2.892,
+"se": 3.74,
+"area": 735773548.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 138-139 (Gibalbin)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p138_139.webp",
+"box": [
+[
+0.1751,
+0.4732,
+0.9848,
+0.4908
+],
+[
+0.1751,
+0.5052,
+0.9848,
+0.5228
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pinar 137 47 35.951, Aljibe 178 0 0.992",
+"Gibalbin 174 23 17.007, Aljibe 105 51 51.552",
+"Gibalbin 288 43 47.604, Pinar 0 0 0.000"
+],
+"more": [
+[
+"Pinar, pp. 148-149",
+"spain_salamanca_meridian_1875/v1p148_149.webp",
+[
+[
+0.1741,
+0.4907,
+0.8691,
+0.5084
+],
+[
+0.1741,
+0.5389,
+0.8691,
+0.5566
+]
+],
+"Marked: the measured directions from Pinar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 148-149."
+],
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5656,
+0.7641,
+0.5829
+],
+[
+0.1108,
+0.6602,
+0.7641,
+0.6776
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "45",
+"v": [
+"Gibalbin",
+"Aljibe",
+"Veger"
+],
+"ang": [
+"42 25 2.026",
+"90 7 35.093",
+"47 27 28.760"
+],
+"raw": 5.879,
+"obs": 5.879,
+"se": 5.214,
+"area": 1025651988.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 138-139 (Gibalbin)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p138_139.webp",
+"box": [
+[
+0.1751,
+0.5052,
+0.9848,
+0.5228
+],
+[
+0.1751,
+0.5212,
+0.9848,
+0.5388
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aljibe 178 0 0.992, Veger 220 25 3.018",
+"Gibalbin 288 43 47.604, Veger 198 36 12.511",
+"Gibalbin 42 51 24.553, Aljibe 90 18 53.313"
+],
+"more": [
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.6287,
+0.7641,
+0.646
+],
+[
+0.1108,
+0.6602,
+0.7641,
+0.6776
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.169,
+0.9657,
+0.1865
+],
+[
+0.0731,
+0.2007,
+0.9657,
+0.2182
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+},
+{
+"id": "46",
+"v": [
+"Gibalbin",
+"San Fernando",
+"Veger"
+],
+"ang": [
+"27 33 54.865",
+"109 34 43.844",
+"42 51 24.553"
+],
+"raw": 3.262,
+"obs": 3.262,
+"se": 3.504,
+"area": 689274929.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 138-139 (Gibalbin)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p138_139.webp",
+"box": [
+[
+0.1751,
+0.5212,
+0.9848,
+0.5388
+],
+[
+0.1751,
+0.5372,
+0.9848,
+0.5548
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"San Fernando 247 58 57.883, Veger 220 25 3.018",
+"Gibalbin 0 0 0.000, Veger 109 34 43.844",
+"Gibalbin 42 51 24.553, San Fernando 0 0 0.000"
+],
+"more": [
+[
+"San Fernando, p. 159",
+"spain_salamanca_meridian_1875/v1p159.webp",
+[
+[
+0.2053,
+0.3043,
+0.8406,
+0.3223
+],
+[
+0.2053,
+0.3535,
+0.8406,
+0.3715
+]
+],
+"Marked: the measured directions from San Fernando to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 159."
+],
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.1531,
+0.9657,
+0.1706
+],
+[
+0.0731,
+0.169,
+0.9657,
+0.1865
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+},
+{
+"id": "47",
+"v": [
+"Pinar",
+"Aljibe",
+"San Fernando"
+],
+"ang": [
+"34 22 33.858",
+"125 26 41.801",
+"20 10 45.536"
+],
+"raw": 1.195,
+"obs": 1.195,
+"se": 3.652,
+"area": 718485838.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 148-149 (Pinar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p148_149.webp",
+"box": [
+[
+0.1741,
+0.4907,
+0.8691,
+0.5084
+],
+[
+0.1741,
+0.5228,
+0.8691,
+0.5405
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aljibe 105 51 51.552, San Fernando 140 14 25.410",
+"Pinar 0 0 0.000, San Fernando 234 33 18.199",
+"Pinar 35 39 53.342, Aljibe 55 50 38.878"
+],
+"more": [
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5656,
+0.7641,
+0.5829
+],
+[
+0.1108,
+0.6444,
+0.7641,
+0.6618
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"San Fernando, p. 159",
+"spain_salamanca_meridian_1875/v1p159.webp",
+[
+[
+0.2053,
+0.3207,
+0.8406,
+0.3387
+],
+[
+0.2053,
+0.3371,
+0.8406,
+0.3551
+]
+],
+"Marked: the measured directions from San Fernando to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 159."
+]
+]
+},
+{
+"id": "48",
+"v": [
+"Pinar",
+"Aljibe",
+"Veger"
+],
+"ang": [
+"10 35 41.930",
+"161 23 47.489",
+"8 0 28.895"
+],
+"raw": -1.686,
+"obs": -1.686,
+"se": 1.152,
+"area": 226555187.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 148-149 (Pinar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p148_149.webp",
+"box": [
+[
+0.1741,
+0.4907,
+0.8691,
+0.5084
+],
+[
+0.1741,
+0.5068,
+0.8691,
+0.5244
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aljibe 105 51 51.552, Veger 116 27 33.482",
+"Pinar 0 0 0.000, Veger 198 36 12.511",
+"Pinar 82 18 24.418, Aljibe 90 18 53.313"
+],
+"more": [
+[
+"Aljibe, p. 156",
+"spain_salamanca_meridian_1875/v1p156.webp",
+[
+[
+0.1108,
+0.5656,
+0.7641,
+0.5829
+],
+[
+0.1108,
+0.6287,
+0.7641,
+0.646
+]
+],
+"Marked: the measured directions from Aljibe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.1849,
+0.9657,
+0.2023
+],
+[
+0.0731,
+0.2007,
+0.9657,
+0.2182
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+},
+{
+"id": "49",
+"v": [
+"Aljibe",
+"San Fernando",
+"Veger"
+],
+"ang": [
+"35 57 5.688",
+"53 44 4.966",
+"90 18 53.313"
+],
+"raw": 3.967,
+"obs": 3.967,
+"se": 3.478,
+"area": 684143797.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 156 (Aljibe)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p156.webp",
+"box": [
+[
+0.1108,
+0.6287,
+0.7641,
+0.646
+],
+[
+0.1108,
+0.6444,
+0.7641,
+0.6618
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"San Fernando 234 33 18.199, Veger 198 36 12.511",
+"Aljibe 55 50 38.878, Veger 109 34 43.844",
+"Aljibe 90 18 53.313, San Fernando 0 0 0.000"
+],
+"more": [
+[
+"San Fernando, p. 159",
+"spain_salamanca_meridian_1875/v1p159.webp",
+[
+[
+0.2053,
+0.3371,
+0.8406,
+0.3551
+],
+[
+0.2053,
+0.3535,
+0.8406,
+0.3715
+]
+],
+"Marked: the measured directions from San Fernando to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 159."
+],
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.1531,
+0.9657,
+0.1706
+],
+[
+0.0731,
+0.2007,
+0.9657,
+0.2182
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+},
+{
+"id": "50",
+"v": [
+"Aljibe",
+"Veger",
+"Luna"
+],
+"ang": [
+"56 16 39.290",
+"62 55 29.578",
+"60 47 56.894"
+],
+"raw": 5.762,
+"obs": 5.762,
+"se": 4.051,
+"area": 796871992.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 156 (Aljibe)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_salamanca_meridian_1875/v1p156.webp",
+"box": [
+[
+0.1108,
+0.6129,
+0.7641,
+0.6302
+],
+[
+0.1108,
+0.6287,
+0.7641,
+0.646
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Veger 198 36 12.511, Luna 142 19 33.221",
+"Aljibe 90 18 53.313, Luna 153 14 22.891",
+"Aljibe 60 47 56.894, Veger 0 0 0.000"
+],
+"more": [
+[
+"Veger, p. 162",
+"spain_salamanca_meridian_1875/v1p162.webp",
+[
+[
+0.0731,
+0.2007,
+0.9657,
+0.2182
+],
+[
+0.0731,
+0.2325,
+0.9657,
+0.2499
+]
+],
+"Marked: the measured directions from Veger to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+],
+[
+"Luna, p. 165",
+"spain_salamanca_meridian_1875/v1p165.webp",
+[
+[
+0.1472,
+0.1594,
+0.6755,
+0.1772
+],
+[
+0.1472,
+0.2078,
+0.6755,
+0.2256
+]
+],
+"Marked: the measured directions from Luna to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 165."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Alcornocosa",
+"lat": 37.46139,
+"lon": -6.79083
+},
+{
+"name": "Asperillo",
+"lat": 37.06056,
+"lon": -6.64889
+},
+{
+"name": "Reales",
+"lat": 36.48417,
+"lon": -5.19861
+},
+{
+"name": "Torrecilla",
+"lat": 36.67583,
+"lon": -4.98639
+},
+{
+"name": "Peñas",
+"lat": 43.65444,
+"lon": -5.84056
+},
+{
+"name": "Gamonal",
+"lat": 43.22861,
+"lon": -5.93806
+},
+{
+"name": "Trigueiro",
+"lat": 43.27667,
+"lon": -5.49028
+},
+{
+"name": "Braña-Caballo",
+"lat": 43.00361,
+"lon": -5.63361
+},
+{
+"name": "Mampodre",
+"lat": 43.03111,
+"lon": -5.18139
+},
+{
+"name": "Vegas",
+"lat": 42.68417,
+"lon": -5.33028
+},
+{
+"name": "Velilla",
+"lat": 42.58889,
+"lon": -5.74806
+},
+{
+"name": "Matadeon",
+"lat": 42.33139,
+"lon": -5.37278
+},
+{
+"name": "Casas-Viejas",
+"lat": 42.21611,
+"lon": -5.92556
+},
+{
+"name": "San Vicente",
+"lat": 42.02389,
+"lon": -5.37972
+},
+{
+"name": "Campanario",
+"lat": 41.81611,
+"lon": -6.02417
+},
+{
+"name": "Fuentes",
+"lat": 41.62861,
+"lon": -5.46528
+},
+{
+"name": "Teso-Santo",
+"lat": 41.23833,
+"lon": -5.88694
+},
+{
+"name": "Castillejo",
+"lat": 41.1775,
+"lon": -5.47611
+},
+{
+"name": "Corral",
+"lat": 40.81667,
+"lon": -5.60472
+},
+{
+"name": "Diego-Gomez",
+"lat": 40.92694,
+"lon": -6.06056
+},
+{
+"name": "Francia",
+"lat": 40.51222,
+"lon": -6.15889
+},
+{
+"name": "Calvitero",
+"lat": 40.29194,
+"lon": -5.73083
+},
+{
+"name": "Santa Bárbara",
+"lat": 40.01389,
+"lon": -6.05833
+},
+{
+"name": "Miravete",
+"lat": 39.71333,
+"lon": -5.73639
+},
+{
+"name": "Valdegamas",
+"lat": 39.57667,
+"lon": -6.07333
+},
+{
+"name": "Pedro-Gomez",
+"lat": 39.39333,
+"lon": -5.70833
+},
+{
+"name": "Montanchez",
+"lat": 39.21472,
+"lon": -6.11361
+},
+{
+"name": "Magacela",
+"lat": 38.89556,
+"lon": -5.72833
+},
+{
+"name": "Oliva",
+"lat": 38.76583,
+"lon": -6.13861
+},
+{
+"name": "Santa Inés",
+"lat": 38.52667,
+"lon": -5.60972
+},
+{
+"name": "Bienvenida S",
+"lat": 38.27389,
+"lon": -6.15139
+},
+{
+"name": "Hamapega",
+"lat": 38.05528,
+"lon": -5.76556
+},
+{
+"name": "Tentudia",
+"lat": 38.05417,
+"lon": -6.32861
+},
+{
+"name": "Cebrón",
+"lat": 37.65889,
+"lon": -5.91472
+},
+{
+"name": "Cejo",
+"lat": 37.54694,
+"lon": -6.38083
+},
+{
+"name": "Bujadillos",
+"lat": 37.24667,
+"lon": -5.84306
+},
+{
+"name": "Regatero",
+"lat": 37.16694,
+"lon": -6.28806
+},
+{
+"name": "Gibalbin",
+"lat": 36.83167,
+"lon": -5.94611
+},
+{
+"name": "Esparteros",
+"lat": 37.08861,
+"lon": -5.47
+},
+{
+"name": "Pinar",
+"lat": 36.76556,
+"lon": -5.4125
+},
+{
+"name": "Aljibe",
+"lat": 36.51028,
+"lon": -5.59806
+},
+{
+"name": "San Fernando",
+"lat": 36.46528,
+"lon": -6.19528
+},
+{
+"name": "Veger",
+"lat": 36.25278,
+"lon": -5.96139
+},
+{
+"name": "Luna",
+"lat": 36.115,
+"lon": -5.535
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Alcornocosa",
+"Asperillo",
+"Cejo"
+],
+"angles_printed": [
+"Asperillo 274 21 27.402, Cejo 185 25 12.162",
+"Alcornocosa 48 3 33.687, Cejo 87 30 57.251",
+"Alcornocosa 250 47 52.310, Asperillo 199 11 27.267"
+],
+"sum_minus_180_printed": 3.847,
+"corrections_printed": null,
+"sides_m": {
+"Alcornocosa-Asperillo": 46228,
+"Asperillo-Cejo": 58974,
+"Alcornocosa-Cejo": 37471
+},
+"page": "Alcornocosa p. 21; Asperillo p. 26; Cejo p. 126"
+},
+{
+"no": "2",
+"vertices": [
+"Asperillo",
+"Cejo",
+"Regatero"
+],
+"angles_printed": [
+"Cejo 87 30 57.251, Regatero 133 32 47.297",
+"Asperillo 199 11 27.267, Regatero 164 16 2.603",
+"Asperillo 260 57 12.061, Cejo 0 0 0.000"
+],
+"sum_minus_180_printed": 2.649,
+"corrections_printed": null,
+"sides_m": {
+"Asperillo-Cejo": 58974,
+"Cejo-Regatero": 42963,
+"Asperillo-Regatero": 34171
+},
+"page": "Asperillo p. 26; Cejo p. 126; Regatero p. 133"
+},
+{
+"no": "3",
+"vertices": [
+"Reales",
+"Torrecilla",
+"Pinar"
+],
+"angles_printed": [
+"Torrecilla 185 10 47.378, Pinar 112 1 15.075",
+"Reales 173 51 44.947, Pinar 236 49 40.832",
+"Reales 43 52 34.608, Torrecilla 0 0 0.000"
+],
+"sum_minus_180_printed": 2.796,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Torrecilla": 28512,
+"Torrecilla-Pinar": 39343,
+"Reales-Pinar": 36617
+},
+"page": "Reales p. 29; Torrecilla p. 32; Pinar pp. 148-149"
+},
+{
+"no": "4",
+"vertices": [
+"Reales",
+"Torrecilla",
+"Aljibe"
+],
+"angles_printed": [
+"Torrecilla 185 10 47.378, Aljibe 58 11 43.204",
+"Reales 173 51 44.947, Aljibe 203 39 30.090",
+"Reales 64 11 12.149, Torrecilla 40 57 59.920"
+],
+"sum_minus_180_printed": 1.546,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Torrecilla": 28512,
+"Torrecilla-Aljibe": 57728,
+"Reales-Aljibe": 35901
+},
+"page": "Reales p. 29; Torrecilla p. 32; Aljibe p. 156"
+},
+{
+"no": "5",
+"vertices": [
+"Reales",
+"Pinar",
+"Aljibe"
+],
+"angles_printed": [
+"Pinar 112 1 15.075, Aljibe 58 11 43.204",
+"Reales 43 52 34.608, Aljibe 105 51 51.552",
+"Reales 64 11 12.149, Pinar 0 0 0.000"
+],
+"sum_minus_180_printed": 0.964,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Pinar": 36617,
+"Pinar-Aljibe": 32827,
+"Reales-Aljibe": 35901
+},
+"page": "Reales p. 29; Pinar pp. 148-149; Aljibe p. 156"
+},
+{
+"no": "6",
+"vertices": [
+"Reales",
+"Aljibe",
+"Veger"
+],
+"angles_printed": [
+"Aljibe 58 11 43.204, Veger 33 9 0.495",
+"Reales 64 11 12.149, Veger 198 36 12.511",
+"Reales 110 51 13.429, Aljibe 90 18 53.313"
+],
+"sum_minus_180_printed": 3.187,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Aljibe": 35901,
+"Aljibe-Veger": 43346,
+"Reales-Veger": 73102
+},
+"page": "Reales p. 29; Aljibe p. 156; Veger p. 162"
+},
+{
+"no": "7",
+"vertices": [
+"Reales",
+"Aljibe",
+"Luna"
+],
+"angles_printed": [
+"Aljibe 58 11 43.204, Luna 0 0 0.000",
+"Reales 64 11 12.149, Luna 142 19 33.221",
+"Reales 104 27 55.211, Aljibe 60 47 56.894"
+],
+"sum_minus_180_printed": 2.593,
+"corrections_printed": null,
+"sides_m": {
+"Reales-Aljibe": 35901,
+"Aljibe-Luna": 44221,
+"Reales-Luna": 50896
+},
+"page": "Reales p. 29; Aljibe p. 156; Luna p. 165"
+},
+{
+"no": "8",
+"vertices": [
+"Peñas",
+"Gamonal",
+"Trigueiro"
+],
+"angles_printed": [
+"Gamonal 81 10 54.402, Trigueiro 37 29 59.111",
+"Peñas 120 51 36.195, Trigueiro 192 54 6.777",
+"Peñas 188 48 44.928, Gamonal 124 32 7.902"
+],
+"sum_minus_180_printed": 2.899,
+"corrections_printed": null,
+"sides_m": {
+"Peñas-Gamonal": 47959,
+"Gamonal-Trigueiro": 36748,
+"Peñas-Trigueiro": 50641
+},
+"page": "Peñas p. 10; Gamonal p. 16; Trigueiro p. 19"
+},
+{
+"no": "9",
+"vertices": [
+"Gamonal",
+"Trigueiro",
+"Braña-Caballo"
+],
+"angles_printed": [
+"Trigueiro 192 54 6.777, Braña-Caballo 246 32 24.837",
+"Gamonal 124 32 7.902, Braña-Caballo 63 49 5.413",
+"Gamonal 0 0 0.000, Trigueiro 65 38 44.088"
+],
+"sum_minus_180_printed": 4.637,
+"corrections_printed": null,
+"sides_m": {
+"Gamonal-Trigueiro": 36748,
+"Trigueiro-Braña-Caballo": 32496,
+"Gamonal-Braña-Caballo": 35192
+},
+"page": "Gamonal p. 16; Trigueiro p. 19; Braña-Caballo p. 26"
+},
+{
+"no": "10",
+"vertices": [
+"Gamonal",
+"Braña-Caballo",
+"Mampodre"
+],
+"angles_printed": [
+"Braña-Caballo 246 32 24.837, Mampodre 220 45 45.375",
+"Gamonal 0 0 0.000, Mampodre 129 46 12.795",
+"Gamonal 98 23 19.403, Braña-Caballo 73 56 13.917"
+],
+"sum_minus_180_printed": -2.257,
+"corrections_printed": null,
+"sides_m": {
+"Gamonal-Braña-Caballo": 35192,
+"Braña-Caballo-Mampodre": 36986,
+"Gamonal-Mampodre": 65354
+},
+"page": "Gamonal p. 16; Braña-Caballo p. 26; Mampodre p. 34"
+},
+{
+"no": "11",
+"vertices": [
+"Trigueiro",
+"Braña-Caballo",
+"Mampodre"
+],
+"angles_printed": [
+"Braña-Caballo 63 49 5.413, Mampodre 0 0 0.000",
+"Trigueiro 65 38 44.088, Mampodre 129 46 12.795",
+"Trigueiro 125 59 40.680, Braña-Caballo 73 56 13.917"
+],
+"sum_minus_180_printed": 0.883,
+"corrections_printed": null,
+"sides_m": {
+"Trigueiro-Braña-Caballo": 32496,
+"Braña-Caballo-Mampodre": 36986,
+"Trigueiro-Mampodre": 37082
+},
+"page": "Trigueiro p. 19; Braña-Caballo p. 26; Mampodre p. 34"
+},
+{
+"no": "12",
+"vertices": [
+"Braña-Caballo",
+"Mampodre",
+"Vegas"
+],
+"angles_printed": [
+"Mampodre 129 46 12.795, Vegas 189 38 15.043",
+"Braña-Caballo 73 56 13.917, Vegas 6 5 32.675",
+"Braña-Caballo 140 4 6.528, Mampodre 192 21 26.569"
+],
+"sum_minus_180_printed": 3.531,
+"corrections_printed": null,
+"sides_m": {
+"Braña-Caballo-Mampodre": 36986,
+"Mampodre-Vegas": 40413,
+"Braña-Caballo-Vegas": 43287
+},
+"page": "Braña-Caballo p. 26; Mampodre p. 34; Vegas p. 36"
+},
+{
+"no": "13",
+"vertices": [
+"Braña-Caballo",
+"Vegas",
+"Velilla"
+],
+"angles_printed": [
+"Vegas 189 38 15.043, Velilla 236 11 52.846",
+"Braña-Caballo 140 4 6.528, Velilla 67 53 18.605",
+"Braña-Caballo 298 44 23.610, Vegas 0 0 0.000"
+],
+"sum_minus_180_printed": 2.116,
+"corrections_printed": null,
+"sides_m": {
+"Braña-Caballo-Vegas": 43287,
+"Vegas-Velilla": 35859,
+"Braña-Caballo-Velilla": 47008
+},
+"page": "Braña-Caballo p. 26; Vegas p. 36; Velilla p. 39"
+},
+{
+"no": "14",
+"vertices": [
+"Vegas",
+"Velilla",
+"Matadeon"
+],
+"angles_printed": [
+"Velilla 67 53 18.605, Matadeon 0 0 0.000",
+"Vegas 0 0 0.000, Matadeon 59 57 59.285",
+"Vegas 184 7 2.568, Velilla 131 58 16.516"
+],
+"sum_minus_180_printed": 3.942,
+"corrections_printed": null,
+"sides_m": {
+"Vegas-Velilla": 35859,
+"Velilla-Matadeon": 42078,
+"Vegas-Matadeon": 39339
+},
+"page": "Vegas p. 36; Velilla p. 39; Matadeon p. 42"
+},
+{
+"no": "15",
+"vertices": [
+"Velilla",
+"Matadeon",
+"Casas-Viejas"
+],
+"angles_printed": [
+"Matadeon 59 57 59.285, Casas-Viejas 126 45 28.716",
+"Velilla 131 58 16.516, Casas-Viejas 73 30 20.735",
+"Velilla 188 54 26.450, Matadeon 243 39 4.430"
+],
+"sum_minus_180_printed": 3.192,
+"corrections_printed": null,
+"sides_m": {
+"Velilla-Matadeon": 42078,
+"Matadeon-Casas-Viejas": 47359,
+"Velilla-Casas-Viejas": 43906
+},
+"page": "Velilla p. 39; Matadeon p. 42; Casas-Viejas p. 46"
+},
+{
+"no": "16",
+"vertices": [
+"Matadeon",
+"Casas-Viejas",
+"San Vicente"
+],
+"angles_printed": [
+"Casas-Viejas 73 30 20.735, San Vicente 0 0 0.000",
+"Matadeon 243 39 4.430, San Vicente 284 41 51.209",
+"Matadeon 0 0 0.000, Casas-Viejas 294 33 4.040"
+],
+"sum_minus_180_printed": 3.474,
+"corrections_printed": null,
+"sides_m": {
+"Matadeon-Casas-Viejas": 47359,
+"Casas-Viejas-San Vicente": 49927,
+"Matadeon-San Vicente": 34157
+},
+"page": "Matadeon p. 42; Casas-Viejas p. 46; San Vicente p. 49"
+},
+{
+"no": "17",
+"vertices": [
+"Casas-Viejas",
+"San Vicente",
+"Campanario"
+],
+"angles_printed": [
+"San Vicente 284 41 51.209, Campanario 0 0 0.000",
+"Casas-Viejas 294 33 4.040, Campanario 245 54 8.162",
+"Casas-Viejas 200 32 47.489, San Vicente 256 35 46.745"
+],
+"sum_minus_180_printed": 3.925,
+"corrections_printed": null,
+"sides_m": {
+"Casas-Viejas-San Vicente": 49927,
+"San Vicente-Campanario": 58221,
+"Casas-Viejas-Campanario": 45169
+},
+"page": "Casas-Viejas p. 46; San Vicente p. 49; Campanario p. 51"
+},
+{
+"no": "18",
+"vertices": [
+"San Vicente",
+"Campanario",
+"Fuentes"
+],
+"angles_printed": [
+"Campanario 245 54 8.162, Fuentes 188 15 17.983",
+"San Vicente 256 35 46.745, Fuentes 304 5 21.476",
+"San Vicente 188 6 43.507, Campanario 113 15 0.301"
+],
+"sum_minus_180_printed": 8.116,
+"corrections_printed": null,
+"sides_m": {
+"San Vicente-Campanario": 58221,
+"Campanario-Fuentes": 50949,
+"San Vicente-Fuentes": 44470
+},
+"page": "San Vicente p. 49; Campanario p. 51; Fuentes p. 53"
+},
+{
+"no": "19",
+"vertices": [
+"Campanario",
+"Fuentes",
+"Teso-Santo"
+],
+"angles_printed": [
+"Fuentes 304 5 21.476, Teso-Santo 0 0 0.000",
+"Campanario 113 15 0.301, Teso-Santo 38 12 35.907",
+"Campanario 147 0 26.576, Fuentes 196 3 27.793"
+],
+"sum_minus_180_printed": 4.135,
+"corrections_printed": null,
+"sides_m": {
+"Campanario-Fuentes": 50949,
+"Fuentes-Teso-Santo": 55859,
+"Campanario-Teso-Santo": 65177
+},
+"page": "Campanario p. 51; Fuentes p. 53; Teso-Santo p. 56"
+},
+{
+"no": "20",
+"vertices": [
+"Fuentes",
+"Teso-Santo",
+"Castillejo"
+],
+"angles_printed": [
+"Teso-Santo 38 12 35.907, Castillejo 0 0 0.000",
+"Fuentes 196 3 27.793, Castillejo 258 3 28.252",
+"Fuentes 79 47 27.901, Teso-Santo 0 0 0.000"
+],
+"sum_minus_180_printed": 4.267,
+"corrections_printed": null,
+"sides_m": {
+"Fuentes-Teso-Santo": 55859,
+"Teso-Santo-Castillejo": 35109,
+"Fuentes-Castillejo": 50104
+},
+"page": "Fuentes p. 53; Teso-Santo p. 56; Castillejo p. 58"
+},
+{
+"no": "21",
+"vertices": [
+"Teso-Santo",
+"Castillejo",
+"Corral"
+],
+"angles_printed": [
+"Castillejo 258 3 28.252, Corral 310 6 34.179",
+"Teso-Santo 0 0 0.000, Corral 273 54 13.477",
+"Teso-Santo 205 30 3.960, Castillejo 247 21 13.836"
+],
+"sum_minus_180_printed": 2.326,
+"corrections_printed": null,
+"sides_m": {
+"Teso-Santo-Castillejo": 35109,
+"Castillejo-Corral": 41503,
+"Teso-Santo-Corral": 52494
+},
+"page": "Teso-Santo p. 56; Castillejo p. 58; Corral p. 64"
+},
+{
+"no": "22",
+"vertices": [
+"Teso-Santo",
+"Corral",
+"Diego-Gomez"
+],
+"angles_printed": [
+"Corral 310 6 34.179, Diego-Gomez 0 0 0.000",
+"Teso-Santo 205 30 3.960, Diego-Gomez 160 6 7.231",
+"Teso-Santo 0 0 0.000, Corral 84 42 42.619"
+],
+"sum_minus_180_printed": 5.169,
+"corrections_printed": null,
+"sides_m": {
+"Teso-Santo-Corral": 52494,
+"Corral-Diego-Gomez": 40325,
+"Teso-Santo-Diego-Gomez": 37529
+},
+"page": "Teso-Santo p. 56; Corral p. 64; Diego-Gomez p. 67"
+},
+{
+"no": "23",
+"vertices": [
+"Corral",
+"Diego-Gomez",
+"Francia"
+],
+"angles_printed": [
+"Diego-Gomez 160 6 7.231, Francia 106 38 42.693",
+"Corral 84 42 42.619, Francia 167 27 6.275",
+"Corral 242 48 17.468, Diego-Gomez 199 0 0.140"
+],
+"sum_minus_180_printed": 5.522,
+"corrections_printed": null,
+"sides_m": {
+"Corral-Diego-Gomez": 40325,
+"Diego-Gomez-Francia": 46793,
+"Corral-Francia": 57776
+},
+"page": "Corral p. 64; Diego-Gomez p. 67; Francia p. 72"
+},
+{
+"no": "24",
+"vertices": [
+"Corral",
+"Francia",
+"Calvitero"
+],
+"angles_printed": [
+"Francia 106 38 42.693, Calvitero 62 43 19.998",
+"Corral 242 48 17.468, Calvitero 312 36 33.433",
+"Corral 66 16 26.333, Francia 0 0 0.000"
+],
+"sum_minus_180_printed": 4.993,
+"corrections_printed": null,
+"sides_m": {
+"Corral-Francia": 57776,
+"Francia-Calvitero": 43798,
+"Corral-Calvitero": 59232
+},
+"page": "Corral p. 64; Francia p. 72; Calvitero p. 75"
+},
+{
+"no": "25",
+"vertices": [
+"Francia",
+"Calvitero",
+"Santa Bárbara"
+],
+"angles_printed": [
+"Calvitero 312 36 33.433, Santa Bárbara 0 0 0.000",
+"Francia 0 0 0.000, Santa Bárbara 278 7 43.429",
+"Francia 169 44 46.913, Calvitero 220 29 6.494"
+],
+"sum_minus_180_printed": 2.719,
+"corrections_printed": null,
+"sides_m": {
+"Francia-Calvitero": 43798,
+"Calvitero-Santa Bárbara": 41611,
+"Francia-Santa Bárbara": 55986
+},
+"page": "Francia p. 72; Calvitero p. 75; Santa Bárbara p. 77"
+},
+{
+"no": "26",
+"vertices": [
+"Calvitero",
+"Santa Bárbara",
+"Miravete"
+],
+"angles_printed": [
+"Santa Bárbara 278 7 43.429, Miravete 236 19 36.681",
+"Calvitero 220 29 6.494, Miravete 318 49 29.237",
+"Calvitero 0 0 0.000, Santa Bárbara 320 8 23.583"
+],
+"sum_minus_180_printed": 5.908,
+"corrections_printed": null,
+"sides_m": {
+"Calvitero-Santa Bárbara": 41611,
+"Santa Bárbara-Miravete": 43267,
+"Calvitero-Miravete": 64241
+},
+"page": "Calvitero p. 75; Santa Bárbara p. 77; Miravete p. 80"
+},
+{
+"no": "27",
+"vertices": [
+"Santa Bárbara",
+"Miravete",
+"Valdegamas"
+],
+"angles_printed": [
+"Miravete 318 49 29.237, Valdegamas 0 0 0.000",
+"Santa Bárbara 320 8 23.583, Valdegamas 242 0 29.430",
+"Santa Bárbara 176 33 29.618, Miravete 237 15 6.665"
+],
+"sum_minus_180_printed": 1.963,
+"corrections_printed": null,
+"sides_m": {
+"Santa Bárbara-Miravete": 43267,
+"Miravete-Valdegamas": 32656,
+"Santa Bárbara-Valdegamas": 48557
+},
+"page": "Santa Bárbara p. 77; Miravete p. 80; Valdegamas p. 82"
+},
+{
+"no": "28",
+"vertices": [
+"Miravete",
+"Valdegamas",
+"Pedro-Gomez"
+],
+"angles_printed": [
+"Valdegamas 242 0 29.430, Pedro-Gomez 175 42 53.571",
+"Miravete 237 15 6.665, Pedro-Gomez 297 51 38.264",
+"Miravete 53 5 59.852, Valdegamas 0 0 0.000"
+],
+"sum_minus_180_printed": 7.31,
+"corrections_printed": null,
+"sides_m": {
+"Miravete-Valdegamas": 32656,
+"Valdegamas-Pedro-Gomez": 37417,
+"Miravete-Pedro-Gomez": 35606
+},
+"page": "Miravete p. 80; Valdegamas p. 82; Pedro-Gomez p. 85"
+},
+{
+"no": "29",
+"vertices": [
+"Valdegamas",
+"Pedro-Gomez",
+"Montanchez"
+],
+"angles_printed": [
+"Pedro-Gomez 297 51 38.264, Montanchez 0 0 0.000",
+"Valdegamas 0 0 0.000, Montanchez 297 30 15.578",
+"Valdegamas 0 0 0.000, Pedro-Gomez 55 21 57.139"
+],
+"sum_minus_180_printed": 3.297,
+"corrections_printed": null,
+"sides_m": {
+"Valdegamas-Pedro-Gomez": 37417,
+"Pedro-Gomez-Montanchez": 40185,
+"Valdegamas-Montanchez": 40329
+},
+"page": "Valdegamas p. 82; Pedro-Gomez p. 85; Montanchez p. 88"
+},
+{
+"no": "30",
+"vertices": [
+"Pedro-Gomez",
+"Montanchez",
+"Magacela"
+],
+"angles_printed": [
+"Montanchez 297 30 15.578, Magacela 238 45 36.924",
+"Pedro-Gomez 55 21 57.139, Magacela 131 40 13.613",
+"Pedro-Gomez 238 4 39.711, Montanchez 193 7 32.868"
+],
+"sum_minus_180_printed": 1.971,
+"corrections_printed": null,
+"sides_m": {
+"Pedro-Gomez-Montanchez": 40185,
+"Montanchez-Magacela": 48653,
+"Pedro-Gomez-Magacela": 55283
+},
+"page": "Pedro-Gomez p. 85; Montanchez p. 88; Magacela p. 94"
+},
+{
+"no": "31",
+"vertices": [
+"Pedro-Gomez",
+"Montanchez",
+"Oliva"
+],
+"angles_printed": [
+"Montanchez 297 30 15.578, Oliva 265 13 4.535",
+"Pedro-Gomez 55 21 57.139, Oliva 177 34 25.217",
+"Pedro-Gomez 320 8 30.562, Montanchez 294 38 9.678"
+],
+"sum_minus_180_printed": 0.005,
+"corrections_printed": null,
+"sides_m": {
+"Pedro-Gomez-Montanchez": 40185,
+"Montanchez-Oliva": 49875,
+"Pedro-Gomez-Oliva": 78979
+},
+"page": "Pedro-Gomez p. 85; Montanchez p. 88; Oliva pp. 100-101"
+},
+{
+"no": "32",
+"vertices": [
+"Montanchez",
+"Magacela",
+"Oliva"
+],
+"angles_printed": [
+"Magacela 131 40 13.613, Oliva 177 34 25.217",
+"Montanchez 193 7 32.868, Oliva 124 23 30.518",
+"Montanchez 294 38 9.678, Magacela 0 0 0.000"
+],
+"sum_minus_180_printed": 4.276,
+"corrections_printed": null,
+"sides_m": {
+"Montanchez-Magacela": 48653,
+"Magacela-Oliva": 38421,
+"Montanchez-Oliva": 49875
+},
+"page": "Montanchez p. 88; Magacela p. 94; Oliva pp. 100-101"
+},
+{
+"no": "33",
+"vertices": [
+"Oliva",
+"Santa Inés",
+"Bienvenida S"
+],
+"angles_printed": [
+"Santa Inés 51 56 57.621, Bienvenida S 113 19 29.662",
+"Oliva 247 26 25.164, Bienvenida S 186 49 26.935",
+"Oliva 55 42 54.965, Santa Inés 113 43 32.056"
+],
+"sum_minus_180_printed": 7.361,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Santa Inés": 53143,
+"Santa Inés-Bienvenida S": 55004,
+"Oliva-Bienvenida S": 54614
+},
+"page": "Oliva pp. 100-101; Santa Inés pp. 106-107; Bienvenida S p. 109"
+},
+{
+"no": "34",
+"vertices": [
+"Santa Inés",
+"Bienvenida S",
+"Hamapega"
+],
+"angles_printed": [
+"Bienvenida S 186 49 26.935, Hamapega 141 57 57.332",
+"Santa Inés 113 43 32.056, Hamapega 180 6 5.897",
+"Santa Inés 177 52 44.708, Bienvenida S 109 6 41.820"
+],
+"sum_minus_180_printed": 6.332,
+"corrections_printed": null,
+"sides_m": {
+"Santa Inés-Bienvenida S": 55004,
+"Bienvenida S-Hamapega": 41614,
+"Santa Inés-Hamapega": 54066
+},
+"page": "Santa Inés pp. 106-107; Bienvenida S p. 109; Hamapega p. 111"
+},
+{
+"no": "35",
+"vertices": [
+"Bienvenida S",
+"Hamapega",
+"Tentudia"
+],
+"angles_printed": [
+"Hamapega 180 6 5.897, Tentudia 267 4 58.794",
+"Bienvenida S 109 6 41.820, Tentudia 73 20 40.416",
+"Bienvenida S 53 49 30.797, Hamapega 111 4 39.929"
+],
+"sum_minus_180_printed": 3.433,
+"corrections_printed": null,
+"sides_m": {
+"Bienvenida S-Hamapega": 41614,
+"Hamapega-Tentudia": 49412,
+"Bienvenida S-Tentudia": 28911
+},
+"page": "Bienvenida S p. 109; Hamapega p. 111; Tentudia p. 114"
+},
+{
+"no": "36",
+"vertices": [
+"Hamapega",
+"Tentudia",
+"Cebrón"
+],
+"angles_printed": [
+"Tentudia 73 20 40.416, Cebrón 0 0 0.000",
+"Hamapega 111 4 39.929, Cebrón 161 34 47.542",
+"Hamapega 204 29 47.635, Tentudia 148 20 29.683"
+],
+"sum_minus_180_printed": 5.981,
+"corrections_printed": null,
+"sides_m": {
+"Hamapega-Tentudia": 49412,
+"Tentudia-Cebrón": 57016,
+"Hamapega-Cebrón": 45908
+},
+"page": "Hamapega p. 111; Tentudia p. 114; Cebrón p. 116"
+},
+{
+"no": "37",
+"vertices": [
+"Tentudia",
+"Cebrón",
+"Cejo"
+],
+"angles_printed": [
+"Cebrón 161 34 47.542, Cejo 206 5 59.618",
+"Tentudia 148 20 29.683, Cejo 81 13 21.494",
+"Tentudia 0 0 0.000, Cebrón 68 21 44.653"
+],
+"sum_minus_180_printed": 4.918,
+"corrections_printed": null,
+"sides_m": {
+"Tentudia-Cebrón": 57016,
+"Cebrón-Cejo": 42989,
+"Tentudia-Cejo": 56479
+},
+"page": "Tentudia p. 114; Cebrón p. 116; Cejo p. 126"
+},
+{
+"no": "38",
+"vertices": [
+"Cebrón",
+"Cejo",
+"Bujadillos"
+],
+"angles_printed": [
+"Cejo 81 13 21.494, Bujadillos 0 0 0.000",
+"Cebrón 68 21 44.653, Bujadillos 120 8 53.194",
+"Cebrón 234 19 41.881, Cejo 187 20 3.766"
+],
+"sum_minus_180_printed": 8.15,
+"corrections_printed": null,
+"sides_m": {
+"Cebrón-Cejo": 42989,
+"Cejo-Bujadillos": 58115,
+"Cebrón-Bujadillos": 46183
+},
+"page": "Cebrón p. 116; Cejo p. 126; Bujadillos p. 130"
+},
+{
+"no": "39",
+"vertices": [
+"Cejo",
+"Bujadillos",
+"Regatero"
+],
+"angles_printed": [
+"Bujadillos 120 8 53.194, Regatero 164 16 2.603",
+"Cejo 187 20 3.766, Regatero 139 41 9.145",
+"Cejo 0 0 0.000, Bujadillos 88 13 58.767"
+],
+"sum_minus_180_printed": 2.797,
+"corrections_printed": null,
+"sides_m": {
+"Cejo-Bujadillos": 58115,
+"Bujadillos-Regatero": 40477,
+"Cejo-Regatero": 42963
+},
+"page": "Cejo p. 126; Bujadillos p. 130; Regatero p. 133"
+},
+{
+"no": "40",
+"vertices": [
+"Bujadillos",
+"Regatero",
+"Gibalbin"
+],
+"angles_printed": [
+"Regatero 139 41 9.145, Gibalbin 73 29 34.910",
+"Bujadillos 88 13 58.767, Gibalbin 151 37 18.389",
+"Bujadillos 50 25 13.175, Regatero 0 0 0.000"
+],
+"sum_minus_180_printed": 7.032,
+"corrections_printed": null,
+"sides_m": {
+"Bujadillos-Regatero": 40477,
+"Regatero-Gibalbin": 48066,
+"Bujadillos-Gibalbin": 46955
+},
+"page": "Bujadillos p. 130; Regatero p. 133; Gibalbin pp. 138-139"
+},
+{
+"no": "41",
+"vertices": [
+"Bujadillos",
+"Gibalbin",
+"Esparteros"
+],
+"angles_printed": [
+"Gibalbin 73 29 34.910, Esparteros 0 0 0.000",
+"Bujadillos 50 25 13.175, Esparteros 95 8 6.437",
+"Bujadillos 126 11 11.477, Gibalbin 64 23 37.453"
+],
+"sum_minus_180_printed": 2.196,
+"corrections_printed": null,
+"sides_m": {
+"Bujadillos-Gibalbin": 46955,
+"Gibalbin-Esparteros": 51092,
+"Bujadillos-Esparteros": 37486
+},
+"page": "Bujadillos p. 130; Gibalbin pp. 138-139; Esparteros p. 142"
+},
+{
+"no": "42",
+"vertices": [
+"Bujadillos",
+"Esparteros",
+"Pinar"
+],
+"angles_printed": [
+"Esparteros 0 0 0.000, Pinar 26 24 9.275",
+"Bujadillos 126 11 11.477, Pinar 0 0 0.000",
+"Bujadillos 219 55 32.556, Esparteros 247 20 15.765"
+],
+"sum_minus_180_printed": 3.961,
+"corrections_printed": null,
+"sides_m": {
+"Bujadillos-Esparteros": 37486,
+"Esparteros-Pinar": 36212,
+"Bujadillos-Pinar": 65714
+},
+"page": "Bujadillos p. 130; Esparteros p. 142; Pinar pp. 148-149"
+},
+{
+"no": "43",
+"vertices": [
+"Gibalbin",
+"Esparteros",
+"Pinar"
+],
+"angles_printed": [
+"Esparteros 95 8 6.437, Pinar 137 47 35.951",
+"Gibalbin 64 23 37.453, Pinar 0 0 0.000",
+"Gibalbin 174 23 17.007, Esparteros 247 20 15.765"
+],
+"sum_minus_180_printed": 5.725,
+"corrections_printed": null,
+"sides_m": {
+"Gibalbin-Esparteros": 51092,
+"Esparteros-Pinar": 36212,
+"Gibalbin-Pinar": 48179
+},
+"page": "Gibalbin pp. 138-139; Esparteros p. 142; Pinar pp. 148-149"
+},
+{
+"no": "44",
+"vertices": [
+"Gibalbin",
+"Pinar",
+"Aljibe"
+],
+"angles_printed": [
+"Pinar 137 47 35.951, Aljibe 178 0 0.992",
+"Gibalbin 174 23 17.007, Aljibe 105 51 51.552",
+"Gibalbin 288 43 47.604, Pinar 0 0 0.000"
+],
+"sum_minus_180_printed": 2.892,
+"corrections_printed": null,
+"sides_m": {
+"Gibalbin-Pinar": 48179,
+"Pinar-Aljibe": 32827,
+"Gibalbin-Aljibe": 47324
+},
+"page": "Gibalbin pp. 138-139; Pinar pp. 148-149; Aljibe p. 156"
+},
+{
+"no": "45",
+"vertices": [
+"Gibalbin",
+"Aljibe",
+"Veger"
+],
+"angles_printed": [
+"Aljibe 178 0 0.992, Veger 220 25 3.018",
+"Gibalbin 288 43 47.604, Veger 198 36 12.511",
+"Gibalbin 42 51 24.553, Aljibe 90 18 53.313"
+],
+"sum_minus_180_printed": 5.879,
+"corrections_printed": null,
+"sides_m": {
+"Gibalbin-Aljibe": 47324,
+"Aljibe-Veger": 43346,
+"Gibalbin-Veger": 64246
+},
+"page": "Gibalbin pp. 138-139; Aljibe p. 156; Veger p. 162"
+},
+{
+"no": "46",
+"vertices": [
+"Gibalbin",
+"San Fernando",
+"Veger"
+],
+"angles_printed": [
+"San Fernando 247 58 57.883, Veger 220 25 3.018",
+"Gibalbin 0 0 0.000, Veger 109 34 43.844",
+"Gibalbin 42 51 24.553, San Fernando 0 0 0.000"
+],
+"sum_minus_180_printed": 3.262,
+"corrections_printed": null,
+"sides_m": {
+"Gibalbin-San Fernando": 46358,
+"San Fernando-Veger": 31567,
+"Gibalbin-Veger": 64246
+},
+"page": "Gibalbin pp. 138-139; San Fernando p. 159; Veger p. 162"
+},
+{
+"no": "47",
+"vertices": [
+"Pinar",
+"Aljibe",
+"San Fernando"
+],
+"angles_printed": [
+"Aljibe 105 51 51.552, San Fernando 140 14 25.410",
+"Pinar 0 0 0.000, San Fernando 234 33 18.199",
+"Pinar 35 39 53.342, Aljibe 55 50 38.878"
+],
+"sum_minus_180_printed": 1.195,
+"corrections_printed": null,
+"sides_m": {
+"Pinar-Aljibe": 32827,
+"Aljibe-San Fernando": 53740,
+"Pinar-San Fernando": 77540
+},
+"page": "Pinar pp. 148-149; Aljibe p. 156; San Fernando p. 159"
+},
+{
+"no": "48",
+"vertices": [
+"Pinar",
+"Aljibe",
+"Veger"
+],
+"angles_printed": [
+"Aljibe 105 51 51.552, Veger 116 27 33.482",
+"Pinar 0 0 0.000, Veger 198 36 12.511",
+"Pinar 82 18 24.418, Aljibe 90 18 53.313"
+],
+"sum_minus_180_printed": -1.686,
+"corrections_printed": null,
+"sides_m": {
+"Pinar-Aljibe": 32827,
+"Aljibe-Veger": 43346,
+"Pinar-Veger": 75194
+},
+"page": "Pinar pp. 148-149; Aljibe p. 156; Veger p. 162"
+},
+{
+"no": "49",
+"vertices": [
+"Aljibe",
+"San Fernando",
+"Veger"
+],
+"angles_printed": [
+"San Fernando 234 33 18.199, Veger 198 36 12.511",
+"Aljibe 55 50 38.878, Veger 109 34 43.844",
+"Aljibe 90 18 53.313, San Fernando 0 0 0.000"
+],
+"sum_minus_180_printed": 3.967,
+"corrections_printed": null,
+"sides_m": {
+"Aljibe-San Fernando": 53740,
+"San Fernando-Veger": 31567,
+"Aljibe-Veger": 43346
+},
+"page": "Aljibe p. 156; San Fernando p. 159; Veger p. 162"
+},
+{
+"no": "50",
+"vertices": [
+"Aljibe",
+"Veger",
+"Luna"
+],
+"angles_printed": [
+"Veger 198 36 12.511, Luna 142 19 33.221",
+"Aljibe 90 18 53.313, Luna 153 14 22.891",
+"Aljibe 60 47 56.894, Veger 0 0 0.000"
+],
+"sum_minus_180_printed": 5.762,
+"corrections_printed": null,
+"sides_m": {
+"Aljibe-Veger": 43346,
+"Veger-Luna": 41285,
+"Aljibe-Luna": 44221
+},
+"page": "Aljibe p. 156; Veger p. 162; Luna p. 165"
+}
+]
+},
+"bases": []
+}

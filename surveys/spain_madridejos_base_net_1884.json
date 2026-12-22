@@ -1,0 +1,4515 @@
+{
+"id": "spain_madridejos_base_net_1884",
+"title": "Spain, Madridejos base net",
+"years": "1858 to 1859 (published 1884)",
+"region": "Spain, Toledo province near Madridejos, 39.5 N",
+"summary": "Ten stations around the Madridejos base, all sighted from each other. Six of the stations lie on the base line itself. The network carries the length of the measured central section, Huertas to Yesos, out to the full base. The page prints the three angles, their sum and the spherical excess of the 36 triangles chosen for the network adjustment.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions. The network adjustment comes after this step and is not used.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Huertas",
+"Yesos",
+"Conde"
+],
+"ang": [
+"38 46 32.677",
+"64 06 27.579",
+"77 07 00.672"
+],
+"raw": 0.928,
+"obs": 0.928,
+"se": 0.011,
+"area": 2212265.6,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 311",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p311.webp",
+"box": [
+0.22,
+0.0976,
+0.9,
+0.2249
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Yesos 38 46 32.677, Conde 0 00 00.000",
+"Huertas 295 53 32.421, Conde 0 00 00.000",
+"Huertas 198 40 17.898, Yesos 121 33 17.226"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1227,
+0.77,
+0.1406
+],
+[
+0.28,
+0.1763,
+0.77,
+0.1942
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.3263,
+0.77,
+0.3442
+],
+[
+0.28,
+0.4693,
+0.77,
+0.4872
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.582,
+0.77,
+0.5996
+],
+[
+0.28,
+0.6349,
+0.77,
+0.6525
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+]
+]
+},
+{
+"id": "II",
+"v": [
+"Huertas",
+"Yesos",
+"Paredón"
+],
+"ang": [
+"64 26 48.462",
+"55 25 04.643",
+"60 08 07.166"
+],
+"raw": 0.271,
+"obs": 0.271,
+"se": 0.017,
+"area": 3274959.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 311",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p311.webp",
+"box": [
+0.22,
+0.2281,
+0.9,
+0.3573
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Yesos 38 46 32.677, Paredón 103 13 21.139",
+"Huertas 295 53 32.421, Paredón 240 28 27.778",
+"Huertas 322 15 16.072, Yesos 22 23 23.238"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1763,
+0.77,
+0.1942
+],
+[
+0.28,
+0.1942,
+0.77,
+0.2121
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.4157,
+0.77,
+0.4335
+],
+[
+0.28,
+0.4693,
+0.77,
+0.4872
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7649,
+0.77,
+0.7824
+],
+[
+0.28,
+0.87,
+0.77,
+0.8875
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+]
+]
+},
+{
+"id": "III",
+"v": [
+"Huertas",
+"Conde",
+"Paredón"
+],
+"ang": [
+"103 13 21.139",
+"39 01 55.259",
+"37 44 43.928"
+],
+"raw": 0.326,
+"obs": 0.326,
+"se": 0.017,
+"area": 3262988.5,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 311",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p311.webp",
+"box": [
+0.22,
+0.3567,
+0.9,
+0.4802
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Conde 0 00 00.000, Paredón 103 13 21.139",
+"Huertas 198 40 17.898, Paredón 159 38 22.639",
+"Huertas 322 15 16.072, Conde 0 00 00.000"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1227,
+0.77,
+0.1406
+],
+[
+0.28,
+0.1942,
+0.77,
+0.2121
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.5996,
+0.77,
+0.6172
+],
+[
+0.28,
+0.6349,
+0.77,
+0.6525
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7299,
+0.77,
+0.7474
+],
+[
+0.28,
+0.87,
+0.77,
+0.8875
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+]
+]
+},
+{
+"id": "V",
+"v": [
+"Yesos",
+"Paredón",
+"Lindero"
+],
+"ang": [
+"55 25 04.726",
+"89 18 10.532",
+"35 16 45.252"
+],
+"raw": 0.51,
+"obs": 0.51,
+"se": 0.03,
+"area": 5898451.9,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 311",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p311.webp",
+"box": [
+0.22,
+0.7789,
+0.9,
+0.9024
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 240 28 27.778, Lindero 295 53 32.504",
+"Yesos 22 23 23.238, Lindero 293 05 12.706",
+"Yesos 20 48 40.502, Paredón 56 05 25.754"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.4157,
+0.77,
+0.4335
+],
+[
+0.28,
+0.4514,
+0.77,
+0.4693
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7649,
+0.77,
+0.7824
+],
+[
+0.28,
+0.8525,
+0.77,
+0.87
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1554,
+0.77,
+0.1733
+],
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "VI",
+"v": [
+"Conde",
+"Paredón",
+"Lindero"
+],
+"ang": [
+"56 59 48.757",
+"66 54 47.294",
+"56 05 25.754"
+],
+"raw": 1.805,
+"obs": 1.805,
+"se": 0.039,
+"area": 7659010.8,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 312",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p312.webp",
+"box": [
+0.22,
+0.0963,
+0.9,
+0.2144
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 159 38 22.639, Lindero 216 38 11.396",
+"Conde 0 00 00.000, Lindero 293 05 12.706",
+"Conde 0 00 00.000, Paredón 56 05 25.754"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.5996,
+0.77,
+0.6172
+],
+[
+0.28,
+0.6525,
+0.77,
+0.6702
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7299,
+0.77,
+0.7474
+],
+[
+0.28,
+0.8525,
+0.77,
+0.87
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1195,
+0.77,
+0.1374
+],
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "VIII",
+"v": [
+"Huertas",
+"Paredón",
+"Lindero"
+],
+"ang": [
+"115 33 10.131",
+"29 10 03.366",
+"35 16 45.600"
+],
+"raw": -0.903,
+"obs": -0.903,
+"se": 0.013,
+"area": 2623988.0,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 312",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p312.webp",
+"box": [
+0.22,
+0.5111,
+0.9,
+0.6357
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 103 13 21.139, Lindero 218 46 31.270",
+"Huertas 322 15 16.072, Lindero 293 05 12.706",
+"Huertas 20 48 40.154, Paredón 56 05 25.754"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1942,
+0.77,
+0.2121
+],
+[
+0.28,
+0.2478,
+0.77,
+0.2657
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.8525,
+0.77,
+0.87
+],
+[
+0.28,
+0.87,
+0.77,
+0.8875
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1374,
+0.77,
+0.1554
+],
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "X",
+"v": [
+"Conde",
+"Paredón",
+"Corral"
+],
+"ang": [
+"77 38 09.820",
+"49 16 02.563",
+"53 05 46.995"
+],
+"raw": -0.622,
+"obs": -0.622,
+"se": 0.039,
+"area": 7626001.9,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 313",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p313.webp",
+"box": [
+0.22,
+0.1069,
+0.9,
+0.2302
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 159 38 22.639, Corral 82 00 12.819",
+"Conde 0 00 00.000, Corral 49 16 02.563",
+"Conde 0 00 00.000, Paredón 306 54 13.005"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.5643,
+0.77,
+0.582
+],
+[
+0.28,
+0.5996,
+0.77,
+0.6172
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7299,
+0.77,
+0.7474
+],
+[
+0.28,
+0.7824,
+0.77,
+0.8
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3241,
+0.77,
+0.3418
+],
+[
+0.33,
+0.3948,
+0.77,
+0.4125
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XI",
+"v": [
+"Paredón",
+"Lindero",
+"Corral"
+],
+"ang": [
+"116 10 49.857",
+"35 16 44.930",
+"28 32 25.212"
+],
+"raw": -0.001,
+"obs": -0.001,
+"se": 0.046,
+"area": 9123132.0,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 313",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p313.webp",
+"box": [
+0.22,
+0.2468,
+0.9,
+0.3682
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 293 05 12.706, Corral 49 16 02.563",
+"Paredón 56 05 25.754, Corral 20 48 40.824",
+"Paredón 306 54 13.005, Lindero 335 26 38.217"
+],
+"more": [
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7824,
+0.77,
+0.8
+],
+[
+0.28,
+0.8525,
+0.77,
+0.87
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1733,
+0.77,
+0.1912
+],
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3948,
+0.77,
+0.4125
+],
+[
+0.33,
+0.4478,
+0.77,
+0.4655
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XIII",
+"v": [
+"Yesos",
+"Paredón",
+"Corral"
+],
+"ang": [
+"124 34 53.584",
+"26 52 39.325",
+"28 32 26.439"
+],
+"raw": -0.652,
+"obs": -0.652,
+"se": 0.016,
+"area": 3223601.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 313",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p313.webp",
+"box": [
+0.22,
+0.6951,
+0.9,
+0.8203
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 240 28 27.778, Corral 115 53 34.194",
+"Yesos 22 23 23.238, Corral 49 16 02.563",
+"Yesos 335 26 39.444, Paredón 306 54 13.005"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.362,
+0.77,
+0.3799
+],
+[
+0.28,
+0.4157,
+0.77,
+0.4335
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7649,
+0.77,
+0.7824
+],
+[
+0.28,
+0.7824,
+0.77,
+0.8
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3948,
+0.77,
+0.4125
+],
+[
+0.33,
+0.4125,
+0.77,
+0.4301
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XV",
+"v": [
+"Huertas",
+"Paredón",
+"Corral"
+],
+"ang": [
+"64 26 48.080",
+"87 00 46.491",
+"28 32 25.482"
+],
+"raw": 0.053,
+"obs": 0.053,
+"se": 0.033,
+"area": 6499431.0,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p314.webp",
+"box": [
+0.22,
+0.2824,
+0.9,
+0.4097
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paredón 103 13 21.139, Corral 38 46 33.059",
+"Huertas 322 15 16.072, Corral 49 16 02.563",
+"Huertas 335 26 38.487, Paredón 306 54 13.005"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1584,
+0.77,
+0.1763
+],
+[
+0.28,
+0.1942,
+0.77,
+0.2121
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7824,
+0.77,
+0.8
+],
+[
+0.28,
+0.87,
+0.77,
+0.8875
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3948,
+0.77,
+0.4125
+],
+[
+0.33,
+0.4301,
+0.77,
+0.4478
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XVII",
+"v": [
+"Paredón",
+"Lindero",
+"Paniagua"
+],
+"ang": [
+"77 03 44.298",
+"73 22 36.143",
+"29 33 40.325"
+],
+"raw": 0.766,
+"obs": 0.766,
+"se": 0.081,
+"area": 15928150.8,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p314.webp",
+"box": [
+0.22,
+0.6732,
+0.9,
+0.7984
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 293 05 12.706, Paniagua 10 08 57.004",
+"Paredón 56 05 25.754, Paniagua 342 42 49.611",
+"Paredón 349 47 19.970, Lindero 19 21 00.295"
+],
+"more": [
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7474,
+0.77,
+0.7649
+],
+[
+0.28,
+0.8525,
+0.77,
+0.87
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+],
+[
+0.33,
+0.263,
+0.77,
+0.2809
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5618,
+0.77,
+0.5795
+],
+[
+0.33,
+0.6678,
+0.77,
+0.6855
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Lindero",
+"Corral",
+"Paniagua"
+],
+"ang": [
+"38 05 51.213",
+"75 07 44.820",
+"66 46 23.980"
+],
+"raw": 0.013,
+"obs": 0.013,
+"se": 0.098,
+"area": 19269840.0,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p314.webp",
+"box": [
+0.22,
+0.7846,
+0.9,
+0.9141
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 20 48 40.824, Paniagua 342 42 49.611",
+"Lindero 335 26 38.217, Paniagua 50 34 23.037",
+"Lindero 19 21 00.295, Corral 312 34 36.315"
+],
+"more": [
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1733,
+0.77,
+0.1912
+],
+[
+0.33,
+0.263,
+0.77,
+0.2809
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3418,
+0.77,
+0.3595
+],
+[
+0.33,
+0.4478,
+0.77,
+0.4655
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5618,
+0.77,
+0.5795
+],
+[
+0.33,
+0.6148,
+0.77,
+0.6325
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XX",
+"v": [
+"Conde",
+"Corral",
+"Paniagua"
+],
+"ang": [
+"82 00 12.819",
+"50 34 23.037",
+"47 25 23.685"
+],
+"raw": -0.459,
+"obs": -0.459,
+"se": 0.039,
+"area": 7688707.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p315.webp",
+"box": [
+0.22,
+0.3811,
+0.9,
+0.5061
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 82 00 12.819, Paniagua 0 00 00.000",
+"Conde 0 00 00.000, Paniagua 50 34 23.037",
+"Conde 0 00 00.000, Corral 312 34 36.315"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.5291,
+0.77,
+0.5467
+],
+[
+0.28,
+0.5643,
+0.77,
+0.582
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3241,
+0.77,
+0.3418
+],
+[
+0.33,
+0.3418,
+0.77,
+0.3595
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5265,
+0.77,
+0.5442
+],
+[
+0.33,
+0.6148,
+0.77,
+0.6325
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXII",
+"v": [
+"Yesos",
+"Lindero",
+"Paniagua"
+],
+"ang": [
+"105 35 31.687",
+"38 05 50.891",
+"36 18 39.146"
+],
+"raw": 1.724,
+"obs": 1.724,
+"se": 0.063,
+"area": 12460567.5,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p315.webp",
+"box": [
+0.22,
+0.7799,
+0.9,
+0.9068
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 295 53 32.504, Paniagua 41 29 04.191",
+"Yesos 20 48 40.502, Paniagua 342 42 49.611",
+"Yesos 343 02 21.149, Lindero 19 21 00.295"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.3442,
+0.77,
+0.362
+],
+[
+0.28,
+0.4514,
+0.77,
+0.4693
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1554,
+0.77,
+0.1733
+],
+[
+0.33,
+0.263,
+0.77,
+0.2809
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5618,
+0.77,
+0.5795
+],
+[
+0.33,
+0.6325,
+0.77,
+0.6502
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Huertas",
+"Corral",
+"Paniagua"
+],
+"ang": [
+"50 13 50.970",
+"75 07 44.550",
+"54 38 25.411"
+],
+"raw": 0.931,
+"obs": 0.931,
+"se": 0.07,
+"area": 13727678.0,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p316.webp",
+"box": [
+0.22,
+0.3714,
+0.9,
+0.497
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 38 46 33.059, Paniagua 348 32 42.089",
+"Huertas 335 26 38.487, Paniagua 50 34 23.037",
+"Huertas 7 13 01.726, Corral 312 34 36.315"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1584,
+0.77,
+0.1763
+],
+[
+0.28,
+0.2657,
+0.77,
+0.2836
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3418,
+0.77,
+0.3595
+],
+[
+0.33,
+0.4301,
+0.77,
+0.4478
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5442,
+0.77,
+0.5618
+],
+[
+0.33,
+0.6148,
+0.77,
+0.6325
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Lindero",
+"Corral",
+"Carril"
+],
+"ang": [
+"69 45 14.020",
+"44 55 28.287",
+"65 19 16.332"
+],
+"raw": -1.361,
+"obs": -1.361,
+"se": 0.11,
+"area": 21651633.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p316.webp",
+"box": [
+0.22,
+0.7771,
+0.9,
+0.9071
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 20 48 40.824, Carril 90 33 54.844",
+"Lindero 335 26 38.217, Carril 290 31 09.930",
+"Lindero 323 16 54.662, Corral 28 36 10.994"
+],
+"more": [
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1733,
+0.77,
+0.1912
+],
+[
+0.33,
+0.2271,
+0.77,
+0.245
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3771,
+0.77,
+0.3948
+],
+[
+0.33,
+0.4478,
+0.77,
+0.4655
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.798,
+0.77,
+0.8155
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Lindero",
+"Paniagua",
+"Carril"
+],
+"ang": [
+"107 51 05.233",
+"29 49 56.313",
+"42 18 57.530"
+],
+"raw": -0.924,
+"obs": -0.924,
+"se": 0.117,
+"area": 23103095.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 317",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p317.webp",
+"box": [
+0.22,
+0.085,
+0.9,
+0.2096
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 342 42 49.611, Carril 90 33 54.844",
+"Lindero 19 21 00.295, Carril 349 31 03.982",
+"Lindero 323 16 54.662, Paniagua 5 35 52.192"
+],
+"more": [
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.2271,
+0.77,
+0.245
+],
+[
+0.33,
+0.263,
+0.77,
+0.2809
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5618,
+0.77,
+0.5795
+],
+[
+0.33,
+0.6502,
+0.77,
+0.6678
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7629,
+0.77,
+0.7804
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXIX",
+"v": [
+"Paredón",
+"Lindero",
+"Carril"
+],
+"ang": [
+"103 49 39.096",
+"34 28 29.090",
+"41 41 51.800"
+],
+"raw": -0.014,
+"obs": -0.014,
+"se": 0.035,
+"area": 6958952.2,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 317",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p317.webp",
+"box": [
+0.22,
+0.4998,
+0.9,
+0.6223
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 293 05 12.706, Carril 189 15 33.610",
+"Paredón 56 05 25.754, Carril 90 33 54.844",
+"Paredón 4 58 46.462, Lindero 323 16 54.662"
+],
+"more": [
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.8175,
+0.77,
+0.835
+],
+[
+0.28,
+0.8525,
+0.77,
+0.87
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.2092,
+0.77,
+0.2271
+],
+[
+0.33,
+0.2271,
+0.77,
+0.245
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7454,
+0.77,
+0.7629
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Conde",
+"Lindero",
+"Carril"
+],
+"ang": [
+"52 42 59.534",
+"90 33 54.844",
+"36 43 05.338"
+],
+"raw": -0.284,
+"obs": -0.284,
+"se": 0.069,
+"area": 13476716.4,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 318",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p318.webp",
+"box": [
+0.22,
+0.0746,
+0.9,
+0.2037
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 216 38 11.396, Carril 163 55 11.862",
+"Conde 0 00 00.000, Carril 90 33 54.844",
+"Conde 0 00 00.000, Lindero 323 16 54.662"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.6172,
+0.77,
+0.6349
+],
+[
+0.28,
+0.6525,
+0.77,
+0.6702
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1195,
+0.77,
+0.1374
+],
+[
+0.33,
+0.2271,
+0.77,
+0.245
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7279,
+0.77,
+0.7454
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Yesos",
+"Lindero",
+"Carril"
+],
+"ang": [
+"62 37 04.186",
+"69 45 14.342",
+"47 37 41.878"
+],
+"raw": 0.406,
+"obs": 0.406,
+"se": 0.071,
+"area": 13999427.5,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 318",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p318.webp",
+"box": [
+0.22,
+0.492,
+0.9,
+0.621
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Lindero 295 53 32.504, Carril 233 16 28.318",
+"Yesos 20 48 40.502, Carril 90 33 54.844",
+"Yesos 10 54 36.540, Lindero 323 16 54.662"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.3978,
+0.77,
+0.4157
+],
+[
+0.28,
+0.4514,
+0.77,
+0.4693
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1554,
+0.77,
+0.1733
+],
+[
+0.33,
+0.2271,
+0.77,
+0.245
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7804,
+0.77,
+0.798
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXXV",
+"v": [
+"Huertas",
+"Corral",
+"Carril"
+],
+"ang": [
+"91 27 57.862",
+"44 55 28.557",
+"43 36 31.925"
+],
+"raw": -1.656,
+"obs": -1.656,
+"se": 0.078,
+"area": 15424713.9,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p319.webp",
+"box": [
+0.22,
+0.0698,
+0.9,
+0.185
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 38 46 33.059, Carril 130 14 30.921",
+"Huertas 335 26 38.487, Carril 290 31 09.930",
+"Huertas 344 59 39.069, Corral 28 36 10.994"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1584,
+0.77,
+0.1763
+],
+[
+0.28,
+0.2121,
+0.77,
+0.2299
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3771,
+0.77,
+0.3948
+],
+[
+0.33,
+0.4301,
+0.77,
+0.4478
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.798,
+0.77,
+0.8155
+],
+[
+0.33,
+0.8681,
+0.77,
+0.8856
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+]
+]
+},
+{
+"id": "XXXVII",
+"v": [
+"Corral",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"44 55 27.406",
+"87 34 53.340",
+"47 29 39.641"
+],
+"raw": 0.387,
+"obs": 0.387,
+"se": 0.154,
+"area": 30297549.2,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p319.webp",
+"box": [
+0.22,
+0.4297,
+0.9,
+0.545
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 290 31 09.930, Carbonera 335 26 37.336",
+"Corral 28 36 10.994, Carbonera 301 01 17.654",
+"Corral 12 22 49.736, Carril 59 52 29.377"
+],
+"more": [
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3771,
+0.77,
+0.3948
+],
+[
+0.33,
+0.4655,
+0.77,
+0.4831
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.798,
+0.77,
+0.8155
+],
+[
+0.33,
+0.833,
+0.77,
+0.8506
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.1886,
+0.77,
+0.2067
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XXXVIII",
+"v": [
+"Paniagua",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"40 03 24.736",
+"64 34 34.538",
+"75 22 01.784"
+],
+"raw": 1.058,
+"obs": 1.058,
+"se": 0.201,
+"area": 39444296.2,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 319",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p319.webp",
+"box": [
+0.22,
+0.5348,
+0.9,
+0.65
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 349 31 03.982, Carbonera 29 34 28.718",
+"Paniagua 5 35 52.192, Carbonera 301 01 17.654",
+"Paniagua 344 30 27.593, Carril 59 52 29.377"
+],
+"more": [
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5795,
+0.77,
+0.5972
+],
+[
+0.33,
+0.6502,
+0.77,
+0.6678
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7629,
+0.77,
+0.7804
+],
+[
+0.33,
+0.833,
+0.77,
+0.8506
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+],
+[
+0.27,
+0.2608,
+0.77,
+0.2788
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XL",
+"v": [
+"Lindero",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"110 14 42.011",
+"22 15 37.008",
+"47 29 41.986"
+],
+"raw": 1.005,
+"obs": 1.005,
+"se": 0.044,
+"area": 8646481.4,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p320.webp",
+"box": [
+0.22,
+0.0806,
+0.9,
+0.2045
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 90 33 54.844, Carbonera 200 48 36.855",
+"Lindero 323 16 54.662, Carbonera 301 01 17.654",
+"Lindero 12 22 47.391, Carril 59 52 29.377"
+],
+"more": [
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.2271,
+0.77,
+0.245
+],
+[
+0.33,
+0.245,
+0.77,
+0.263
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.833,
+0.77,
+0.8506
+],
+[
+0.33,
+0.8506,
+0.77,
+0.8681
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.1345,
+0.77,
+0.1525
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XLII",
+"v": [
+"Paredón",
+"Paniagua",
+"Carbonera"
+],
+"ang": [
+"92 06 08.315",
+"39 47 08.748",
+"48 06 44.789"
+],
+"raw": 1.852,
+"obs": 1.852,
+"se": 0.139,
+"area": 27266333.1,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 320",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p320.webp",
+"box": [
+0.22,
+0.5168,
+0.9,
+0.6451
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 10 08 57.004, Carbonera 278 02 48.689",
+"Paredón 349 47 19.970, Carbonera 29 34 28.718",
+"Paredón 32 37 12.382, Paniagua 344 30 27.593"
+],
+"more": [
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7474,
+0.77,
+0.7649
+],
+[
+0.28,
+0.835,
+0.77,
+0.8525
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5795,
+0.77,
+0.5972
+],
+[
+0.33,
+0.6678,
+0.77,
+0.6855
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.2247,
+0.77,
+0.2427
+],
+[
+0.27,
+0.2608,
+0.77,
+0.2788
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XLIV",
+"v": [
+"Conde",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"61 08 48.621",
+"58 58 42.346",
+"59 52 29.377"
+],
+"raw": 0.344,
+"obs": 0.344,
+"se": 0.125,
+"area": 24583564.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p321.webp",
+"box": [
+0.22,
+0.0885,
+0.9,
+0.2126
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 163 55 11.862, Carbonera 225 04 00.483",
+"Conde 0 00 00.000, Carbonera 301 01 17.654",
+"Conde 0 00 00.000, Carril 59 52 29.377"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.6172,
+0.77,
+0.6349
+],
+[
+0.28,
+0.6702,
+0.77,
+0.6878
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7279,
+0.77,
+0.7454
+],
+[
+0.33,
+0.833,
+0.77,
+0.8506
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.1165,
+0.77,
+0.1345
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XLVI",
+"v": [
+"Yesos",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"62 37 02.498",
+"69 53 18.886",
+"47 29 40.426"
+],
+"raw": 1.81,
+"obs": 1.81,
+"se": 0.115,
+"area": 22645112.4,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p321.webp",
+"box": [
+0.22,
+0.5036,
+0.9,
+0.6258
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 233 16 28.318, Carbonera 295 53 30.816",
+"Yesos 10 54 36.540, Carbonera 301 01 17.654",
+"Yesos 12 22 48.951, Carril 59 52 29.377"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.3978,
+0.77,
+0.4157
+],
+[
+0.28,
+0.4335,
+0.77,
+0.4514
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7804,
+0.77,
+0.798
+],
+[
+0.33,
+0.833,
+0.77,
+0.8506
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.1706,
+0.77,
+0.1886
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "XLVIII",
+"v": [
+"Huertas",
+"Carril",
+"Carbonera"
+],
+"ang": [
+"88 31 59.424",
+"43 58 21.415",
+"47 29 41.298"
+],
+"raw": 2.137,
+"obs": 2.137,
+"se": 0.076,
+"area": 14873640.1,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p322.webp",
+"box": [
+0.22,
+0.0622,
+0.9,
+0.19
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 130 14 30.921, Carbonera 218 46 30.345",
+"Huertas 344 59 39.069, Carbonera 301 01 17.654",
+"Huertas 12 22 48.079, Carril 59 52 29.377"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.2121,
+0.77,
+0.2299
+],
+[
+0.28,
+0.2299,
+0.77,
+0.2478
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.833,
+0.77,
+0.8506
+],
+[
+0.33,
+0.8681,
+0.77,
+0.8856
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.1525,
+0.77,
+0.1706
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "L",
+"v": [
+"Paniagua",
+"Carril",
+"Bolos"
+],
+"ang": [
+"68 13 34.077",
+"37 21 37.660",
+"74 24 48.914"
+],
+"raw": 0.651,
+"obs": 0.651,
+"se": 0.195,
+"area": 38415978.5,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p322.webp",
+"box": [
+0.22,
+0.4218,
+0.9,
+0.5475
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 349 31 03.982, Bolos 281 17 29.905",
+"Paniagua 5 35 52.192, Bolos 42 57 29.852",
+"Paniagua 31 37 00.008, Carril 317 12 11.094"
+],
+"more": [
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+],
+[
+0.33,
+0.6502,
+0.77,
+0.6678
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7629,
+0.77,
+0.7804
+],
+[
+0.33,
+0.8155,
+0.77,
+0.833
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.355,
+0.77,
+0.3728
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LI",
+"v": [
+"Carril",
+"Carbonera",
+"Bolos"
+],
+"ang": [
+"101 56 12.198",
+"47 29 38.643",
+"30 34 09.903"
+],
+"raw": 0.744,
+"obs": 0.744,
+"se": 0.209,
+"area": 41195832.3,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p322.webp",
+"box": [
+0.22,
+0.5315,
+0.9,
+0.6527
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carbonera 301 01 17.654, Bolos 42 57 29.852",
+"Carril 59 52 29.377, Bolos 12 22 50.734",
+"Carril 317 12 11.094, Carbonera 347 46 20.997"
+],
+"more": [
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.8155,
+0.77,
+0.833
+],
+[
+0.33,
+0.833,
+0.77,
+0.8506
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Carbonera, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.2067,
+0.77,
+0.2247
+],
+[
+0.27,
+0.2427,
+0.77,
+0.2608
+]
+],
+"Marked: the measured directions from Carbonera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.355,
+0.77,
+0.3728
+],
+[
+0.27,
+0.4619,
+0.77,
+0.4797
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LIII",
+"v": [
+"Corral",
+"Paniagua",
+"Bolos"
+],
+"ang": [
+"104 52 17.968",
+"31 17 06.410",
+"43 50 36.319"
+],
+"raw": 0.697,
+"obs": 0.697,
+"se": 0.049,
+"area": 9699520.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p323.webp",
+"box": [
+0.22,
+0.0818,
+0.9,
+0.2033
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 50 34 23.037, Bolos 155 26 41.005",
+"Corral 312 34 36.315, Bolos 281 17 29.905",
+"Corral 347 46 23.689, Paniagua 31 37 00.008"
+],
+"more": [
+[
+"Corral, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.3418,
+0.77,
+0.3595
+],
+[
+0.33,
+0.3595,
+0.77,
+0.3771
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+],
+[
+0.33,
+0.6148,
+0.77,
+0.6325
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.3906,
+0.77,
+0.4084
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LV",
+"v": [
+"Lindero",
+"Paniagua",
+"Bolos"
+],
+"ang": [
+"38 05 52.049",
+"98 03 30.390",
+"43 50 38.401"
+],
+"raw": 0.84,
+"obs": 0.84,
+"se": 0.147,
+"area": 28969011.9,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p323.webp",
+"box": [
+0.22,
+0.494,
+0.9,
+0.6213
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 342 42 49.611, Bolos 20 48 41.660",
+"Lindero 19 21 00.295, Bolos 281 17 29.905",
+"Lindero 347 46 21.607, Paniagua 31 37 00.008"
+],
+"more": [
+[
+"Lindero, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.1912,
+0.77,
+0.2092
+],
+[
+0.33,
+0.263,
+0.77,
+0.2809
+]
+],
+"Marked: the measured directions from Lindero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5618,
+0.77,
+0.5795
+],
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.444,
+0.77,
+0.4619
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LVII",
+"v": [
+"Paredón",
+"Paniagua",
+"Bolos"
+],
+"ang": [
+"51 36 26.114",
+"68 29 50.065",
+"59 53 43.209"
+],
+"raw": -0.612,
+"obs": -0.612,
+"se": 0.136,
+"area": 26756266.8,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 324",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p324.webp",
+"box": [
+0.22,
+0.0673,
+0.9,
+0.1929
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 10 08 57.004, Bolos 61 45 23.118",
+"Paredón 349 47 19.970, Bolos 281 17 29.905",
+"Paredón 331 43 16.799, Paniagua 31 37 00.008"
+],
+"more": [
+[
+"Paredón, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.7474,
+0.77,
+0.7649
+],
+[
+0.28,
+0.8,
+0.77,
+0.8175
+]
+],
+"Marked: the measured directions from Paredón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+],
+[
+0.33,
+0.6678,
+0.77,
+0.6855
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.3728,
+0.77,
+0.3906
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LIX",
+"v": [
+"Conde",
+"Carril",
+"Bolos"
+],
+"ang": [
+"94 14 40.523",
+"42 57 29.852",
+"42 47 48.906"
+],
+"raw": -0.719,
+"obs": -0.719,
+"se": 0.144,
+"area": 28336614.6,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 324",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p324.webp",
+"box": [
+0.22,
+0.4393,
+0.9,
+0.5542
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Carril 163 55 11.862, Bolos 69 40 31.339",
+"Conde 0 00 00.000, Bolos 42 57 29.852",
+"Conde 0 00 00.000, Carril 317 12 11.094"
+],
+"more": [
+[
+"Conde, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.5467,
+0.77,
+0.5643
+],
+[
+0.28,
+0.6172,
+0.77,
+0.6349
+]
+],
+"Marked: the measured directions from Conde to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Carril, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.7279,
+0.77,
+0.7454
+],
+[
+0.33,
+0.8155,
+0.77,
+0.833
+]
+],
+"Marked: the measured directions from Carril to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3194,
+0.77,
+0.3372
+],
+[
+0.27,
+0.355,
+0.77,
+0.3728
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LXI",
+"v": [
+"Yesos",
+"Paniagua",
+"Bolos"
+],
+"ang": [
+"74 24 30.268",
+"61 44 51.244",
+"43 50 37.041"
+],
+"raw": -1.447,
+"obs": -1.447,
+"se": 0.084,
+"area": 16510291.1,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 324",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p324.webp",
+"box": [
+0.22,
+0.792,
+0.9,
+0.9198
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 41 29 04.191, Bolos 115 53 34.459",
+"Yesos 343 02 21.149, Bolos 281 17 29.905",
+"Yesos 347 46 22.967, Paniagua 31 37 00.008"
+],
+"more": [
+[
+"Yesos, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.3442,
+0.77,
+0.362
+],
+[
+0.28,
+0.3799,
+0.77,
+0.3978
+]
+],
+"Marked: the measured directions from Yesos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+],
+[
+0.33,
+0.6325,
+0.77,
+0.6502
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.4084,
+0.77,
+0.4262
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "LXIII",
+"v": [
+"Huertas",
+"Paniagua",
+"Bolos"
+],
+"ang": [
+"50 13 51.628",
+"85 55 31.821",
+"43 50 37.874"
+],
+"raw": 1.323,
+"obs": 1.323,
+"se": 0.119,
+"area": 23426805.7,
+"ab": "positions worked out from the printed angles and the base",
+"use": 1,
+"why": "",
+"page": "p. 325",
+"apa": "Instituto Geográfico y Estadístico. (1884). Memorias del Instituto Geográfico y Estadístico (Vol. 5). Madrid.",
+"img": "spain_madridejos_base_net_1884/p325.webp",
+"box": [
+0.22,
+0.3886,
+0.9,
+0.5099
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Paniagua 348 32 42.089, Bolos 38 46 33.717",
+"Huertas 7 13 01.726, Bolos 281 17 29.905",
+"Huertas 347 46 22.134, Paniagua 31 37 00.008"
+],
+"more": [
+[
+"Huertas, p. 305",
+"spain_madridejos_base_net_1884/p305.webp",
+[
+[
+0.28,
+0.1406,
+0.77,
+0.1584
+],
+[
+0.28,
+0.2657,
+0.77,
+0.2836
+]
+],
+"Marked: the measured directions from Huertas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 305."
+],
+[
+"Paniagua, p. 306",
+"spain_madridejos_base_net_1884/p306.webp",
+[
+[
+0.33,
+0.5442,
+0.77,
+0.5618
+],
+[
+0.33,
+0.5972,
+0.77,
+0.6148
+]
+],
+"Marked: the measured directions from Paniagua to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 306."
+],
+[
+"Bolos, p. 307",
+"spain_madridejos_base_net_1884/p307.webp",
+[
+[
+0.27,
+0.3372,
+0.77,
+0.355
+],
+[
+0.27,
+0.4262,
+0.77,
+0.444
+]
+],
+"Marked: the measured directions from Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Carbonera",
+"lat": 39.54611,
+"lon": -3.58944
+},
+{
+"name": "Bolos",
+"lat": 39.48962,
+"lon": -3.43529
+},
+{
+"name": "Paniagua",
+"lat": 39.55042,
+"lon": -3.4651
+},
+{
+"name": "Carril",
+"lat": 39.48053,
+"lon": -3.56319
+},
+{
+"name": "Conde",
+"lat": 39.5311,
+"lon": -3.50488
+},
+{
+"name": "Paredón",
+"lat": 39.50209,
+"lon": -3.53361
+},
+{
+"name": "Corral",
+"lat": 39.50459,
+"lon": -3.47605
+},
+{
+"name": "Yesos",
+"lat": 39.51508,
+"lon": -3.50467
+},
+{
+"name": "Huertas",
+"lat": 39.52574,
+"lon": -3.53376
+},
+{
+"name": "Lindero",
+"lat": 39.53427,
+"lon": -3.55707
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Huertas",
+"Yesos",
+"Conde"
+],
+"angles_printed": [
+"38 46 32.677",
+"64 06 27.579",
+"77 07 00.672"
+],
+"sum_minus_180_printed": 0.928,
+"spherical_excess_printed": "0.011",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Yesos": 2766.48,
+"Yesos-Conde": 1777.74,
+"Huertas-Conde": 2553.25
+},
+"page": 311
+},
+{
+"no": "II",
+"vertices": [
+"Huertas",
+"Yesos",
+"Paredón"
+],
+"angles_printed": [
+"64 26 48.462",
+"55 25 04.643",
+"60 08 07.166"
+],
+"sum_minus_180_printed": 0.271,
+"spherical_excess_printed": "0.017",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Yesos": 2766.48,
+"Yesos-Paredón": 2875.8,
+"Huertas-Paredón": 2625.21
+},
+"page": 311
+},
+{
+"no": "III",
+"vertices": [
+"Huertas",
+"Conde",
+"Paredón"
+],
+"angles_printed": [
+"103 13 21.139",
+"39 01 55.259",
+"37 44 43.928"
+],
+"sum_minus_180_printed": 0.326,
+"spherical_excess_printed": "0.017",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Conde": 2553.25,
+"Conde-Paredón": 4058.28,
+"Huertas-Paredón": 2625.21
+},
+"page": 311
+},
+{
+"no": "V",
+"vertices": [
+"Yesos",
+"Paredón",
+"Lindero"
+],
+"angles_printed": [
+"55 25 04.726",
+"89 18 10.532",
+"35 16 45.252"
+],
+"sum_minus_180_printed": 0.51,
+"spherical_excess_printed": "0.030",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Paredón": 2875.8,
+"Paredón-Lindero": 4102.4,
+"Yesos-Lindero": 4982.88
+},
+"page": 311
+},
+{
+"no": "VI",
+"vertices": [
+"Conde",
+"Paredón",
+"Lindero"
+],
+"angles_printed": [
+"56 59 48.757",
+"66 54 47.294",
+"56 05 25.754"
+],
+"sum_minus_180_printed": 1.805,
+"spherical_excess_printed": "0.039",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Paredón": 4058.28,
+"Paredón-Lindero": 4102.4,
+"Conde-Lindero": 4500.57
+},
+"page": 312
+},
+{
+"no": "VIII",
+"vertices": [
+"Huertas",
+"Paredón",
+"Lindero"
+],
+"angles_printed": [
+"115 33 10.131",
+"29 10 03.366",
+"35 16 45.600"
+],
+"sum_minus_180_printed": -0.903,
+"spherical_excess_printed": "0.013",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Paredón": 2625.21,
+"Paredón-Lindero": 4102.4,
+"Huertas-Lindero": 2216.41
+},
+"page": 312
+},
+{
+"no": "X",
+"vertices": [
+"Conde",
+"Paredón",
+"Corral"
+],
+"angles_printed": [
+"77 38 09.820",
+"49 16 02.563",
+"53 05 46.995"
+],
+"sum_minus_180_printed": -0.622,
+"spherical_excess_printed": "0.039",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Paredón": 4058.28,
+"Paredón-Corral": 4958.07,
+"Conde-Corral": 3847.6
+},
+"page": 313
+},
+{
+"no": "XI",
+"vertices": [
+"Paredón",
+"Lindero",
+"Corral"
+],
+"angles_printed": [
+"116 10 49.857",
+"35 16 44.930",
+"28 32 25.212"
+],
+"sum_minus_180_printed": -0.001,
+"spherical_excess_printed": "0.046",
+"corrections_printed": null,
+"sides_m": {
+"Paredón-Lindero": 4102.4,
+"Lindero-Corral": 7706.41,
+"Paredón-Corral": 4958.07
+},
+"page": 313
+},
+{
+"no": "XIII",
+"vertices": [
+"Yesos",
+"Paredón",
+"Corral"
+],
+"angles_printed": [
+"124 34 53.584",
+"26 52 39.325",
+"28 32 26.439"
+],
+"sum_minus_180_printed": -0.652,
+"spherical_excess_printed": "0.016",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Paredón": 2875.8,
+"Paredón-Corral": 4958.07,
+"Yesos-Corral": 2723.53
+},
+"page": 313
+},
+{
+"no": "XV",
+"vertices": [
+"Huertas",
+"Paredón",
+"Corral"
+],
+"angles_printed": [
+"64 26 48.080",
+"87 00 46.491",
+"28 32 25.482"
+],
+"sum_minus_180_printed": 0.053,
+"spherical_excess_printed": "0.033",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Paredón": 2625.21,
+"Paredón-Corral": 4958.07,
+"Huertas-Corral": 5490.0
+},
+"page": 314
+},
+{
+"no": "XVII",
+"vertices": [
+"Paredón",
+"Lindero",
+"Paniagua"
+],
+"angles_printed": [
+"77 03 44.298",
+"73 22 36.143",
+"29 33 40.325"
+],
+"sum_minus_180_printed": 0.766,
+"spherical_excess_printed": "0.081",
+"corrections_printed": null,
+"sides_m": {
+"Paredón-Lindero": 4102.4,
+"Lindero-Paniagua": 8105.18,
+"Paredón-Paniagua": 7966.63
+},
+"page": 314
+},
+{
+"no": "XVIII",
+"vertices": [
+"Lindero",
+"Corral",
+"Paniagua"
+],
+"angles_printed": [
+"38 05 51.213",
+"75 07 44.820",
+"66 46 23.980"
+],
+"sum_minus_180_printed": 0.013,
+"spherical_excess_printed": "0.098",
+"corrections_printed": null,
+"sides_m": {
+"Lindero-Corral": 7706.41,
+"Corral-Paniagua": 5174.31,
+"Lindero-Paniagua": 8105.18
+},
+"page": 314
+},
+{
+"no": "XX",
+"vertices": [
+"Conde",
+"Corral",
+"Paniagua"
+],
+"angles_printed": [
+"82 00 12.819",
+"50 34 23.037",
+"47 25 23.685"
+],
+"sum_minus_180_printed": -0.459,
+"spherical_excess_printed": "0.039",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Corral": 3847.6,
+"Corral-Paniagua": 5174.31,
+"Conde-Paniagua": 4035.84
+},
+"page": 315
+},
+{
+"no": "XXII",
+"vertices": [
+"Yesos",
+"Lindero",
+"Paniagua"
+],
+"angles_printed": [
+"105 35 31.687",
+"38 05 50.891",
+"36 18 39.146"
+],
+"sum_minus_180_printed": 1.724,
+"spherical_excess_printed": "0.063",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Lindero": 4982.88,
+"Lindero-Paniagua": 8105.18,
+"Yesos-Paniagua": 5192.32
+},
+"page": 315
+},
+{
+"no": "XXIV",
+"vertices": [
+"Huertas",
+"Corral",
+"Paniagua"
+],
+"angles_printed": [
+"50 13 50.970",
+"75 07 44.550",
+"54 38 25.411"
+],
+"sum_minus_180_printed": 0.931,
+"spherical_excess_printed": "0.070",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Corral": 5490.0,
+"Corral-Paniagua": 5174.31,
+"Huertas-Paniagua": 6506.26
+},
+"page": 316
+},
+{
+"no": "XXVI",
+"vertices": [
+"Lindero",
+"Corral",
+"Carril"
+],
+"angles_printed": [
+"69 45 14.020",
+"44 55 28.287",
+"65 19 16.332"
+],
+"sum_minus_180_printed": -1.361,
+"spherical_excess_printed": "0.110",
+"corrections_printed": null,
+"sides_m": {
+"Lindero-Corral": 7706.41,
+"Corral-Carril": 7957.02,
+"Lindero-Carril": 5989.18
+},
+"page": 316
+},
+{
+"no": "XXVII",
+"vertices": [
+"Lindero",
+"Paniagua",
+"Carril"
+],
+"angles_printed": [
+"107 51 05.233",
+"29 49 56.313",
+"42 18 57.530"
+],
+"sum_minus_180_printed": -0.924,
+"spherical_excess_printed": "0.117",
+"corrections_printed": null,
+"sides_m": {
+"Lindero-Paniagua": 8105.18,
+"Paniagua-Carril": 11459.78,
+"Lindero-Carril": 5989.18
+},
+"page": 317
+},
+{
+"no": "XXIX",
+"vertices": [
+"Paredón",
+"Lindero",
+"Carril"
+],
+"angles_printed": [
+"103 49 39.096",
+"34 28 29.090",
+"41 41 51.800"
+],
+"sum_minus_180_printed": -0.014,
+"spherical_excess_printed": "0.035",
+"corrections_printed": null,
+"sides_m": {
+"Paredón-Lindero": 4102.4,
+"Lindero-Carril": 5989.18,
+"Paredón-Carril": 3493.44
+},
+"page": 317
+},
+{
+"no": "XXXI",
+"vertices": [
+"Conde",
+"Lindero",
+"Carril"
+],
+"angles_printed": [
+"52 42 59.534",
+"90 33 54.844",
+"36 43 05.338"
+],
+"sum_minus_180_printed": -0.284,
+"spherical_excess_printed": "0.069",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Lindero": 4500.57,
+"Lindero-Carril": 5989.18,
+"Conde-Carril": 7527.2
+},
+"page": 318
+},
+{
+"no": "XXXIII",
+"vertices": [
+"Yesos",
+"Lindero",
+"Carril"
+],
+"angles_printed": [
+"62 37 04.186",
+"69 45 14.342",
+"47 37 41.878"
+],
+"sum_minus_180_printed": 0.406,
+"spherical_excess_printed": "0.071",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Lindero": 4982.88,
+"Lindero-Carril": 5989.18,
+"Yesos-Carril": 6327.8
+},
+"page": 318
+},
+{
+"no": "XXXV",
+"vertices": [
+"Huertas",
+"Corral",
+"Carril"
+],
+"angles_printed": [
+"91 27 57.862",
+"44 55 28.557",
+"43 36 31.925"
+],
+"sum_minus_180_printed": -1.656,
+"spherical_excess_printed": "0.078",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Corral": 5490.0,
+"Corral-Carril": 7957.02,
+"Huertas-Carril": 5621.04
+},
+"page": 319
+},
+{
+"no": "XXXVII",
+"vertices": [
+"Corral",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"44 55 27.406",
+"87 34 53.340",
+"47 29 39.641"
+],
+"sum_minus_180_printed": 0.387,
+"spherical_excess_printed": "0.154",
+"corrections_printed": null,
+"sides_m": {
+"Corral-Carril": 7957.02,
+"Carril-Carbonera": 7622.09,
+"Corral-Carbonera": 10783.87
+},
+"page": 319
+},
+{
+"no": "XXXVIII",
+"vertices": [
+"Paniagua",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"40 03 24.736",
+"64 34 34.538",
+"75 22 01.784"
+],
+"sum_minus_180_printed": 1.058,
+"spherical_excess_printed": "0.201",
+"corrections_printed": null,
+"sides_m": {
+"Paniagua-Carril": 11459.78,
+"Carril-Carbonera": 7622.09,
+"Paniagua-Carbonera": 10696.96
+},
+"page": 319
+},
+{
+"no": "XL",
+"vertices": [
+"Lindero",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"110 14 42.011",
+"22 15 37.008",
+"47 29 41.986"
+],
+"sum_minus_180_printed": 1.005,
+"spherical_excess_printed": "0.044",
+"corrections_printed": null,
+"sides_m": {
+"Lindero-Carril": 5989.18,
+"Carril-Carbonera": 7622.09,
+"Lindero-Carbonera": 3077.47
+},
+"page": 320
+},
+{
+"no": "XLII",
+"vertices": [
+"Paredón",
+"Paniagua",
+"Carbonera"
+],
+"angles_printed": [
+"92 06 08.315",
+"39 47 08.748",
+"48 06 44.789"
+],
+"sum_minus_180_printed": 1.852,
+"spherical_excess_printed": "0.139",
+"corrections_printed": null,
+"sides_m": {
+"Paredón-Paniagua": 7966.63,
+"Paniagua-Carbonera": 10696.96,
+"Paredón-Carbonera": 6849.82
+},
+"page": 320
+},
+{
+"no": "XLIV",
+"vertices": [
+"Conde",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"61 08 48.621",
+"58 58 42.346",
+"59 52 29.377"
+],
+"sum_minus_180_printed": 0.344,
+"spherical_excess_printed": "0.125",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Carril": 7527.2,
+"Carril-Carbonera": 7622.09,
+"Conde-Carbonera": 7457.85
+},
+"page": 321
+},
+{
+"no": "XLVI",
+"vertices": [
+"Yesos",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"62 37 02.498",
+"69 53 18.886",
+"47 29 40.426"
+],
+"sum_minus_180_printed": 1.81,
+"spherical_excess_printed": "0.115",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Carril": 6327.8,
+"Carril-Carbonera": 7622.09,
+"Yesos-Carbonera": 8060.35
+},
+"page": 321
+},
+{
+"no": "XLVIII",
+"vertices": [
+"Huertas",
+"Carril",
+"Carbonera"
+],
+"angles_printed": [
+"88 31 59.424",
+"43 58 21.415",
+"47 29 41.298"
+],
+"sum_minus_180_printed": 2.137,
+"spherical_excess_printed": "0.076",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Carril": 5621.04,
+"Carril-Carbonera": 7622.09,
+"Huertas-Carbonera": 5293.87
+},
+"page": 322
+},
+{
+"no": "L",
+"vertices": [
+"Paniagua",
+"Carril",
+"Bolos"
+],
+"angles_printed": [
+"68 13 34.077",
+"37 21 37.660",
+"74 24 48.914"
+],
+"sum_minus_180_printed": 0.651,
+"spherical_excess_printed": "0.195",
+"corrections_printed": null,
+"sides_m": {
+"Paniagua-Carril": 11459.78,
+"Carril-Bolos": 11048.49,
+"Paniagua-Bolos": 7219.56
+},
+"page": 322
+},
+{
+"no": "LI",
+"vertices": [
+"Carril",
+"Carbonera",
+"Bolos"
+],
+"angles_printed": [
+"101 56 12.198",
+"47 29 38.643",
+"30 34 09.903"
+],
+"sum_minus_180_printed": 0.744,
+"spherical_excess_printed": "0.209",
+"corrections_printed": null,
+"sides_m": {
+"Carril-Carbonera": 7622.09,
+"Carbonera-Bolos": 14662.89,
+"Carril-Bolos": 11048.49
+},
+"page": 322
+},
+{
+"no": "LIII",
+"vertices": [
+"Corral",
+"Paniagua",
+"Bolos"
+],
+"angles_printed": [
+"104 52 17.968",
+"31 17 06.410",
+"43 50 36.319"
+],
+"sum_minus_180_printed": 0.697,
+"spherical_excess_printed": "0.049",
+"corrections_printed": null,
+"sides_m": {
+"Corral-Paniagua": 5174.31,
+"Paniagua-Bolos": 7219.56,
+"Corral-Bolos": 3879.02
+},
+"page": 323
+},
+{
+"no": "LV",
+"vertices": [
+"Lindero",
+"Paniagua",
+"Bolos"
+],
+"angles_printed": [
+"38 05 52.049",
+"98 03 30.390",
+"43 50 38.401"
+],
+"sum_minus_180_printed": 0.84,
+"spherical_excess_printed": "0.147",
+"corrections_printed": null,
+"sides_m": {
+"Lindero-Paniagua": 8105.18,
+"Paniagua-Bolos": 7219.56,
+"Lindero-Bolos": 11585.42
+},
+"page": 323
+},
+{
+"no": "LVII",
+"vertices": [
+"Paredón",
+"Paniagua",
+"Bolos"
+],
+"angles_printed": [
+"51 36 26.114",
+"68 29 50.065",
+"59 53 43.209"
+],
+"sum_minus_180_printed": -0.612,
+"spherical_excess_printed": "0.136",
+"corrections_printed": null,
+"sides_m": {
+"Paredón-Paniagua": 7966.63,
+"Paniagua-Bolos": 7219.56,
+"Paredón-Bolos": 8568.85
+},
+"page": 324
+},
+{
+"no": "LIX",
+"vertices": [
+"Conde",
+"Carril",
+"Bolos"
+],
+"angles_printed": [
+"94 14 40.523",
+"42 57 29.852",
+"42 47 48.906"
+],
+"sum_minus_180_printed": -0.719,
+"spherical_excess_printed": "0.144",
+"corrections_printed": null,
+"sides_m": {
+"Conde-Carril": 7527.2,
+"Carril-Bolos": 11048.49,
+"Conde-Bolos": 7549.83
+},
+"page": 324
+},
+{
+"no": "LXI",
+"vertices": [
+"Yesos",
+"Paniagua",
+"Bolos"
+],
+"angles_printed": [
+"74 24 30.268",
+"61 44 51.244",
+"43 50 37.041"
+],
+"sum_minus_180_printed": -1.447,
+"spherical_excess_printed": "0.084",
+"corrections_printed": null,
+"sides_m": {
+"Yesos-Paniagua": 5192.32,
+"Paniagua-Bolos": 7219.56,
+"Yesos-Bolos": 6602.54
+},
+"page": 324
+},
+{
+"no": "LXIII",
+"vertices": [
+"Huertas",
+"Paniagua",
+"Bolos"
+],
+"angles_printed": [
+"50 13 51.628",
+"85 55 31.821",
+"43 50 37.874"
+],
+"sum_minus_180_printed": 1.323,
+"spherical_excess_printed": "0.119",
+"corrections_printed": null,
+"sides_m": {
+"Huertas-Paniagua": 6506.26,
+"Paniagua-Bolos": 7219.56,
+"Huertas-Bolos": 9369.02
+},
+"page": 325
+}
+]
+},
+"bases": [
+{
+"id": "madridejos_base",
+"type": "base",
+"survey": "spain_madridejos_base_net_1884",
+"name": "Madridejos base",
+"country": "Spain",
+"ends": [
+{
+"name": "Carbonera",
+"lat": 39.54611,
+"lon": -3.58944
+},
+{
+"name": "Bolos",
+"lat": 39.48962,
+"lon": -3.43529
+}
+],
+"length_printed": "14 662.8964 ± 0.0025 m",
+"length_m": 14662.8964,
+"apparatus": "Platinum and brass bar with microscopes (Brunner)",
+"dates": "1858",
+"reductions": "reduced to sea level",
+"pages": "IGE (1884), p. 151"
+},
+{
+"id": "madridejos_base_central",
+"type": "base",
+"survey": "spain_madridejos_base_net_1884",
+"name": "Madridejos base, central section",
+"country": "Spain",
+"ends": [
+{
+"name": "Huertas",
+"lat": 39.52574,
+"lon": -3.53376
+},
+{
+"name": "Yesos",
+"lat": 39.51508,
+"lon": -3.50467
+}
+],
+"length_printed": "2766.6039 m",
+"length_m": 2766.6039,
+"apparatus": "Platinum and brass bar with microscopes (Brunner)",
+"dates": "1858, measured twice",
+"reductions": "reduced to sea level",
+"pages": "IGE (1884), p. 350"
+}
+]
+}

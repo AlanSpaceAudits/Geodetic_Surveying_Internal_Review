@@ -1,0 +1,2148 @@
+{
+"id": "norway_rindenleret_base_1882",
+"title": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"years": "1864 to 1882",
+"region": "Norway, Trondheimsfjord near Levanger, 63.6 to 64.0 N",
+"summary": "The base on the Rindenleret beach is joined to the main side Stokvola to Haarskallen, 23 km long. For each triangle the book prints the three observed angles, their sum, and 180° plus the spherical excess.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle.",
+"refs": [
+"Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Skaanes"
+],
+"ang": [
+"58 15 44.958",
+"44 8 50.791",
+"77 35 24.024"
+],
+"raw": -0.257,
+"obs": -0.257,
+"se": 0.019,
+"area": 3758797.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 120",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p120.webp",
+"box": [
+[
+0.02,
+0.3773,
+0.98,
+0.5457
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The three printed angles add up to 0.03″ more than the printed sum. The printed sum is used, as in the book’s own equation.",
+"printed": [
+"58 15 44.958",
+"44 8 50.791",
+"77 35 24.024"
+]
+},
+{
+"id": "II",
+"v": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Baglan"
+],
+"ang": [
+"64 32 58.725",
+"53 16 44.349",
+"62 10 17.552"
+],
+"raw": 0.626,
+"obs": 0.626,
+"se": 0.026,
+"area": 5071962.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 120",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p120.webp",
+"box": [
+[
+0.02,
+0.6387,
+0.98,
+0.8085
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"64 32 58.725",
+"53 16 44.349",
+"62 10 17.552"
+]
+},
+{
+"id": "III",
+"v": [
+"Skaanes",
+"Rindenleret base, north end B",
+"Baglan"
+],
+"ang": [
+"45 16 31.946",
+"97 25 35.110",
+"37 17 53.142"
+],
+"raw": 0.198,
+"obs": 0.198,
+"se": 0.028,
+"area": 5463978.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 121",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p121.webp",
+"box": [
+[
+0.02,
+0.0348,
+0.98,
+0.2243
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 16 31.946",
+"97 25 35.110",
+"37 17 53.142"
+]
+},
+{
+"id": "V",
+"v": [
+"Rindenleret base, south end A",
+"Skaanes",
+"Nordberghoug"
+],
+"ang": [
+"61 21 24.704",
+"91 27 48.598",
+"27 10 46.530"
+],
+"raw": -0.168,
+"obs": -0.168,
+"se": 0.031,
+"area": 6053996.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 121",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p121.webp",
+"box": [
+[
+0.02,
+0.7708,
+0.98,
+0.9493
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 21 24.704",
+"91 27 48.598",
+"27 10 46.530"
+]
+},
+{
+"id": "VI",
+"v": [
+"Rindenleret base, north end B",
+"Baglan",
+"Nordberghoug"
+],
+"ang": [
+"118 8 32.936",
+"21 8 56.284",
+"40 42 30.634"
+],
+"raw": -0.146,
+"obs": -0.146,
+"se": 0.016,
+"area": 3151497.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 122",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p122.webp",
+"box": [
+[
+0.02,
+0.0378,
+0.98,
+0.2269
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"118 8 32.936",
+"21 8 56.284",
+"40 42 30.634"
+]
+},
+{
+"id": "VII",
+"v": [
+"Skaanes",
+"Baglan",
+"Nordberghoug"
+],
+"ang": [
+"59 8 56.520",
+"58 26 49.426",
+"62 24 14.447"
+],
+"raw": 0.393,
+"obs": 0.393,
+"se": 0.053,
+"area": 10388545.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 122",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p122.webp",
+"box": [
+[
+0.02,
+0.2926,
+0.98,
+0.4797
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"59 8 56.520",
+"58 26 49.426",
+"62 24 14.447"
+]
+},
+{
+"id": "X",
+"v": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Okulhoug"
+],
+"ang": [
+"27 29 47.077",
+"137 16 53.999",
+"15 13 18.495"
+],
+"raw": -0.429,
+"obs": -0.429,
+"se": 0.037,
+"area": 7392847.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 123",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p123.webp",
+"box": [
+[
+0.02,
+0.5606,
+0.98,
+0.7232
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"27 29 47.077",
+"137 16 53.999",
+"15 13 18.495"
+]
+},
+{
+"id": "XI",
+"v": [
+"Rindenleret base, south end A",
+"Baglan",
+"Okulhoug"
+],
+"ang": [
+"37 3 11.648",
+"126 35 12.751",
+"16 21 35.484"
+],
+"raw": -0.117,
+"obs": -0.117,
+"se": 0.044,
+"area": 8745129.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 123",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p123.webp",
+"box": [
+[
+0.02,
+0.7888,
+0.98,
+0.9514
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"37 3 11.648",
+"126 35 12.751",
+"16 21 35.484"
+]
+},
+{
+"id": "XII",
+"v": [
+"Baglan",
+"Skaanes",
+"Okulhoug"
+],
+"ang": [
+"101 42 48.341",
+"46 13 52.971",
+"32 3 17.411"
+],
+"raw": -1.277,
+"obs": -1.277,
+"se": 0.083,
+"area": 16766718.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 124",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p124.webp",
+"box": [
+[
+0.02,
+0.0346,
+0.98,
+0.2283
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"101 42 48.341",
+"46 13 52.971",
+"32 3 17.411"
+]
+},
+{
+"id": "XIII",
+"v": [
+"Baglan",
+"Nordberghoug",
+"Okulhoug"
+],
+"ang": [
+"43 15 58.915",
+"91 21 22.874",
+"45 22 38.367"
+],
+"raw": 0.156,
+"obs": 0.156,
+"se": 0.058,
+"area": 11368951.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 124",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p124.webp",
+"box": [
+[
+0.02,
+0.2882,
+0.98,
+0.4843
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 15 58.915",
+"91 21 22.874",
+"45 22 38.367"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Skaanes",
+"Nordberghoug",
+"Kverkilberg"
+],
+"ang": [
+"53 41 45.754",
+"90 44 34.697",
+"35 33 39.617"
+],
+"raw": 0.068,
+"obs": 0.068,
+"se": 0.082,
+"area": 16121962.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 126",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p126.webp",
+"box": [
+[
+0.02,
+0.0526,
+0.98,
+0.2649
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"53 41 45.754",
+"90 44 34.697",
+"35 33 39.617"
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Skaanes",
+"Okulhoug",
+"Kverkilberg"
+],
+"ang": [
+"66 36 49.303",
+"51 55 30.681",
+"61 27 41.749"
+],
+"raw": 1.733,
+"obs": 1.733,
+"se": 0.178,
+"area": 35231293.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 126",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p126.webp",
+"box": [
+[
+0.02,
+0.3927,
+0.98,
+0.6069
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"66 36 49.303",
+"51 55 30.681",
+"61 27 41.749"
+]
+},
+{
+"id": "XIX",
+"v": [
+"Rindenleret base, south end A",
+"Okulhoug",
+"Kverkilberg"
+],
+"ang": [
+"58 48 18.517",
+"67 37 12.608",
+"53 34 31.066"
+],
+"raw": 2.191,
+"obs": 2.191,
+"se": 0.206,
+"area": 40671198.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 126",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p126.webp",
+"box": [
+[
+0.02,
+0.7404,
+0.98,
+0.9527
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"58 48 18.517",
+"67 37 12.608",
+"53 34 31.066"
+]
+},
+{
+"id": "XXII",
+"v": [
+"Skaanes",
+"Okulhoug",
+"Kvinfjeld"
+],
+"ang": [
+"55 36 30.516",
+"75 49 20.106",
+"48 34 8.423"
+],
+"raw": -0.955,
+"obs": -0.955,
+"se": 0.231,
+"area": 45710512.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 128",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p128.webp",
+"box": [
+[
+0.02,
+0.0448,
+0.98,
+0.217
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"55 36 30.516",
+"75 49 20.106",
+"48 34 8.423"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Rindenleret base, north end B",
+"Okulhoug",
+"Kvinfjeld"
+],
+"ang": [
+"69 51 44.193",
+"75 20 56.674",
+"34 47 18.673"
+],
+"raw": -0.46,
+"obs": -0.46,
+"se": 0.154,
+"area": 30508496.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 128",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p128.webp",
+"box": [
+[
+0.02,
+0.3248,
+0.98,
+0.497
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"69 51 44.193",
+"75 20 56.674",
+"34 47 18.673"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Okulhoug",
+"Baglan",
+"Kvinfjeld"
+],
+"ang": [
+"43 46 2.695",
+"94 18 19.996",
+"41 55 37.149"
+],
+"raw": -0.16,
+"obs": -0.16,
+"se": 0.122,
+"area": 24051918.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 128",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p128.webp",
+"box": [
+[
+0.02,
+0.6118,
+0.98,
+0.7826
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The page prints Okulhoug as 43° 46′ 7.695″ and the sum as 179° 0′ 59.840″. Both are misprints. Triangles XXII and XII give Okulhoug as 75° 49′ 20.106″ − 32° 3′ 17.411″ = 43° 46′ 2.695″. With that value the sum is 179° 59′ 59.840″, and this agrees with the printed equation (−0.282″).",
+"printed": [
+"43 46 7.695",
+"94 18 19.996",
+"41 55 37.149"
+]
+},
+{
+"id": "XXV",
+"v": [
+"Skaanes",
+"Nordberghoug",
+"Kvinfjeld"
+],
+"ang": [
+"68 31 34.065",
+"87 43 34.223",
+"23 44 52.942"
+],
+"raw": 1.23,
+"obs": 1.23,
+"se": 0.136,
+"area": 26865817.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 129",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p129.webp",
+"box": [
+[
+0.02,
+0.0359,
+0.98,
+0.2262
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"68 31 34.065",
+"87 43 34.223",
+"23 44 52.942"
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Skaanes",
+"Kverkilberg",
+"Kvinfjeld"
+],
+"ang": [
+"122 13 19.819",
+"34 36 13.783",
+"23 10 26.713"
+],
+"raw": 0.315,
+"obs": 0.315,
+"se": 0.212,
+"area": 41992333.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 129",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p129.webp",
+"box": [
+[
+0.02,
+0.2854,
+0.98,
+0.4722
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"122 13 19.819",
+"34 36 13.783",
+"23 10 26.713"
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Kverkilberg",
+"Okulhoug",
+"Haarskallen"
+],
+"ang": [
+"56 37 26.548",
+"99 17 32.471",
+"24 5 1.285"
+],
+"raw": 0.304,
+"obs": 0.304,
+"se": 0.478,
+"area": 94433655.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 131",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p131.webp",
+"box": [
+[
+0.02,
+0.5241,
+0.98,
+0.6749
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 37 26.548",
+"99 17 32.471",
+"24 5 1.285"
+]
+},
+{
+"id": "XXXII",
+"v": [
+"Okulhoug",
+"Nordberghoug",
+"Haarskallen"
+],
+"ang": [
+"60 41 22.746",
+"106 11 0.465",
+"13 7 38.715"
+],
+"raw": 1.926,
+"obs": 1.926,
+"se": 0.204,
+"area": 40379633.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 131",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p131.webp",
+"box": [
+[
+0.02,
+0.7237,
+0.98,
+0.8773
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"60 41 22.746",
+"106 11 0.465",
+"13 7 38.715"
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Okulhoug",
+"Rindenleret base, north end B",
+"Haarskallen"
+],
+"ang": [
+"46 53 38.358",
+"116 54 27.845",
+"16 11 53.634"
+],
+"raw": -0.163,
+"obs": -0.163,
+"se": 0.226,
+"area": 44723668.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 132",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p132.webp",
+"box": [
+[
+0.02,
+0.0302,
+0.98,
+0.1901
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 53 38.358",
+"116 54 27.845",
+"16 11 53.634"
+]
+},
+{
+"id": "XXXIV",
+"v": [
+"Rindenleret base, north end B",
+"Kvinfjeld",
+"Haarskallen"
+],
+"ang": [
+"47 2 43.652",
+"92 37 16.073",
+"40 19 59.898"
+],
+"raw": -0.377,
+"obs": -0.377,
+"se": 0.315,
+"area": 62244565.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 132",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p132.webp",
+"box": [
+[
+0.02,
+0.2505,
+0.98,
+0.4157
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"47 2 43.652",
+"92 37 16.073",
+"40 19 59.898"
+]
+},
+{
+"id": "XXXVIII",
+"v": [
+"Okulhoug",
+"Rindenleret base, north end B",
+"Follahögda"
+],
+"ang": [
+"75 5 8.867",
+"93 1 25.885",
+"11 53 25.049"
+],
+"raw": -0.199,
+"obs": -0.199,
+"se": 0.454,
+"area": 89746691.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 134",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p134.webp",
+"box": [
+[
+0.02,
+0.0568,
+0.98,
+0.2608
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"75 5 8.867",
+"93 1 25.885",
+"11 53 25.049"
+]
+},
+{
+"id": "XXXIX",
+"v": [
+"Okulhoug",
+"Kverkilberg",
+"Follahögda"
+],
+"ang": [
+"22 41 14.754",
+"147 16 45.157",
+"10 1 59.289"
+],
+"raw": -0.8,
+"obs": -0.8,
+"se": 0.283,
+"area": 55957585.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 134",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p134.webp",
+"box": [
+[
+0.02,
+0.3975,
+0.98,
+0.6082
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"22 41 14.754",
+"147 16 45.157",
+"10 1 59.289"
+]
+},
+{
+"id": "XL",
+"v": [
+"Okulhoug",
+"Skaanes",
+"Follahögda"
+],
+"ang": [
+"74 36 45.435",
+"87 26 17.857",
+"17 56 57.150"
+],
+"raw": 0.442,
+"obs": 0.442,
+"se": 0.667,
+"area": 133881258.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 134",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p134.webp",
+"box": [
+[
+0.02,
+0.7468,
+0.98,
+0.9518
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"74 36 45.435",
+"87 26 17.857",
+"17 56 57.150"
+]
+},
+{
+"id": "XLI",
+"v": [
+"Okulhoug",
+"Haarskallen",
+"Follahögda"
+],
+"ang": [
+"121 58 47.225",
+"35 30 1.091",
+"22 31 12.852"
+],
+"raw": 1.168,
+"obs": 1.168,
+"se": 1.273,
+"area": 251832874.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 135",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p135.webp",
+"box": [
+[
+0.02,
+0.0382,
+0.98,
+0.2293
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"121 58 47.225",
+"35 30 1.091",
+"22 31 12.852"
+]
+},
+{
+"id": "XLII",
+"v": [
+"Kvinfjeld",
+"Haarskallen",
+"Follahögda"
+],
+"ang": [
+"105 12 49.932",
+"59 38 7.355",
+"15 9 2.931"
+],
+"raw": 0.218,
+"obs": 0.218,
+"se": 1.134,
+"area": 224453466.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 135",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p135.webp",
+"box": [
+[
+0.02,
+0.2991,
+0.98,
+0.4901
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"105 12 49.932",
+"59 38 7.355",
+"15 9 2.931"
+]
+},
+{
+"id": "XLVII",
+"v": [
+"Follahögda",
+"Kverkilberg",
+"Stokvola"
+],
+"ang": [
+"43 0 11.240",
+"110 6 19.495",
+"26 53 30.853"
+],
+"raw": 1.588,
+"obs": 1.588,
+"se": 1.648,
+"area": 324522892.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 137",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p137.webp",
+"box": [
+[
+0.02,
+0.4412,
+0.98,
+0.6019
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 0 11.240",
+"110 6 19.495",
+"26 53 30.853"
+]
+},
+{
+"id": "XLVIII",
+"v": [
+"Follahögda",
+"Okulhoug",
+"Stokvola"
+],
+"ang": [
+"53 2 10.529",
+"84 43 46.186",
+"42 14 5.661"
+],
+"raw": 2.376,
+"obs": 2.376,
+"se": 2.694,
+"area": 532808301.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 137",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p137.webp",
+"box": [
+[
+0.02,
+0.6541,
+0.98,
+0.8225
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"53 2 10.529",
+"84 43 46.186",
+"42 14 5.661"
+]
+},
+{
+"id": "XLIX",
+"v": [
+"Follahögda",
+"Kvinfjeld",
+"Stokvola"
+],
+"ang": [
+"45 40 0.608",
+"75 39 45.719",
+"58 40 16.083"
+],
+"raw": 2.41,
+"obs": 2.41,
+"se": 3.147,
+"area": 622982407.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 138",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p138.webp",
+"box": [
+[
+0.02,
+0.0373,
+0.98,
+0.2258
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 40 0.608",
+"75 39 45.719",
+"58 40 16.083"
+]
+},
+{
+"id": "L",
+"v": [
+"Follahögda",
+"Haarskallen",
+"Stokvola"
+],
+"ang": [
+"30 30 57.677",
+"76 13 15.703",
+"73 15 49.774"
+],
+"raw": 3.154,
+"obs": 3.154,
+"se": 2.499,
+"area": 494594373.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 138",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1882). Geodätische Arbeiten, Heft III: Die Verbindung der Basis auf dem Rindenleret mit der Hauptdreiecks-Seite Stokvola-Haarskallen. Christiania: W. C. Fabritius.",
+"img": "norway_rindenleret_base_1882/p138.webp",
+"box": [
+[
+0.02,
+0.2898,
+0.98,
+0.4836
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"30 30 57.677",
+"76 13 15.703",
+"73 15 49.774"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Rindenleret base, south end A",
+"lat": 63.762918,
+"lon": 11.437548
+},
+{
+"name": "Rindenleret base, north end B",
+"lat": 63.794109,
+"lon": 11.448739
+},
+{
+"name": "Baglan",
+"lat": 63.771003,
+"lon": 11.499589
+},
+{
+"name": "Follahögda",
+"lat": 63.989308,
+"lon": 11.05742
+},
+{
+"name": "Haarskallen",
+"lat": 63.651587,
+"lon": 11.5131
+},
+{
+"name": "Kverkilberg",
+"lat": 63.849662,
+"lon": 11.356936
+},
+{
+"name": "Kvinfjeld",
+"lat": 63.744643,
+"lon": 11.629808
+},
+{
+"name": "Nordberghoug",
+"lat": 63.811112,
+"lon": 11.460947
+},
+{
+"name": "Okulhoug",
+"lat": 63.828463,
+"lon": 11.547482
+},
+{
+"name": "Skaanes",
+"lat": 63.777615,
+"lon": 11.398983
+},
+{
+"name": "Stokvola",
+"lat": 63.590582,
+"lon": 11.065023
+}
+],
+"triangles": [
+{
+"no": "I",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Skaanes"
+],
+"angles_printed": [
+"58 15 44.958",
+"44 8 50.791",
+"77 35 24.024"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.019",
+"sides_m": {
+"Rindenleret base, south end A-Rindenleret base, north end B": 3520.579,
+"Rindenleret base, south end A-Skaanes": 2510.773,
+"Rindenleret base, north end B-Skaanes": 3065.767
+},
+"page": "p. 120"
+},
+{
+"no": "II",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Baglan"
+],
+"angles_printed": [
+"64 32 58.725",
+"53 16 44.349",
+"62 10 17.552"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.026",
+"sides_m": {
+"Rindenleret base, south end A-Rindenleret base, north end B": 3520.579,
+"Rindenleret base, south end A-Baglan": 3190.983,
+"Rindenleret base, north end B-Baglan": 3594.663
+},
+"page": "p. 120"
+},
+{
+"no": "III",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Rindenleret base, north end B",
+"Baglan"
+],
+"angles_printed": [
+"45 16 31.946",
+"97 25 35.110",
+"37 17 53.142"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.028",
+"sides_m": {
+"Skaanes-Rindenleret base, north end B": 3065.767,
+"Skaanes-Baglan": 5016.907,
+"Rindenleret base, north end B-Baglan": 3594.663
+},
+"page": "p. 121"
+},
+{
+"no": "V",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Skaanes",
+"Nordberghoug"
+],
+"angles_printed": [
+"61 21 24.704",
+"91 27 48.598",
+"27 10 46.530"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.031",
+"sides_m": {
+"Rindenleret base, south end A-Skaanes": 2510.773,
+"Rindenleret base, south end A-Nordberghoug": 5494.865,
+"Skaanes-Nordberghoug": 4823.99
+},
+"page": "p. 121"
+},
+{
+"no": "VI",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, north end B",
+"Baglan",
+"Nordberghoug"
+],
+"angles_printed": [
+"118 8 32.936",
+"21 8 56.284",
+"40 42 30.634"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.016",
+"sides_m": {
+"Rindenleret base, north end B-Baglan": 3594.663,
+"Rindenleret base, north end B-Nordberghoug": 1988.521,
+"Baglan-Nordberghoug": 4859.921
+},
+"page": "p. 122"
+},
+{
+"no": "VII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Baglan",
+"Nordberghoug"
+],
+"angles_printed": [
+"59 8 56.520",
+"58 26 49.426",
+"62 24 14.447"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.053",
+"sides_m": {
+"Skaanes-Baglan": 5016.907,
+"Skaanes-Nordberghoug": 4823.99,
+"Baglan-Nordberghoug": 4859.921
+},
+"page": "p. 122"
+},
+{
+"no": "X",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Rindenleret base, north end B",
+"Okulhoug"
+],
+"angles_printed": [
+"27 29 47.077",
+"137 16 53.999",
+"15 13 18.495"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.037",
+"sides_m": {
+"Rindenleret base, south end A-Rindenleret base, north end B": 3520.579,
+"Rindenleret base, south end A-Okulhoug": 9096.509,
+"Rindenleret base, north end B-Okulhoug": 6190.806
+},
+"page": "p. 123"
+},
+{
+"no": "XI",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Baglan",
+"Okulhoug"
+],
+"angles_printed": [
+"37 3 11.648",
+"126 35 12.751",
+"16 21 35.484"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.044",
+"sides_m": {
+"Rindenleret base, south end A-Baglan": 3190.983,
+"Rindenleret base, south end A-Okulhoug": 9096.509,
+"Baglan-Okulhoug": 6826.243
+},
+"page": "p. 123"
+},
+{
+"no": "XII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Baglan",
+"Skaanes",
+"Okulhoug"
+],
+"angles_printed": [
+"101 42 48.341",
+"46 13 52.971",
+"32 3 17.411"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.083",
+"sides_m": {
+"Baglan-Skaanes": 5016.907,
+"Baglan-Okulhoug": 6826.243,
+"Skaanes-Okulhoug": 9255.936
+},
+"page": "p. 124"
+},
+{
+"no": "XIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Baglan",
+"Nordberghoug",
+"Okulhoug"
+],
+"angles_printed": [
+"43 15 58.915",
+"91 21 22.874",
+"45 22 38.367"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.058",
+"sides_m": {
+"Baglan-Nordberghoug": 4859.921,
+"Baglan-Okulhoug": 6826.243,
+"Nordberghoug-Okulhoug": 4679.968
+},
+"page": "p. 124"
+},
+{
+"no": "XVII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Nordberghoug",
+"Kverkilberg"
+],
+"angles_printed": [
+"53 41 45.754",
+"90 44 34.697",
+"35 33 39.617"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.082",
+"sides_m": {
+"Skaanes-Nordberghoug": 4823.99,
+"Skaanes-Kverkilberg": 8294.067,
+"Nordberghoug-Kverkilberg": 6684.64
+},
+"page": "p. 126"
+},
+{
+"no": "XVIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Okulhoug",
+"Kverkilberg"
+],
+"angles_printed": [
+"66 36 49.303",
+"51 55 30.681",
+"61 27 41.749"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.178",
+"sides_m": {
+"Skaanes-Okulhoug": 9255.936,
+"Skaanes-Kverkilberg": 8294.067,
+"Okulhoug-Kverkilberg": 9670.544
+},
+"page": "p. 126"
+},
+{
+"no": "XIX",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, south end A",
+"Okulhoug",
+"Kverkilberg"
+],
+"angles_printed": [
+"58 48 18.517",
+"67 37 12.608",
+"53 34 31.066"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.206",
+"sides_m": {
+"Rindenleret base, south end A-Okulhoug": 9096.509,
+"Rindenleret base, south end A-Kverkilberg": 10453.651,
+"Okulhoug-Kverkilberg": 9670.544
+},
+"page": "p. 126"
+},
+{
+"no": "XXII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Okulhoug",
+"Kvinfjeld"
+],
+"angles_printed": [
+"55 36 30.516",
+"75 49 20.106",
+"48 34 8.423"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.231",
+"sides_m": {
+"Skaanes-Okulhoug": 9255.936,
+"Skaanes-Kvinfjeld": 11969.279,
+"Okulhoug-Kvinfjeld": 10187.307
+},
+"page": "p. 128"
+},
+{
+"no": "XXIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, north end B",
+"Okulhoug",
+"Kvinfjeld"
+],
+"angles_printed": [
+"69 51 44.193",
+"75 20 56.674",
+"34 47 18.673"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.154",
+"sides_m": {
+"Rindenleret base, north end B-Okulhoug": 6190.806,
+"Rindenleret base, north end B-Kvinfjeld": 10497.813,
+"Okulhoug-Kvinfjeld": 10187.307
+},
+"page": "p. 128"
+},
+{
+"no": "XXIV",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Baglan",
+"Kvinfjeld"
+],
+"angles_printed": [
+"43 46 7.695",
+"94 18 19.996",
+"41 55 37.149"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.122",
+"sides_m": {
+"Okulhoug-Baglan": 6826.243,
+"Okulhoug-Kvinfjeld": 10187.307,
+"Baglan-Kvinfjeld": 7066.842
+},
+"page": "p. 128"
+},
+{
+"no": "XXV",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Nordberghoug",
+"Kvinfjeld"
+],
+"angles_printed": [
+"68 31 34.065",
+"87 43 34.223",
+"23 44 52.942"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.136",
+"sides_m": {
+"Skaanes-Nordberghoug": 4823.99,
+"Skaanes-Kvinfjeld": 11969.279,
+"Nordberghoug-Kvinfjeld": 11147.2
+},
+"page": "p. 129"
+},
+{
+"no": "XXVI",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Skaanes",
+"Kverkilberg",
+"Kvinfjeld"
+],
+"angles_printed": [
+"122 13 19.819",
+"34 36 13.783",
+"23 10 26.713"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.212",
+"sides_m": {
+"Skaanes-Kverkilberg": 8294.067,
+"Skaanes-Kvinfjeld": 11969.279,
+"Kverkilberg-Kvinfjeld": 17830.345
+},
+"page": "p. 129"
+},
+{
+"no": "XXXI",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Kverkilberg",
+"Okulhoug",
+"Haarskallen"
+],
+"angles_printed": [
+"56 37 26.548",
+"99 17 32.471",
+"24 5 1.285"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.478",
+"sides_m": {
+"Kverkilberg-Okulhoug": 9670.544,
+"Kverkilberg-Haarskallen": 23387.24,
+"Okulhoug-Haarskallen": 19789.863
+},
+"page": "p. 131"
+},
+{
+"no": "XXXII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Nordberghoug",
+"Haarskallen"
+],
+"angles_printed": [
+"60 41 22.746",
+"106 11 0.465",
+"13 7 38.715"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.204",
+"sides_m": {
+"Okulhoug-Nordberghoug": 4679.968,
+"Okulhoug-Haarskallen": 19789.863,
+"Nordberghoug-Haarskallen": 17968.367
+},
+"page": "p. 131"
+},
+{
+"no": "XXXIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Rindenleret base, north end B",
+"Haarskallen"
+],
+"angles_printed": [
+"46 53 38.358",
+"116 54 27.845",
+"16 11 53.634"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.226",
+"sides_m": {
+"Okulhoug-Rindenleret base, north end B": 6190.806,
+"Okulhoug-Haarskallen": 19789.863,
+"Rindenleret base, north end B-Haarskallen": 16202.575
+},
+"page": "p. 132"
+},
+{
+"no": "XXXIV",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Rindenleret base, north end B",
+"Kvinfjeld",
+"Haarskallen"
+],
+"angles_printed": [
+"47 2 43.652",
+"92 37 16.073",
+"40 19 59.898"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.315",
+"sides_m": {
+"Rindenleret base, north end B-Kvinfjeld": 10497.813,
+"Rindenleret base, north end B-Haarskallen": 16202.575,
+"Kvinfjeld-Haarskallen": 11870.999
+},
+"page": "p. 132"
+},
+{
+"no": "XXXVIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Rindenleret base, north end B",
+"Follahögda"
+],
+"angles_printed": [
+"75 5 8.867",
+"93 1 25.885",
+"11 53 25.049"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.454",
+"sides_m": {
+"Okulhoug-Rindenleret base, north end B": 6190.806,
+"Okulhoug-Follahögda": 30004.3,
+"Rindenleret base, north end B-Follahögda": 29033.956
+},
+"page": "p. 134"
+},
+{
+"no": "XXXIX",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Kverkilberg",
+"Follahögda"
+],
+"angles_printed": [
+"22 41 14.754",
+"147 16 45.157",
+"10 1 59.289"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.283",
+"sides_m": {
+"Okulhoug-Kverkilberg": 9670.544,
+"Okulhoug-Follahögda": 30004.3,
+"Kverkilberg-Follahögda": 21409.462
+},
+"page": "p. 134"
+},
+{
+"no": "XL",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Skaanes",
+"Follahögda"
+],
+"angles_printed": [
+"74 36 45.435",
+"87 26 17.857",
+"17 56 57.150"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.667",
+"sides_m": {
+"Okulhoug-Skaanes": 9255.936,
+"Okulhoug-Follahögda": 30004.3,
+"Skaanes-Follahögda": 28957.678
+},
+"page": "p. 134"
+},
+{
+"no": "XLI",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Okulhoug",
+"Haarskallen",
+"Follahögda"
+],
+"angles_printed": [
+"121 58 47.225",
+"35 30 1.091",
+"22 31 12.852"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.273",
+"sides_m": {
+"Okulhoug-Haarskallen": 19789.863,
+"Okulhoug-Follahögda": 30004.3,
+"Haarskallen-Follahögda": 43827.543
+},
+"page": "p. 135"
+},
+{
+"no": "XLII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Kvinfjeld",
+"Haarskallen",
+"Follahögda"
+],
+"angles_printed": [
+"105 12 49.932",
+"59 38 7.355",
+"15 9 2.931"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.134",
+"sides_m": {
+"Kvinfjeld-Haarskallen": 11870.999,
+"Kvinfjeld-Follahögda": 39188.885,
+"Haarskallen-Follahögda": 43827.543
+},
+"page": "p. 135"
+},
+{
+"no": "XLVII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Follahögda",
+"Kverkilberg",
+"Stokvola"
+],
+"angles_printed": [
+"43 0 11.240",
+"110 6 19.495",
+"26 53 30.853"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.648",
+"sides_m": {
+"Follahögda-Kverkilberg": 21409.462,
+"Follahögda-Stokvola": 44449.139,
+"Kverkilberg-Stokvola": 32283.052
+},
+"page": "p. 137"
+},
+{
+"no": "XLVIII",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Follahögda",
+"Okulhoug",
+"Stokvola"
+],
+"angles_printed": [
+"53 2 10.529",
+"84 43 46.186",
+"42 14 5.661"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.694",
+"sides_m": {
+"Follahögda-Okulhoug": 30004.3,
+"Follahögda-Stokvola": 44449.139,
+"Okulhoug-Stokvola": 35666.276
+},
+"page": "p. 137"
+},
+{
+"no": "XLIX",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Follahögda",
+"Kvinfjeld",
+"Stokvola"
+],
+"angles_printed": [
+"45 40 0.608",
+"75 39 45.719",
+"58 40 16.083"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.147",
+"sides_m": {
+"Follahögda-Kvinfjeld": 39188.885,
+"Follahögda-Stokvola": 44449.139,
+"Kvinfjeld-Stokvola": 32815.942
+},
+"page": "p. 138"
+},
+{
+"no": "L",
+"section": "Norway, Rindenleret base to Stokvola and Haarskallen",
+"vertices": [
+"Follahögda",
+"Haarskallen",
+"Stokvola"
+],
+"angles_printed": [
+"30 30 57.677",
+"76 13 15.703",
+"73 15 49.774"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.499",
+"sides_m": {
+"Follahögda-Haarskallen": 43827.543,
+"Follahögda-Stokvola": 44449.139,
+"Haarskallen-Stokvola": 23238.806
+},
+"page": "p. 138"
+}
+]
+},
+"bases": [
+{
+"id": "rindenleret_base",
+"type": "base",
+"survey": "norway_rindenleret_base_1882",
+"name": "Rindenleret base",
+"country": "Norway",
+"ends": [
+{
+"name": "Rindenleret base, south end A",
+"lat": 63.762918,
+"lon": 11.437548
+},
+{
+"name": "Rindenleret base, north end B",
+"lat": 63.794109,
+"lon": 11.448739
+}
+],
+"length_printed": "3520.579 metres",
+"length_m": 3520.579,
+"apparatus": "Swedish base apparatus",
+"dates": "1864",
+"reductions": "",
+"pages": "p. 172"
+}
+]
+}

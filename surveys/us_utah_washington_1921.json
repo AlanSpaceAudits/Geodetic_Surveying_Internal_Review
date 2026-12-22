@@ -1,0 +1,6436 @@
+{
+"id": "us_utah_washington_1921",
+"title": "US Utah-Washington arc",
+"years": "1915 to 1916",
+"region": "From the 39th-parallel arc in northern Utah through Idaho and Oregon to the Columbia River in Washington, 42 to 46 N",
+"summary": "The arc starts at the line Ogden Peak-Pilot Peak of the 39th-parallel triangulation and ends at the line Larch-Red of the California-Washington arc. The Stanfield base was measured with invar tapes. Each triangle in the table on pp. 68-70 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle. The directions were reduced to center and to sea level (p. 60).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Cache",
+"Ogden Peak",
+"Pilot Peak"
+],
+"ang": [
+"69 16 52.25",
+"42 29 01.18",
+"68 15 02.42"
+],
+"raw": 55.85,
+"obs": 55.85,
+"se": 58.52,
+"area": 11534013161.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.3956,
+0.4819,
+0.4269
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.67,
+"note": "",
+"printed": [
+"69 16 53.45",
+"42 29 01.52",
+"68 15 03.55"
+]
+},
+{
+"id": "2",
+"v": [
+"Oxford",
+"Ogden Peak",
+"Pilot Peak"
+],
+"ang": [
+"59 16 08.98",
+"86 54 00.83",
+"33 50 44.70"
+],
+"raw": 54.51,
+"obs": 54.51,
+"se": 56.46,
+"area": 11127146192.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.4338,
+0.4819,
+0.4651
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.95,
+"note": "",
+"printed": [
+"59 16 09.30",
+"86 54 01.49",
+"33 50 45.67"
+]
+},
+{
+"id": "3",
+"v": [
+"Oxford",
+"Ogden Peak",
+"Cache"
+],
+"ang": [
+"95 03 20.79",
+"44 24 59.65",
+"40 32 17.54"
+],
+"raw": 37.98,
+"obs": 37.98,
+"se": 39.29,
+"area": 7743943495.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.4727,
+0.4819,
+0.504
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.31,
+"note": "",
+"printed": [
+"95 03 21.93",
+"44 24 59.97",
+"40 32 17.39"
+]
+},
+{
+"id": "4",
+"v": [
+"Oxford",
+"Pilot Peak",
+"Cache"
+],
+"ang": [
+"35 47 11.81",
+"34 24 17.72",
+"109 49 09.79"
+],
+"raw": 39.32,
+"obs": 39.32,
+"se": 41.35,
+"area": 8150810464.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.5113,
+0.4819,
+0.5433
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.03,
+"note": "",
+"printed": [
+"35 47 12.63",
+"34 24 17.88",
+"109 49 10.84"
+]
+},
+{
+"id": "5",
+"v": [
+"Putnam",
+"Oxford",
+"Cache"
+],
+"ang": [
+"59 54 35.99",
+"91 30 03.09",
+"28 35 44.58"
+],
+"raw": 23.66,
+"obs": 23.66,
+"se": 23.48,
+"area": 4628846423.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.5506,
+0.4819,
+0.5815
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.18,
+"note": "",
+"printed": [
+"59 54 36.50",
+"91 30 02.58",
+"28 35 44.40"
+]
+},
+{
+"id": "6",
+"v": [
+"Big Butte",
+"Putnam",
+"Oxford"
+],
+"ang": [
+"22 23 53.86",
+"128 53 27.09",
+"28 42 50.88"
+],
+"raw": null,
+"obs": null,
+"se": 12.75,
+"area": 2513656854.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.5888,
+0.4819,
+0.6205
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Big Butte was not observed: the table prints no correction and no closure.",
+"printed": [
+"22 23 53.86",
+"128 53 27.48",
+"28 42 51.41"
+]
+},
+{
+"id": "7",
+"v": [
+"Big Butte",
+"Putnam",
+"Cache"
+],
+"ang": [
+"75 18 02.47",
+"68 58 51.10",
+"35 43 38.79"
+],
+"raw": 32.36,
+"obs": 32.36,
+"se": 31.93,
+"area": 6296634245.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.6277,
+0.4819,
+0.659
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"75 18 02.42",
+"68 58 50.98",
+"35 43 38.53"
+]
+},
+{
+"id": "8",
+"v": [
+"Big Butte",
+"Oxford",
+"Cache"
+],
+"ang": [
+"52 54 08.56",
+"62 47 12.21",
+"64 19 23.37"
+],
+"raw": null,
+"obs": null,
+"se": 42.66,
+"area": 8411823814.5,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.6663,
+0.4819,
+0.698
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Big Butte was not observed: the table prints no correction and no closure.",
+"printed": [
+"52 54 08.56",
+"62 47 11.17",
+"64 19 22.93"
+]
+},
+{
+"id": "9",
+"v": [
+"Middle Butte",
+"Putnam",
+"Big Butte"
+],
+"ang": [
+"103 22 08.76",
+"15 49 42.53",
+"60 48 15.85"
+],
+"raw": 7.14,
+"obs": 7.14,
+"se": 5.05,
+"area": 996495635.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.7052,
+0.4819,
+0.7362
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.09,
+"note": "",
+"printed": [
+"103 22 07.88",
+"15 49 42.01",
+"60 48 15.16"
+]
+},
+{
+"id": "10",
+"v": [
+"Caribou",
+"Oxford",
+"Putnam"
+],
+"ang": [
+"38 11 02.99",
+"36 59 48.39",
+"104 49 21.74"
+],
+"raw": 13.12,
+"obs": 13.12,
+"se": 12.23,
+"area": 2410240800.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.7438,
+0.4819,
+0.7747
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.89,
+"note": "",
+"printed": [
+"38 11 02.80",
+"36 59 47.90",
+"104 49 21.53"
+]
+},
+{
+"id": "11",
+"v": [
+"Caribou",
+"Putnam",
+"Middle Butte"
+],
+"ang": [
+"37 45 16.65",
+"110 27 28.64",
+"31 47 27.88"
+],
+"raw": 13.17,
+"obs": 13.17,
+"se": 13.41,
+"area": 2642785557.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.7816,
+0.4819,
+0.8156
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.24,
+"note": "",
+"printed": [
+"37 45 16.40",
+"110 27 28.98",
+"31 47 28.03"
+]
+},
+{
+"id": "12",
+"v": [
+"Kimama",
+"Big Butte",
+"Cache"
+],
+"ang": [
+"110 33 29.10",
+"30 09 09.48",
+"39 17 41.27"
+],
+"raw": 19.85,
+"obs": 19.85,
+"se": 17.93,
+"area": 3535378946.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.8205,
+0.4819,
+0.8519
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.92,
+"note": "",
+"printed": [
+"110 33 27.58",
+"30 09 09.70",
+"39 17 40.65"
+]
+},
+{
+"id": "13",
+"v": [
+"Picabo",
+"Big Butte",
+"Kimama"
+],
+"ang": [
+"79 52 55.79",
+"30 49 12.56",
+"69 18 02.82"
+],
+"raw": 11.17,
+"obs": 11.17,
+"se": 11.76,
+"area": 2317535734.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.0237,
+0.8595,
+0.4819,
+0.8912
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.59,
+"note": "",
+"printed": [
+"79 52 55.86",
+"30 49 12.36",
+"69 18 03.54"
+]
+},
+{
+"id": "14",
+"v": [
+"Picabo",
+"Big Butte",
+"Cache"
+],
+"ang": [
+"79 47 48.58",
+"60 58 22.04",
+"39 14 20.09"
+],
+"raw": null,
+"obs": null,
+"se": 29.66,
+"area": 5848065782.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.3944,
+0.9388,
+0.4269
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Picabo was not observed: the table prints no correction and no closure.",
+"printed": [
+"79 47 48.58",
+"60 58 22.06",
+"39 14 19.02"
+]
+},
+{
+"id": "15",
+"v": [
+"Picabo",
+"Cache",
+"Kimama"
+],
+"ang": [
+"0 05 07.28",
+"0 03 21.18",
+"179 51 31.92"
+],
+"raw": null,
+"obs": null,
+"se": 0.03,
+"area": 4848899.3,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.4326,
+0.9388,
+0.4654
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Picabo was not observed: the table prints no correction and no closure.",
+"printed": [
+"0 05 07.28",
+"0 03 21.63",
+"179 51 31.12"
+]
+},
+{
+"id": "16",
+"v": [
+"Flat",
+"Picabo",
+"Kimama"
+],
+"ang": [
+"51 38 40.75",
+"37 42 24.44",
+"90 39 00.72"
+],
+"raw": 5.91,
+"obs": 5.91,
+"se": 5.1,
+"area": 1005538689.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.4716,
+0.9388,
+0.5044
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.81,
+"note": "",
+"printed": [
+"51 38 40.47",
+"37 42 24.54",
+"90 39 00.09"
+]
+},
+{
+"id": "17",
+"v": [
+"Flat",
+"Picabo",
+"Cache"
+],
+"ang": [
+"114 56 50.40",
+"37 47 31.82",
+"27 15 48.68"
+],
+"raw": null,
+"obs": null,
+"se": 12.9,
+"area": 2542899442.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.5105,
+0.9388,
+0.5433
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Picabo was not observed: the table prints no correction and no closure.",
+"printed": [
+"114 56 50.71",
+"37 47 31.82",
+"27 15 50.37"
+]
+},
+{
+"id": "18",
+"v": [
+"Flat",
+"Kimama",
+"Cache"
+],
+"ang": [
+"63 18 09.65",
+"89 29 27.36",
+"27 12 27.50"
+],
+"raw": 4.51,
+"obs": 4.51,
+"se": 7.77,
+"area": 1532511854.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.5491,
+0.9388,
+0.5815
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.26,
+"note": "",
+"printed": [
+"63 18 10.24",
+"89 29 28.79",
+"27 12 28.74"
+]
+},
+{
+"id": "19",
+"v": [
+"Green",
+"Picabo",
+"Flat"
+],
+"ang": [
+"59 55 15.74",
+"64 10 06.16",
+"55 54 46.28"
+],
+"raw": 8.18,
+"obs": 8.18,
+"se": 9.16,
+"area": 1805943703.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.5876,
+0.9388,
+0.6201
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.98,
+"note": "",
+"printed": [
+"59 55 16.22",
+"64 10 06.62",
+"55 54 46.32"
+]
+},
+{
+"id": "20",
+"v": [
+"Camas",
+"Picabo",
+"Green"
+],
+"ang": [
+"7 27 11.44",
+"5 06 40.77",
+"167 26 11.88"
+],
+"raw": 4.09,
+"obs": 4.09,
+"se": 1.46,
+"area": 286904154.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.6258,
+0.9388,
+0.6598
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.63,
+"note": "",
+"printed": [
+"7 27 10.47",
+"5 06 40.62",
+"167 26 10.37"
+]
+},
+{
+"id": "21",
+"v": [
+"Camas",
+"Picabo",
+"Flat"
+],
+"ang": [
+"36 46 48.33",
+"69 16 46.93",
+"73 56 39.47"
+],
+"raw": 14.73,
+"obs": 14.73,
+"se": 15.97,
+"area": 3147273011.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.6644,
+0.9388,
+0.6976
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.24,
+"note": "",
+"printed": [
+"36 46 48.81",
+"69 16 47.24",
+"73 56 39.92"
+]
+},
+{
+"id": "22",
+"v": [
+"Camas",
+"Green",
+"Flat"
+],
+"ang": [
+"29 19 36.89",
+"132 38 32.38",
+"18 01 53.19"
+],
+"raw": 2.46,
+"obs": 2.46,
+"se": 5.35,
+"area": 1054425153.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.7033,
+0.9388,
+0.7358
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.89,
+"note": "",
+"printed": [
+"29 19 38.34",
+"132 38 33.41",
+"18 01 53.60"
+]
+},
+{
+"id": "23",
+"v": [
+"Blue",
+"Camas",
+"Green"
+],
+"ang": [
+"36 55 42.91",
+"81 04 35.19",
+"61 59 45.84"
+],
+"raw": 3.94,
+"obs": 3.94,
+"se": 6.67,
+"area": 1315096411.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.7415,
+0.9388,
+0.7743
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.73,
+"note": "",
+"printed": [
+"36 55 43.31",
+"81 04 36.54",
+"61 59 46.82"
+]
+},
+{
+"id": "24",
+"v": [
+"Blue",
+"Camas",
+"Flat"
+],
+"ang": [
+"90 03 21.82",
+"51 44 58.30",
+"38 11 53.23"
+],
+"raw": 13.35,
+"obs": 13.35,
+"se": 12.6,
+"area": 2484396949.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.7793,
+0.9388,
+0.8133
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.75,
+"note": "",
+"printed": [
+"90 03 22.02",
+"51 44 58.20",
+"38 11 52.38"
+]
+},
+{
+"id": "25",
+"v": [
+"Blue",
+"Green",
+"Flat"
+],
+"ang": [
+"53 07 38.91",
+"70 38 46.54",
+"56 13 46.42"
+],
+"raw": 11.87,
+"obs": 11.87,
+"se": 11.28,
+"area": 2223725691.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.819,
+0.9388,
+0.8526
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.59,
+"note": "",
+"printed": [
+"53 07 38.71",
+"70 38 46.59",
+"56 13 45.98"
+]
+},
+{
+"id": "26",
+"v": [
+"Silver",
+"Camas",
+"Blue"
+],
+"ang": [
+"34 01 35.31",
+"77 34 25.03",
+"68 24 16.19"
+],
+"raw": 16.53,
+"obs": 16.53,
+"se": 16.11,
+"area": 3174507042.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 68",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p68.webp",
+"box": [
+0.4845,
+0.858,
+0.9388,
+0.8912
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.42,
+"note": "",
+"printed": [
+"34 01 36.32",
+"77 34 24.33",
+"68 24 15.46"
+]
+},
+{
+"id": "27",
+"v": [
+"Mountain Home",
+"Camas",
+"Blue"
+],
+"ang": [
+"94 57 37.75",
+"61 34 12.02",
+"23 28 11.80"
+],
+"raw": 1.57,
+"obs": 1.57,
+"se": 3.49,
+"area": 687713468.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.2131,
+0.4599,
+0.2442
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.92,
+"note": "",
+"printed": [
+"94 57 39.14",
+"61 34 12.98",
+"23 28 11.37"
+]
+},
+{
+"id": "28",
+"v": [
+"Mountain Home",
+"Blue",
+"Silver"
+],
+"ang": [
+"105 58 22.60",
+"44 56 04.39",
+"29 05 43.72"
+],
+"raw": 10.71,
+"obs": 10.71,
+"se": 10.8,
+"area": 2128544798.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.2495,
+0.4599,
+0.2928
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.09,
+"note": "",
+"printed": [
+"105 58 22.76",
+"44 56 04.09",
+"29 05 43.95"
+]
+},
+{
+"id": "29",
+"v": [
+"Mountain Home",
+"Silver",
+"Camas"
+],
+"ang": [
+"159 03 59.65",
+"4 55 51.59",
+"16 00 13.01"
+],
+"raw": 4.25,
+"obs": 4.25,
+"se": 1.82,
+"area": 358248774.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.2974,
+0.4599,
+0.3411
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.43,
+"note": "",
+"printed": [
+"159 03 58.10",
+"4 55 52.37",
+"16 00 11.35"
+]
+},
+{
+"id": "30",
+"v": [
+"Shafer",
+"Camas",
+"Blue"
+],
+"ang": [
+"16 53 37.97",
+"141 41 54.41",
+"21 24 34.83"
+],
+"raw": 7.21,
+"obs": 7.21,
+"se": 7.73,
+"area": 1523120340.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.3456,
+0.4599,
+0.3798
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.52,
+"note": "",
+"printed": [
+"16 53 38.17",
+"141 41 54.38",
+"21 24 35.18"
+]
+},
+{
+"id": "31",
+"v": [
+"Shafer",
+"Camas",
+"Silver"
+],
+"ang": [
+"70 26 59.53",
+"64 07 29.38",
+"45 25 48.67"
+],
+"raw": 17.58,
+"obs": 17.58,
+"se": 18.63,
+"area": 3673933698.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.3847,
+0.4599,
+0.4182
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.05,
+"note": "",
+"printed": [
+"70 27 00.05",
+"64 07 30.05",
+"45 25 48.53"
+]
+},
+{
+"id": "32",
+"v": [
+"Shafer",
+"Blue",
+"Silver"
+],
+"ang": [
+"53 33 21.56",
+"46 59 41.36",
+"79 27 23.98"
+],
+"raw": 26.9,
+"obs": 26.9,
+"se": 27.01,
+"area": 5325320399.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.4231,
+0.4599,
+0.4565
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.11,
+"note": "",
+"printed": [
+"53 33 21.88",
+"46 59 40.28",
+"79 27 24.85"
+]
+},
+{
+"id": "33",
+"v": [
+"Squaw",
+"Shafer",
+"Silver"
+],
+"ang": [
+"51 39 00.02",
+"110 26 05.02",
+"17 55 04.86"
+],
+"raw": 9.9,
+"obs": 9.9,
+"se": 9.18,
+"area": 1810098082.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.4615,
+0.4599,
+0.4949
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.72,
+"note": "",
+"printed": [
+"51 39 00.62",
+"110 26 04.74",
+"17 55 03.82"
+]
+},
+{
+"id": "34",
+"v": [
+"Nyssa",
+"Squaw",
+"Shafer"
+],
+"ang": [
+"30 02 35.44",
+"110 55 45.59",
+"39 01 41.95"
+],
+"raw": 2.98,
+"obs": 2.98,
+"se": 4.52,
+"area": 890160819.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.4987,
+0.4599,
+0.5332
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.54,
+"note": "",
+"printed": [
+"30 02 36.29",
+"110 55 46.81",
+"39 01 41.42"
+]
+},
+{
+"id": "35",
+"v": [
+"Nyssa",
+"Squaw",
+"Silver"
+],
+"ang": [
+"96 30 05.59",
+"59 16 45.57",
+"24 13 20.80"
+],
+"raw": 11.96,
+"obs": 11.96,
+"se": 12.66,
+"area": 2495637383.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.5382,
+0.4599,
+0.5716
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.7,
+"note": "",
+"printed": [
+"96 30 05.90",
+"59 16 46.19",
+"24 13 20.57"
+]
+},
+{
+"id": "36",
+"v": [
+"Nyssa",
+"Shafer",
+"Silver"
+],
+"ang": [
+"66 27 30.15",
+"71 24 23.07",
+"42 08 25.66"
+],
+"raw": 18.88,
+"obs": 18.88,
+"se": 17.32,
+"area": 3415574646.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.5761,
+0.4599,
+0.61
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.56,
+"note": "",
+"printed": [
+"66 27 29.61",
+"71 24 23.32",
+"42 08 24.39"
+]
+},
+{
+"id": "37",
+"v": [
+"Iron",
+"Squaw",
+"Nyssa"
+],
+"ang": [
+"37 49 37.77",
+"70 40 04.10",
+"71 30 27.32"
+],
+"raw": 9.19,
+"obs": 9.19,
+"se": 8.87,
+"area": 1749135824.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.6145,
+0.4599,
+0.6479
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.32,
+"note": "",
+"printed": [
+"37 49 38.42",
+"70 40 03.55",
+"71 30 26.90"
+]
+},
+{
+"id": "38",
+"v": [
+"Dry",
+"Iron",
+"Squaw"
+],
+"ang": [
+"48 24 09.33",
+"90 57 04.29",
+"40 38 57.81"
+],
+"raw": 11.43,
+"obs": 11.43,
+"se": 12.66,
+"area": 2496668315.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.6532,
+0.4599,
+0.6867
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.23,
+"note": "",
+"printed": [
+"48 24 09.03",
+"90 57 05.15",
+"40 38 58.48"
+]
+},
+{
+"id": "39",
+"v": [
+"Dry",
+"Iron",
+"Nyssa"
+],
+"ang": [
+"71 00 15.93",
+"53 07 26.52",
+"55 52 28.51"
+],
+"raw": 10.96,
+"obs": 10.96,
+"se": 10.08,
+"area": 1987407926.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.6916,
+0.4599,
+0.7262
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.88,
+"note": "",
+"printed": [
+"71 00 15.97",
+"53 07 26.73",
+"55 52 27.38"
+]
+},
+{
+"id": "40",
+"v": [
+"Dry",
+"Squaw",
+"Nyssa"
+],
+"ang": [
+"22 36 06.60",
+"30 01 06.29",
+"127 22 55.83"
+],
+"raw": 8.72,
+"obs": 8.72,
+"se": 6.29,
+"area": 1239875435.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.7296,
+0.4599,
+0.7634
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.43,
+"note": "",
+"printed": [
+"22 36 06.94",
+"30 01 05.07",
+"127 22 54.28"
+]
+},
+{
+"id": "41",
+"v": [
+"Beaver",
+"Iron",
+"Dry"
+],
+"ang": [
+"73 33 42.30",
+"45 14 23.02",
+"61 12 00.74"
+],
+"raw": 6.06,
+"obs": 6.06,
+"se": 7.16,
+"area": 1411078006.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.7664,
+0.4599,
+0.8017
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.1,
+"note": "",
+"printed": [
+"73 33 42.91",
+"45 14 23.22",
+"61 12 01.03"
+]
+},
+{
+"id": "42",
+"v": [
+"Maxwell",
+"Iron",
+"Beaver"
+],
+"ang": [
+"28 13 18.27",
+"17 17 24.34",
+"134 29 23.01"
+],
+"raw": 5.62,
+"obs": 5.62,
+"se": 4.13,
+"area": 814085600.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.8044,
+0.4599,
+0.8397
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.49,
+"note": "",
+"printed": [
+"28 13 17.74",
+"17 17 24.15",
+"134 29 22.24"
+]
+},
+{
+"id": "43",
+"v": [
+"Maxwell",
+"Iron",
+"Dry"
+],
+"ang": [
+"44 03 19.32",
+"62 31 47.36",
+"73 25 07.86"
+],
+"raw": null,
+"obs": null,
+"se": 13.49,
+"area": 2660000111.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.8424,
+0.4599,
+0.8785
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Maxwell was not observed: the table prints no correction and no closure.",
+"printed": [
+"44 03 19.32",
+"62 31 47.37",
+"73 25 06.80"
+]
+},
+{
+"id": "44",
+"v": [
+"Maxwell",
+"Beaver",
+"Dry"
+],
+"ang": [
+"15 50 01.58",
+"151 56 54.69",
+"12 13 07.12"
+],
+"raw": null,
+"obs": null,
+"se": 2.2,
+"area": 434836504.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.0097,
+0.8815,
+0.4599,
+0.9168
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Maxwell was not observed: the table prints no correction and no closure.",
+"printed": [
+"15 50 01.58",
+"151 56 54.85",
+"12 13 05.77"
+]
+},
+{
+"id": "45",
+"v": [
+"Medical",
+"Iron",
+"Beaver"
+],
+"ang": [
+"55 09 16.48",
+"51 26 01.33",
+"73 24 50.27"
+],
+"raw": 8.08,
+"obs": 8.08,
+"se": 8.41,
+"area": 1657839277.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.2112,
+0.9088,
+0.2419
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.33,
+"note": "",
+"printed": [
+"55 09 17.41",
+"51 26 00.97",
+"73 24 50.03"
+]
+},
+{
+"id": "46",
+"v": [
+"Medical",
+"Iron",
+"Maxwell"
+],
+"ang": [
+"95 27 06.46",
+"34 08 36.99",
+"50 24 24.57"
+],
+"raw": 8.02,
+"obs": 8.02,
+"se": 9.1,
+"area": 1795317751.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.2491,
+0.9088,
+0.2803
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.08,
+"note": "",
+"printed": [
+"95 27 07.43",
+"34 08 36.82",
+"50 24 24.85"
+]
+},
+{
+"id": "47",
+"v": [
+"Medical",
+"Beaver",
+"Maxwell"
+],
+"ang": [
+"40 17 49.98",
+"61 04 32.74",
+"78 37 42.84"
+],
+"raw": 5.56,
+"obs": 5.56,
+"se": 4.82,
+"area": 951564075.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.2799,
+0.9088,
+0.3186
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.74,
+"note": "",
+"printed": [
+"40 17 50.02",
+"61 04 32.21",
+"78 37 42.59"
+]
+},
+{
+"id": "48",
+"v": [
+"Fanny",
+"Medical",
+"Beaver"
+],
+"ang": [
+"36 38 11.19",
+"124 57 37.02",
+"18 24 15.89"
+],
+"raw": 4.1,
+"obs": 4.1,
+"se": 3.62,
+"area": 714580223.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.3259,
+0.9088,
+0.357
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.48,
+"note": "",
+"printed": [
+"36 38 11.32",
+"124 57 37.04",
+"18 24 15.26"
+]
+},
+{
+"id": "49",
+"v": [
+"Fanny",
+"Medical",
+"Maxwell"
+],
+"ang": [
+"63 21 14.85",
+"84 39 47.04",
+"31 59 01.40"
+],
+"raw": 3.29,
+"obs": 3.29,
+"se": 3.93,
+"area": 775052276.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.3642,
+0.9088,
+0.3954
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.64,
+"note": "",
+"printed": [
+"63 21 15.79",
+"84 39 47.02",
+"31 59 01.12"
+]
+},
+{
+"id": "50",
+"v": [
+"Fanny",
+"Beaver",
+"Maxwell"
+],
+"ang": [
+"26 43 03.66",
+"42 40 16.85",
+"110 36 44.24"
+],
+"raw": 4.75,
+"obs": 4.75,
+"se": 5.13,
+"area": 1012036128.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.4026,
+0.9088,
+0.4333
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.38,
+"note": "",
+"printed": [
+"26 43 04.47",
+"42 40 16.95",
+"110 36 43.71"
+]
+},
+{
+"id": "51",
+"v": [
+"Powder",
+"Fanny",
+"Maxwell"
+],
+"ang": [
+"104 55 51.51",
+"9 06 55.30",
+"65 57 15.65"
+],
+"raw": 2.46,
+"obs": 2.46,
+"se": 1.24,
+"area": 244055309.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.4406,
+0.9088,
+0.4713
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.22,
+"note": "",
+"printed": [
+"104 55 51.17",
+"9 06 54.61",
+"65 57 15.46"
+]
+},
+{
+"id": "52",
+"v": [
+"Emily",
+"Fanny",
+"Maxwell"
+],
+"ang": [
+"63 28 57.51",
+"86 33 34.70",
+"29 57 33.30"
+],
+"raw": 5.51,
+"obs": 5.51,
+"se": 4.6,
+"area": 908066883.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.4785,
+0.9088,
+0.5093
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.91,
+"note": "",
+"printed": [
+"63 28 57.04",
+"86 33 34.56",
+"29 57 33.00"
+]
+},
+{
+"id": "53",
+"v": [
+"Emily",
+"Fanny",
+"Powder"
+],
+"ang": [
+"69 04 53.54",
+"77 26 39.40",
+"33 28 31.08"
+],
+"raw": 4.02,
+"obs": 4.02,
+"se": 4.25,
+"area": 839225397.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.5169,
+0.9088,
+0.548
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.23,
+"note": "",
+"printed": [
+"69 04 53.67",
+"77 26 39.95",
+"33 28 30.63"
+]
+},
+{
+"id": "54",
+"v": [
+"Emily",
+"Maxwell",
+"Powder"
+],
+"ang": [
+"5 35 56.03",
+"35 59 42.35",
+"138 24 22.59"
+],
+"raw": 0.97,
+"obs": 0.97,
+"se": 0.89,
+"area": 175213823.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.5553,
+0.9088,
+0.5868
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.08,
+"note": "",
+"printed": [
+"5 35 56.63",
+"35 59 42.46",
+"138 24 21.80"
+]
+},
+{
+"id": "55",
+"v": [
+"La Grande",
+"Emily",
+"Fanny"
+],
+"ang": [
+"94 40 56.74",
+"63 56 40.07",
+"21 22 22.62"
+],
+"raw": -0.57,
+"obs": -0.57,
+"se": 0.85,
+"area": 166773836.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.5921,
+0.9088,
+0.6267
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.42,
+"note": "",
+"printed": [
+"94 40 55.40",
+"63 56 43.26",
+"21 22 22.19"
+]
+},
+{
+"id": "56",
+"v": [
+"Birch",
+"Emily",
+"Powder"
+],
+"ang": [
+"60 18 28.87",
+"80 05 55.35",
+"39 35 41.20"
+],
+"raw": 5.42,
+"obs": 5.42,
+"se": 5.83,
+"area": 1149136162.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.6365,
+0.9088,
+0.6673
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.41,
+"note": "",
+"printed": [
+"60 18 28.88",
+"80 05 55.64",
+"39 35 41.31"
+]
+},
+{
+"id": "57",
+"v": [
+"Big Hill",
+"Emily",
+"Powder"
+],
+"ang": [
+"40 24 49.69",
+"113 13 16.54",
+"26 21 55.95"
+],
+"raw": 2.18,
+"obs": 2.18,
+"se": 5.08,
+"area": 1000912605.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.676,
+0.9088,
+0.7079
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.9,
+"note": "",
+"printed": [
+"40 24 50.72",
+"113 13 16.44",
+"26 21 57.92"
+]
+},
+{
+"id": "58",
+"v": [
+"Big Hill",
+"Emily",
+"Birch"
+],
+"ang": [
+"80 01 07.54",
+"33 07 21.19",
+"66 51 31.33"
+],
+"raw": 0.06,
+"obs": 0.06,
+"se": 2.21,
+"area": 436637565.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.7186,
+0.9088,
+0.749
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.15,
+"note": "",
+"printed": [
+"80 01 08.65",
+"33 07 20.80",
+"66 51 32.76"
+]
+},
+{
+"id": "59",
+"v": [
+"Big Hill",
+"Powder",
+"Birch"
+],
+"ang": [
+"39 36 17.85",
+"13 13 45.25",
+"127 10 00.20"
+],
+"raw": 3.3,
+"obs": 3.3,
+"se": 2.96,
+"area": 584861122.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.7588,
+0.9088,
+0.79
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.34,
+"note": "",
+"printed": [
+"39 36 17.93",
+"13 13 43.39",
+"127 10 01.64"
+]
+},
+{
+"id": "60",
+"v": [
+"Alkali",
+"Big Hill",
+"Birch"
+],
+"ang": [
+"31 20 57.41",
+"62 31 37.80",
+"86 07 28.71"
+],
+"raw": 3.92,
+"obs": 3.92,
+"se": 2.27,
+"area": 448262693.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.8002,
+0.9088,
+0.8314
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.65,
+"note": "",
+"printed": [
+"31 20 57.57",
+"62 31 36.63",
+"86 07 28.07"
+]
+},
+{
+"id": "61",
+"v": [
+"Laurila",
+"Big Hill",
+"Birch"
+],
+"ang": [
+"24 05 39.99",
+"108 03 29.83",
+"47 50 54.51"
+],
+"raw": 4.33,
+"obs": 4.33,
+"se": 2.31,
+"area": 454868771.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.8409,
+0.9088,
+0.8724
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.02,
+"note": "",
+"printed": [
+"24 05 40.86",
+"108 03 27.99",
+"47 50 53.46"
+]
+},
+{
+"id": "62",
+"v": [
+"Laurila",
+"Big Hill",
+"Alkali"
+],
+"ang": [
+"70 57 01.75",
+"45 31 52.03",
+"63 31 08.46"
+],
+"raw": 2.24,
+"obs": 2.24,
+"se": 3.32,
+"area": 654762948.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 69",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p69.webp",
+"box": [
+0.4625,
+0.883,
+0.9088,
+0.9142
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.08,
+"note": "",
+"printed": [
+"70 57 02.42",
+"45 31 51.36",
+"63 31 09.54"
+]
+},
+{
+"id": "63",
+"v": [
+"Laurila",
+"Birch",
+"Alkali"
+],
+"ang": [
+"46 51 21.76",
+"38 16 34.20",
+"94 52 05.87"
+],
+"raw": 1.83,
+"obs": 1.83,
+"se": 3.28,
+"area": 648156870.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.2089,
+0.5308,
+0.24
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.45,
+"note": "",
+"printed": [
+"46 51 21.56",
+"38 16 34.61",
+"94 52 07.11"
+]
+},
+{
+"id": "64",
+"v": [
+"Job",
+"Laurila",
+"Alkali"
+],
+"ang": [
+"71 35 43.97",
+"37 21 05.91",
+"71 03 12.85"
+],
+"raw": 2.73,
+"obs": 2.73,
+"se": 1.69,
+"area": 333991606.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.2464,
+0.5308,
+0.2782
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.04,
+"note": "",
+"printed": [
+"71 35 44.13",
+"37 21 05.48",
+"71 03 12.08"
+]
+},
+{
+"id": "65",
+"v": [
+"Expansion",
+"Laurila",
+"Alkali"
+],
+"ang": [
+"39 49 26.44",
+"102 20 58.33",
+"37 49 37.84"
+],
+"raw": 2.61,
+"obs": 2.61,
+"se": 2.62,
+"area": 516620012.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.2843,
+0.5308,
+0.3164
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.01,
+"note": "",
+"printed": [
+"39 49 27.09",
+"102 20 57.23",
+"37 49 38.30"
+]
+},
+{
+"id": "66",
+"v": [
+"Expansion",
+"Laurila",
+"Job"
+],
+"ang": [
+"59 18 17.85",
+"64 59 52.42",
+"55 41 52.71"
+],
+"raw": 2.98,
+"obs": 2.98,
+"se": 2.42,
+"area": 477765192.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.3229,
+0.5308,
+0.355
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.56,
+"note": "",
+"printed": [
+"59 18 17.52",
+"64 59 51.75",
+"55 41 53.15"
+]
+},
+{
+"id": "67",
+"v": [
+"Expansion",
+"Alkali",
+"Job"
+],
+"ang": [
+"19 28 51.41",
+"33 13 35.01",
+"127 17 36.68"
+],
+"raw": 3.1,
+"obs": 3.1,
+"se": 1.49,
+"area": 295136786.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.3611,
+0.5308,
+0.3929
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.61,
+"note": "",
+"printed": [
+"19 28 50.43",
+"33 13 33.78",
+"127 17 37.28"
+]
+},
+{
+"id": "68",
+"v": [
+"Expansion",
+"Stanfield east base",
+"Stanfield west base"
+],
+"ang": [
+"41 04 35.47",
+"82 48 43.92",
+"56 06 40.97"
+],
+"raw": 0.36,
+"obs": 0.36,
+"se": 0.88,
+"area": 172632557.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.3993,
+0.5308,
+0.45
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.52,
+"note": "",
+"printed": [
+"41 04 34.35",
+"82 48 45.12",
+"56 06 41.41"
+]
+},
+{
+"id": "69",
+"v": [
+"Job",
+"Stanfield west base",
+"Expansion"
+],
+"ang": [
+"45 27 38.76",
+"96 44 57.71",
+"37 47 26.22"
+],
+"raw": 2.69,
+"obs": 2.69,
+"se": 1.36,
+"area": 268091045.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.4565,
+0.5308,
+0.4981
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.33,
+"note": "",
+"printed": [
+"45 27 37.59",
+"96 44 58.12",
+"37 47 25.65"
+]
+},
+{
+"id": "70",
+"v": [
+"Job",
+"Stanfield west base",
+"Stanfield east base"
+],
+"ang": [
+"50 22 23.91",
+"40 38 16.74",
+"88 59 21.42"
+],
+"raw": 2.07,
+"obs": 2.07,
+"se": 0.59,
+"area": 116439213.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.5049,
+0.5308,
+0.5572
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.48,
+"note": "",
+"printed": [
+"50 22 22.90",
+"40 38 16.71",
+"88 59 20.98"
+]
+},
+{
+"id": "71",
+"v": [
+"Job",
+"Expansion",
+"Stanfield east base"
+],
+"ang": [
+"4 54 45.15",
+"3 17 09.25",
+"171 48 05.34"
+],
+"raw": -0.26,
+"obs": -0.26,
+"se": 0.11,
+"area": 20980725.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.5625,
+0.5308,
+0.6033
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.37,
+"note": "",
+"printed": [
+"4 54 45.31",
+"3 17 08.70",
+"171 48 06.10"
+]
+},
+{
+"id": "72",
+"v": [
+"Echo",
+"Job",
+"Stanfield east base"
+],
+"ang": [
+"70 12 33.84",
+"36 52 25.29",
+"72 55 00.30"
+],
+"raw": -0.57,
+"obs": -0.57,
+"se": 0.3,
+"area": 60028195.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.6098,
+0.5308,
+0.651
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.87,
+"note": "",
+"printed": [
+"70 12 33.63",
+"36 52 25.42",
+"72 55 01.25"
+]
+},
+{
+"id": "73",
+"v": [
+"Alder",
+"Expansion",
+"Job"
+],
+"ang": [
+"38 59 51.98",
+"77 43 51.19",
+"63 16 22.43"
+],
+"raw": 5.6,
+"obs": 5.6,
+"se": 4.29,
+"area": 845401507.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.6578,
+0.5308,
+0.6893
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.31,
+"note": "",
+"printed": [
+"38 59 51.50",
+"77 43 51.12",
+"63 16 21.67"
+]
+},
+{
+"id": "74",
+"v": [
+"Ella",
+"Alder",
+"Expansion"
+],
+"ang": [
+"61 22 42.44",
+"82 19 35.29",
+"36 17 47.89"
+],
+"raw": 5.62,
+"obs": 5.62,
+"se": 4.16,
+"area": 820665514.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.6964,
+0.5308,
+0.7279
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.46,
+"note": "",
+"printed": [
+"61 22 42.63",
+"82 19 34.25",
+"36 17 47.28"
+]
+},
+{
+"id": "75",
+"v": [
+"Ella",
+"Alder",
+"Job"
+],
+"ang": [
+"99 11 34.09",
+"43 19 43.31",
+"37 28 45.66"
+],
+"raw": 3.06,
+"obs": 3.06,
+"se": 3.15,
+"area": 621653045.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.7358,
+0.5308,
+0.7687
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.09,
+"note": "",
+"printed": [
+"99 11 33.74",
+"43 19 42.75",
+"37 28 46.66"
+]
+},
+{
+"id": "76",
+"v": [
+"Ella",
+"Expansion",
+"Job"
+],
+"ang": [
+"37 48 51.65",
+"41 26 03.30",
+"100 45 08.09"
+],
+"raw": 3.04,
+"obs": 3.04,
+"se": 3.28,
+"area": 646389038.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.7763,
+0.5308,
+0.8096
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.24,
+"note": "",
+"printed": [
+"37 48 51.11",
+"41 26 03.84",
+"100 45 08.33"
+]
+},
+{
+"id": "77",
+"v": [
+"Toby",
+"Alder",
+"Ella"
+],
+"ang": [
+"55 31 24.71",
+"45 45 16.45",
+"78 43 19.36"
+],
+"raw": 0.52,
+"obs": 0.52,
+"se": 2.41,
+"area": 475897445.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.8172,
+0.5308,
+0.8497
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.89,
+"note": "",
+"printed": [
+"55 31 24.97",
+"45 45 17.17",
+"78 43 20.27"
+]
+},
+{
+"id": "78",
+"v": [
+"Montgomery",
+"Alder",
+"Ella"
+],
+"ang": [
+"42 16 29.24",
+"102 26 03.28",
+"35 17 30.14"
+],
+"raw": 2.66,
+"obs": 2.66,
+"se": 2.37,
+"area": 468359080.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.0841,
+0.8581,
+0.5308,
+0.8906
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.29,
+"note": "",
+"printed": [
+"42 16 28.78",
+"102 26 03.56",
+"35 17 30.03"
+]
+},
+{
+"id": "79",
+"v": [
+"Montgomery",
+"Alder",
+"Toby"
+],
+"ang": [
+"78 19 42.68",
+"56 40 46.83",
+"44 59 33.83"
+],
+"raw": 3.34,
+"obs": 3.34,
+"se": 2.42,
+"area": 476767280.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.2104,
+0.9763,
+0.2434
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.92,
+"note": "",
+"printed": [
+"78 19 42.05",
+"56 40 46.39",
+"44 59 33.98"
+]
+},
+{
+"id": "80",
+"v": [
+"Montgomery",
+"Ella",
+"Toby"
+],
+"ang": [
+"36 03 13.44",
+"43 25 49.22",
+"100 30 58.54"
+],
+"raw": 1.2,
+"obs": 1.2,
+"se": 2.46,
+"area": 484305645.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.2475,
+0.9763,
+0.2812
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.26,
+"note": "",
+"printed": [
+"36 03 13.27",
+"43 25 50.24",
+"100 30 58.95"
+]
+},
+{
+"id": "81",
+"v": [
+"John",
+"Montgomery",
+"Toby"
+],
+"ang": [
+"42 04 18.07",
+"49 10 36.08",
+"88 45 08.78"
+],
+"raw": 2.93,
+"obs": 2.93,
+"se": 3.29,
+"area": 649653329.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.2858,
+0.9763,
+0.3198
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"42 04 17.75",
+"49 10 36.21",
+"88 45 09.33"
+]
+},
+{
+"id": "82",
+"v": [
+"Maryhill",
+"Montgomery",
+"Toby"
+],
+"ang": [
+"40 16 10.07",
+"99 26 37.48",
+"40 17 14.97"
+],
+"raw": 2.52,
+"obs": 2.52,
+"se": 2.88,
+"area": 567793624.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.3217,
+0.9763,
+0.3581
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"40 16 10.21",
+"99 26 37.94",
+"40 17 14.73"
+]
+},
+{
+"id": "83",
+"v": [
+"Maryhill",
+"Montgomery",
+"John"
+],
+"ang": [
+"87 40 24.30",
+"50 16 01.40",
+"42 03 36.50"
+],
+"raw": 2.2,
+"obs": 2.2,
+"se": 3.35,
+"area": 660460179.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.3618,
+0.9763,
+0.3963
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.15,
+"note": "",
+"printed": [
+"87 40 24.54",
+"50 16 01.73",
+"42 03 37.08"
+]
+},
+{
+"id": "84",
+"v": [
+"Maryhill",
+"Toby",
+"John"
+],
+"ang": [
+"47 24 14.23",
+"48 27 53.81",
+"84 07 54.57"
+],
+"raw": 2.61,
+"obs": 2.61,
+"se": 3.76,
+"area": 742319884.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.4001,
+0.9763,
+0.4345
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.15,
+"note": "",
+"printed": [
+"47 24 14.33",
+"48 27 54.60",
+"84 07 54.83"
+]
+},
+{
+"id": "85",
+"v": [
+"Stacker",
+"Maryhill",
+"John"
+],
+"ang": [
+"47 35 24.05",
+"99 04 52.80",
+"33 19 44.45"
+],
+"raw": 1.3,
+"obs": 1.3,
+"se": 2.83,
+"area": 557601860.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.4383,
+0.9763,
+0.4727
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.53,
+"note": "",
+"printed": [
+"47 35 24.50",
+"99 04 53.31",
+"33 19 45.02"
+]
+},
+{
+"id": "86",
+"v": [
+"Lookout",
+"Stacker",
+"Maryhill"
+],
+"ang": [
+"15 39 17.78",
+"134 52 19.87",
+"29 28 22.80"
+],
+"raw": 0.45,
+"obs": 0.45,
+"se": 2.75,
+"area": 542995555.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.4765,
+0.9763,
+0.5117
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.3,
+"note": "",
+"printed": [
+"15 39 18.00",
+"134 52 20.91",
+"29 28 23.84"
+]
+},
+{
+"id": "87",
+"v": [
+"Lookout",
+"Stacker",
+"John"
+],
+"ang": [
+"45 55 32.71",
+"87 16 55.82",
+"46 47 37.59"
+],
+"raw": 6.12,
+"obs": 6.12,
+"se": 6.97,
+"area": 1375480949.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.5151,
+0.9763,
+0.5503
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.85,
+"note": "",
+"printed": [
+"45 55 33.30",
+"87 16 56.41",
+"46 47 37.26"
+]
+},
+{
+"id": "88",
+"v": [
+"Lookout",
+"Maryhill",
+"John"
+],
+"ang": [
+"30 16 14.93",
+"69 36 30.00",
+"80 07 22.04"
+],
+"raw": 6.97,
+"obs": 6.97,
+"se": 7.05,
+"area": 1390087254.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.5534,
+0.9763,
+0.5878
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"30 16 15.30",
+"69 36 29.47",
+"80 07 22.28"
+]
+},
+{
+"id": "89",
+"v": [
+"Chinidere",
+"Stacker",
+"Lookout"
+],
+"ang": [
+"64 46 33.93",
+"37 03 53.42",
+"78 09 39.88"
+],
+"raw": 7.23,
+"obs": 7.23,
+"se": 4.62,
+"area": 910971001.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.5916,
+0.9763,
+0.6257
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.61,
+"note": "",
+"printed": [
+"64 46 33.22",
+"37 03 52.18",
+"78 09 39.22"
+]
+},
+{
+"id": "90",
+"v": [
+"Huckle",
+"Stacker",
+"Lookout"
+],
+"ang": [
+"54 53 25.99",
+"73 28 28.78",
+"51 38 12.34"
+],
+"raw": 7.11,
+"obs": 7.11,
+"se": 6.51,
+"area": 1283741758.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.6298,
+0.9763,
+0.6646
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.6,
+"note": "",
+"printed": [
+"54 53 26.08",
+"73 28 28.03",
+"51 38 12.40"
+]
+},
+{
+"id": "91",
+"v": [
+"Huckle",
+"Stacker",
+"Chinidere"
+],
+"ang": [
+"82 12 58.78",
+"36 24 35.36",
+"61 22 29.04"
+],
+"raw": 3.18,
+"obs": 3.18,
+"se": 4.36,
+"area": 859886640.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.6681,
+0.9763,
+0.7025
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.18,
+"note": "",
+"printed": [
+"82 12 58.90",
+"36 24 35.85",
+"61 22 29.61"
+]
+},
+{
+"id": "92",
+"v": [
+"Huckle",
+"Lookout",
+"Chinidere"
+],
+"ang": [
+"27 19 32.79",
+"26 31 27.54",
+"126 09 02.97"
+],
+"raw": 3.3,
+"obs": 3.3,
+"se": 2.47,
+"area": 487115884.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.7067,
+0.9763,
+0.7403
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.83,
+"note": "",
+"printed": [
+"27 19 32.82",
+"26 31 26.82",
+"126 09 02.83"
+]
+},
+{
+"id": "93",
+"v": [
+"Red",
+"Huckle",
+"Chinidere"
+],
+"ang": [
+"57 32 49.17",
+"107 21 25.13",
+"15 05 47.28"
+],
+"raw": 1.58,
+"obs": 1.58,
+"se": 0.87,
+"area": 172883702.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.7449,
+0.9763,
+0.779
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.71,
+"note": "",
+"printed": [
+"57 32 49.04",
+"107 21 24.96",
+"15 05 46.87"
+]
+},
+{
+"id": "94",
+"v": [
+"Larch",
+"Red",
+"Huckle"
+],
+"ang": [
+"12 19 16.78",
+"83 37 34.39",
+"84 03 09.41"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 1.31,
+"area": 258957188.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.7831,
+0.9763,
+0.8172
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.73,
+"note": "",
+"printed": [
+"12 19 17.54",
+"83 37 34.45",
+"84 03 09.32"
+]
+},
+{
+"id": "95",
+"v": [
+"Larch",
+"Red",
+"Chinidere"
+],
+"ang": [
+"49 38 21.53",
+"26 04 45.22",
+"104 16 53.82"
+],
+"raw": 0.57,
+"obs": 0.57,
+"se": 2.13,
+"area": 419796695.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.8206,
+0.9763,
+0.8554
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.56,
+"note": "",
+"printed": [
+"49 38 22.35",
+"26 04 45.41",
+"104 16 54.37"
+]
+},
+{
+"id": "96",
+"v": [
+"Larch",
+"Huckle",
+"Chinidere"
+],
+"ang": [
+"37 19 04.75",
+"23 18 15.72",
+"119 22 41.10"
+],
+"raw": 1.57,
+"obs": 1.57,
+"se": 1.69,
+"area": 333723210.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70",
+"apa": "Hodgson, C. V. (1921). Utah-Washington arc of precise triangulation (Special Publication No. 74). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_utah_washington_1921/p70.webp",
+"box": [
+0.5334,
+0.86,
+0.9763,
+0.894
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"37 19 04.81",
+"23 18 15.64",
+"119 22 41.24"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Cache",
+"lat": 42.185945,
+"lon": -113.660429
+},
+{
+"name": "Oxford",
+"lat": 42.269935,
+"lon": -112.097214
+},
+{
+"name": "Big Butte",
+"lat": 43.396469,
+"lon": -113.021828
+},
+{
+"name": "Putnam",
+"lat": 42.913791,
+"lon": -112.12946
+},
+{
+"name": "Middle Butte",
+"lat": 43.491103,
+"lon": -112.737584
+},
+{
+"name": "Caribou",
+"lat": 43.093733,
+"lon": -111.310946
+},
+{
+"name": "Kimama",
+"lat": 42.847106,
+"lon": -113.957333
+},
+{
+"name": "Picabo",
+"lat": 43.280824,
+"lon": -114.154143
+},
+{
+"name": "Flat",
+"lat": 42.730195,
+"lon": -114.414618
+},
+{
+"name": "Expansion",
+"lat": 45.959856,
+"lon": -119.320502
+},
+{
+"name": "Stanfield west base",
+"lat": 45.777381,
+"lon": -119.510075
+},
+{
+"name": "Stanfield east base",
+"lat": 45.771932,
+"lon": -119.296836
+},
+{
+"name": "Echo",
+"lat": 45.743996,
+"lon": -119.188951
+},
+{
+"name": "Alder",
+"lat": 45.850162,
+"lon": -119.939508
+},
+{
+"name": "Ella",
+"lat": 45.571533,
+"lon": -119.778175
+},
+{
+"name": "Toby",
+"lat": 45.522231,
+"lon": -120.143362
+},
+{
+"name": "Montgomery",
+"lat": 45.806053,
+"lon": -120.303455
+},
+{
+"name": "John",
+"lat": 45.401858,
+"lon": -120.602353
+},
+{
+"name": "Maryhill",
+"lat": 45.740772,
+"lon": -120.729659
+},
+{
+"name": "Stacker",
+"lat": 45.714069,
+"lon": -121.10011
+},
+{
+"name": "Lookout",
+"lat": 45.342958,
+"lon": -121.523288
+},
+{
+"name": "Chinidere",
+"lat": 45.586752,
+"lon": -121.810929
+},
+{
+"name": "Huckle",
+"lat": 45.885729,
+"lon": -121.70382
+},
+{
+"name": "Squaw",
+"lat": 44.033169,
+"lon": -116.411204
+},
+{
+"name": "Dry",
+"lat": 44.169252,
+"lon": -117.661346
+},
+{
+"name": "Job",
+"lat": 45.64586,
+"lon": -119.306817
+},
+{
+"name": "Green",
+"lat": 43.21424,
+"lon": -114.911751
+},
+{
+"name": "Camas",
+"lat": 43.249432,
+"lon": -115.433497
+},
+{
+"name": "Blue",
+"lat": 42.687629,
+"lon": -115.382496
+},
+{
+"name": "Laurila",
+"lat": 45.820719,
+"lon": -118.962139
+},
+{
+"name": "Alkali",
+"lat": 45.534472,
+"lon": -119.085484
+},
+{
+"name": "Big Hill",
+"lat": 45.599968,
+"lon": -118.529361
+},
+{
+"name": "Birch",
+"lat": 45.403677,
+"lon": -118.620707
+},
+{
+"name": "Ogden Peak",
+"lat": 41.200211,
+"lon": -111.881409
+},
+{
+"name": "Pilot Peak",
+"lat": 41.021455,
+"lon": -114.076746
+},
+{
+"name": "Silver",
+"lat": 42.980944,
+"lon": -116.6568
+},
+{
+"name": "Shafer",
+"lat": 43.772026,
+"lon": -116.088162
+},
+{
+"name": "Nyssa",
+"lat": 43.873876,
+"lon": -116.979928
+},
+{
+"name": "Iron",
+"lat": 44.551005,
+"lon": -117.027826
+},
+{
+"name": "Mountain Home",
+"lat": 43.128996,
+"lon": -115.693346
+},
+{
+"name": "Beaver",
+"lat": 44.599866,
+"lon": -117.783413
+},
+{
+"name": "Maxwell",
+"lat": 44.862121,
+"lon": -118.088761
+},
+{
+"name": "Medical",
+"lat": 45.080259,
+"lon": -117.516305
+},
+{
+"name": "Fanny",
+"lat": 45.308336,
+"lon": -117.729288
+},
+{
+"name": "Emily",
+"lat": 45.435247,
+"lon": -118.094036
+},
+{
+"name": "Powder",
+"lat": 44.929931,
+"lon": -118.15907
+},
+{
+"name": "Larch",
+"lat": 45.533226,
+"lon": -122.086949
+},
+{
+"name": "Red",
+"lat": 45.935347,
+"lon": -121.820095
+},
+{
+"name": "La Grande",
+"lat": 45.499446,
+"lon": -117.976251
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Cache",
+"Ogden Peak",
+"Pilot Peak"
+],
+"angles_printed": [
+"69 16 52.25",
+"42 29 01.18",
+"68 15 02.42"
+],
+"corrections_printed": [
+"+1.20",
+"+0.34",
+"+1.13"
+],
+"spherical_excess_printed": "58.52",
+"sides_m": {
+"Cache-Ogden Peak": 184168.8,
+"Cache-Pilot Peak": 133908.1,
+"Ogden Peak-Pilot Peak": 185460.7
+},
+"page": 68
+},
+{
+"no": "2",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Oxford",
+"Ogden Peak",
+"Pilot Peak"
+],
+"angles_printed": [
+"59 16 08.98",
+"86 54 00.83",
+"33 50 44.70"
+],
+"corrections_printed": [
+"+0.32",
+"+0.66",
+"+0.97"
+],
+"spherical_excess_printed": "56.46",
+"sides_m": {
+"Oxford-Ogden Peak": 120159.3,
+"Oxford-Pilot Peak": 215452.8,
+"Ogden Peak-Pilot Peak": 185460.7
+},
+"page": 68
+},
+{
+"no": "3",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Oxford",
+"Ogden Peak",
+"Cache"
+],
+"angles_printed": [
+"95 03 20.79",
+"44 24 59.65",
+"40 32 17.54"
+],
+"corrections_printed": [
+"+1.14",
+"+0.32",
+"-0.15"
+],
+"spherical_excess_printed": "39.29",
+"sides_m": {
+"Oxford-Ogden Peak": 120159.3,
+"Oxford-Cache": 129388.8,
+"Ogden Peak-Cache": 184168.8
+},
+"page": 68
+},
+{
+"no": "4",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Oxford",
+"Pilot Peak",
+"Cache"
+],
+"angles_printed": [
+"35 47 11.81",
+"34 24 17.72",
+"109 49 09.79"
+],
+"corrections_printed": [
+"+0.82",
+"+0.16",
+"+1.05"
+],
+"spherical_excess_printed": "41.35",
+"sides_m": {
+"Oxford-Pilot Peak": 215452.8,
+"Oxford-Cache": 129388.8,
+"Pilot Peak-Cache": 133908.1
+},
+"page": 68
+},
+{
+"no": "5",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Putnam",
+"Oxford",
+"Cache"
+],
+"angles_printed": [
+"59 54 35.99",
+"91 30 03.09",
+"28 35 44.58"
+],
+"corrections_printed": [
+"+0.51",
+"-0.51",
+"-0.18"
+],
+"spherical_excess_printed": "23.48",
+"sides_m": {
+"Putnam-Oxford": 71570.7,
+"Putnam-Cache": 149493.0,
+"Oxford-Cache": 129388.8
+},
+"page": 68
+},
+{
+"no": "6",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Butte",
+"Putnam",
+"Oxford"
+],
+"angles_printed": [
+"22 23 53.86",
+"128 53 27.09",
+"28 42 50.88"
+],
+"corrections_printed": [
+"—",
+"+0.39",
+"+0.53"
+],
+"spherical_excess_printed": "12.75",
+"sides_m": {
+"Big Butte-Putnam": 90241.8,
+"Big Butte-Oxford": 146204.4,
+"Putnam-Oxford": 71570.7
+},
+"page": 68
+},
+{
+"no": "7",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Butte",
+"Putnam",
+"Cache"
+],
+"angles_printed": [
+"75 18 02.47",
+"68 58 51.10",
+"35 43 38.79"
+],
+"corrections_printed": [
+"-0.05",
+"-0.12",
+"-0.26"
+],
+"spherical_excess_printed": "31.93",
+"sides_m": {
+"Big Butte-Putnam": 90241.8,
+"Big Butte-Cache": 144266.6,
+"Putnam-Cache": 149493.0
+},
+"page": 68
+},
+{
+"no": "8",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Butte",
+"Oxford",
+"Cache"
+],
+"angles_printed": [
+"52 54 08.56",
+"62 47 12.21",
+"64 19 23.37"
+],
+"corrections_printed": [
+"—",
+"-1.04",
+"-0.44"
+],
+"spherical_excess_printed": "42.66",
+"sides_m": {
+"Big Butte-Oxford": 146204.4,
+"Big Butte-Cache": 144266.6,
+"Oxford-Cache": 129388.8
+},
+"page": 68
+},
+{
+"no": "9",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Middle Butte",
+"Putnam",
+"Big Butte"
+],
+"angles_printed": [
+"103 22 08.76",
+"15 49 42.53",
+"60 48 15.85"
+],
+"corrections_printed": [
+"-0.88",
+"-0.52",
+"-0.69"
+],
+"spherical_excess_printed": "5.05",
+"sides_m": {
+"Middle Butte-Putnam": 80970.9,
+"Middle Butte-Big Butte": 25298.8,
+"Putnam-Big Butte": 90241.8
+},
+"page": 68
+},
+{
+"no": "10",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Caribou",
+"Oxford",
+"Putnam"
+],
+"angles_printed": [
+"38 11 02.99",
+"36 59 48.39",
+"104 49 21.74"
+],
+"corrections_printed": [
+"-0.19",
+"-0.49",
+"-0.21"
+],
+"spherical_excess_printed": "12.23",
+"sides_m": {
+"Caribou-Oxford": 111925.1,
+"Caribou-Putnam": 69669.3,
+"Oxford-Putnam": 71570.7
+},
+"page": 68
+},
+{
+"no": "11",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Caribou",
+"Putnam",
+"Middle Butte"
+],
+"angles_printed": [
+"37 45 16.65",
+"110 27 28.64",
+"31 47 27.88"
+],
+"corrections_printed": [
+"-0.25",
+"+0.34",
+"+0.15"
+],
+"spherical_excess_printed": "13.41",
+"sides_m": {
+"Caribou-Putnam": 69669.3,
+"Caribou-Middle Butte": 123908.4,
+"Putnam-Middle Butte": 80970.9
+},
+"page": 68
+},
+{
+"no": "12",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Kimama",
+"Big Butte",
+"Cache"
+],
+"angles_printed": [
+"110 33 29.10",
+"30 09 09.48",
+"39 17 41.27"
+],
+"corrections_printed": [
+"-1.52",
+"+0.22",
+"-0.62"
+],
+"spherical_excess_printed": "17.93",
+"sides_m": {
+"Kimama-Big Butte": 97574.6,
+"Kimama-Cache": 77389.9,
+"Big Butte-Cache": 144266.6
+},
+"page": 68
+},
+{
+"no": "13",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Picabo",
+"Big Butte",
+"Kimama"
+],
+"angles_printed": [
+"79 52 55.79",
+"30 49 12.56",
+"69 18 02.82"
+],
+"corrections_printed": [
+"+0.07",
+"-0.20",
+"+0.72"
+],
+"spherical_excess_printed": "11.76",
+"sides_m": {
+"Picabo-Big Butte": 92717.7,
+"Picabo-Kimama": 50780.0,
+"Big Butte-Kimama": 97574.6
+},
+"page": 68
+},
+{
+"no": "14",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Picabo",
+"Big Butte",
+"Cache"
+],
+"angles_printed": [
+"79 47 48.58",
+"60 58 22.04",
+"39 14 20.09"
+],
+"corrections_printed": [
+"—",
+"+0.02",
+"-1.07"
+],
+"spherical_excess_printed": "29.66",
+"sides_m": {
+"Picabo-Big Butte": 92717.7,
+"Picabo-Cache": 128169.8,
+"Big Butte-Cache": 144266.6
+},
+"page": 68
+},
+{
+"no": "15",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Picabo",
+"Cache",
+"Kimama"
+],
+"angles_printed": [
+"0 05 07.28",
+"0 03 21.18",
+"179 51 31.92"
+],
+"corrections_printed": [
+"—",
+"+0.45",
+"-0.80"
+],
+"spherical_excess_printed": "0.03",
+"sides_m": {
+"Picabo-Cache": 128169.8,
+"Picabo-Kimama": 50780.0,
+"Cache-Kimama": 77389.9
+},
+"page": 68
+},
+{
+"no": "16",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Flat",
+"Picabo",
+"Kimama"
+],
+"angles_printed": [
+"51 38 40.75",
+"37 42 24.44",
+"90 39 00.72"
+],
+"corrections_printed": [
+"-0.28",
+"+0.10",
+"-0.63"
+],
+"spherical_excess_printed": "5.10",
+"sides_m": {
+"Flat-Picabo": 64752.2,
+"Flat-Kimama": 39605.9,
+"Picabo-Kimama": 50780.0
+},
+"page": 68
+},
+{
+"no": "17",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Flat",
+"Picabo",
+"Cache"
+],
+"angles_printed": [
+"114 56 50.40",
+"37 47 31.82",
+"27 15 48.68"
+],
+"corrections_printed": [
+"+0.31",
+"—",
+"+1.69"
+],
+"spherical_excess_printed": "12.90",
+"sides_m": {
+"Flat-Picabo": 64752.2,
+"Flat-Cache": 86621.7,
+"Picabo-Cache": 128169.8
+},
+"page": 68
+},
+{
+"no": "18",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Flat",
+"Kimama",
+"Cache"
+],
+"angles_printed": [
+"63 18 09.65",
+"89 29 27.36",
+"27 12 27.50"
+],
+"corrections_printed": [
+"+0.59",
+"+1.43",
+"+1.24"
+],
+"spherical_excess_printed": "7.77",
+"sides_m": {
+"Flat-Kimama": 39605.9,
+"Flat-Cache": 86621.7,
+"Kimama-Cache": 77389.9
+},
+"page": 68
+},
+{
+"no": "19",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Green",
+"Picabo",
+"Flat"
+],
+"angles_printed": [
+"59 55 15.74",
+"64 10 06.16",
+"55 54 46.28"
+],
+"corrections_printed": [
+"+0.48",
+"+0.46",
+"+0.04"
+],
+"spherical_excess_printed": "9.16",
+"sides_m": {
+"Green-Picabo": 61972.2,
+"Green-Flat": 67352.0,
+"Picabo-Flat": 64752.2
+},
+"page": 68
+},
+{
+"no": "20",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Camas",
+"Picabo",
+"Green"
+],
+"angles_printed": [
+"7 27 11.44",
+"5 06 40.77",
+"167 26 11.88"
+],
+"corrections_printed": [
+"-0.97",
+"-0.15",
+"-1.51"
+],
+"spherical_excess_printed": "1.46",
+"sides_m": {
+"Camas-Picabo": 103930.5,
+"Camas-Green": 42564.4,
+"Picabo-Green": 61972.2
+},
+"page": 68
+},
+{
+"no": "21",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Camas",
+"Picabo",
+"Flat"
+],
+"angles_printed": [
+"36 46 48.33",
+"69 16 46.93",
+"73 56 39.47"
+],
+"corrections_printed": [
+"+0.48",
+"+0.31",
+"+0.45"
+],
+"spherical_excess_printed": "15.97",
+"sides_m": {
+"Camas-Picabo": 103930.5,
+"Camas-Flat": 101153.6,
+"Picabo-Flat": 64752.2
+},
+"page": 68
+},
+{
+"no": "22",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Camas",
+"Green",
+"Flat"
+],
+"angles_printed": [
+"29 19 36.89",
+"132 38 32.38",
+"18 01 53.19"
+],
+"corrections_printed": [
+"+1.45",
+"+1.03",
+"+0.41"
+],
+"spherical_excess_printed": "5.35",
+"sides_m": {
+"Camas-Green": 42564.4,
+"Camas-Flat": 101153.6,
+"Green-Flat": 67352.0
+},
+"page": 68
+},
+{
+"no": "23",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Blue",
+"Camas",
+"Green"
+],
+"angles_printed": [
+"36 55 42.91",
+"81 04 35.19",
+"61 59 45.84"
+],
+"corrections_printed": [
+"+0.40",
+"+1.35",
+"+0.98"
+],
+"spherical_excess_printed": "6.67",
+"sides_m": {
+"Blue-Camas": 62549.7,
+"Blue-Green": 69987.2,
+"Camas-Green": 42564.4
+},
+"page": 68
+},
+{
+"no": "24",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Blue",
+"Camas",
+"Flat"
+],
+"angles_printed": [
+"90 03 21.82",
+"51 44 58.30",
+"38 11 53.23"
+],
+"corrections_printed": [
+"+0.20",
+"-0.10",
+"-0.85"
+],
+"spherical_excess_printed": "12.60",
+"sides_m": {
+"Blue-Camas": 62549.7,
+"Blue-Flat": 79435.9,
+"Camas-Flat": 101153.6
+},
+"page": 68
+},
+{
+"no": "25",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Blue",
+"Green",
+"Flat"
+],
+"angles_printed": [
+"53 07 38.91",
+"70 38 46.54",
+"56 13 46.42"
+],
+"corrections_printed": [
+"-0.20",
+"+0.05",
+"-0.44"
+],
+"spherical_excess_printed": "11.28",
+"sides_m": {
+"Blue-Green": 69987.2,
+"Blue-Flat": 79435.9,
+"Green-Flat": 67352.0
+},
+"page": 68
+},
+{
+"no": "26",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Silver",
+"Camas",
+"Blue"
+],
+"angles_printed": [
+"34 01 35.31",
+"77 34 25.03",
+"68 24 16.19"
+],
+"corrections_printed": [
+"+1.01",
+"-0.70",
+"-0.73"
+],
+"spherical_excess_printed": "16.11",
+"sides_m": {
+"Silver-Camas": 103936.2,
+"Silver-Blue": 109164.7,
+"Camas-Blue": 62549.7
+},
+"page": 68
+},
+{
+"no": "27",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Mountain Home",
+"Camas",
+"Blue"
+],
+"angles_printed": [
+"94 57 37.75",
+"61 34 12.02",
+"23 28 11.80"
+],
+"corrections_printed": [
+"+1.39",
+"+0.96",
+"-0.43"
+],
+"spherical_excess_printed": "3.49",
+"sides_m": {
+"Mountain Home-Camas": 25004.8,
+"Mountain Home-Blue": 55213.0,
+"Camas-Blue": 62549.7
+},
+"page": 69
+},
+{
+"no": "28",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Mountain Home",
+"Blue",
+"Silver"
+],
+"angles_printed": [
+"105 58 22.60",
+"44 56 04.39",
+"29 05 43.72"
+],
+"corrections_printed": [
+"+0.16",
+"-0.30",
+"+0.23"
+],
+"spherical_excess_printed": "10.80",
+"sides_m": {
+"Mountain Home-Blue": 55213.0,
+"Mountain Home-Silver": 80197.3,
+"Blue-Silver": 109164.7
+},
+"page": 69
+},
+{
+"no": "29",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Mountain Home",
+"Silver",
+"Camas"
+],
+"angles_printed": [
+"159 03 59.65",
+"4 55 51.59",
+"16 00 13.01"
+],
+"corrections_printed": [
+"-1.55",
+"+0.78",
+"-1.66"
+],
+"spherical_excess_printed": "1.82",
+"sides_m": {
+"Mountain Home-Silver": 80197.3,
+"Mountain Home-Camas": 25004.8,
+"Silver-Camas": 103936.2
+},
+"page": 69
+},
+{
+"no": "30",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Shafer",
+"Camas",
+"Blue"
+],
+"angles_printed": [
+"16 53 37.97",
+"141 41 54.41",
+"21 24 34.83"
+],
+"corrections_printed": [
+"+0.20",
+"-0.03",
+"+0.35"
+],
+"spherical_excess_printed": "7.73",
+"sides_m": {
+"Shafer-Camas": 78572.0,
+"Shafer-Blue": 133415.1,
+"Camas-Blue": 62549.7
+},
+"page": 69
+},
+{
+"no": "31",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Shafer",
+"Camas",
+"Silver"
+],
+"angles_printed": [
+"70 26 59.53",
+"64 07 29.38",
+"45 25 48.67"
+],
+"corrections_printed": [
+"+0.52",
+"+0.67",
+"-0.14"
+],
+"spherical_excess_printed": "18.63",
+"sides_m": {
+"Shafer-Camas": 78572.0,
+"Shafer-Silver": 99237.1,
+"Camas-Silver": 103936.2
+},
+"page": 69
+},
+{
+"no": "32",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Shafer",
+"Blue",
+"Silver"
+],
+"angles_printed": [
+"53 33 21.56",
+"46 59 41.36",
+"79 27 23.98"
+],
+"corrections_printed": [
+"+0.32",
+"-1.08",
+"+0.87"
+],
+"spherical_excess_printed": "27.01",
+"sides_m": {
+"Shafer-Blue": 133415.1,
+"Shafer-Silver": 99237.1,
+"Blue-Silver": 109164.7
+},
+"page": 69
+},
+{
+"no": "33",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Squaw",
+"Shafer",
+"Silver"
+],
+"angles_printed": [
+"51 39 00.02",
+"110 26 05.02",
+"17 55 04.86"
+],
+"corrections_printed": [
+"+0.60",
+"-0.28",
+"-1.04"
+],
+"spherical_excess_printed": "9.18",
+"sides_m": {
+"Squaw-Shafer": 38928.8,
+"Squaw-Silver": 118578.7,
+"Shafer-Silver": 99237.1
+},
+"page": 69
+},
+{
+"no": "34",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Nyssa",
+"Squaw",
+"Shafer"
+],
+"angles_printed": [
+"30 02 35.44",
+"110 55 45.59",
+"39 01 41.95"
+],
+"corrections_printed": [
+"+0.85",
+"+1.22",
+"-0.53"
+],
+"spherical_excess_printed": "4.52",
+"sides_m": {
+"Nyssa-Squaw": 48962.8,
+"Nyssa-Shafer": 72626.2,
+"Squaw-Shafer": 38928.8
+},
+"page": 69
+},
+{
+"no": "35",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Nyssa",
+"Squaw",
+"Silver"
+],
+"angles_printed": [
+"96 30 05.59",
+"59 16 45.57",
+"24 13 20.80"
+],
+"corrections_printed": [
+"+0.31",
+"+0.62",
+"-0.23"
+],
+"spherical_excess_printed": "12.66",
+"sides_m": {
+"Nyssa-Squaw": 48962.8,
+"Nyssa-Silver": 102596.9,
+"Squaw-Silver": 118578.7
+},
+"page": 69
+},
+{
+"no": "36",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Nyssa",
+"Shafer",
+"Silver"
+],
+"angles_printed": [
+"66 27 30.15",
+"71 24 23.07",
+"42 08 25.66"
+],
+"corrections_printed": [
+"-0.54",
+"+0.25",
+"-1.27"
+],
+"spherical_excess_printed": "17.32",
+"sides_m": {
+"Nyssa-Shafer": 72626.2,
+"Nyssa-Silver": 102596.9,
+"Shafer-Silver": 99237.1
+},
+"page": 69
+},
+{
+"no": "37",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Iron",
+"Squaw",
+"Nyssa"
+],
+"angles_printed": [
+"37 49 37.77",
+"70 40 04.10",
+"71 30 27.32"
+],
+"corrections_printed": [
+"+0.65",
+"-0.55",
+"-0.42"
+],
+"spherical_excess_printed": "8.87",
+"sides_m": {
+"Iron-Squaw": 75716.1,
+"Iron-Nyssa": 75336.8,
+"Squaw-Nyssa": 48962.8
+},
+"page": 69
+},
+{
+"no": "38",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Dry",
+"Iron",
+"Squaw"
+],
+"angles_printed": [
+"48 24 09.33",
+"90 57 04.29",
+"40 38 57.81"
+],
+"corrections_printed": [
+"-0.30",
+"+0.86",
+"+0.67"
+],
+"spherical_excess_printed": "12.66",
+"sides_m": {
+"Dry-Iron": 65955.8,
+"Dry-Squaw": 101235.9,
+"Iron-Squaw": 75716.1
+},
+"page": 69
+},
+{
+"no": "39",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Dry",
+"Iron",
+"Nyssa"
+],
+"angles_printed": [
+"71 00 15.93",
+"53 07 26.52",
+"55 52 28.51"
+],
+"corrections_printed": [
+"+0.04",
+"+0.21",
+"-1.13"
+],
+"spherical_excess_printed": "10.08",
+"sides_m": {
+"Dry-Iron": 65955.8,
+"Dry-Nyssa": 63735.1,
+"Iron-Nyssa": 75336.8
+},
+"page": 69
+},
+{
+"no": "40",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Dry",
+"Squaw",
+"Nyssa"
+],
+"angles_printed": [
+"22 36 06.60",
+"30 01 06.29",
+"127 22 55.83"
+],
+"corrections_printed": [
+"+0.34",
+"-1.22",
+"-1.55"
+],
+"spherical_excess_printed": "6.29",
+"sides_m": {
+"Dry-Squaw": 101235.9,
+"Dry-Nyssa": 63735.1,
+"Squaw-Nyssa": 48962.8
+},
+"page": 69
+},
+{
+"no": "41",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Beaver",
+"Iron",
+"Dry"
+],
+"angles_printed": [
+"73 33 42.30",
+"45 14 23.02",
+"61 12 00.74"
+],
+"corrections_printed": [
+"+0.61",
+"+0.20",
+"+0.29"
+],
+"spherical_excess_printed": "7.16",
+"sides_m": {
+"Beaver-Iron": 60260.6,
+"Beaver-Dry": 48828.0,
+"Iron-Dry": 65955.8
+},
+"page": 69
+},
+{
+"no": "42",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maxwell",
+"Iron",
+"Beaver"
+],
+"angles_printed": [
+"28 13 18.27",
+"17 17 24.34",
+"134 29 23.01"
+],
+"corrections_printed": [
+"-0.53",
+"-0.19",
+"-0.77"
+],
+"spherical_excess_printed": "4.13",
+"sides_m": {
+"Maxwell-Iron": 90909.3,
+"Maxwell-Beaver": 37873.7,
+"Iron-Beaver": 60260.6
+},
+"page": 69
+},
+{
+"no": "43",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maxwell",
+"Iron",
+"Dry"
+],
+"angles_printed": [
+"44 03 19.32",
+"62 31 47.36",
+"73 25 07.86"
+],
+"corrections_printed": [
+"—",
+"+0.01",
+"-1.06"
+],
+"spherical_excess_printed": "13.49",
+"sides_m": {
+"Maxwell-Iron": 90909.3,
+"Maxwell-Dry": 84158.7,
+"Iron-Dry": 65955.8
+},
+"page": 69
+},
+{
+"no": "44",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maxwell",
+"Beaver",
+"Dry"
+],
+"angles_printed": [
+"15 50 01.58",
+"151 56 54.69",
+"12 13 07.12"
+],
+"corrections_printed": [
+"—",
+"+0.16",
+"-1.35"
+],
+"spherical_excess_printed": "2.20",
+"sides_m": {
+"Maxwell-Beaver": 37873.7,
+"Maxwell-Dry": 84158.7,
+"Beaver-Dry": 48828.0
+},
+"page": 69
+},
+{
+"no": "45",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Medical",
+"Iron",
+"Beaver"
+],
+"angles_printed": [
+"55 09 16.48",
+"51 26 01.33",
+"73 24 50.27"
+],
+"corrections_printed": [
+"+0.93",
+"-0.36",
+"-0.24"
+],
+"spherical_excess_printed": "8.41",
+"sides_m": {
+"Medical-Iron": 70371.2,
+"Medical-Beaver": 57410.6,
+"Iron-Beaver": 60260.6
+},
+"page": 69
+},
+{
+"no": "46",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Medical",
+"Iron",
+"Maxwell"
+],
+"angles_printed": [
+"95 27 06.46",
+"34 08 36.99",
+"50 24 24.57"
+],
+"corrections_printed": [
+"+0.97",
+"-0.17",
+"+0.28"
+],
+"spherical_excess_printed": "9.10",
+"sides_m": {
+"Medical-Iron": 70371.2,
+"Medical-Maxwell": 51255.2,
+"Iron-Maxwell": 90909.3
+},
+"page": 69
+},
+{
+"no": "47",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Medical",
+"Beaver",
+"Maxwell"
+],
+"angles_printed": [
+"40 17 49.98",
+"61 04 32.74",
+"78 37 42.84"
+],
+"corrections_printed": [
+"+0.04",
+"-0.53",
+"-0.25"
+],
+"spherical_excess_printed": "4.82",
+"sides_m": {
+"Medical-Beaver": 57410.6,
+"Medical-Maxwell": 51255.2,
+"Beaver-Maxwell": 37873.7
+},
+"page": 69
+},
+{
+"no": "48",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Fanny",
+"Medical",
+"Beaver"
+],
+"angles_printed": [
+"36 38 11.19",
+"124 57 37.02",
+"18 24 15.89"
+],
+"corrections_printed": [
+"+0.13",
+"+0.02",
+"-0.63"
+],
+"spherical_excess_printed": "3.62",
+"sides_m": {
+"Fanny-Medical": 30374.4,
+"Fanny-Beaver": 78848.0,
+"Medical-Beaver": 57410.6
+},
+"page": 69
+},
+{
+"no": "49",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Fanny",
+"Medical",
+"Maxwell"
+],
+"angles_printed": [
+"63 21 14.85",
+"84 39 47.04",
+"31 59 01.40"
+],
+"corrections_printed": [
+"+0.94",
+"-0.02",
+"-0.28"
+],
+"spherical_excess_printed": "3.93",
+"sides_m": {
+"Fanny-Medical": 30374.4,
+"Fanny-Maxwell": 57097.0,
+"Medical-Maxwell": 51255.2
+},
+"page": 69
+},
+{
+"no": "50",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Fanny",
+"Beaver",
+"Maxwell"
+],
+"angles_printed": [
+"26 43 03.66",
+"42 40 16.85",
+"110 36 44.24"
+],
+"corrections_printed": [
+"+0.81",
+"+0.10",
+"-0.53"
+],
+"spherical_excess_printed": "5.13",
+"sides_m": {
+"Fanny-Beaver": 78848.0,
+"Fanny-Maxwell": 57097.0,
+"Beaver-Maxwell": 37873.7
+},
+"page": 69
+},
+{
+"no": "51",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Powder",
+"Fanny",
+"Maxwell"
+],
+"angles_printed": [
+"104 55 51.51",
+"9 06 55.30",
+"65 57 15.65"
+],
+"corrections_printed": [
+"-0.34",
+"-0.69",
+"-0.19"
+],
+"spherical_excess_printed": "1.24",
+"sides_m": {
+"Powder-Fanny": 53963.9,
+"Powder-Maxwell": 9361.2,
+"Fanny-Maxwell": 57097.0
+},
+"page": 69
+},
+{
+"no": "52",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Emily",
+"Fanny",
+"Maxwell"
+],
+"angles_printed": [
+"63 28 57.51",
+"86 33 34.70",
+"29 57 33.30"
+],
+"corrections_printed": [
+"-0.47",
+"-0.14",
+"-0.30"
+],
+"spherical_excess_printed": "4.60",
+"sides_m": {
+"Emily-Fanny": 31865.0,
+"Emily-Maxwell": 63695.1,
+"Fanny-Maxwell": 57097.0
+},
+"page": 69
+},
+{
+"no": "53",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Emily",
+"Fanny",
+"Powder"
+],
+"angles_printed": [
+"69 04 53.54",
+"77 26 39.40",
+"33 28 31.08"
+],
+"corrections_printed": [
+"+0.13",
+"+0.55",
+"-0.45"
+],
+"spherical_excess_printed": "4.25",
+"sides_m": {
+"Emily-Fanny": 31865.0,
+"Emily-Powder": 56390.2,
+"Fanny-Powder": 53963.9
+},
+"page": 69
+},
+{
+"no": "54",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Emily",
+"Maxwell",
+"Powder"
+],
+"angles_printed": [
+"5 35 56.03",
+"35 59 42.35",
+"138 24 22.59"
+],
+"corrections_printed": [
+"+0.60",
+"+0.11",
+"-0.79"
+],
+"spherical_excess_printed": "0.89",
+"sides_m": {
+"Emily-Maxwell": 63695.1,
+"Emily-Powder": 56390.2,
+"Maxwell-Powder": 9361.2
+},
+"page": 69
+},
+{
+"no": "55",
+"section": "US Utah-Washington arc",
+"vertices": [
+"La Grande",
+"Emily",
+"Fanny"
+],
+"angles_printed": [
+"94 40 56.74",
+"63 56 40.07",
+"21 22 22.62"
+],
+"corrections_printed": [
+"-1.34",
+"+3.19",
+"-0.43"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"La Grande-Emily": 11651.6,
+"La Grande-Fanny": 28722.6,
+"Emily-Fanny": 31865.0
+},
+"page": 69
+},
+{
+"no": "56",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Birch",
+"Emily",
+"Powder"
+],
+"angles_printed": [
+"60 18 28.87",
+"80 05 55.35",
+"39 35 41.20"
+],
+"corrections_printed": [
+"+0.01",
+"+0.29",
+"+0.11"
+],
+"spherical_excess_printed": "5.83",
+"sides_m": {
+"Birch-Emily": 41372.5,
+"Birch-Powder": 63946.7,
+"Emily-Powder": 56390.2
+},
+"page": 69
+},
+{
+"no": "57",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Hill",
+"Emily",
+"Powder"
+],
+"angles_printed": [
+"40 24 49.69",
+"113 13 16.54",
+"26 21 55.95"
+],
+"corrections_printed": [
+"+1.03",
+"-0.10",
+"+1.97"
+],
+"spherical_excess_printed": "5.08",
+"sides_m": {
+"Big Hill-Emily": 38628.3,
+"Big Hill-Powder": 79935.4,
+"Emily-Powder": 56390.2
+},
+"page": 69
+},
+{
+"no": "58",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Hill",
+"Emily",
+"Birch"
+],
+"angles_printed": [
+"80 01 07.54",
+"33 07 21.19",
+"66 51 31.33"
+],
+"corrections_printed": [
+"+1.11",
+"-0.39",
+"+1.43"
+],
+"spherical_excess_printed": "2.21",
+"sides_m": {
+"Big Hill-Emily": 38628.3,
+"Big Hill-Birch": 22954.5,
+"Emily-Birch": 41372.5
+},
+"page": 69
+},
+{
+"no": "59",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Big Hill",
+"Powder",
+"Birch"
+],
+"angles_printed": [
+"39 36 17.85",
+"13 13 45.25",
+"127 10 00.20"
+],
+"corrections_printed": [
+"+0.08",
+"-1.86",
+"+1.44"
+],
+"spherical_excess_printed": "2.96",
+"sides_m": {
+"Big Hill-Powder": 79935.4,
+"Big Hill-Birch": 22954.5,
+"Powder-Birch": 63946.7
+},
+"page": 69
+},
+{
+"no": "60",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Alkali",
+"Big Hill",
+"Birch"
+],
+"angles_printed": [
+"31 20 57.41",
+"62 31 37.80",
+"86 07 28.71"
+],
+"corrections_printed": [
+"+0.16",
+"-1.17",
+"-0.64"
+],
+"spherical_excess_printed": "2.27",
+"sides_m": {
+"Alkali-Big Hill": 44021.0,
+"Alkali-Birch": 39146.1,
+"Big Hill-Birch": 22954.5
+},
+"page": 69
+},
+{
+"no": "61",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Laurila",
+"Big Hill",
+"Birch"
+],
+"angles_printed": [
+"24 05 39.99",
+"108 03 29.83",
+"47 50 54.51"
+],
+"corrections_printed": [
+"+0.87",
+"-1.84",
+"-1.05"
+],
+"spherical_excess_printed": "2.31",
+"sides_m": {
+"Laurila-Big Hill": 41685.2,
+"Laurila-Birch": 53458.1,
+"Big Hill-Birch": 22954.5
+},
+"page": 69
+},
+{
+"no": "62",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Laurila",
+"Big Hill",
+"Alkali"
+],
+"angles_printed": [
+"70 57 01.75",
+"45 31 52.03",
+"63 31 08.46"
+],
+"corrections_printed": [
+"+0.67",
+"-0.67",
+"+1.08"
+],
+"spherical_excess_printed": "3.32",
+"sides_m": {
+"Laurila-Big Hill": 41685.2,
+"Laurila-Alkali": 33234.5,
+"Big Hill-Alkali": 44021.0
+},
+"page": 69
+},
+{
+"no": "63",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Laurila",
+"Birch",
+"Alkali"
+],
+"angles_printed": [
+"46 51 21.76",
+"38 16 34.20",
+"94 52 05.87"
+],
+"corrections_printed": [
+"-0.20",
+"+0.41",
+"+1.24"
+],
+"spherical_excess_printed": "3.28",
+"sides_m": {
+"Laurila-Birch": 53458.1,
+"Laurila-Alkali": 33234.5,
+"Birch-Alkali": 39146.1
+},
+"page": 70
+},
+{
+"no": "64",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Job",
+"Laurila",
+"Alkali"
+],
+"angles_printed": [
+"71 35 43.97",
+"37 21 05.91",
+"71 03 12.85"
+],
+"corrections_printed": [
+"+0.16",
+"-0.43",
+"-0.77"
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"Job-Laurila": 33128.4,
+"Job-Alkali": 21250.4,
+"Laurila-Alkali": 33234.5
+},
+"page": 70
+},
+{
+"no": "65",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Expansion",
+"Laurila",
+"Alkali"
+],
+"angles_printed": [
+"39 49 26.44",
+"102 20 58.33",
+"37 49 37.84"
+],
+"corrections_printed": [
+"+0.65",
+"-1.10",
+"+0.46"
+],
+"spherical_excess_printed": "2.62",
+"sides_m": {
+"Expansion-Laurila": 31825.6,
+"Expansion-Alkali": 50693.3,
+"Laurila-Alkali": 33234.5
+},
+"page": 70
+},
+{
+"no": "66",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Expansion",
+"Laurila",
+"Job"
+],
+"angles_printed": [
+"59 18 17.85",
+"64 59 52.42",
+"55 41 52.71"
+],
+"corrections_printed": [
+"-0.33",
+"-0.67",
+"+0.44"
+],
+"spherical_excess_printed": "2.42",
+"sides_m": {
+"Expansion-Laurila": 31825.6,
+"Expansion-Job": 34915.8,
+"Laurila-Job": 33128.4
+},
+"page": 70
+},
+{
+"no": "67",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Expansion",
+"Alkali",
+"Job"
+],
+"angles_printed": [
+"19 28 51.41",
+"33 13 35.01",
+"127 17 36.68"
+],
+"corrections_printed": [
+"-0.98",
+"-1.23",
+"+0.60"
+],
+"spherical_excess_printed": "1.49",
+"sides_m": {
+"Expansion-Alkali": 50693.3,
+"Expansion-Job": 34915.8,
+"Alkali-Job": 21250.4
+},
+"page": 70
+},
+{
+"no": "68",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Expansion",
+"Stanfield east base",
+"Stanfield west base"
+],
+"angles_printed": [
+"41 04 35.47",
+"82 48 43.92",
+"56 06 40.97"
+],
+"corrections_printed": [
+"-1.12",
+"+1.20",
+"+0.44"
+],
+"spherical_excess_printed": "0.88",
+"sides_m": {
+"Expansion-Stanfield east base": 20968.0,
+"Expansion-Stanfield west base": 25060.4,
+"Stanfield east base-Stanfield west base": 16596.7
+},
+"page": 70
+},
+{
+"no": "69",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Job",
+"Stanfield west base",
+"Expansion"
+],
+"angles_printed": [
+"45 27 38.76",
+"96 44 57.71",
+"37 47 26.22"
+],
+"corrections_printed": [
+"-1.17",
+"+0.41",
+"-0.57"
+],
+"spherical_excess_printed": "1.36",
+"sides_m": {
+"Job-Stanfield west base": 21544.8,
+"Job-Expansion": 34915.8,
+"Stanfield west base-Expansion": 25060.4
+},
+"page": 70
+},
+{
+"no": "70",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Job",
+"Stanfield west base",
+"Stanfield east base"
+],
+"angles_printed": [
+"50 22 23.91",
+"40 38 16.74",
+"88 59 21.42"
+],
+"corrections_printed": [
+"-1.01",
+"-0.03",
+"-0.44"
+],
+"spherical_excess_printed": "0.59",
+"sides_m": {
+"Job-Stanfield west base": 21544.8,
+"Job-Stanfield east base": 14033.8,
+"Stanfield west base-Stanfield east base": 16596.7
+},
+"page": 70
+},
+{
+"no": "71",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Job",
+"Expansion",
+"Stanfield east base"
+],
+"angles_printed": [
+"4 54 45.15",
+"3 17 09.25",
+"171 48 05.34"
+],
+"corrections_printed": [
+"+0.16",
+"-0.55",
+"+0.76"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Job-Expansion": 34915.8,
+"Job-Stanfield east base": 14033.8,
+"Expansion-Stanfield east base": 20968.0
+},
+"page": 70
+},
+{
+"no": "72",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Echo",
+"Job",
+"Stanfield east base"
+],
+"angles_printed": [
+"70 12 33.84",
+"36 52 25.29",
+"72 55 00.30"
+],
+"corrections_printed": [
+"-0.21",
+"+0.13",
+"+0.95"
+],
+"spherical_excess_printed": "0.30",
+"sides_m": {
+"Echo-Job": 14256.7,
+"Echo-Stanfield east base": 8949.6,
+"Job-Stanfield east base": 14033.8
+},
+"page": 70
+},
+{
+"no": "73",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Alder",
+"Expansion",
+"Job"
+],
+"angles_printed": [
+"38 59 51.98",
+"77 43 51.19",
+"63 16 22.43"
+],
+"corrections_printed": [
+"-0.48",
+"-0.07",
+"-0.76"
+],
+"spherical_excess_printed": "4.29",
+"sides_m": {
+"Alder-Expansion": 49556.7,
+"Alder-Job": 54217.7,
+"Expansion-Job": 34915.8
+},
+"page": 70
+},
+{
+"no": "74",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Ella",
+"Alder",
+"Expansion"
+],
+"angles_printed": [
+"61 22 42.44",
+"82 19 35.29",
+"36 17 47.89"
+],
+"corrections_printed": [
+"+0.19",
+"-1.04",
+"-0.61"
+],
+"spherical_excess_printed": "4.16",
+"sides_m": {
+"Ella-Alder": 33419.3,
+"Ella-Expansion": 55950.0,
+"Alder-Expansion": 49556.7
+},
+"page": 70
+},
+{
+"no": "75",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Ella",
+"Alder",
+"Job"
+],
+"angles_printed": [
+"99 11 34.09",
+"43 19 43.31",
+"37 28 45.66"
+],
+"corrections_printed": [
+"-0.35",
+"-0.56",
+"+1.00"
+],
+"spherical_excess_printed": "3.15",
+"sides_m": {
+"Ella-Alder": 33419.3,
+"Ella-Job": 37687.0,
+"Alder-Job": 54217.7
+},
+"page": 70
+},
+{
+"no": "76",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Ella",
+"Expansion",
+"Job"
+],
+"angles_printed": [
+"37 48 51.65",
+"41 26 03.30",
+"100 45 08.09"
+],
+"corrections_printed": [
+"-0.54",
+"+0.54",
+"+0.24"
+],
+"spherical_excess_printed": "3.28",
+"sides_m": {
+"Ella-Expansion": 55950.0,
+"Ella-Job": 37687.0,
+"Expansion-Job": 34915.8
+},
+"page": 70
+},
+{
+"no": "77",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Toby",
+"Alder",
+"Ella"
+],
+"angles_printed": [
+"55 31 24.71",
+"45 45 16.45",
+"78 43 19.36"
+],
+"corrections_printed": [
+"+0.26",
+"+0.72",
+"+0.91"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Toby-Alder": 39757.1,
+"Toby-Ella": 29041.0,
+"Alder-Ella": 33419.3
+},
+"page": 70
+},
+{
+"no": "78",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Montgomery",
+"Alder",
+"Ella"
+],
+"angles_printed": [
+"42 16 29.24",
+"102 26 03.28",
+"35 17 30.14"
+],
+"corrections_printed": [
+"-0.46",
+"+0.28",
+"-0.11"
+],
+"spherical_excess_printed": "2.37",
+"sides_m": {
+"Montgomery-Alder": 28702.3,
+"Montgomery-Ella": 48515.4,
+"Alder-Ella": 33419.3
+},
+"page": 70
+},
+{
+"no": "79",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Montgomery",
+"Alder",
+"Toby"
+],
+"angles_printed": [
+"78 19 42.68",
+"56 40 46.83",
+"44 59 33.83"
+],
+"corrections_printed": [
+"-0.63",
+"-0.44",
+"+0.15"
+],
+"spherical_excess_printed": "2.42",
+"sides_m": {
+"Montgomery-Alder": 28702.3,
+"Montgomery-Toby": 33922.8,
+"Alder-Toby": 39757.1
+},
+"page": 70
+},
+{
+"no": "80",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Montgomery",
+"Ella",
+"Toby"
+],
+"angles_printed": [
+"36 03 13.44",
+"43 25 49.22",
+"100 30 58.54"
+],
+"corrections_printed": [
+"-0.17",
+"+1.02",
+"+0.41"
+],
+"spherical_excess_printed": "2.46",
+"sides_m": {
+"Montgomery-Ella": 48515.4,
+"Montgomery-Toby": 33922.8,
+"Ella-Toby": 29041.0
+},
+"page": 70
+},
+{
+"no": "81",
+"section": "US Utah-Washington arc",
+"vertices": [
+"John",
+"Montgomery",
+"Toby"
+],
+"angles_printed": [
+"42 04 18.07",
+"49 10 36.08",
+"88 45 08.78"
+],
+"corrections_printed": [
+"-0.32",
+"+0.13",
+"+0.55"
+],
+"spherical_excess_printed": "3.29",
+"sides_m": {
+"John-Montgomery": 50614.9,
+"John-Toby": 38310.7,
+"Montgomery-Toby": 33922.8
+},
+"page": 70
+},
+{
+"no": "82",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maryhill",
+"Montgomery",
+"Toby"
+],
+"angles_printed": [
+"40 16 10.07",
+"99 26 37.48",
+"40 17 14.97"
+],
+"corrections_printed": [
+"+0.14",
+"+0.46",
+"-0.24"
+],
+"spherical_excess_printed": "2.88",
+"sides_m": {
+"Maryhill-Montgomery": 33935.4,
+"Maryhill-Toby": 51770.0,
+"Montgomery-Toby": 33922.8
+},
+"page": 70
+},
+{
+"no": "83",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maryhill",
+"Montgomery",
+"John"
+],
+"angles_printed": [
+"87 40 24.30",
+"50 16 01.40",
+"42 03 36.50"
+],
+"corrections_printed": [
+"+0.24",
+"+0.33",
+"+0.58"
+],
+"spherical_excess_printed": "3.35",
+"sides_m": {
+"Maryhill-Montgomery": 33935.4,
+"Maryhill-John": 38956.5,
+"Montgomery-John": 50614.9
+},
+"page": 70
+},
+{
+"no": "84",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Maryhill",
+"Toby",
+"John"
+],
+"angles_printed": [
+"47 24 14.23",
+"48 27 53.81",
+"84 07 54.57"
+],
+"corrections_printed": [
+"+0.10",
+"+0.79",
+"+0.26"
+],
+"spherical_excess_printed": "3.76",
+"sides_m": {
+"Maryhill-Toby": 51770.0,
+"Maryhill-John": 38956.5,
+"Toby-John": 38310.7
+},
+"page": 70
+},
+{
+"no": "85",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Stacker",
+"Maryhill",
+"John"
+],
+"angles_printed": [
+"47 35 24.05",
+"99 04 52.80",
+"33 19 44.45"
+],
+"corrections_printed": [
+"+0.45",
+"+0.51",
+"+0.57"
+],
+"spherical_excess_printed": "2.83",
+"sides_m": {
+"Stacker-Maryhill": 28990.1,
+"Stacker-John": 52101.2,
+"Maryhill-John": 38956.5
+},
+"page": 70
+},
+{
+"no": "86",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Lookout",
+"Stacker",
+"Maryhill"
+],
+"angles_printed": [
+"15 39 17.78",
+"134 52 19.87",
+"29 28 22.80"
+],
+"corrections_printed": [
+"+0.22",
+"+1.04",
+"+1.04"
+],
+"spherical_excess_printed": "2.75",
+"sides_m": {
+"Lookout-Stacker": 52859.2,
+"Lookout-Maryhill": 76136.8,
+"Stacker-Maryhill": 28990.1
+},
+"page": 70
+},
+{
+"no": "87",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Lookout",
+"Stacker",
+"John"
+],
+"angles_printed": [
+"45 55 32.71",
+"87 16 55.82",
+"46 47 37.59"
+],
+"corrections_printed": [
+"+0.59",
+"+0.59",
+"-0.33"
+],
+"spherical_excess_printed": "6.97",
+"sides_m": {
+"Lookout-Stacker": 52859.2,
+"Lookout-John": 72439.0,
+"Stacker-John": 52101.2
+},
+"page": 70
+},
+{
+"no": "88",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Lookout",
+"Maryhill",
+"John"
+],
+"angles_printed": [
+"30 16 14.93",
+"69 36 30.00",
+"80 07 22.04"
+],
+"corrections_printed": [
+"+0.37",
+"-0.53",
+"+0.24"
+],
+"spherical_excess_printed": "7.05",
+"sides_m": {
+"Lookout-Maryhill": 76136.8,
+"Lookout-John": 72439.0,
+"Maryhill-John": 38956.5
+},
+"page": 70
+},
+{
+"no": "89",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Chinidere",
+"Stacker",
+"Lookout"
+],
+"angles_printed": [
+"64 46 33.93",
+"37 03 53.42",
+"78 09 39.88"
+],
+"corrections_printed": [
+"-0.71",
+"-1.24",
+"-0.66"
+],
+"spherical_excess_printed": "4.62",
+"sides_m": {
+"Chinidere-Stacker": 57187.9,
+"Chinidere-Lookout": 35216.8,
+"Stacker-Lookout": 52859.2
+},
+"page": 70
+},
+{
+"no": "90",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Huckle",
+"Stacker",
+"Lookout"
+],
+"angles_printed": [
+"54 53 25.99",
+"73 28 28.78",
+"51 38 12.34"
+],
+"corrections_printed": [
+"+0.09",
+"-0.75",
+"+0.06"
+],
+"spherical_excess_printed": "6.51",
+"sides_m": {
+"Huckle-Stacker": 50664.6,
+"Huckle-Lookout": 61946.9,
+"Stacker-Lookout": 52859.2
+},
+"page": 70
+},
+{
+"no": "91",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Huckle",
+"Stacker",
+"Chinidere"
+],
+"angles_printed": [
+"82 12 58.78",
+"36 24 35.36",
+"61 22 29.04"
+],
+"corrections_printed": [
+"+0.12",
+"+0.49",
+"+0.57"
+],
+"spherical_excess_printed": "4.36",
+"sides_m": {
+"Huckle-Stacker": 50664.6,
+"Huckle-Chinidere": 34259.7,
+"Stacker-Chinidere": 57187.9
+},
+"page": 70
+},
+{
+"no": "92",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Huckle",
+"Lookout",
+"Chinidere"
+],
+"angles_printed": [
+"27 19 32.79",
+"26 31 27.54",
+"126 09 02.97"
+],
+"corrections_printed": [
+"+0.03",
+"-0.72",
+"-0.14"
+],
+"spherical_excess_printed": "2.47",
+"sides_m": {
+"Huckle-Lookout": 61946.9,
+"Huckle-Chinidere": 34259.7,
+"Lookout-Chinidere": 35216.8
+},
+"page": 70
+},
+{
+"no": "93",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Red",
+"Huckle",
+"Chinidere"
+],
+"angles_printed": [
+"57 32 49.17",
+"107 21 25.13",
+"15 05 47.28"
+],
+"corrections_printed": [
+"-0.13",
+"-0.17",
+"-0.41"
+],
+"spherical_excess_printed": "0.87",
+"sides_m": {
+"Red-Huckle": 10574.0,
+"Red-Chinidere": 38751.5,
+"Huckle-Chinidere": 34259.7
+},
+"page": 70
+},
+{
+"no": "94",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Larch",
+"Red",
+"Huckle"
+],
+"angles_printed": [
+"12 19 16.78",
+"83 37 34.39",
+"84 03 09.41"
+],
+"corrections_printed": [
+"+0.76",
+"+0.06",
+"-0.09"
+],
+"spherical_excess_printed": "1.31",
+"sides_m": {
+"Larch-Red": 49284.4,
+"Larch-Huckle": 49244.8,
+"Red-Huckle": 10574.0
+},
+"page": 70
+},
+{
+"no": "95",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Larch",
+"Red",
+"Chinidere"
+],
+"angles_printed": [
+"49 38 21.53",
+"26 04 45.22",
+"104 16 53.82"
+],
+"corrections_printed": [
+"+0.82",
+"+0.19",
+"+0.55"
+],
+"spherical_excess_printed": "2.13",
+"sides_m": {
+"Larch-Red": 49284.4,
+"Larch-Chinidere": 22356.9,
+"Red-Chinidere": 38751.5
+},
+"page": 70
+},
+{
+"no": "96",
+"section": "US Utah-Washington arc",
+"vertices": [
+"Larch",
+"Huckle",
+"Chinidere"
+],
+"angles_printed": [
+"37 19 04.75",
+"23 18 15.72",
+"119 22 41.10"
+],
+"corrections_printed": [
+"+0.06",
+"-0.08",
+"+0.14"
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"Larch-Huckle": 49244.8,
+"Larch-Chinidere": 22356.9,
+"Huckle-Chinidere": 34259.7
+},
+"page": 70
+}
+]
+},
+"bases": [
+{
+"id": "stanfield_base",
+"type": "base",
+"survey": "us_utah_washington_1921",
+"name": "Stanfield base",
+"country": "USA (Oregon)",
+"ends": [
+{
+"name": "Stanfield west base",
+"lat": 45.777381,
+"lon": -119.510075
+},
+{
+"name": "Stanfield east base",
+"lat": 45.771932,
+"lon": -119.296836
+}
+],
+"length_printed": "16 596.6680 ± 0.0076 m",
+"length_m": 16596.668,
+"apparatus": "Invar tapes, 50 metres",
+"dates": "1916",
+"reductions": "corrected for temperature, inclination and sea level",
+"pages": "Hodgson (1921), p. 50"
+}
+]
+}

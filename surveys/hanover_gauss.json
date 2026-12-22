@@ -1,0 +1,2889 @@
+{
+"id": "hanover_gauss",
+"title": "Hanover, Gauss’s triangulation of the Kingdom",
+"years": "1821 to 1824 (printed 1903)",
+"region": "Göttingen and the Inselsberg north to Hamburg and west to Jever, near 50.9 to 53.6 N",
+"summary": "C. F. Gauss carried this chain from the Inselsberg and Göttingen to Hamburg and Jever. It has 33 main points and 51 triangles in which every angle was observed (pp. 297, 300-301). The table on pp. 300-301 prints the three observed angles, their sum, the computed excess and the closing error of each triangle. Lengths come from Schumacher’s base in Holstein through the side Hamburg-Hohenhorn (p. 48).",
+"angle_status": "The table heading reads “Compilation of the observed triangles and their closure errors” (translated from German). The angles are printed as observed, before the network adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Göttingen",
+"Merid.-Zeichen",
+"Hohehagen"
+],
+"ang": [
+"115 58 47.435",
+"48 19 36.048",
+"15 41 35.239"
+],
+"raw": -1.278,
+"obs": -1.278,
+"se": 0.158,
+"area": 31217281.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.2238,
+0.3485,
+0.2912
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.436,
+"note": ""
+},
+{
+"id": "2",
+"v": [
+"Merid.-Zeichen",
+"Hohehagen",
+"Hils"
+],
+"ang": [
+"119 37 29.268",
+"42 31 25.667",
+"17 51 7.707"
+],
+"raw": 2.642,
+"obs": 2.642,
+"se": 1.348,
+"area": 266194351.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.3006,
+0.3485,
+0.368
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.294,
+"note": ""
+},
+{
+"id": "3",
+"v": [
+"Hohehagen",
+"Hils",
+"Brocken"
+],
+"ang": [
+"52 29 10.876",
+"84 40 26.895",
+"42 50 30.659"
+],
+"raw": 8.43,
+"obs": 8.43,
+"se": 6.568,
+"area": 1297133275.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.3774,
+0.3485,
+0.4448
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.862,
+"note": ""
+},
+{
+"id": "4",
+"v": [
+"Hohehagen",
+"Brocken",
+"Inselsberg"
+],
+"ang": [
+"86 13 58.366",
+"53 6 45.642",
+"40 39 30.165"
+],
+"raw": 14.173,
+"obs": 14.173,
+"se": 14.853,
+"area": 2933192358.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.4542,
+0.3485,
+0.5215
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.68,
+"note": ""
+},
+{
+"id": "5",
+"v": [
+"Hils",
+"Brocken",
+"Lichtenberg"
+],
+"ang": [
+"49 57 22.853",
+"46 6 58.013",
+"83 55 42.742"
+],
+"raw": 3.608,
+"obs": 3.608,
+"se": 4.27,
+"area": 843222430.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.531,
+0.3485,
+0.5983
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.662,
+"note": ""
+},
+{
+"id": "6",
+"v": [
+"Hils",
+"Lichtenberg",
+"Deister"
+],
+"ang": [
+"73 58 37.221",
+"53 43 20.111",
+"52 18 6.562"
+],
+"raw": 3.894,
+"obs": 3.894,
+"se": 3.958,
+"area": 781782384.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.6077,
+0.3485,
+0.6751
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.064,
+"note": ""
+},
+{
+"id": "7",
+"v": [
+"Lichtenberg",
+"Deister",
+"Garssen"
+],
+"ang": [
+"66 1 19.295",
+"66 39 58.909",
+"47 18 49.070"
+],
+"raw": 7.274,
+"obs": 7.274,
+"se": 6.807,
+"area": 1344546215.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.6845,
+0.3485,
+0.7519
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.467,
+"note": ""
+},
+{
+"id": "8",
+"v": [
+"Lichtenberg",
+"Deister",
+"Falkenberg"
+],
+"ang": [
+"55 34 16.315",
+"89 51 51.115",
+"34 34 2.262"
+],
+"raw": 9.692,
+"obs": 9.692,
+"se": 8.671,
+"area": 1712604619.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.7613,
+0.3485,
+0.8287
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.021,
+"note": ""
+},
+{
+"id": "9",
+"v": [
+"Lichtenberg",
+"Garssen",
+"Falkenberg"
+],
+"ang": [
+"10 27 2.980",
+"146 33 41.522",
+"22 59 16.996"
+],
+"raw": 1.498,
+"obs": 1.498,
+"se": 2.382,
+"area": 470475030.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.0631,
+0.8381,
+0.3485,
+0.9055
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.884,
+"note": ""
+},
+{
+"id": "10",
+"v": [
+"Deister",
+"Garssen",
+"Falkenberg"
+],
+"ang": [
+"23 11 52.206",
+"99 14 52.452",
+"57 33 19.258"
+],
+"raw": 3.916,
+"obs": 3.916,
+"se": 4.245,
+"area": 838533434.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.2238,
+0.6523,
+0.2912
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.329,
+"note": ""
+},
+{
+"id": "11",
+"v": [
+"Garssen",
+"Falkenberg",
+"Scharnhorst"
+],
+"ang": [
+"87 32 16.986",
+"21 0 11.004",
+"71 27 33.968"
+],
+"raw": 1.958,
+"obs": 1.958,
+"se": 0.758,
+"area": 149765838.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.3006,
+0.6523,
+0.368
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.2,
+"note": ""
+},
+{
+"id": "12",
+"v": [
+"Falkenberg",
+"Scharnhorst",
+"Breithorn"
+],
+"ang": [
+"22 10 9.986",
+"64 11 24.606",
+"93 38 25.839"
+],
+"raw": 0.431,
+"obs": 0.431,
+"se": 0.759,
+"area": 149885663.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.3774,
+0.6523,
+0.4448
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.328,
+"note": ""
+},
+{
+"id": "13",
+"v": [
+"Falkenberg",
+"Breithorn",
+"Hauselberg"
+],
+"ang": [
+"8 0 47.395",
+"28 17 42.299",
+"143 41 29.140"
+],
+"raw": -1.166,
+"obs": -1.166,
+"se": 0.202,
+"area": 39982091.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.4542,
+0.6523,
+0.5215
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.368,
+"note": ""
+},
+{
+"id": "14",
+"v": [
+"Falkenberg",
+"Breithorn",
+"Wilsede"
+],
+"ang": [
+"86 27 13.323",
+"55 44 54.345",
+"37 47 53.635"
+],
+"raw": 1.303,
+"obs": 1.303,
+"se": 2.442,
+"area": 482319585.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.531,
+0.6523,
+0.5983
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.139,
+"note": ""
+},
+{
+"id": "15",
+"v": [
+"Falkenberg",
+"Hauselberg",
+"Wulfsode"
+],
+"ang": [
+"41 4 16.563",
+"102 33 49.504",
+"36 21 56.963"
+],
+"raw": 3.03,
+"obs": 3.03,
+"se": 1.257,
+"area": 248328345.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.6077,
+0.6523,
+0.6751
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.773,
+"note": ""
+},
+{
+"id": "16",
+"v": [
+"Falkenberg",
+"Hauselberg",
+"Wilsede"
+],
+"ang": [
+"78 26 25.928",
+"68 8 2.752",
+"33 25 34.281"
+],
+"raw": 2.961,
+"obs": 2.961,
+"se": 1.919,
+"area": 379002865.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.6845,
+0.6523,
+0.7519
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.042,
+"note": ""
+},
+{
+"id": "17",
+"v": [
+"Falkenberg",
+"Wulfsode",
+"Wilsede"
+],
+"ang": [
+"37 22 9.365",
+"73 16 39.603",
+"69 21 11.508"
+],
+"raw": 0.476,
+"obs": 0.476,
+"se": 1.957,
+"area": 386508597.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.7613,
+0.6523,
+0.8287
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.481,
+"note": ""
+},
+{
+"id": "18",
+"v": [
+"Falkenberg",
+"Wilsede",
+"Elmhorst"
+],
+"ang": [
+"51 5 27.894",
+"38 40 26.954",
+"90 14 4.919"
+],
+"raw": -0.233,
+"obs": -0.233,
+"se": 1.604,
+"area": 316919362.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.3515,
+0.8381,
+0.6523,
+0.9055
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.837,
+"note": ""
+},
+{
+"id": "19",
+"v": [
+"Breithorn",
+"Hauselberg",
+"Wilsede"
+],
+"ang": [
+"27 27 12.046",
+"148 10 28.108",
+"4 22 19.354"
+],
+"raw": -0.492,
+"obs": -0.492,
+"se": 0.321,
+"area": 63334628.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.2238,
+0.9385,
+0.2912
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.813,
+"note": ""
+},
+{
+"id": "20",
+"v": [
+"Hauselberg",
+"Wulfsode",
+"Wilsede"
+],
+"ang": [
+"34 25 46.752",
+"109 38 36.566",
+"35 55 37.227"
+],
+"raw": 0.545,
+"obs": 0.545,
+"se": 1.295,
+"area": 255834077.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.3006,
+0.9385,
+0.368
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.75,
+"note": ""
+},
+{
+"id": "21",
+"v": [
+"Wulfsode",
+"Wilsede",
+"Timpenberg"
+],
+"ang": [
+"80 10 54.559",
+"15 24 48.626",
+"84 24 15.820"
+],
+"raw": -0.995,
+"obs": -0.995,
+"se": 0.349,
+"area": 68891265.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.3774,
+0.9385,
+0.4448
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.344,
+"note": ""
+},
+{
+"id": "22",
+"v": [
+"Wilsede",
+"Timpenberg",
+"Nindorf"
+],
+"ang": [
+"7 35 56.089",
+"96 37 6.464",
+"75 46 59.128"
+],
+"raw": 1.681,
+"obs": 1.681,
+"se": 0.176,
+"area": 34769411.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.4542,
+0.9385,
+0.5215
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.505,
+"note": ""
+},
+{
+"id": "23",
+"v": [
+"Wilsede",
+"Timpenberg",
+"Hamburg"
+],
+"ang": [
+"99 36 8.130",
+"54 37 5.482",
+"25 46 48.333"
+],
+"raw": 1.945,
+"obs": 1.945,
+"se": 2.401,
+"area": 474263054.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.531,
+0.9385,
+0.5983
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.456,
+"note": ""
+},
+{
+"id": "24",
+"v": [
+"Wilsede",
+"Nindorf",
+"Lüneburg"
+],
+"ang": [
+"22 9 7.819",
+"118 24 2.410",
+"39 26 51.803"
+],
+"raw": 2.032,
+"obs": 2.032,
+"se": 0.712,
+"area": 140651285.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.6077,
+0.9385,
+0.6751
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.32,
+"note": ""
+},
+{
+"id": "25",
+"v": [
+"Wilsede",
+"Nindorf",
+"Hamburg"
+],
+"ang": [
+"92 0 12.041",
+"59 48 13.692",
+"28 11 36.976"
+],
+"raw": 2.709,
+"obs": 2.709,
+"se": 2.493,
+"area": 492601210.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.6845,
+0.9385,
+0.7519
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.216,
+"note": ""
+},
+{
+"id": "26",
+"v": [
+"Wilsede",
+"Lüneburg",
+"Hamburg"
+],
+"ang": [
+"69 51 4.222",
+"66 17 19.916",
+"43 51 37.728"
+],
+"raw": 1.866,
+"obs": 1.866,
+"se": 3.243,
+"area": 640634895.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.7613,
+0.9385,
+0.8287
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.377,
+"note": ""
+},
+{
+"id": "27",
+"v": [
+"Wilsede",
+"Elmhorst",
+"Litberg"
+],
+"ang": [
+"91 56 32.897",
+"48 13 34.654",
+"39 49 51.619"
+],
+"raw": -0.83,
+"obs": -0.83,
+"se": 2.325,
+"area": 459232417.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 300",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p300.webp",
+"box": [
+0.6554,
+0.8381,
+0.9385,
+0.9055
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 3.155,
+"note": ""
+},
+{
+"id": "28",
+"v": [
+"Wilsede",
+"Elmhorst",
+"Bullerberg"
+],
+"ang": [
+"42 33 27.431",
+"84 47 57.993",
+"52 38 34.441"
+],
+"raw": -0.135,
+"obs": -0.135,
+"se": 1.693,
+"area": 334407929.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.1581,
+0.3485,
+0.2255
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.828,
+"note": ""
+},
+{
+"id": "29",
+"v": [
+"Wilsede",
+"Litberg",
+"Hamburg"
+],
+"ang": [
+"45 0 51.885",
+"84 52 57.836",
+"50 6 11.565"
+],
+"raw": 1.286,
+"obs": 1.286,
+"se": 2.487,
+"area": 491251489.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.2353,
+0.3485,
+0.3027
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.201,
+"note": ""
+},
+{
+"id": "30",
+"v": [
+"Wilsede",
+"Litberg",
+"Brüttendorf"
+],
+"ang": [
+"34 48 0.088",
+"101 28 7.642",
+"43 43 53.705"
+],
+"raw": 1.435,
+"obs": 1.435,
+"se": 2.191,
+"area": 432885143.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.3125,
+0.3485,
+0.3798
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.756,
+"note": ""
+},
+{
+"id": "31",
+"v": [
+"Wilsede",
+"Litberg",
+"Zeven"
+],
+"ang": [
+"30 5 29.996",
+"107 32 36.600",
+"42 21 53.525"
+],
+"raw": 0.121,
+"obs": 0.121,
+"se": 1.921,
+"area": 379563092.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.3896,
+0.3485,
+0.457
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.8,
+"note": ""
+},
+{
+"id": "32",
+"v": [
+"Wilsede",
+"Bullerberg",
+"Brüttendorf"
+],
+"ang": [
+"14 35 5.378",
+"129 39 39.937",
+"35 45 16.305"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 1.04,
+"area": 205512317.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.4668,
+0.3485,
+0.5342
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.58,
+"note": ""
+},
+{
+"id": "33",
+"v": [
+"Wilsede",
+"Bullerberg",
+"Bottel"
+],
+"ang": [
+"17 4 24.040",
+"123 8 53.705",
+"39 46 43.583"
+],
+"raw": 1.328,
+"obs": 1.328,
+"se": 1.205,
+"area": 238009228.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.544,
+0.3485,
+0.6114
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.123,
+"note": ""
+},
+{
+"id": "34",
+"v": [
+"Wilsede",
+"Brüttendorf",
+"Bottel"
+],
+"ang": [
+"31 39 29.418",
+"73 29 4.981",
+"74 51 28.080"
+],
+"raw": 2.479,
+"obs": 2.479,
+"se": 2.837,
+"area": 560551881.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.6212,
+0.3485,
+0.6885
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.358,
+"note": ""
+},
+{
+"id": "35",
+"v": [
+"Wilsede",
+"Brüttendorf",
+"Zeven"
+],
+"ang": [
+"4 42 30.092",
+"86 18 24.187",
+"88 59 5.626"
+],
+"raw": -0.095,
+"obs": -0.095,
+"se": 0.446,
+"area": 88102868.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.0631,
+0.6983,
+0.3485,
+0.7657
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.541,
+"note": ""
+},
+{
+"id": "36",
+"v": [
+"Wilsede",
+"Bottel",
+"Steinberg"
+],
+"ang": [
+"4 49 12.346",
+"118 47 2.512",
+"56 23 44.550"
+],
+"raw": -0.592,
+"obs": -0.592,
+"se": 0.475,
+"area": 93793295.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.1581,
+0.6523,
+0.2255
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.067,
+"note": ""
+},
+{
+"id": "37",
+"v": [
+"Wilsede",
+"Zeven",
+"Steinberg"
+],
+"ang": [
+"41 11 11.856",
+"72 55 2.636",
+"65 53 47.465"
+],
+"raw": 1.957,
+"obs": 1.957,
+"se": 3.739,
+"area": 738666553.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.2353,
+0.6523,
+0.3027
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.782,
+"note": ""
+},
+{
+"id": "38",
+"v": [
+"Timpenberg",
+"Nindorf",
+"Hamburg"
+],
+"ang": [
+"42 0 0.982",
+"135 35 12.820",
+"2 24 48.643"
+],
+"raw": 2.445,
+"obs": 2.445,
+"se": 0.269,
+"area": 53107566.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.3125,
+0.6523,
+0.3798
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -2.176,
+"note": ""
+},
+{
+"id": "39",
+"v": [
+"Nindorf",
+"Lüneburg",
+"Hamburg"
+],
+"ang": [
+"58 35 48.718",
+"105 44 11.719",
+"15 40 0.752"
+],
+"raw": 1.189,
+"obs": 1.189,
+"se": 1.461,
+"area": 288684971.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.3896,
+0.6523,
+0.457
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.272,
+"note": ""
+},
+{
+"id": "40",
+"v": [
+"Litberg",
+"Brüttendorf",
+"Zeven"
+],
+"ang": [
+"6 4 28.958",
+"42 34 30.482",
+"131 20 59.151"
+],
+"raw": -1.409,
+"obs": -1.409,
+"se": 0.176,
+"area": 34780817.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.4668,
+0.6523,
+0.5342
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.585,
+"note": ""
+},
+{
+"id": "41",
+"v": [
+"Bullerberg",
+"Brüttendorf",
+"Bottel"
+],
+"ang": [
+"107 11 26.358",
+"37 43 48.676",
+"35 4 44.497"
+],
+"raw": -0.469,
+"obs": -0.469,
+"se": 0.592,
+"area": 117030335.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.544,
+0.6523,
+0.6114
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.061,
+"note": ""
+},
+{
+"id": "42",
+"v": [
+"Brüttendorf",
+"Bottel",
+"Bremen"
+],
+"ang": [
+"59 44 38.189",
+"78 30 30.141",
+"41 44 55.085"
+],
+"raw": 3.415,
+"obs": 3.415,
+"se": 2.046,
+"area": 404130419.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.6212,
+0.6523,
+0.6885
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -1.369,
+"note": ""
+},
+{
+"id": "43",
+"v": [
+"Brüttendorf",
+"Zeven",
+"Bremen"
+],
+"ang": [
+"140 27 52.643",
+"36 4 22.652",
+"3 27 47.775"
+],
+"raw": 3.07,
+"obs": 3.07,
+"se": 0.228,
+"area": 44967813.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.3515,
+0.6983,
+0.6523,
+0.7657
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -2.842,
+"note": ""
+},
+{
+"id": "44",
+"v": [
+"Bottel",
+"Steinberg",
+"Bremen"
+],
+"ang": [
+"87 50 59.267",
+"84 1 37.540",
+"8 7 19.939"
+],
+"raw": -3.254,
+"obs": -3.254,
+"se": 0.384,
+"area": 75944213.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.1581,
+0.9385,
+0.2255
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 3.638,
+"note": ""
+},
+{
+"id": "45",
+"v": [
+"Zeven",
+"Steinberg",
+"Bremen"
+],
+"ang": [
+"52 8 25.642",
+"74 31 34.625",
+"53 20 2.799"
+],
+"raw": 3.066,
+"obs": 3.066,
+"se": 2.677,
+"area": 528823938.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.2353,
+0.9385,
+0.3027
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.389,
+"note": ""
+},
+{
+"id": "46",
+"v": [
+"Zeven",
+"Bremen",
+"Brillit"
+],
+"ang": [
+"70 47 36.223",
+"33 44 16.825",
+"75 28 6.218"
+],
+"raw": -0.734,
+"obs": -0.734,
+"se": 2.207,
+"area": 436046325.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.3125,
+0.9385,
+0.3798
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 2.941,
+"note": ""
+},
+{
+"id": "47",
+"v": [
+"Bremen",
+"Brillit",
+"Garlste"
+],
+"ang": [
+"34 29 55.787",
+"29 37 54.644",
+"115 52 10.501"
+],
+"raw": 0.932,
+"obs": 0.932,
+"se": 1.207,
+"area": 238361211.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.3896,
+0.9385,
+0.457
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 0.275,
+"note": ""
+},
+{
+"id": "48",
+"v": [
+"Brillit",
+"Garlste",
+"Bremerlehe"
+],
+"ang": [
+"74 40 45.427",
+"62 1 7.722",
+"43 18 7.460"
+],
+"raw": 0.609,
+"obs": 0.609,
+"se": 1.908,
+"area": 376863591.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.4668,
+0.9385,
+0.5342
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.299,
+"note": ""
+},
+{
+"id": "49",
+"v": [
+"Garlste",
+"Bremerlehe",
+"Varel"
+],
+"ang": [
+"55 8 33.295",
+"72 2 17.413",
+"52 49 7.348"
+],
+"raw": -1.944,
+"obs": -1.944,
+"se": 2.976,
+"area": 587961007.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.544,
+0.9385,
+0.6114
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 4.92,
+"note": ""
+},
+{
+"id": "50",
+"v": [
+"Bremerlehe",
+"Varel",
+"Langwarden"
+],
+"ang": [
+"44 10 12.284",
+"31 37 2.215",
+"104 12 45.166"
+],
+"raw": -0.335,
+"obs": -0.335,
+"se": 1.214,
+"area": 239874456.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.6212,
+0.9385,
+0.6885
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": 1.549,
+"note": ""
+},
+{
+"id": "51",
+"v": [
+"Varel",
+"Langwarden",
+"Jever"
+],
+"ang": [
+"64 45 53.786",
+"56 15 43.900",
+"58 58 23.815"
+],
+"raw": 1.501,
+"obs": 1.501,
+"se": 1.461,
+"area": 288710955.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 301",
+"apa": "Gauss, C. F. (1903). Werke, Band IX: Geodäsie (Fortsetzung von Band IV). Königliche Gesellschaft der Wissenschaften zu Göttingen; B. G. Teubner.",
+"img": "hanover_gauss/p301.webp",
+"box": [
+0.6554,
+0.6983,
+0.9385,
+0.7657
+],
+"src": "P",
+"how": "Observed angle as printed. The table also prints the sum of the three angles and the closing error.",
+"pc": -0.04,
+"note": ""
+}
+],
+"data": {
+"stations": [
+{
+"name": "Göttingen",
+"lat": 51.53001,
+"lon": 9.94306
+},
+{
+"name": "Merid.-Zeichen",
+"lat": 51.57509,
+"lon": 9.94306
+},
+{
+"name": "Hohehagen",
+"lat": 51.47534,
+"lon": 9.76385
+},
+{
+"name": "Hils",
+"lat": 51.89806,
+"lon": 9.83162
+},
+{
+"name": "Brocken",
+"lat": 51.80051,
+"lon": 10.61613
+},
+{
+"name": "Inselsberg",
+"lat": 50.85239,
+"lon": 10.46648
+},
+{
+"name": "Lichtenberg",
+"lat": 52.12278,
+"lon": 10.28565
+},
+{
+"name": "Deister",
+"lat": 52.23494,
+"lon": 9.59981
+},
+{
+"name": "Garssen",
+"lat": 52.66122,
+"lon": 10.14838
+},
+{
+"name": "Falkenberg",
+"lat": 52.84791,
+"lon": 9.86671
+},
+{
+"name": "Scharnhorst",
+"lat": 52.72861,
+"lon": 10.26017
+},
+{
+"name": "Breithorn",
+"lat": 52.82944,
+"lon": 10.26284
+},
+{
+"name": "Hauselberg",
+"lat": 52.86014,
+"lon": 10.18423
+},
+{
+"name": "Wulfsode",
+"lat": 53.07086,
+"lon": 10.23995
+},
+{
+"name": "Wilsede",
+"lat": 53.16935,
+"lon": 9.93991
+},
+{
+"name": "Timpenberg",
+"lat": 53.12281,
+"lon": 10.26955
+},
+{
+"name": "Nindorf",
+"lat": 53.14891,
+"lon": 10.28533
+},
+{
+"name": "Lüneburg",
+"lat": 53.25129,
+"lon": 10.40124
+},
+{
+"name": "Elmhorst",
+"lat": 52.99525,
+"lon": 9.63624
+},
+{
+"name": "Litberg",
+"lat": 53.38895,
+"lon": 9.61387
+},
+{
+"name": "Hamburg",
+"lat": 53.55025,
+"lon": 9.97882
+},
+{
+"name": "Bullerberg",
+"lat": 53.16312,
+"lon": 9.41363
+},
+{
+"name": "Brüttendorf",
+"lat": 53.2659,
+"lon": 9.26446
+},
+{
+"name": "Bottel",
+"lat": 53.0397,
+"lon": 9.28669
+},
+{
+"name": "Zeven",
+"lat": 53.29865,
+"lon": 9.28099
+},
+{
+"name": "Steinberg",
+"lat": 52.99861,
+"lon": 9.27435
+},
+{
+"name": "Bremen",
+"lat": 53.08024,
+"lon": 8.80339
+},
+{
+"name": "Brillit",
+"lat": 53.41307,
+"lon": 8.99295
+},
+{
+"name": "Garlste",
+"lat": 53.26625,
+"lon": 8.71609
+},
+{
+"name": "Bremerlehe",
+"lat": 53.56868,
+"lon": 8.59246
+},
+{
+"name": "Varel",
+"lat": 53.39916,
+"lon": 8.13616
+},
+{
+"name": "Langwarden",
+"lat": 53.60568,
+"lon": 8.30775
+},
+{
+"name": "Jever",
+"lat": 53.57401,
+"lon": 7.90233
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Göttingen",
+"Merid.-Zeichen",
+"Hohehagen"
+],
+"angles_printed": [
+"115 58 47.435",
+"48 19 36.048",
+"15 41 35.239"
+],
+"spherical_excess_printed": "0.158",
+"sides_m": {
+"Göttingen-Merid.-Zeichen": 5015.0,
+"Göttingen-Hohehagen": 13849.0,
+"Merid.-Zeichen-Hohehagen": 16667.1
+},
+"page": "p. 300"
+},
+{
+"no": "2",
+"vertices": [
+"Merid.-Zeichen",
+"Hohehagen",
+"Hils"
+],
+"angles_printed": [
+"119 37 29.268",
+"42 31 25.667",
+"17 51 7.707"
+],
+"spherical_excess_printed": "1.348",
+"sides_m": {
+"Merid.-Zeichen-Hohehagen": 16667.1,
+"Merid.-Zeichen-Hils": 36745.5,
+"Hohehagen-Hils": 47259.9
+},
+"page": "p. 300"
+},
+{
+"no": "3",
+"vertices": [
+"Hohehagen",
+"Hils",
+"Brocken"
+],
+"angles_printed": [
+"52 29 10.876",
+"84 40 26.895",
+"42 50 30.659"
+],
+"spherical_excess_printed": "6.568",
+"sides_m": {
+"Hohehagen-Hils": 47259.9,
+"Hohehagen-Brocken": 69203.4,
+"Hils-Brocken": 55131.2
+},
+"page": "p. 300"
+},
+{
+"no": "4",
+"vertices": [
+"Hohehagen",
+"Brocken",
+"Inselsberg"
+],
+"angles_printed": [
+"86 13 58.366",
+"53 6 45.642",
+"40 39 30.165"
+],
+"spherical_excess_printed": "14.853",
+"sides_m": {
+"Hohehagen-Brocken": 69203.4,
+"Hohehagen-Inselsberg": 84952.0,
+"Brocken-Inselsberg": 105985.0
+},
+"page": "p. 300"
+},
+{
+"no": "5",
+"vertices": [
+"Hils",
+"Brocken",
+"Lichtenberg"
+],
+"angles_printed": [
+"49 57 22.853",
+"46 6 58.013",
+"83 55 42.742"
+],
+"spherical_excess_printed": "4.27",
+"sides_m": {
+"Hils-Brocken": 55131.2,
+"Hils-Lichtenberg": 39958.3,
+"Brocken-Lichtenberg": 42442.7
+},
+"page": "p. 300"
+},
+{
+"no": "6",
+"vertices": [
+"Hils",
+"Lichtenberg",
+"Deister"
+],
+"angles_printed": [
+"73 58 37.221",
+"53 43 20.111",
+"52 18 6.562"
+],
+"spherical_excess_printed": "3.958",
+"sides_m": {
+"Hils-Lichtenberg": 39958.3,
+"Hils-Deister": 40710.9,
+"Lichtenberg-Deister": 48539.7
+},
+"page": "p. 300"
+},
+{
+"no": "7",
+"vertices": [
+"Lichtenberg",
+"Deister",
+"Garssen"
+],
+"angles_printed": [
+"66 1 19.295",
+"66 39 58.909",
+"47 18 49.070"
+],
+"spherical_excess_printed": "6.807",
+"sides_m": {
+"Lichtenberg-Deister": 48539.7,
+"Lichtenberg-Garssen": 60632.2,
+"Deister-Garssen": 60334.4
+},
+"page": "p. 300"
+},
+{
+"no": "8",
+"vertices": [
+"Lichtenberg",
+"Deister",
+"Falkenberg"
+],
+"angles_printed": [
+"55 34 16.315",
+"89 51 51.115",
+"34 34 2.262"
+],
+"spherical_excess_printed": "8.671",
+"sides_m": {
+"Lichtenberg-Deister": 48539.7,
+"Lichtenberg-Falkenberg": 85551.6,
+"Deister-Falkenberg": 70564.3
+},
+"page": "p. 300"
+},
+{
+"no": "9",
+"vertices": [
+"Lichtenberg",
+"Garssen",
+"Falkenberg"
+],
+"angles_printed": [
+"10 27 2.980",
+"146 33 41.522",
+"22 59 16.996"
+],
+"spherical_excess_printed": "2.382",
+"sides_m": {
+"Lichtenberg-Garssen": 60632.2,
+"Lichtenberg-Falkenberg": 85551.6,
+"Garssen-Falkenberg": 28161.8
+},
+"page": "p. 300"
+},
+{
+"no": "10",
+"vertices": [
+"Deister",
+"Garssen",
+"Falkenberg"
+],
+"angles_printed": [
+"23 11 52.206",
+"99 14 52.452",
+"57 33 19.258"
+],
+"spherical_excess_printed": "4.245",
+"sides_m": {
+"Deister-Garssen": 60334.4,
+"Deister-Falkenberg": 70564.3,
+"Garssen-Falkenberg": 28161.8
+},
+"page": "p. 300"
+},
+{
+"no": "11",
+"vertices": [
+"Garssen",
+"Falkenberg",
+"Scharnhorst"
+],
+"angles_printed": [
+"87 32 16.986",
+"21 0 11.004",
+"71 27 33.968"
+],
+"spherical_excess_printed": "0.758",
+"sides_m": {
+"Garssen-Falkenberg": 28161.8,
+"Garssen-Scharnhorst": 10645.9,
+"Falkenberg-Scharnhorst": 29676.0
+},
+"page": "p. 300"
+},
+{
+"no": "12",
+"vertices": [
+"Falkenberg",
+"Scharnhorst",
+"Breithorn"
+],
+"angles_printed": [
+"22 10 9.986",
+"64 11 24.606",
+"93 38 25.839"
+],
+"spherical_excess_printed": "0.759",
+"sides_m": {
+"Falkenberg-Scharnhorst": 29676.0,
+"Falkenberg-Breithorn": 26769.8,
+"Scharnhorst-Breithorn": 11220.7
+},
+"page": "p. 300"
+},
+{
+"no": "13",
+"vertices": [
+"Falkenberg",
+"Breithorn",
+"Hauselberg"
+],
+"angles_printed": [
+"8 0 47.395",
+"28 17 42.299",
+"143 41 29.140"
+],
+"spherical_excess_printed": "0.202",
+"sides_m": {
+"Falkenberg-Breithorn": 26769.8,
+"Falkenberg-Hauselberg": 21429.9,
+"Breithorn-Hauselberg": 6302.0
+},
+"page": "p. 300"
+},
+{
+"no": "14",
+"vertices": [
+"Falkenberg",
+"Breithorn",
+"Wilsede"
+],
+"angles_printed": [
+"86 27 13.323",
+"55 44 54.345",
+"37 47 53.635"
+],
+"spherical_excess_printed": "2.442",
+"sides_m": {
+"Falkenberg-Breithorn": 26769.8,
+"Falkenberg-Wilsede": 36103.6,
+"Breithorn-Wilsede": 43594.9
+},
+"page": "p. 300"
+},
+{
+"no": "15",
+"vertices": [
+"Falkenberg",
+"Hauselberg",
+"Wulfsode"
+],
+"angles_printed": [
+"41 4 16.563",
+"102 33 49.504",
+"36 21 56.963"
+],
+"spherical_excess_printed": "1.257",
+"sides_m": {
+"Falkenberg-Hauselberg": 21429.9,
+"Falkenberg-Wulfsode": 35275.9,
+"Hauselberg-Wulfsode": 23744.3
+},
+"page": "p. 300"
+},
+{
+"no": "16",
+"vertices": [
+"Falkenberg",
+"Hauselberg",
+"Wilsede"
+],
+"angles_printed": [
+"78 26 25.928",
+"68 8 2.752",
+"33 25 34.281"
+],
+"spherical_excess_printed": "1.919",
+"sides_m": {
+"Falkenberg-Hauselberg": 21429.9,
+"Falkenberg-Wilsede": 36103.6,
+"Hauselberg-Wilsede": 38113.5
+},
+"page": "p. 300"
+},
+{
+"no": "17",
+"vertices": [
+"Falkenberg",
+"Wulfsode",
+"Wilsede"
+],
+"angles_printed": [
+"37 22 9.365",
+"73 16 39.603",
+"69 21 11.508"
+],
+"spherical_excess_printed": "1.957",
+"sides_m": {
+"Falkenberg-Wulfsode": 35275.9,
+"Falkenberg-Wilsede": 36103.6,
+"Wulfsode-Wilsede": 22880.9
+},
+"page": "p. 300"
+},
+{
+"no": "18",
+"vertices": [
+"Falkenberg",
+"Wilsede",
+"Elmhorst"
+],
+"angles_printed": [
+"51 5 27.894",
+"38 40 26.954",
+"90 14 4.919"
+],
+"spherical_excess_printed": "1.604",
+"sides_m": {
+"Falkenberg-Wilsede": 36103.6,
+"Falkenberg-Elmhorst": 22561.4,
+"Wilsede-Elmhorst": 28094.1
+},
+"page": "p. 300"
+},
+{
+"no": "19",
+"vertices": [
+"Breithorn",
+"Hauselberg",
+"Wilsede"
+],
+"angles_printed": [
+"27 27 12.046",
+"148 10 28.108",
+"4 22 19.354"
+],
+"spherical_excess_printed": "0.321",
+"sides_m": {
+"Breithorn-Hauselberg": 6302.0,
+"Breithorn-Wilsede": 43594.9,
+"Hauselberg-Wilsede": 38113.5
+},
+"page": "p. 300"
+},
+{
+"no": "20",
+"vertices": [
+"Hauselberg",
+"Wulfsode",
+"Wilsede"
+],
+"angles_printed": [
+"34 25 46.752",
+"109 38 36.566",
+"35 55 37.227"
+],
+"spherical_excess_printed": "1.295",
+"sides_m": {
+"Hauselberg-Wulfsode": 23744.3,
+"Hauselberg-Wilsede": 38113.5,
+"Wulfsode-Wilsede": 22880.9
+},
+"page": "p. 300"
+},
+{
+"no": "21",
+"vertices": [
+"Wulfsode",
+"Wilsede",
+"Timpenberg"
+],
+"angles_printed": [
+"80 10 54.559",
+"15 24 48.626",
+"84 24 15.820"
+],
+"spherical_excess_printed": "0.349",
+"sides_m": {
+"Wulfsode-Wilsede": 22880.9,
+"Wulfsode-Timpenberg": 6111.3,
+"Wilsede-Timpenberg": 22653.5
+},
+"page": "p. 300"
+},
+{
+"no": "22",
+"vertices": [
+"Wilsede",
+"Timpenberg",
+"Nindorf"
+],
+"angles_printed": [
+"7 35 56.089",
+"96 37 6.464",
+"75 46 59.128"
+],
+"spherical_excess_printed": "0.176",
+"sides_m": {
+"Wilsede-Timpenberg": 22653.5,
+"Wilsede-Nindorf": 23214.0,
+"Timpenberg-Nindorf": 3090.3
+},
+"page": "p. 300"
+},
+{
+"no": "23",
+"vertices": [
+"Wilsede",
+"Timpenberg",
+"Hamburg"
+],
+"angles_printed": [
+"99 36 8.130",
+"54 37 5.482",
+"25 46 48.333"
+],
+"spherical_excess_printed": "2.401",
+"sides_m": {
+"Wilsede-Timpenberg": 22653.5,
+"Wilsede-Hamburg": 42465.7,
+"Timpenberg-Hamburg": 51356.0
+},
+"page": "p. 300"
+},
+{
+"no": "24",
+"vertices": [
+"Wilsede",
+"Nindorf",
+"Lüneburg"
+],
+"angles_printed": [
+"22 9 7.819",
+"118 24 2.410",
+"39 26 51.803"
+],
+"spherical_excess_printed": "0.712",
+"sides_m": {
+"Wilsede-Nindorf": 23214.0,
+"Wilsede-Lüneburg": 32138.4,
+"Nindorf-Lüneburg": 13775.8
+},
+"page": "p. 300"
+},
+{
+"no": "25",
+"vertices": [
+"Wilsede",
+"Nindorf",
+"Hamburg"
+],
+"angles_printed": [
+"92 0 12.041",
+"59 48 13.692",
+"28 11 36.976"
+],
+"spherical_excess_printed": "2.493",
+"sides_m": {
+"Wilsede-Nindorf": 23214.0,
+"Wilsede-Hamburg": 42465.7,
+"Nindorf-Hamburg": 49103.3
+},
+"page": "p. 300"
+},
+{
+"no": "26",
+"vertices": [
+"Wilsede",
+"Lüneburg",
+"Hamburg"
+],
+"angles_printed": [
+"69 51 4.222",
+"66 17 19.916",
+"43 51 37.728"
+],
+"spherical_excess_printed": "3.243",
+"sides_m": {
+"Wilsede-Lüneburg": 32138.4,
+"Wilsede-Hamburg": 42465.7,
+"Lüneburg-Hamburg": 43543.3
+},
+"page": "p. 300"
+},
+{
+"no": "27",
+"vertices": [
+"Wilsede",
+"Elmhorst",
+"Litberg"
+],
+"angles_printed": [
+"91 56 32.897",
+"48 13 34.654",
+"39 49 51.619"
+],
+"spherical_excess_printed": "2.325",
+"sides_m": {
+"Wilsede-Elmhorst": 28094.1,
+"Wilsede-Litberg": 32711.0,
+"Elmhorst-Litberg": 43835.3
+},
+"page": "p. 300"
+},
+{
+"no": "28",
+"vertices": [
+"Wilsede",
+"Elmhorst",
+"Bullerberg"
+],
+"angles_printed": [
+"42 33 27.431",
+"84 47 57.993",
+"52 38 34.441"
+],
+"spherical_excess_printed": "1.693",
+"sides_m": {
+"Wilsede-Elmhorst": 28094.1,
+"Wilsede-Bullerberg": 35199.6,
+"Elmhorst-Bullerberg": 23904.5
+},
+"page": "p. 301"
+},
+{
+"no": "29",
+"vertices": [
+"Wilsede",
+"Litberg",
+"Hamburg"
+],
+"angles_printed": [
+"45 0 51.885",
+"84 52 57.836",
+"50 6 11.565"
+],
+"spherical_excess_printed": "2.487",
+"sides_m": {
+"Wilsede-Litberg": 32711.0,
+"Wilsede-Hamburg": 42465.7,
+"Litberg-Hamburg": 30156.0
+},
+"page": "p. 301"
+},
+{
+"no": "30",
+"vertices": [
+"Wilsede",
+"Litberg",
+"Brüttendorf"
+],
+"angles_printed": [
+"34 48 0.088",
+"101 28 7.642",
+"43 43 53.705"
+],
+"spherical_excess_printed": "2.191",
+"sides_m": {
+"Wilsede-Litberg": 32711.0,
+"Wilsede-Brüttendorf": 46375.4,
+"Litberg-Brüttendorf": 27006.4
+},
+"page": "p. 301"
+},
+{
+"no": "31",
+"vertices": [
+"Wilsede",
+"Litberg",
+"Zeven"
+],
+"angles_printed": [
+"30 5 29.996",
+"107 32 36.600",
+"42 21 53.525"
+],
+"spherical_excess_printed": "1.921",
+"sides_m": {
+"Wilsede-Litberg": 32711.0,
+"Wilsede-Zeven": 46286.0,
+"Litberg-Zeven": 24339.1
+},
+"page": "p. 301"
+},
+{
+"no": "32",
+"vertices": [
+"Wilsede",
+"Bullerberg",
+"Brüttendorf"
+],
+"angles_printed": [
+"14 35 5.378",
+"129 39 39.937",
+"35 45 16.305"
+],
+"spherical_excess_printed": "1.04",
+"sides_m": {
+"Wilsede-Bullerberg": 35199.6,
+"Wilsede-Brüttendorf": 46375.4,
+"Bullerberg-Brüttendorf": 15168.6
+},
+"page": "p. 301"
+},
+{
+"no": "33",
+"vertices": [
+"Wilsede",
+"Bullerberg",
+"Bottel"
+],
+"angles_printed": [
+"17 4 24.040",
+"123 8 53.705",
+"39 46 43.583"
+],
+"spherical_excess_printed": "1.205",
+"sides_m": {
+"Wilsede-Bullerberg": 35199.6,
+"Wilsede-Bottel": 46061.4,
+"Bullerberg-Bottel": 16151.9
+},
+"page": "p. 301"
+},
+{
+"no": "34",
+"vertices": [
+"Wilsede",
+"Brüttendorf",
+"Bottel"
+],
+"angles_printed": [
+"31 39 29.418",
+"73 29 4.981",
+"74 51 28.080"
+],
+"spherical_excess_printed": "2.837",
+"sides_m": {
+"Wilsede-Brüttendorf": 46375.4,
+"Wilsede-Bottel": 46061.4,
+"Brüttendorf-Bottel": 25214.6
+},
+"page": "p. 301"
+},
+{
+"no": "35",
+"vertices": [
+"Wilsede",
+"Brüttendorf",
+"Zeven"
+],
+"angles_printed": [
+"4 42 30.092",
+"86 18 24.187",
+"88 59 5.626"
+],
+"spherical_excess_printed": "0.446",
+"sides_m": {
+"Wilsede-Brüttendorf": 46375.4,
+"Wilsede-Zeven": 46286.0,
+"Brüttendorf-Zeven": 3807.5
+},
+"page": "p. 301"
+},
+{
+"no": "36",
+"vertices": [
+"Wilsede",
+"Bottel",
+"Steinberg"
+],
+"angles_printed": [
+"4 49 12.346",
+"118 47 2.512",
+"56 23 44.550"
+],
+"spherical_excess_printed": "0.475",
+"sides_m": {
+"Wilsede-Bottel": 46061.4,
+"Wilsede-Steinberg": 48470.2,
+"Bottel-Steinberg": 4646.6
+},
+"page": "p. 301"
+},
+{
+"no": "37",
+"vertices": [
+"Wilsede",
+"Zeven",
+"Steinberg"
+],
+"angles_printed": [
+"41 11 11.856",
+"72 55 2.636",
+"65 53 47.465"
+],
+"spherical_excess_printed": "3.739",
+"sides_m": {
+"Wilsede-Zeven": 46286.0,
+"Wilsede-Steinberg": 48470.2,
+"Zeven-Steinberg": 33390.3
+},
+"page": "p. 301"
+},
+{
+"no": "38",
+"vertices": [
+"Timpenberg",
+"Nindorf",
+"Hamburg"
+],
+"angles_printed": [
+"42 0 0.982",
+"135 35 12.820",
+"2 24 48.643"
+],
+"spherical_excess_printed": "0.269",
+"sides_m": {
+"Timpenberg-Nindorf": 3090.3,
+"Timpenberg-Hamburg": 51356.0,
+"Nindorf-Hamburg": 49103.3
+},
+"page": "p. 301"
+},
+{
+"no": "39",
+"vertices": [
+"Nindorf",
+"Lüneburg",
+"Hamburg"
+],
+"angles_printed": [
+"58 35 48.718",
+"105 44 11.719",
+"15 40 0.752"
+],
+"spherical_excess_printed": "1.461",
+"sides_m": {
+"Nindorf-Lüneburg": 13775.8,
+"Nindorf-Hamburg": 49103.3,
+"Lüneburg-Hamburg": 43543.3
+},
+"page": "p. 301"
+},
+{
+"no": "40",
+"vertices": [
+"Litberg",
+"Brüttendorf",
+"Zeven"
+],
+"angles_printed": [
+"6 4 28.958",
+"42 34 30.482",
+"131 20 59.151"
+],
+"spherical_excess_printed": "0.176",
+"sides_m": {
+"Litberg-Brüttendorf": 27006.4,
+"Litberg-Zeven": 24339.1,
+"Brüttendorf-Zeven": 3807.5
+},
+"page": "p. 301"
+},
+{
+"no": "41",
+"vertices": [
+"Bullerberg",
+"Brüttendorf",
+"Bottel"
+],
+"angles_printed": [
+"107 11 26.358",
+"37 43 48.676",
+"35 4 44.497"
+],
+"spherical_excess_printed": "0.592",
+"sides_m": {
+"Bullerberg-Brüttendorf": 15168.6,
+"Bullerberg-Bottel": 16151.9,
+"Brüttendorf-Bottel": 25214.6
+},
+"page": "p. 301"
+},
+{
+"no": "42",
+"vertices": [
+"Brüttendorf",
+"Bottel",
+"Bremen"
+],
+"angles_printed": [
+"59 44 38.189",
+"78 30 30.141",
+"41 44 55.085"
+],
+"spherical_excess_printed": "2.046",
+"sides_m": {
+"Brüttendorf-Bottel": 25214.6,
+"Brüttendorf-Bremen": 37109.7,
+"Bottel-Bremen": 32711.0
+},
+"page": "p. 301"
+},
+{
+"no": "43",
+"vertices": [
+"Brüttendorf",
+"Zeven",
+"Bremen"
+],
+"angles_printed": [
+"140 27 52.643",
+"36 4 22.652",
+"3 27 47.775"
+],
+"spherical_excess_printed": "0.228",
+"sides_m": {
+"Brüttendorf-Zeven": 3807.5,
+"Brüttendorf-Bremen": 37109.7,
+"Zeven-Bremen": 40119.6
+},
+"page": "p. 301"
+},
+{
+"no": "44",
+"vertices": [
+"Bottel",
+"Steinberg",
+"Bremen"
+],
+"angles_printed": [
+"87 50 59.267",
+"84 1 37.540",
+"8 7 19.939"
+],
+"spherical_excess_printed": "0.384",
+"sides_m": {
+"Bottel-Steinberg": 4646.6,
+"Bottel-Bremen": 32711.0,
+"Steinberg-Bremen": 32866.3
+},
+"page": "p. 301"
+},
+{
+"no": "45",
+"vertices": [
+"Zeven",
+"Steinberg",
+"Bremen"
+],
+"angles_printed": [
+"52 8 25.642",
+"74 31 34.625",
+"53 20 2.799"
+],
+"spherical_excess_printed": "2.677",
+"sides_m": {
+"Zeven-Steinberg": 33390.3,
+"Zeven-Bremen": 40119.6,
+"Steinberg-Bremen": 32866.3
+},
+"page": "p. 301"
+},
+{
+"no": "46",
+"vertices": [
+"Zeven",
+"Bremen",
+"Brillit"
+],
+"angles_printed": [
+"70 47 36.223",
+"33 44 16.825",
+"75 28 6.218"
+],
+"spherical_excess_printed": "2.207",
+"sides_m": {
+"Zeven-Bremen": 40119.6,
+"Zeven-Brillit": 23018.6,
+"Bremen-Brillit": 39138.1
+},
+"page": "p. 301"
+},
+{
+"no": "47",
+"vertices": [
+"Bremen",
+"Brillit",
+"Garlste"
+],
+"angles_printed": [
+"34 29 55.787",
+"29 37 54.644",
+"115 52 10.501"
+],
+"spherical_excess_printed": "1.207",
+"sides_m": {
+"Bremen-Brillit": 39138.1,
+"Bremen-Garlste": 21505.8,
+"Brillit-Garlste": 24636.0
+},
+"page": "p. 301"
+},
+{
+"no": "48",
+"vertices": [
+"Brillit",
+"Garlste",
+"Bremerlehe"
+],
+"angles_printed": [
+"74 40 45.427",
+"62 1 7.722",
+"43 18 7.460"
+],
+"spherical_excess_printed": "1.908",
+"sides_m": {
+"Brillit-Garlste": 24636.0,
+"Brillit-Bremerlehe": 31722.0,
+"Garlste-Bremerlehe": 34643.8
+},
+"page": "p. 301"
+},
+{
+"no": "49",
+"vertices": [
+"Garlste",
+"Bremerlehe",
+"Varel"
+],
+"angles_printed": [
+"55 8 33.295",
+"72 2 17.413",
+"52 49 7.348"
+],
+"spherical_excess_printed": "2.976",
+"sides_m": {
+"Garlste-Bremerlehe": 34643.8,
+"Garlste-Varel": 41364.6,
+"Bremerlehe-Varel": 35681.8
+},
+"page": "p. 301"
+},
+{
+"no": "50",
+"vertices": [
+"Bremerlehe",
+"Varel",
+"Langwarden"
+],
+"angles_printed": [
+"44 10 12.284",
+"31 37 2.215",
+"104 12 45.166"
+],
+"spherical_excess_printed": "1.214",
+"sides_m": {
+"Bremerlehe-Varel": 35681.8,
+"Bremerlehe-Langwarden": 19296.4,
+"Varel-Langwarden": 25647.3
+},
+"page": "p. 301"
+},
+{
+"no": "51",
+"vertices": [
+"Varel",
+"Langwarden",
+"Jever"
+],
+"angles_printed": [
+"64 45 53.786",
+"56 15 43.900",
+"58 58 23.815"
+],
+"spherical_excess_printed": "1.461",
+"sides_m": {
+"Varel-Langwarden": 25647.3,
+"Varel-Jever": 24889.1,
+"Langwarden-Jever": 27073.4
+},
+"page": "p. 301"
+}
+]
+},
+"bases": []
+}

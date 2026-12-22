@@ -1,0 +1,4716 @@
+{
+"id": "netherlands_heuvelink_1903",
+"title": "Netherlands, primary triangulation (Heuvelink)",
+"years": "printed 1903",
+"region": "The Netherlands with stations in Belgium and Germany, 50.8 to 52.6 N",
+"summary": "The first and second groups of the Dutch primary net: 74 triangles between 51 stations. For each triangle the book prints the three observed angles, their sum, the spherical excess ε, and the difference between the two.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment (pp. 145-157, 241-243).",
+"excess_formula": "Printed as ε beside each sum.",
+"refs": [
+"Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr."
+],
+"rows": [
+{
+"id": "1-1",
+"v": [
+"Uelsen",
+"Oldenzaal",
+"Lemelerberg"
+],
+"ang": [
+"93 5 45.066",
+"53 19 45.936",
+"33 34 31.024"
+],
+"raw": 2.026,
+"obs": 2.026,
+"se": 1.773,
+"area": 350205081.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p145.webp",
+"box": [
+0.1384,
+0.2614,
+0.8121,
+0.4146
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.253,
+"note": "",
+"printed": [
+"93 5 45.066",
+"53 19 45.936",
+"33 34 31.024"
+]
+},
+{
+"id": "1-2",
+"v": [
+"Oldenzaal",
+"Winterswijk",
+"Harikerberg"
+],
+"ang": [
+"51 36 42.011",
+"43 18 12.791",
+"85 5 7.724"
+],
+"raw": 2.526,
+"obs": 2.526,
+"se": 2.236,
+"area": 441675307.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p145.webp",
+"box": [
+0.1384,
+0.4316,
+0.8121,
+0.5847
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.29,
+"note": "",
+"printed": [
+"51 36 42.011",
+"43 18 12.791",
+"85 5 7.724"
+]
+},
+{
+"id": "1-3",
+"v": [
+"Lemelerberg",
+"Harikerberg",
+"Zutphen"
+],
+"ang": [
+"40 19 39.753",
+"95 25 49.981",
+"44 14 32.315"
+],
+"raw": 2.049,
+"obs": 2.049,
+"se": 1.82,
+"area": 359469039.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p145.webp",
+"box": [
+0.1384,
+0.6017,
+0.8121,
+0.7549
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.229,
+"note": "",
+"printed": [
+"40 19 39.753",
+"95 25 49.981",
+"44 14 32.315"
+]
+},
+{
+"id": "1-4",
+"v": [
+"Kampen",
+"Lemelerberg",
+"Veluwe"
+],
+"ang": [
+"80 28 2.678",
+"51 18 6.283",
+"48 13 54.962"
+],
+"raw": 3.923,
+"obs": 3.923,
+"se": 3.146,
+"area": 621406421.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 145",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p145.webp",
+"box": [
+0.1384,
+0.7719,
+0.8121,
+0.9251
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.777,
+"note": "",
+"printed": [
+"80 28 2.678",
+"51 18 6.283",
+"48 13 54.962"
+]
+},
+{
+"id": "1-5",
+"v": [
+"Veluwe",
+"Zutphen",
+"Imbosch"
+],
+"ang": [
+"41 38 39.446",
+"64 38 15.434",
+"73 43 6.396"
+],
+"raw": 1.276,
+"obs": 1.276,
+"se": 1.02,
+"area": 201536256.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p146.webp",
+"box": [
+0.2496,
+0.0859,
+0.9233,
+0.2391
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.256,
+"note": "",
+"printed": [
+"41 38 39.446",
+"64 38 15.434",
+"73 43 6.396"
+]
+},
+{
+"id": "1-6",
+"v": [
+"Zutphen",
+"Winterswijk",
+"Hettenheuvel"
+],
+"ang": [
+"56 28 35.577",
+"37 1 28.193",
+"86 29 58.431"
+],
+"raw": 2.201,
+"obs": 2.201,
+"se": 2.094,
+"area": 413557192.3,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p146.webp",
+"box": [
+0.2496,
+0.2561,
+0.9233,
+0.4093
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.107,
+"note": "",
+"printed": [
+"56 28 35.577",
+"37 1 28.193",
+"86 29 58.431"
+]
+},
+{
+"id": "1-7",
+"v": [
+"Harderwijk",
+"Veluwe",
+"Amersfoort"
+],
+"ang": [
+"88 27 44.881",
+"52 56 28.107",
+"38 35 47.754"
+],
+"raw": 0.742,
+"obs": 0.742,
+"se": 1.404,
+"area": 277363974.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p146.webp",
+"box": [
+0.2496,
+0.4263,
+0.9233,
+0.5795
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.662,
+"note": "",
+"printed": [
+"88 27 44.881",
+"52 56 28.107",
+"38 35 47.754"
+]
+},
+{
+"id": "1-8",
+"v": [
+"Amersfoort",
+"Imbosch",
+"Rhenen"
+],
+"ang": [
+"44 5 40.712",
+"34 10 23.698",
+"101 43 57.374"
+],
+"raw": 1.784,
+"obs": 1.784,
+"se": 1.946,
+"area": 384379686.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p146.webp",
+"box": [
+0.2496,
+0.5965,
+0.9233,
+0.7497
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.162,
+"note": "",
+"printed": [
+"44 5 40.712",
+"34 10 23.698",
+"101 43 57.374"
+]
+},
+{
+"id": "1-9",
+"v": [
+"Imbosch",
+"Hettenheuvel",
+"Flierenberg"
+],
+"ang": [
+"62 18 24.814",
+"70 23 30.807",
+"47 18 6.942"
+],
+"raw": 2.563,
+"obs": 2.563,
+"se": 1.242,
+"area": 245318648.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 146",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p146.webp",
+"box": [
+0.2496,
+0.7667,
+0.9233,
+0.9199
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -1.321,
+"note": "",
+"printed": [
+"62 18 24.814",
+"70 23 30.807",
+"47 18 6.942"
+]
+},
+{
+"id": "1-10",
+"v": [
+"Monnikendam",
+"Harderwijk",
+"Naarden"
+],
+"ang": [
+"47 5 42.819",
+"27 40 57.803",
+"105 13 21.884"
+],
+"raw": 2.506,
+"obs": 2.506,
+"se": 1.539,
+"area": 303890384.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p147.webp",
+"box": [
+0.1287,
+0.078,
+0.8024,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.967,
+"note": "",
+"printed": [
+"47 5 42.819",
+"27 40 57.803",
+"105 13 21.884"
+]
+},
+{
+"id": "1-11",
+"v": [
+"Naarden",
+"Amersfoort",
+"Utrecht"
+],
+"ang": [
+"51 36 27.159",
+"66 59 33.010",
+"61 24 0.761"
+],
+"raw": 0.93,
+"obs": 0.93,
+"se": 1.0,
+"area": 197550914.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p147.webp",
+"box": [
+0.1287,
+0.2482,
+0.8024,
+0.4014
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"51 36 27.159",
+"66 59 33.010",
+"61 24 0.761"
+]
+},
+{
+"id": "1-12",
+"v": [
+"Utrecht",
+"Rhenen",
+"Zaltbommel"
+],
+"ang": [
+"47 52 26.637",
+"63 1 5.135",
+"69 6 28.697"
+],
+"raw": 0.469,
+"obs": 0.469,
+"se": 2.051,
+"area": 405146028.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p147.webp",
+"box": [
+0.1287,
+0.4184,
+0.8024,
+0.5716
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.582,
+"note": "",
+"printed": [
+"47 52 26.637",
+"63 1 5.135",
+"69 6 28.697"
+]
+},
+{
+"id": "1-13",
+"v": [
+"Rhenen",
+"Flierenberg",
+"Oss"
+],
+"ang": [
+"63 29 4.487",
+"42 16 15.702",
+"74 14 41.033"
+],
+"raw": 1.222,
+"obs": 1.222,
+"se": 1.441,
+"area": 284640451.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p147.webp",
+"box": [
+0.1287,
+0.5886,
+0.8024,
+0.7418
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.219,
+"note": "",
+"printed": [
+"63 29 4.487",
+"42 16 15.702",
+"74 14 41.033"
+]
+},
+{
+"id": "1-14",
+"v": [
+"Monnikendam",
+"Mijdrecht",
+"Brederode"
+],
+"ang": [
+"60 48 38.173",
+"57 38 46.870",
+"61 32 36.950"
+],
+"raw": 1.993,
+"obs": 1.993,
+"se": 1.886,
+"area": 372557855.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 147",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p147.webp",
+"box": [
+0.1287,
+0.7588,
+0.8024,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.107,
+"note": "",
+"printed": [
+"60 48 38.173",
+"57 38 46.870",
+"61 32 36.950"
+]
+},
+{
+"id": "1-15",
+"v": [
+"Mijdrecht",
+"Utrecht",
+"Gouda"
+],
+"ang": [
+"79 8 43.138",
+"54 32 40.150",
+"46 18 38.394"
+],
+"raw": 1.682,
+"obs": 1.682,
+"se": 1.325,
+"area": 261735420.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p148.webp",
+"box": [
+0.2537,
+0.082,
+0.9274,
+0.2352
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.357,
+"note": "",
+"printed": [
+"79 8 43.138",
+"54 32 40.150",
+"46 18 38.394"
+]
+},
+{
+"id": "1-16",
+"v": [
+"Gorinchem",
+"Zaltbommel",
+"Oosterhout"
+],
+"ang": [
+"105 0 59.531",
+"40 12 43.102",
+"34 46 18.431"
+],
+"raw": 1.064,
+"obs": 1.064,
+"se": 1.038,
+"area": 205070047.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p148.webp",
+"box": [
+0.2537,
+0.2522,
+0.9274,
+0.4054
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.026,
+"note": "",
+"printed": [
+"105 0 59.531",
+"40 12 43.102",
+"34 46 18.431"
+]
+},
+{
+"id": "1-17",
+"v": [
+"Zaltbommel",
+"Oss",
+"Oirschot"
+],
+"ang": [
+"69 25 26.372",
+"77 37 29.697",
+"32 57 5.490"
+],
+"raw": 1.559,
+"obs": 1.559,
+"se": 1.574,
+"area": 310802403.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p148.webp",
+"box": [
+0.2537,
+0.4224,
+0.9274,
+0.5755
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.015,
+"note": "",
+"printed": [
+"69 25 26.372",
+"77 37 29.697",
+"32 57 5.490"
+]
+},
+{
+"id": "1-18",
+"v": [
+"Oss",
+"Venray",
+"Beek"
+],
+"ang": [
+"34 24 41.512",
+"40 58 36.947",
+"104 36 42.679"
+],
+"raw": 1.138,
+"obs": 1.138,
+"se": 1.655,
+"area": 326868542.2,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p148.webp",
+"box": [
+0.2537,
+0.5925,
+0.9274,
+0.7457
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.517,
+"note": "",
+"printed": [
+"34 24 41.512",
+"40 58 36.947",
+"104 36 42.679"
+]
+},
+{
+"id": "1-19",
+"v": [
+"Berkheide",
+"Gouda",
+"Rotterdam"
+],
+"ang": [
+"37 6 57.427",
+"72 34 53.625",
+"70 18 10.921"
+],
+"raw": 1.973,
+"obs": 1.973,
+"se": 1.278,
+"area": 252447025.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 148",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p148.webp",
+"box": [
+0.2537,
+0.7627,
+0.9274,
+0.9159
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.695,
+"note": "",
+"printed": [
+"37 6 57.427",
+"72 34 53.625",
+"70 18 10.921"
+]
+},
+{
+"id": "1-20",
+"v": [
+"Gouda",
+"Gorinchem",
+"Dordrecht"
+],
+"ang": [
+"50 59 24.738",
+"52 41 49.925",
+"76 18 46.445"
+],
+"raw": 1.108,
+"obs": 1.108,
+"se": 1.178,
+"area": 232649169.6,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 149",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p149.webp",
+"box": [
+0.1236,
+0.078,
+0.7973,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"50 59 24.738",
+"52 41 49.925",
+"76 18 46.445"
+]
+},
+{
+"id": "1-21",
+"v": [
+"Oosterhout",
+"Oirschot",
+"Hoogstraten"
+],
+"ang": [
+"77 28 3.248",
+"43 41 50.117",
+"58 50 8.807"
+],
+"raw": 2.172,
+"obs": 2.172,
+"se": 2.406,
+"area": 475172314.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 149",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p149.webp",
+"box": [
+0.1236,
+0.2482,
+0.7973,
+0.4014
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.234,
+"note": "",
+"printed": [
+"77 28 3.248",
+"43 41 50.117",
+"58 50 8.807"
+]
+},
+{
+"id": "1-22",
+"v": [
+"Beek",
+"Nederweert",
+"Oirschot"
+],
+"ang": [
+"101 4 54.850",
+"34 13 1.523",
+"44 42 3.861"
+],
+"raw": 0.234,
+"obs": 0.234,
+"se": 1.558,
+"area": 307779972.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 149",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p149.webp",
+"box": [
+0.1236,
+0.4184,
+0.7973,
+0.5716
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.324,
+"note": "",
+"printed": [
+"101 4 54.850",
+"34 13 1.523",
+"44 42 3.861"
+]
+},
+{
+"id": "1-23",
+"v": [
+"Venray",
+"Hinsbeck",
+"Nederweert"
+],
+"ang": [
+"75 27 35.697",
+"53 23 42.953",
+"51 8 43.442"
+],
+"raw": 2.092,
+"obs": 2.092,
+"se": 2.311,
+"area": 456408225.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 149",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p149.webp",
+"box": [
+0.1236,
+0.5886,
+0.7973,
+0.7418
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.219,
+"note": "",
+"printed": [
+"75 27 35.697",
+"53 23 42.953",
+"51 8 43.442"
+]
+},
+{
+"id": "1-24",
+"v": [
+"Monster",
+"Rotterdam",
+"Goedereede"
+],
+"ang": [
+"93 31 43.904",
+"45 26 41.543",
+"41 1 35.223"
+],
+"raw": 0.67,
+"obs": 0.67,
+"se": 1.615,
+"area": 319035630.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 149",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p149.webp",
+"box": [
+0.1236,
+0.7588,
+0.7973,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.945,
+"note": "",
+"printed": [
+"93 31 43.904",
+"45 26 41.543",
+"41 1 35.223"
+]
+},
+{
+"id": "1-25",
+"v": [
+"Rotterdam",
+"Oudgastel",
+"Middelharnis"
+],
+"ang": [
+"47 55 32.138",
+"49 35 59.393",
+"82 28 30.675"
+],
+"raw": 2.206,
+"obs": 2.206,
+"se": 2.002,
+"area": 395500200.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p150.webp",
+"box": [
+0.2629,
+0.078,
+0.9366,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.204,
+"note": "",
+"printed": [
+"47 55 32.138",
+"49 35 59.393",
+"82 28 30.675"
+]
+},
+{
+"id": "1-26",
+"v": [
+"Dordrecht",
+"Oosterhout",
+"Oudgastel"
+],
+"ang": [
+"65 13 41.327",
+"66 36 52.175",
+"48 9 28.342"
+],
+"raw": 1.844,
+"obs": 1.844,
+"se": 1.548,
+"area": 305669991.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p150.webp",
+"box": [
+0.2629,
+0.2482,
+0.9366,
+0.4014
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.296,
+"note": "",
+"printed": [
+"65 13 41.327",
+"66 36 52.175",
+"48 9 28.342"
+]
+},
+{
+"id": "1-27",
+"v": [
+"Luiksgestel",
+"Nederweert",
+"Peer"
+],
+"ang": [
+"61 45 18.677",
+"40 14 7.862",
+"78 0 34.239"
+],
+"raw": 0.778,
+"obs": 0.778,
+"se": 1.311,
+"area": 258955539.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p150.webp",
+"box": [
+0.2629,
+0.4184,
+0.9366,
+0.5716
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.533,
+"note": "",
+"printed": [
+"61 45 18.677",
+"40 14 7.862",
+"78 0 34.239"
+]
+},
+{
+"id": "1-28",
+"v": [
+"Nederweert",
+"Klifsberg",
+"Ubagsberg"
+],
+"ang": [
+"47 52 59.556",
+"94 35 7.085",
+"37 31 56.029"
+],
+"raw": 2.67,
+"obs": 2.67,
+"se": 2.985,
+"area": 589626713.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p150.webp",
+"box": [
+0.2629,
+0.5886,
+0.9366,
+0.7418
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.315,
+"note": "",
+"printed": [
+"47 52 59.556",
+"94 35 7.085",
+"37 31 56.029"
+]
+},
+{
+"id": "1-29",
+"v": [
+"Peer",
+"Ubagsberg",
+"Tongeren"
+],
+"ang": [
+"46 41 8.441",
+"54 3 32.030",
+"79 15 22.509"
+],
+"raw": 2.98,
+"obs": 2.98,
+"se": 3.43,
+"area": 677362806.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p150.webp",
+"box": [
+0.2629,
+0.7588,
+0.9366,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.45,
+"note": "",
+"printed": [
+"46 41 8.441",
+"54 3 32.030",
+"79 15 22.509"
+]
+},
+{
+"id": "1-30",
+"v": [
+"Lemelerberg",
+"Oldenzaal",
+"Harikerberg"
+],
+"ang": [
+"44 32 17.655",
+"44 38 20.094",
+"90 49 24.200"
+],
+"raw": 1.949,
+"obs": 1.949,
+"se": 1.967,
+"area": 388553991.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p151.webp",
+"box": [
+0.142,
+0.0721,
+0.8157,
+0.2253
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.018,
+"note": "",
+"printed": [
+"44 32 17.655",
+"44 38 20.094",
+"90 49 24.200"
+]
+},
+{
+"id": "1-31",
+"v": [
+"Harikerberg",
+"Winterswijk",
+"Zutphen"
+],
+"ang": [
+"88 39 38.095",
+"39 38 45.274",
+"51 41 37.945"
+],
+"raw": 1.314,
+"obs": 1.314,
+"se": 2.085,
+"area": 411815731.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p151.webp",
+"box": [
+0.142,
+0.2423,
+0.8157,
+0.3955
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.771,
+"note": "",
+"printed": [
+"88 39 38.095",
+"39 38 45.274",
+"51 41 37.945"
+]
+},
+{
+"id": "1-32",
+"v": [
+"Lemelerberg",
+"Zutphen",
+"Veluwe"
+],
+"ang": [
+"33 30 54.100",
+"86 29 10.265",
+"59 59 57.076"
+],
+"raw": 1.441,
+"obs": 1.441,
+"se": 2.554,
+"area": 504370008.6,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p151.webp",
+"box": [
+0.142,
+0.4125,
+0.8157,
+0.5657
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.113,
+"note": "",
+"printed": [
+"33 30 54.100",
+"86 29 10.265",
+"59 59 57.076"
+]
+},
+{
+"id": "1-33",
+"v": [
+"Kampen",
+"Veluwe",
+"Harderwijk"
+],
+"ang": [
+"34 55 37.674",
+"58 29 50.698",
+"86 34 32.966"
+],
+"raw": 1.338,
+"obs": 1.338,
+"se": 1.633,
+"area": 322432906.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p151.webp",
+"box": [
+0.142,
+0.5827,
+0.8157,
+0.7359
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.295,
+"note": "",
+"printed": [
+"34 55 37.674",
+"58 29 50.698",
+"86 34 32.966"
+]
+},
+{
+"id": "1-34",
+"v": [
+"Veluwe",
+"Imbosch",
+"Amersfoort"
+],
+"ang": [
+"98 41 9.711",
+"48 44 50.738",
+"32 34 1.553"
+],
+"raw": 2.002,
+"obs": 2.002,
+"se": 1.996,
+"area": 394191048.2,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p151.webp",
+"box": [
+0.142,
+0.7529,
+0.8157,
+0.9061
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.006,
+"note": "",
+"printed": [
+"98 41 9.711",
+"48 44 50.738",
+"32 34 1.553"
+]
+},
+{
+"id": "1-35",
+"v": [
+"Zutphen",
+"Hettenheuvel",
+"Imbosch"
+],
+"ang": [
+"56 27 48.464",
+"44 47 11.263",
+"78 45 1.947"
+],
+"raw": 1.674,
+"obs": 1.674,
+"se": 0.907,
+"area": 179174197.6,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 152",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p152.webp",
+"box": [
+0.2429,
+0.0721,
+0.9166,
+0.2253
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.767,
+"note": "",
+"printed": [
+"56 27 48.464",
+"44 47 11.263",
+"78 45 1.947"
+]
+},
+{
+"id": "1-36",
+"v": [
+"Harderwijk",
+"Amersfoort",
+"Naarden"
+],
+"ang": [
+"43 17 57.627",
+"80 15 51.799",
+"56 26 14.116"
+],
+"raw": 3.542,
+"obs": 3.542,
+"se": 1.458,
+"area": 287912893.6,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 152",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p152.webp",
+"box": [
+0.2429,
+0.2423,
+0.9166,
+0.3955
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -2.084,
+"note": "",
+"printed": [
+"43 17 57.627",
+"80 15 51.799",
+"56 26 14.116"
+]
+},
+{
+"id": "1-37",
+"v": [
+"Amersfoort",
+"Rhenen",
+"Utrecht"
+],
+"ang": [
+"97 29 5.172",
+"34 59 36.575",
+"47 31 18.939"
+],
+"raw": 0.686,
+"obs": 0.686,
+"se": 1.237,
+"area": 244305037.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 152",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p152.webp",
+"box": [
+0.2429,
+0.4125,
+0.9166,
+0.5657
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.551,
+"note": "",
+"printed": [
+"97 29 5.172",
+"34 59 36.575",
+"47 31 18.939"
+]
+},
+{
+"id": "1-38",
+"v": [
+"Imbosch",
+"Flierenberg",
+"Rhenen"
+],
+"ang": [
+"62 18 12.407",
+"66 14 36.735",
+"51 27 10.970"
+],
+"raw": 0.112,
+"obs": 0.112,
+"se": 1.863,
+"area": 367967711.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 152",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p152.webp",
+"box": [
+0.2429,
+0.5827,
+0.9166,
+0.7359
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.751,
+"note": "",
+"printed": [
+"62 18 12.407",
+"66 14 36.735",
+"51 27 10.970"
+]
+},
+{
+"id": "1-39",
+"v": [
+"Monnikendam",
+"Naarden",
+"Mijdrecht"
+],
+"ang": [
+"48 30 23.411",
+"89 22 49.183",
+"42 6 46.462"
+],
+"raw": -0.944,
+"obs": -0.944,
+"se": 1.13,
+"area": 223102331.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 152",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p152.webp",
+"box": [
+0.2429,
+0.7529,
+0.9166,
+0.9061
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 2.074,
+"note": "",
+"printed": [
+"48 30 23.411",
+"89 22 49.183",
+"42 6 46.462"
+]
+},
+{
+"id": "1-40",
+"v": [
+"Utrecht",
+"Zaltbommel",
+"Gorinchem"
+],
+"ang": [
+"35 39 45.659",
+"67 59 22.553",
+"76 20 53.308"
+],
+"raw": 1.52,
+"obs": 1.52,
+"se": 1.467,
+"area": 289828573.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 153",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p153.webp",
+"box": [
+0.1364,
+0.0721,
+0.8101,
+0.2253
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.053,
+"note": "",
+"printed": [
+"35 39 45.659",
+"67 59 22.553",
+"76 20 53.308"
+]
+},
+{
+"id": "1-41",
+"v": [
+"Rhenen",
+"Oss",
+"Zaltbommel"
+],
+"ang": [
+"45 19 5.459",
+"83 26 50.593",
+"51 14 5.995"
+],
+"raw": 2.047,
+"obs": 2.047,
+"se": 1.02,
+"area": 201406572.3,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 153",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p153.webp",
+"box": [
+0.1364,
+0.2423,
+0.8101,
+0.3955
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -1.027,
+"note": "",
+"printed": [
+"45 19 5.459",
+"83 26 50.593",
+"51 14 5.995"
+]
+},
+{
+"id": "1-42",
+"v": [
+"Flierenberg",
+"Venray",
+"Oss"
+],
+"ang": [
+"88 57 1.903",
+"42 45 11.031",
+"48 17 49.864"
+],
+"raw": 2.798,
+"obs": 2.798,
+"se": 2.191,
+"area": 432644347.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 153",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p153.webp",
+"box": [
+0.1364,
+0.4125,
+0.8101,
+0.5657
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.607,
+"note": "",
+"printed": [
+"88 57 1.903",
+"42 45 11.031",
+"48 17 49.864"
+]
+},
+{
+"id": "1-43",
+"v": [
+"Brederode",
+"Mijdrecht",
+"Berkheide"
+],
+"ang": [
+"65 2 6.601",
+"60 24 47.235",
+"54 33 9.251"
+],
+"raw": 3.087,
+"obs": 3.087,
+"se": 2.146,
+"area": 423794314.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 153",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p153.webp",
+"box": [
+0.1364,
+0.5827,
+0.8101,
+0.7359
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.941,
+"note": "",
+"printed": [
+"65 2 6.601",
+"60 24 47.235",
+"54 33 9.251"
+]
+},
+{
+"id": "1-44",
+"v": [
+"Berkheide",
+"Rotterdam",
+"Monster"
+],
+"ang": [
+"54 6 44.046",
+"49 26 12.369",
+"76 27 4.584"
+],
+"raw": 0.999,
+"obs": 0.999,
+"se": 1.359,
+"area": 268417301.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 153",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p153.webp",
+"box": [
+0.1364,
+0.7529,
+0.8101,
+0.9061
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"54 6 44.046",
+"49 26 12.369",
+"76 27 4.584"
+]
+},
+{
+"id": "1-45",
+"v": [
+"Gouda",
+"Dordrecht",
+"Rotterdam"
+],
+"ang": [
+"48 22 18.305",
+"54 15 21.233",
+"77 22 21.440"
+],
+"raw": 0.978,
+"obs": 0.978,
+"se": 0.772,
+"area": 152393717.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 154",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p154.webp",
+"box": [
+0.1794,
+0.0741,
+0.8531,
+0.2273
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.206,
+"note": "",
+"printed": [
+"48 22 18.305",
+"54 15 21.233",
+"77 22 21.440"
+]
+},
+{
+"id": "1-46",
+"v": [
+"Gorinchem",
+"Oosterhout",
+"Dordrecht"
+],
+"ang": [
+"64 55 9.244",
+"56 55 42.130",
+"58 9 9.572"
+],
+"raw": 0.946,
+"obs": 0.946,
+"se": 1.087,
+"area": 214753129.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 154",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p154.webp",
+"box": [
+0.1794,
+0.2443,
+0.8531,
+0.3975
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.141,
+"note": "",
+"printed": [
+"64 55 9.244",
+"56 55 42.130",
+"58 9 9.572"
+]
+},
+{
+"id": "1-47",
+"v": [
+"Zaltbommel",
+"Oirschot",
+"Oosterhout"
+],
+"ang": [
+"62 1 53.281",
+"56 32 17.228",
+"61 25 51.640"
+],
+"raw": 2.149,
+"obs": 2.149,
+"se": 2.532,
+"area": 500157264.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 154",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p154.webp",
+"box": [
+0.1794,
+0.4145,
+0.8531,
+0.5677
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.383,
+"note": "",
+"printed": [
+"62 1 53.281",
+"56 32 17.228",
+"61 25 51.640"
+]
+},
+{
+"id": "1-48",
+"v": [
+"Oss",
+"Beek",
+"Oirschot"
+],
+"ang": [
+"41 58 27.301",
+"81 17 3.035",
+"56 44 31.951"
+],
+"raw": 2.287,
+"obs": 2.287,
+"se": 1.569,
+"area": 309867960.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 154",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p154.webp",
+"box": [
+0.1794,
+0.5847,
+0.8531,
+0.7378
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.718,
+"note": "",
+"printed": [
+"41 58 27.301",
+"81 17 3.035",
+"56 44 31.951"
+]
+},
+{
+"id": "1-49",
+"v": [
+"Venray",
+"Nederweert",
+"Beek"
+],
+"ang": [
+"59 13 55.583",
+"47 44 46.166",
+"73 1 19.436"
+],
+"raw": 1.185,
+"obs": 1.185,
+"se": 1.636,
+"area": 323215306.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 154",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p154.webp",
+"box": [
+0.1794,
+0.7548,
+0.8531,
+0.908
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.451,
+"note": "",
+"printed": [
+"59 13 55.583",
+"47 44 46.166",
+"73 1 19.436"
+]
+},
+{
+"id": "1-50",
+"v": [
+"Rotterdam",
+"Middelharnis",
+"Goedereede"
+],
+"ang": [
+"21 31 5.961",
+"112 53 54.974",
+"45 34 59.541"
+],
+"raw": 0.476,
+"obs": 0.476,
+"se": 0.98,
+"area": 193618290.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 155",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p155.webp",
+"box": [
+0.1415,
+0.078,
+0.8152,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.504,
+"note": "",
+"printed": [
+"21 31 5.961",
+"112 53 54.974",
+"45 34 59.541"
+]
+},
+{
+"id": "1-51",
+"v": [
+"Middelharnis",
+"Oudgastel",
+"Bergen-op-Zoom"
+],
+"ang": [
+"30 55 47.278",
+"83 45 4.647",
+"65 19 9.735"
+],
+"raw": 1.66,
+"obs": 1.66,
+"se": 1.107,
+"area": 218647407.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 155",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p155.webp",
+"box": [
+0.1415,
+0.2482,
+0.8152,
+0.4014
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.553,
+"note": "",
+"printed": [
+"30 55 47.278",
+"83 45 4.647",
+"65 19 9.735"
+]
+},
+{
+"id": "1-52",
+"v": [
+"Oosterhout",
+"Hoogstraten",
+"Oudgastel"
+],
+"ang": [
+"62 47 12.376",
+"59 21 51.814",
+"57 50 57.678"
+],
+"raw": 1.868,
+"obs": 1.868,
+"se": 1.798,
+"area": 355183704.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 155",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p155.webp",
+"box": [
+0.1415,
+0.4184,
+0.8152,
+0.5716
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.07,
+"note": "",
+"printed": [
+"62 47 12.376",
+"59 21 51.814",
+"57 50 57.678"
+]
+},
+{
+"id": "1-53",
+"v": [
+"Oirschot",
+"Luiksgestel",
+"Hoogstraten"
+],
+"ang": [
+"75 40 36.032",
+"69 57 38.866",
+"34 21 47.116"
+],
+"raw": 2.014,
+"obs": 2.014,
+"se": 2.313,
+"area": 456775265.3,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 155",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p155.webp",
+"box": [
+0.1415,
+0.5886,
+0.8152,
+0.7418
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.299,
+"note": "",
+"printed": [
+"75 40 36.032",
+"69 57 38.866",
+"34 21 47.116"
+]
+},
+{
+"id": "1-54",
+"v": [
+"Naarden",
+"Utrecht",
+"Mijdrecht"
+],
+"ang": [
+"57 21 7.658",
+"59 47 29.032",
+"62 51 25.804"
+],
+"raw": 2.494,
+"obs": 2.494,
+"se": 1.094,
+"area": 216072419.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 155",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p155.webp",
+"box": [
+0.1415,
+0.7588,
+0.8152,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -1.4,
+"note": "",
+"printed": [
+"57 21 7.658",
+"59 47 29.032",
+"62 51 25.804"
+]
+},
+{
+"id": "1-55",
+"v": [
+"Mijdrecht",
+"Gouda",
+"Berkheide"
+],
+"ang": [
+"57 49 30.491",
+"75 58 11.226",
+"46 12 20.060"
+],
+"raw": 1.777,
+"obs": 1.777,
+"se": 1.729,
+"area": 341536428.3,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 156",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p156.webp",
+"box": [
+0.2291,
+0.078,
+0.9028,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.048,
+"note": "",
+"printed": [
+"57 49 30.491",
+"75 58 11.226",
+"46 12 20.060"
+]
+},
+{
+"id": "1-56",
+"v": [
+"Utrecht",
+"Gorinchem",
+"Gouda"
+],
+"ang": [
+"53 12 18.822",
+"61 1 7.992",
+"65 46 33.712"
+],
+"raw": 0.526,
+"obs": 0.526,
+"se": 1.845,
+"area": 364326400.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 156",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p156.webp",
+"box": [
+0.2291,
+0.2482,
+0.9028,
+0.4014
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.319,
+"note": "",
+"printed": [
+"53 12 18.822",
+"61 1 7.992",
+"65 46 33.712"
+]
+},
+{
+"id": "1-57",
+"v": [
+"Rotterdam",
+"Dordrecht",
+"Oudgastel"
+],
+"ang": [
+"47 59 55.628",
+"106 3 1.423",
+"25 57 4.383"
+],
+"raw": 1.434,
+"obs": 1.434,
+"se": 1.188,
+"area": 234720162.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 156",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p156.webp",
+"box": [
+0.2291,
+0.4184,
+0.9028,
+0.5716
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.246,
+"note": "",
+"printed": [
+"47 59 55.628",
+"106 3 1.423",
+"25 57 4.383"
+]
+},
+{
+"id": "1-58",
+"v": [
+"Oudgastel",
+"Hoogstraten",
+"Bergen-op-Zoom"
+],
+"ang": [
+"94 41 25.557",
+"27 5 19.049",
+"58 13 15.847"
+],
+"raw": 0.453,
+"obs": 0.453,
+"se": 1.172,
+"area": 231489618.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 156",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p156.webp",
+"box": [
+0.2291,
+0.5886,
+0.9028,
+0.7418
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.719,
+"note": "",
+"printed": [
+"94 41 25.557",
+"27 5 19.049",
+"58 13 15.847"
+]
+},
+{
+"id": "1-59",
+"v": [
+"Oirschot",
+"Nederweert",
+"Luiksgestel"
+],
+"ang": [
+"49 41 35.321",
+"37 27 57.112",
+"92 50 29.135"
+],
+"raw": 1.568,
+"obs": 1.568,
+"se": 1.796,
+"area": 354650340.2,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 156",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p156.webp",
+"box": [
+0.2291,
+0.7588,
+0.9028,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.228,
+"note": "",
+"printed": [
+"49 41 35.321",
+"37 27 57.112",
+"92 50 29.135"
+]
+},
+{
+"id": "1-60",
+"v": [
+"Hinsbeck",
+"Klifsberg",
+"Nederweert"
+],
+"ang": [
+"56 0 25.825",
+"89 50 54.490",
+"34 8 41.474"
+],
+"raw": 1.789,
+"obs": 1.789,
+"se": 1.665,
+"area": 328874181.6,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 157",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p157.webp",
+"box": [
+0.1307,
+0.078,
+0.8044,
+0.2312
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.124,
+"note": "",
+"printed": [
+"56 0 25.825",
+"89 50 54.490",
+"34 8 41.474"
+]
+},
+{
+"id": "1-61",
+"v": [
+"Nederweert",
+"Ubagsberg",
+"Peer"
+],
+"ang": [
+"67 9 42.865",
+"31 23 59.368",
+"81 26 20.549"
+],
+"raw": 2.782,
+"obs": 2.782,
+"se": 3.198,
+"area": 631538796.8,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 157",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p157.webp",
+"box": [
+0.1307,
+0.2492,
+0.8044,
+0.4024
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.416,
+"note": "",
+"printed": [
+"67 9 42.865",
+"31 23 59.368",
+"81 26 20.549"
+]
+},
+{
+"id": "1-62",
+"v": [
+"Klifsberg",
+"Ubagsberg",
+"Peer"
+],
+"ang": [
+"64 48 22.891",
+"68 55 55.397",
+"46 15 44.544"
+],
+"raw": 2.832,
+"obs": 2.832,
+"se": 4.262,
+"area": 841738394.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 157",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p157.webp",
+"box": [
+0.1307,
+0.4204,
+0.8044,
+0.5736
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.43,
+"note": "",
+"printed": [
+"64 48 22.891",
+"68 55 55.397",
+"46 15 44.544"
+]
+},
+{
+"id": "2-1",
+"v": [
+"Westkapelle",
+"Middelburg",
+"Aardenburg"
+],
+"ang": [
+"74 8 3.269",
+"81 4 37.510",
+"24 47 19.871"
+],
+"raw": 0.65,
+"obs": 0.65,
+"se": 0.839,
+"area": 165730600.0,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 241",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p241.webp",
+"box": [
+0.1415,
+0.381,
+0.8152,
+0.5342
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.189,
+"note": "",
+"printed": [
+"74 8 3.269",
+"81 4 37.510",
+"24 47 19.871"
+]
+},
+{
+"id": "2-2",
+"v": [
+"Westerschouwen",
+"Westkapelle",
+"Middelburg"
+],
+"ang": [
+"27 27 1.674",
+"65 35 33.643",
+"86 57 26.335"
+],
+"raw": 1.652,
+"obs": 1.652,
+"se": 0.73,
+"area": 144245908.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 241",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p241.webp",
+"box": [
+0.1415,
+0.5699,
+0.8152,
+0.7231
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.922,
+"note": "",
+"printed": [
+"27 27 1.674",
+"65 35 33.643",
+"86 57 26.335"
+]
+},
+{
+"id": "2-3",
+"v": [
+"Middelburg",
+"Assenede",
+"Aardenburg"
+],
+"ang": [
+"42 34 15.598",
+"58 55 58.503",
+"78 29 47.888"
+],
+"raw": 1.989,
+"obs": 1.989,
+"se": 1.508,
+"area": 297866746.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 241",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p241.webp",
+"box": [
+0.1415,
+0.7588,
+0.8152,
+0.912
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.481,
+"note": "",
+"printed": [
+"42 34 15.598",
+"58 55 58.503",
+"78 29 47.888"
+]
+},
+{
+"id": "2-4",
+"v": [
+"Goedereede",
+"Middelharnis",
+"Zierikzee"
+],
+"ang": [
+"75 26 19.735",
+"61 59 33.001",
+"42 34 8.794"
+],
+"raw": 1.53,
+"obs": 1.53,
+"se": 0.69,
+"area": 136342947.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 242",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p242.webp",
+"box": [
+0.2424,
+0.084,
+0.9161,
+0.2371
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.84,
+"note": "",
+"printed": [
+"75 26 19.735",
+"61 59 33.001",
+"42 34 8.794"
+]
+},
+{
+"id": "2-5",
+"v": [
+"Goedereede",
+"Westerschouwen",
+"Zierikzee"
+],
+"ang": [
+"45 32 52.270",
+"54 46 12.625",
+"79 40 54.784"
+],
+"raw": -0.321,
+"obs": -0.321,
+"se": 0.8,
+"area": 158066890.4,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 242",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p242.webp",
+"box": [
+0.2424,
+0.2561,
+0.9161,
+0.4093
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 1.121,
+"note": "",
+"printed": [
+"45 32 52.270",
+"54 46 12.625",
+"79 40 54.784"
+]
+},
+{
+"id": "2-6",
+"v": [
+"Middelharnis",
+"Bergen-op-Zoom",
+"Zierikzee"
+],
+"ang": [
+"71 42 13.937",
+"39 51 16.126",
+"68 26 32.002"
+],
+"raw": 2.065,
+"obs": 2.065,
+"se": 1.542,
+"area": 304454939.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 242",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p242.webp",
+"box": [
+0.2424,
+0.4283,
+0.9161,
+0.5815
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.523,
+"note": "",
+"printed": [
+"71 42 13.937",
+"39 51 16.126",
+"68 26 32.002"
+]
+},
+{
+"id": "2-7",
+"v": [
+"Kloetinge",
+"Hulst",
+"Assenede"
+],
+"ang": [
+"42 22 53.611",
+"83 52 59.087",
+"53 44 8.797"
+],
+"raw": 1.495,
+"obs": 1.495,
+"se": 1.431,
+"area": 282603895.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 242",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p242.webp",
+"box": [
+0.2424,
+0.6004,
+0.9161,
+0.7536
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.064,
+"note": "",
+"printed": [
+"42 22 53.611",
+"83 52 59.087",
+"53 44 8.797"
+]
+},
+{
+"id": "2-8",
+"v": [
+"Bergen-op-Zoom",
+"Kloetinge",
+"Hulst"
+],
+"ang": [
+"56 38 30.698",
+"67 25 22.915",
+"55 56 8.607"
+],
+"raw": 2.22,
+"obs": 2.22,
+"se": 1.576,
+"area": 311353109.3,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 242",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p242.webp",
+"box": [
+0.2424,
+0.7726,
+0.9161,
+0.9258
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.644,
+"note": "",
+"printed": [
+"56 38 30.698",
+"67 25 22.915",
+"55 56 8.607"
+]
+},
+{
+"id": "2-9",
+"v": [
+"Zierikzee",
+"Kloetinge",
+"Middelburg"
+],
+"ang": [
+"51 26 4.566",
+"89 19 57.959",
+"39 13 58.109"
+],
+"raw": 0.634,
+"obs": 0.634,
+"se": 0.894,
+"area": 176493360.5,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 243",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p243.webp",
+"box": [
+0.1348,
+0.08,
+0.8085,
+0.2332
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.26,
+"note": "",
+"printed": [
+"51 26 4.566",
+"89 19 57.959",
+"39 13 58.109"
+]
+},
+{
+"id": "2-10",
+"v": [
+"Westerschouwen",
+"Zierikzee",
+"Middelburg"
+],
+"ang": [
+"80 5 30.022",
+"61 44 46.990",
+"38 9 43.458"
+],
+"raw": 0.47,
+"obs": 0.47,
+"se": 0.998,
+"area": 197174855.1,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 243",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p243.webp",
+"box": [
+0.1348,
+0.2581,
+0.8085,
+0.4113
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.528,
+"note": "",
+"printed": [
+"80 5 30.022",
+"61 44 46.990",
+"38 9 43.458"
+]
+},
+{
+"id": "2-11",
+"v": [
+"Kloetinge",
+"Middelburg",
+"Assenede"
+],
+"ang": [
+"69 50 27.384",
+"71 59 58.990",
+"38 9 35.099"
+],
+"raw": 1.473,
+"obs": 1.473,
+"se": 1.596,
+"area": 315303557.7,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 243",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p243.webp",
+"box": [
+0.1348,
+0.4362,
+0.8085,
+0.5893
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": 0.123,
+"note": "",
+"printed": [
+"69 50 27.384",
+"71 59 58.990",
+"38 9 35.099"
+]
+},
+{
+"id": "2-12",
+"v": [
+"Bergen-op-Zoom",
+"Zierikzee",
+"Kloetinge"
+],
+"ang": [
+"32 51 10.854",
+"56 7 32.864",
+"91 1 18.131"
+],
+"raw": 1.849,
+"obs": 1.849,
+"se": 1.106,
+"area": 218479533.9,
+"ab": "one printed side and the angles",
+"use": 1,
+"why": "",
+"page": "p. 243",
+"apa": "Heuvelink, H.J. (1903) Triangulation du royaume des Pays-Bas (Rijksdriehoeksmeting), Tome premier: Observations et compensations des directions azimutales entre les stations primaires du premier et du deuxième groupe de triangles. Delft: J. Waltman Jr.",
+"img": "netherlands_heuvelink_1903/p243.webp",
+"box": [
+0.1348,
+0.6142,
+0.8085,
+0.7674
+],
+"src": "P",
+"how": "The page prints the three observed angles, their sum, the excess ε, and the difference.",
+"pc": -0.743,
+"note": "",
+"printed": [
+"32 51 10.854",
+"56 7 32.864",
+"91 1 18.131"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Aardenburg",
+"lat": 51.2696295,
+"lon": 3.4517528
+},
+{
+"name": "Amersfoort",
+"lat": 52.15517,
+"lon": 5.38721
+},
+{
+"name": "Assenede",
+"lat": 51.2248624,
+"lon": 3.7574002
+},
+{
+"name": "Beek",
+"lat": 51.5266453,
+"lon": 5.630521
+},
+{
+"name": "Bergen-op-Zoom",
+"lat": 51.4924733,
+"lon": 4.2908264
+},
+{
+"name": "Berkheide",
+"lat": 52.1746849,
+"lon": 4.388848
+},
+{
+"name": "Brederode",
+"lat": 52.4231353,
+"lon": 4.6130638
+},
+{
+"name": "Dordrecht",
+"lat": 51.8129164,
+"lon": 4.6613935
+},
+{
+"name": "Flierenberg",
+"lat": 51.8039729,
+"lon": 5.9266138
+},
+{
+"name": "Goedereede",
+"lat": 51.8159326,
+"lon": 3.9771601
+},
+{
+"name": "Gorinchem",
+"lat": 51.8287725,
+"lon": 4.974071
+},
+{
+"name": "Gouda",
+"lat": 52.0095356,
+"lon": 4.7112108
+},
+{
+"name": "Harderwijk",
+"lat": 52.3494588,
+"lon": 5.615316
+},
+{
+"name": "Harikerberg",
+"lat": 52.237686,
+"lon": 6.5397417
+},
+{
+"name": "Hettenheuvel",
+"lat": 51.9225569,
+"lon": 6.2357758
+},
+{
+"name": "Hinsbeck",
+"lat": 51.3360264,
+"lon": 6.2854347
+},
+{
+"name": "Hoogstraten",
+"lat": 51.3996961,
+"lon": 4.7647865
+},
+{
+"name": "Hulst",
+"lat": 51.278218,
+"lon": 4.0578776
+},
+{
+"name": "Imbosch",
+"lat": 52.039256,
+"lon": 5.9993796
+},
+{
+"name": "Kampen",
+"lat": 52.560026,
+"lon": 5.9143597
+},
+{
+"name": "Klifsberg",
+"lat": 51.1651497,
+"lon": 6.1541777
+},
+{
+"name": "Kloetinge",
+"lat": 51.4957793,
+"lon": 3.9184258
+},
+{
+"name": "Lemelerberg",
+"lat": 52.4747642,
+"lon": 6.4061733
+},
+{
+"name": "Luiksgestel",
+"lat": 51.2895615,
+"lon": 5.3242515
+},
+{
+"name": "Middelburg",
+"lat": 51.4964248,
+"lon": 3.6175769
+},
+{
+"name": "Middelharnis",
+"lat": 51.7555808,
+"lon": 4.166569
+},
+{
+"name": "Mijdrecht",
+"lat": 52.2076421,
+"lon": 4.8675116
+},
+{
+"name": "Monnikendam",
+"lat": 52.4561498,
+"lon": 5.0307519
+},
+{
+"name": "Monster",
+"lat": 52.0197799,
+"lon": 4.1719985
+},
+{
+"name": "Naarden",
+"lat": 52.2953376,
+"lon": 5.1615857
+},
+{
+"name": "Nederweert",
+"lat": 51.2865788,
+"lon": 5.7519923
+},
+{
+"name": "Oirschot",
+"lat": 51.5033302,
+"lon": 5.3100677
+},
+{
+"name": "Oldenzaal",
+"lat": 52.3150571,
+"lon": 6.9278926
+},
+{
+"name": "Oosterhout",
+"lat": 51.644151,
+"lon": 4.8630002
+},
+{
+"name": "Oss",
+"lat": 51.7694221,
+"lon": 5.5238799
+},
+{
+"name": "Oudgastel",
+"lat": 51.5854006,
+"lon": 4.4625806
+},
+{
+"name": "Peer",
+"lat": 51.1327699,
+"lon": 5.4554382
+},
+{
+"name": "Rhenen",
+"lat": 51.9572339,
+"lon": 5.5650966
+},
+{
+"name": "Rotterdam",
+"lat": 51.9198855,
+"lon": 4.4859396
+},
+{
+"name": "Tongeren",
+"lat": 50.7807521,
+"lon": 5.4703443
+},
+{
+"name": "Ubagsberg",
+"lat": 50.8469872,
+"lon": 5.9588224
+},
+{
+"name": "Uelsen",
+"lat": 52.5097683,
+"lon": 6.8723049
+},
+{
+"name": "Utrecht",
+"lat": 52.0901801,
+"lon": 5.1215789
+},
+{
+"name": "Veluwe",
+"lat": 52.2355031,
+"lon": 5.8575329
+},
+{
+"name": "Venray",
+"lat": 51.5285144,
+"lon": 5.9782423
+},
+{
+"name": "Westerschouwen",
+"lat": 51.7059004,
+"lon": 3.6934687
+},
+{
+"name": "Westkapelle",
+"lat": 51.5257706,
+"lon": 3.4498285
+},
+{
+"name": "Winterswijk",
+"lat": 51.9743193,
+"lon": 6.7212834
+},
+{
+"name": "Zaltbommel",
+"lat": 51.8117267,
+"lon": 5.2536405
+},
+{
+"name": "Zierikzee",
+"lat": 51.6476751,
+"lon": 3.9169234
+},
+{
+"name": "Zutphen",
+"lat": 52.141047,
+"lon": 6.1954438
+}
+],
+"triangles": [
+{
+"no": "1-1",
+"vertices": [
+"Uelsen",
+"Oldenzaal",
+"Lemelerberg"
+],
+"angles_printed": [
+"93 5 45.066",
+"53 19 45.936",
+"33 34 31.024"
+],
+"sum_minus_180_printed": 2.026,
+"spherical_excess_printed": 1.773,
+"closing_error_printed": 0.253,
+"sides_m": {
+"Uelsen-Oldenzaal": 21991.7,
+"Oldenzaal-Lemelerberg": 39707.8,
+"Lemelerberg-Uelsen": 31895.4
+},
+"page": "p. 145"
+},
+{
+"no": "1-2",
+"vertices": [
+"Oldenzaal",
+"Winterswijk",
+"Harikerberg"
+],
+"angles_printed": [
+"51 36 42.011",
+"43 18 12.791",
+"85 5 7.724"
+],
+"sum_minus_180_printed": 2.526,
+"spherical_excess_printed": 2.236,
+"closing_error_printed": 0.29,
+"sides_m": {
+"Oldenzaal-Winterswijk": 40461.4,
+"Winterswijk-Harikerberg": 31831.4,
+"Harikerberg-Oldenzaal": 27853.3
+},
+"page": "p. 145"
+},
+{
+"no": "1-3",
+"vertices": [
+"Lemelerberg",
+"Harikerberg",
+"Zutphen"
+],
+"angles_printed": [
+"40 19 39.753",
+"95 25 49.981",
+"44 14 32.315"
+],
+"sum_minus_180_printed": 2.049,
+"spherical_excess_printed": 1.82,
+"closing_error_printed": 0.229,
+"sides_m": {
+"Lemelerberg-Harikerberg": 27902.9,
+"Harikerberg-Zutphen": 25881.8,
+"Zutphen-Lemelerberg": 39813.7
+},
+"page": "p. 145"
+},
+{
+"no": "1-4",
+"vertices": [
+"Kampen",
+"Lemelerberg",
+"Veluwe"
+],
+"angles_printed": [
+"80 28 2.678",
+"51 18 6.283",
+"48 13 54.962"
+],
+"sum_minus_180_printed": 3.923,
+"spherical_excess_printed": 3.146,
+"closing_error_printed": 0.777,
+"sides_m": {
+"Kampen-Lemelerberg": 34703.6,
+"Lemelerberg-Veluwe": 45886.9,
+"Veluwe-Kampen": 36313.7
+},
+"page": "p. 145"
+},
+{
+"no": "1-5",
+"vertices": [
+"Veluwe",
+"Zutphen",
+"Imbosch"
+],
+"angles_printed": [
+"41 38 39.446",
+"64 38 15.434",
+"73 43 6.396"
+],
+"sum_minus_180_printed": 1.276,
+"spherical_excess_printed": 1.02,
+"closing_error_printed": 0.256,
+"sides_m": {
+"Veluwe-Zutphen": 25384.2,
+"Zutphen-Imbosch": 17572.6,
+"Imbosch-Veluwe": 23895.9
+},
+"page": "p. 146"
+},
+{
+"no": "1-6",
+"vertices": [
+"Zutphen",
+"Winterswijk",
+"Hettenheuvel"
+],
+"angles_printed": [
+"56 28 35.577",
+"37 1 28.193",
+"86 29 58.431"
+],
+"sum_minus_180_printed": 2.201,
+"spherical_excess_printed": 2.094,
+"closing_error_printed": 0.107,
+"sides_m": {
+"Zutphen-Winterswijk": 40553.6,
+"Winterswijk-Hettenheuvel": 33871.0,
+"Hettenheuvel-Zutphen": 24465.2
+},
+"page": "p. 146"
+},
+{
+"no": "1-7",
+"vertices": [
+"Harderwijk",
+"Veluwe",
+"Amersfoort"
+],
+"angles_printed": [
+"88 27 44.881",
+"52 56 28.107",
+"38 35 47.754"
+],
+"sum_minus_180_printed": 0.742,
+"spherical_excess_printed": 1.404,
+"closing_error_printed": -0.662,
+"sides_m": {
+"Harderwijk-Veluwe": 20827.9,
+"Veluwe-Amersfoort": 33375.1,
+"Amersfoort-Harderwijk": 26643.4
+},
+"page": "p. 146"
+},
+{
+"no": "1-8",
+"vertices": [
+"Amersfoort",
+"Imbosch",
+"Rhenen"
+],
+"angles_printed": [
+"44 5 40.712",
+"34 10 23.698",
+"101 43 57.374"
+],
+"sum_minus_180_printed": 1.784,
+"spherical_excess_printed": 1.946,
+"closing_error_printed": -0.162,
+"sides_m": {
+"Amersfoort-Imbosch": 43883.8,
+"Imbosch-Rhenen": 31188.0,
+"Rhenen-Amersfoort": 25175.2
+},
+"page": "p. 146"
+},
+{
+"no": "1-9",
+"vertices": [
+"Imbosch",
+"Hettenheuvel",
+"Flierenberg"
+],
+"angles_printed": [
+"62 18 24.814",
+"70 23 30.807",
+"47 18 6.942"
+],
+"sum_minus_180_printed": 2.563,
+"spherical_excess_printed": 1.242,
+"closing_error_printed": 1.321,
+"sides_m": {
+"Imbosch-Hettenheuvel": 20792.0,
+"Hettenheuvel-Flierenberg": 25050.1,
+"Flierenberg-Imbosch": 26650.3
+},
+"page": "p. 146"
+},
+{
+"no": "1-10",
+"vertices": [
+"Monnikendam",
+"Harderwijk",
+"Naarden"
+],
+"angles_printed": [
+"47 5 42.819",
+"27 40 57.803",
+"105 13 21.884"
+],
+"sum_minus_180_printed": 2.506,
+"spherical_excess_printed": 1.539,
+"closing_error_printed": 0.967,
+"sides_m": {
+"Monnikendam-Harderwijk": 41513.7,
+"Harderwijk-Naarden": 31513.7,
+"Naarden-Monnikendam": 19987.5
+},
+"page": "p. 147"
+},
+{
+"no": "1-11",
+"vertices": [
+"Naarden",
+"Amersfoort",
+"Utrecht"
+],
+"angles_printed": [
+"51 36 27.159",
+"66 59 33.010",
+"61 24 0.761"
+],
+"sum_minus_180_printed": 0.93,
+"spherical_excess_printed": 1.0,
+"closing_error_printed": -0.07,
+"sides_m": {
+"Naarden-Amersfoort": 21928.1,
+"Amersfoort-Utrecht": 19575.2,
+"Utrecht-Naarden": 22988.8
+},
+"page": "p. 147"
+},
+{
+"no": "1-12",
+"vertices": [
+"Utrecht",
+"Rhenen",
+"Zaltbommel"
+],
+"angles_printed": [
+"47 52 26.637",
+"63 1 5.135",
+"69 6 28.697"
+],
+"sum_minus_180_printed": 0.469,
+"spherical_excess_printed": 2.051,
+"closing_error_printed": -1.582,
+"sides_m": {
+"Utrecht-Rhenen": 33843.3,
+"Rhenen-Zaltbommel": 26867.0,
+"Zaltbommel-Utrecht": 32281.8
+},
+"page": "p. 147"
+},
+{
+"no": "1-13",
+"vertices": [
+"Rhenen",
+"Flierenberg",
+"Oss"
+],
+"angles_printed": [
+"63 29 4.487",
+"42 16 15.702",
+"74 14 41.033"
+],
+"sum_minus_180_printed": 1.222,
+"spherical_excess_printed": 1.441,
+"closing_error_printed": -0.219,
+"sides_m": {
+"Rhenen-Flierenberg": 30171.1,
+"Flierenberg-Oss": 28051.4,
+"Oss-Rhenen": 21086.4
+},
+"page": "p. 147"
+},
+{
+"no": "1-14",
+"vertices": [
+"Monnikendam",
+"Mijdrecht",
+"Brederode"
+],
+"angles_printed": [
+"60 48 38.173",
+"57 38 46.870",
+"61 32 36.950"
+],
+"sum_minus_180_printed": 1.993,
+"spherical_excess_printed": 1.886,
+"closing_error_printed": 0.107,
+"sides_m": {
+"Monnikendam-Mijdrecht": 29804.0,
+"Mijdrecht-Brederode": 29594.9,
+"Brederode-Monnikendam": 28637.2
+},
+"page": "p. 147"
+},
+{
+"no": "1-15",
+"vertices": [
+"Mijdrecht",
+"Utrecht",
+"Gouda"
+],
+"angles_printed": [
+"79 8 43.138",
+"54 32 40.150",
+"46 18 38.394"
+],
+"sum_minus_180_printed": 1.682,
+"spherical_excess_printed": 1.325,
+"closing_error_printed": 0.357,
+"sides_m": {
+"Mijdrecht-Utrecht": 21752.1,
+"Utrecht-Gouda": 29543.8,
+"Gouda-Mijdrecht": 24503.7
+},
+"page": "p. 148"
+},
+{
+"no": "1-16",
+"vertices": [
+"Gorinchem",
+"Zaltbommel",
+"Oosterhout"
+],
+"angles_printed": [
+"105 0 59.531",
+"40 12 43.102",
+"34 46 18.431"
+],
+"sum_minus_180_printed": 1.064,
+"spherical_excess_printed": 1.038,
+"closing_error_printed": 0.026,
+"sides_m": {
+"Gorinchem-Zaltbommel": 19367.8,
+"Zaltbommel-Oosterhout": 32800.4,
+"Oosterhout-Gorinchem": 21925.1
+},
+"page": "p. 148"
+},
+{
+"no": "1-17",
+"vertices": [
+"Zaltbommel",
+"Oss",
+"Oirschot"
+],
+"angles_printed": [
+"69 25 26.372",
+"77 37 29.697",
+"32 57 5.490"
+],
+"sum_minus_180_printed": 1.559,
+"spherical_excess_printed": 1.574,
+"closing_error_printed": -0.015,
+"sides_m": {
+"Zaltbommel-Oss": 19228.6,
+"Oss-Oirschot": 33096.1,
+"Oirschot-Zaltbommel": 34530.0
+},
+"page": "p. 148"
+},
+{
+"no": "1-18",
+"vertices": [
+"Oss",
+"Venray",
+"Beek"
+],
+"angles_printed": [
+"34 24 41.512",
+"40 58 36.947",
+"104 36 42.679"
+],
+"sum_minus_180_printed": 1.138,
+"spherical_excess_printed": 1.655,
+"closing_error_printed": -0.517,
+"sides_m": {
+"Oss-Venray": 41315.9,
+"Venray-Beek": 24129.3,
+"Beek-Oss": 27998.6
+},
+"page": "p. 148"
+},
+{
+"no": "1-19",
+"vertices": [
+"Berkheide",
+"Gouda",
+"Rotterdam"
+],
+"angles_printed": [
+"37 6 57.427",
+"72 34 53.625",
+"70 18 10.921"
+],
+"sum_minus_180_printed": 1.973,
+"spherical_excess_printed": 1.278,
+"closing_error_printed": 0.695,
+"sides_m": {
+"Berkheide-Gouda": 28733.5,
+"Gouda-Rotterdam": 18416.1,
+"Rotterdam-Berkheide": 29119.7
+},
+"page": "p. 148"
+},
+{
+"no": "1-20",
+"vertices": [
+"Gouda",
+"Gorinchem",
+"Dordrecht"
+],
+"angles_printed": [
+"50 59 24.738",
+"52 41 49.925",
+"76 18 46.445"
+],
+"sum_minus_180_printed": 1.108,
+"spherical_excess_printed": 1.178,
+"closing_error_printed": -0.07,
+"sides_m": {
+"Gouda-Gorinchem": 27044.8,
+"Gorinchem-Dordrecht": 21629.1,
+"Dordrecht-Gouda": 22141.4
+},
+"page": "p. 149"
+},
+{
+"no": "1-21",
+"vertices": [
+"Oosterhout",
+"Oirschot",
+"Hoogstraten"
+],
+"angles_printed": [
+"77 28 3.248",
+"43 41 50.117",
+"58 50 8.807"
+],
+"sum_minus_180_printed": 2.172,
+"spherical_excess_printed": 2.406,
+"closing_error_printed": -0.234,
+"sides_m": {
+"Oosterhout-Oirschot": 34725.1,
+"Oirschot-Hoogstraten": 39614.7,
+"Hoogstraten-Oosterhout": 28035.7
+},
+"page": "p. 149"
+},
+{
+"no": "1-22",
+"vertices": [
+"Beek",
+"Nederweert",
+"Oirschot"
+],
+"angles_printed": [
+"101 4 54.850",
+"34 13 1.523",
+"44 42 3.861"
+],
+"sum_minus_180_printed": 0.234,
+"spherical_excess_printed": 1.558,
+"closing_error_printed": -1.324,
+"sides_m": {
+"Beek-Nederweert": 28011.1,
+"Nederweert-Oirschot": 39079.5,
+"Oirschot-Beek": 22393.1
+},
+"page": "p. 149"
+},
+{
+"no": "1-23",
+"vertices": [
+"Venray",
+"Hinsbeck",
+"Nederweert"
+],
+"angles_printed": [
+"75 27 35.697",
+"53 23 42.953",
+"51 8 43.442"
+],
+"sum_minus_180_printed": 2.092,
+"spherical_excess_printed": 2.311,
+"closing_error_printed": -0.219,
+"sides_m": {
+"Venray-Hinsbeck": 30245.5,
+"Hinsbeck-Nederweert": 37595.2,
+"Nederweert-Venray": 31178.8
+},
+"page": "p. 149"
+},
+{
+"no": "1-24",
+"vertices": [
+"Monster",
+"Rotterdam",
+"Goedereede"
+],
+"angles_printed": [
+"93 31 43.904",
+"45 26 41.543",
+"41 1 35.223"
+],
+"sum_minus_180_printed": 0.67,
+"spherical_excess_printed": 1.615,
+"closing_error_printed": -0.945,
+"sides_m": {
+"Monster-Rotterdam": 24267.1,
+"Rotterdam-Goedereede": 36899.5,
+"Goedereede-Monster": 26343.6
+},
+"page": "p. 149"
+},
+{
+"no": "1-25",
+"vertices": [
+"Rotterdam",
+"Oudgastel",
+"Middelharnis"
+],
+"angles_printed": [
+"47 55 32.138",
+"49 35 59.393",
+"82 28 30.675"
+],
+"sum_minus_180_printed": 2.206,
+"spherical_excess_printed": 2.002,
+"closing_error_printed": 0.204,
+"sides_m": {
+"Rotterdam-Oudgastel": 37246.4,
+"Oudgastel-Middelharnis": 27887.1,
+"Middelharnis-Rotterdam": 28610.8
+},
+"page": "p. 150"
+},
+{
+"no": "1-26",
+"vertices": [
+"Dordrecht",
+"Oosterhout",
+"Oudgastel"
+],
+"angles_printed": [
+"65 13 41.327",
+"66 36 52.175",
+"48 9 28.342"
+],
+"sum_minus_180_printed": 1.844,
+"spherical_excess_printed": 1.548,
+"closing_error_printed": 0.296,
+"sides_m": {
+"Dordrecht-Oosterhout": 23377.1,
+"Oosterhout-Oudgastel": 28491.8,
+"Oudgastel-Dordrecht": 28801.5
+},
+"page": "p. 150"
+},
+{
+"no": "1-27",
+"vertices": [
+"Luiksgestel",
+"Nederweert",
+"Peer"
+],
+"angles_printed": [
+"61 45 18.677",
+"40 14 7.862",
+"78 0 34.239"
+],
+"sum_minus_180_printed": 0.778,
+"spherical_excess_printed": 1.311,
+"closing_error_printed": -0.533,
+"sides_m": {
+"Luiksgestel-Nederweert": 29838.3,
+"Nederweert-Peer": 26871.8,
+"Peer-Luiksgestel": 19703.3
+},
+"page": "p. 150"
+},
+{
+"no": "1-28",
+"vertices": [
+"Nederweert",
+"Klifsberg",
+"Ubagsberg"
+],
+"angles_printed": [
+"47 52 59.556",
+"94 35 7.085",
+"37 31 56.029"
+],
+"sum_minus_180_printed": 2.67,
+"spherical_excess_printed": 2.985,
+"closing_error_printed": -0.315,
+"sides_m": {
+"Nederweert-Klifsberg": 31170.5,
+"Klifsberg-Ubagsberg": 37953.8,
+"Ubagsberg-Nederweert": 51002.3
+},
+"page": "p. 150"
+},
+{
+"no": "1-29",
+"vertices": [
+"Peer",
+"Ubagsberg",
+"Tongeren"
+],
+"angles_printed": [
+"46 41 8.441",
+"54 3 32.030",
+"79 15 22.509"
+],
+"sum_minus_180_printed": 2.98,
+"spherical_excess_printed": 3.43,
+"closing_error_printed": -0.45,
+"sides_m": {
+"Peer-Ubagsberg": 47533.5,
+"Ubagsberg-Tongeren": 35202.4,
+"Tongeren-Peer": 39170.6
+},
+"page": "p. 150"
+},
+{
+"no": "1-30",
+"vertices": [
+"Lemelerberg",
+"Oldenzaal",
+"Harikerberg"
+],
+"angles_printed": [
+"44 32 17.655",
+"44 38 20.094",
+"90 49 24.200"
+],
+"sum_minus_180_printed": 1.949,
+"spherical_excess_printed": 1.967,
+"closing_error_printed": -0.018,
+"sides_m": {
+"Lemelerberg-Oldenzaal": 39707.8,
+"Oldenzaal-Harikerberg": 27853.3,
+"Harikerberg-Lemelerberg": 27902.9
+},
+"page": "p. 151"
+},
+{
+"no": "1-31",
+"vertices": [
+"Harikerberg",
+"Winterswijk",
+"Zutphen"
+],
+"angles_printed": [
+"88 39 38.095",
+"39 38 45.274",
+"51 41 37.945"
+],
+"sum_minus_180_printed": 1.314,
+"spherical_excess_printed": 2.085,
+"closing_error_printed": -0.771,
+"sides_m": {
+"Harikerberg-Winterswijk": 31831.4,
+"Winterswijk-Zutphen": 40553.6,
+"Zutphen-Harikerberg": 25881.8
+},
+"page": "p. 151"
+},
+{
+"no": "1-32",
+"vertices": [
+"Lemelerberg",
+"Zutphen",
+"Veluwe"
+],
+"angles_printed": [
+"33 30 54.100",
+"86 29 10.265",
+"59 59 57.076"
+],
+"sum_minus_180_printed": 1.441,
+"spherical_excess_printed": 2.554,
+"closing_error_printed": -1.113,
+"sides_m": {
+"Lemelerberg-Zutphen": 39813.7,
+"Zutphen-Veluwe": 25384.2,
+"Veluwe-Lemelerberg": 45886.9
+},
+"page": "p. 151"
+},
+{
+"no": "1-33",
+"vertices": [
+"Kampen",
+"Veluwe",
+"Harderwijk"
+],
+"angles_printed": [
+"34 55 37.674",
+"58 29 50.698",
+"86 34 32.966"
+],
+"sum_minus_180_printed": 1.338,
+"spherical_excess_printed": 1.633,
+"closing_error_printed": -0.295,
+"sides_m": {
+"Kampen-Veluwe": 36313.7,
+"Veluwe-Harderwijk": 20827.9,
+"Harderwijk-Kampen": 31017.0
+},
+"page": "p. 151"
+},
+{
+"no": "1-34",
+"vertices": [
+"Veluwe",
+"Imbosch",
+"Amersfoort"
+],
+"angles_printed": [
+"98 41 9.711",
+"48 44 50.738",
+"32 34 1.553"
+],
+"sum_minus_180_printed": 2.002,
+"spherical_excess_printed": 1.996,
+"closing_error_printed": 0.006,
+"sides_m": {
+"Veluwe-Imbosch": 23895.9,
+"Imbosch-Amersfoort": 43883.8,
+"Amersfoort-Veluwe": 33375.1
+},
+"page": "p. 151"
+},
+{
+"no": "1-35",
+"vertices": [
+"Zutphen",
+"Hettenheuvel",
+"Imbosch"
+],
+"angles_printed": [
+"56 27 48.464",
+"44 47 11.263",
+"78 45 1.947"
+],
+"sum_minus_180_printed": 1.674,
+"spherical_excess_printed": 0.907,
+"closing_error_printed": 0.767,
+"sides_m": {
+"Zutphen-Hettenheuvel": 24465.2,
+"Hettenheuvel-Imbosch": 20792.0,
+"Imbosch-Zutphen": 17572.6
+},
+"page": "p. 152"
+},
+{
+"no": "1-36",
+"vertices": [
+"Harderwijk",
+"Amersfoort",
+"Naarden"
+],
+"angles_printed": [
+"43 17 57.627",
+"80 15 51.799",
+"56 26 14.116"
+],
+"sum_minus_180_printed": 3.542,
+"spherical_excess_printed": 1.458,
+"closing_error_printed": 2.084,
+"sides_m": {
+"Harderwijk-Amersfoort": 26643.4,
+"Amersfoort-Naarden": 21928.1,
+"Naarden-Harderwijk": 31513.7
+},
+"page": "p. 152"
+},
+{
+"no": "1-37",
+"vertices": [
+"Amersfoort",
+"Rhenen",
+"Utrecht"
+],
+"angles_printed": [
+"97 29 5.172",
+"34 59 36.575",
+"47 31 18.939"
+],
+"sum_minus_180_printed": 0.686,
+"spherical_excess_printed": 1.237,
+"closing_error_printed": -0.551,
+"sides_m": {
+"Amersfoort-Rhenen": 25175.2,
+"Rhenen-Utrecht": 33843.3,
+"Utrecht-Amersfoort": 19575.2
+},
+"page": "p. 152"
+},
+{
+"no": "1-38",
+"vertices": [
+"Imbosch",
+"Flierenberg",
+"Rhenen"
+],
+"angles_printed": [
+"62 18 12.407",
+"66 14 36.735",
+"51 27 10.970"
+],
+"sum_minus_180_printed": 0.112,
+"spherical_excess_printed": 1.863,
+"closing_error_printed": -1.751,
+"sides_m": {
+"Imbosch-Flierenberg": 26650.3,
+"Flierenberg-Rhenen": 30171.1,
+"Rhenen-Imbosch": 31188.0
+},
+"page": "p. 152"
+},
+{
+"no": "1-39",
+"vertices": [
+"Monnikendam",
+"Naarden",
+"Mijdrecht"
+],
+"angles_printed": [
+"48 30 23.411",
+"89 22 49.183",
+"42 6 46.462"
+],
+"sum_minus_180_printed": -0.944,
+"spherical_excess_printed": 1.13,
+"closing_error_printed": -2.074,
+"sides_m": {
+"Monnikendam-Naarden": 19987.5,
+"Naarden-Mijdrecht": 22325.5,
+"Mijdrecht-Monnikendam": 29804.0
+},
+"page": "p. 152"
+},
+{
+"no": "1-40",
+"vertices": [
+"Utrecht",
+"Zaltbommel",
+"Gorinchem"
+],
+"angles_printed": [
+"35 39 45.659",
+"67 59 22.553",
+"76 20 53.308"
+],
+"sum_minus_180_printed": 1.52,
+"spherical_excess_printed": 1.467,
+"closing_error_printed": 0.053,
+"sides_m": {
+"Utrecht-Zaltbommel": 32281.8,
+"Zaltbommel-Gorinchem": 19367.8,
+"Gorinchem-Utrecht": 30799.1
+},
+"page": "p. 153"
+},
+{
+"no": "1-41",
+"vertices": [
+"Rhenen",
+"Oss",
+"Zaltbommel"
+],
+"angles_printed": [
+"45 19 5.459",
+"83 26 50.593",
+"51 14 5.995"
+],
+"sum_minus_180_printed": 2.047,
+"spherical_excess_printed": 1.02,
+"closing_error_printed": 1.027,
+"sides_m": {
+"Rhenen-Oss": 21086.4,
+"Oss-Zaltbommel": 19228.6,
+"Zaltbommel-Rhenen": 26867.0
+},
+"page": "p. 153"
+},
+{
+"no": "1-42",
+"vertices": [
+"Flierenberg",
+"Venray",
+"Oss"
+],
+"angles_printed": [
+"88 57 1.903",
+"42 45 11.031",
+"48 17 49.864"
+],
+"sum_minus_180_printed": 2.798,
+"spherical_excess_printed": 2.191,
+"closing_error_printed": 0.607,
+"sides_m": {
+"Flierenberg-Venray": 30851.7,
+"Venray-Oss": 41315.9,
+"Oss-Flierenberg": 28051.4
+},
+"page": "p. 153"
+},
+{
+"no": "1-43",
+"vertices": [
+"Brederode",
+"Mijdrecht",
+"Berkheide"
+],
+"angles_printed": [
+"65 2 6.601",
+"60 24 47.235",
+"54 33 9.251"
+],
+"sum_minus_180_printed": 3.087,
+"spherical_excess_printed": 2.146,
+"closing_error_printed": 0.941,
+"sides_m": {
+"Brederode-Mijdrecht": 29594.9,
+"Mijdrecht-Berkheide": 32934.1,
+"Berkheide-Brederode": 31591.5
+},
+"page": "p. 153"
+},
+{
+"no": "1-44",
+"vertices": [
+"Berkheide",
+"Rotterdam",
+"Monster"
+],
+"angles_printed": [
+"54 6 44.046",
+"49 26 12.369",
+"76 27 4.584"
+],
+"sum_minus_180_printed": 0.999,
+"spherical_excess_printed": 1.359,
+"closing_error_printed": -0.36,
+"sides_m": {
+"Berkheide-Rotterdam": 29119.7,
+"Rotterdam-Monster": 24267.1,
+"Monster-Berkheide": 22755.2
+},
+"page": "p. 153"
+},
+{
+"no": "1-45",
+"vertices": [
+"Gouda",
+"Dordrecht",
+"Rotterdam"
+],
+"angles_printed": [
+"48 22 18.305",
+"54 15 21.233",
+"77 22 21.440"
+],
+"sum_minus_180_printed": 0.978,
+"spherical_excess_printed": 0.772,
+"closing_error_printed": 0.206,
+"sides_m": {
+"Gouda-Dordrecht": 22141.4,
+"Dordrecht-Rotterdam": 16960.3,
+"Rotterdam-Gouda": 18416.1
+},
+"page": "p. 154"
+},
+{
+"no": "1-46",
+"vertices": [
+"Gorinchem",
+"Oosterhout",
+"Dordrecht"
+],
+"angles_printed": [
+"64 55 9.244",
+"56 55 42.130",
+"58 9 9.572"
+],
+"sum_minus_180_printed": 0.946,
+"spherical_excess_printed": 1.087,
+"closing_error_printed": -0.141,
+"sides_m": {
+"Gorinchem-Oosterhout": 21925.1,
+"Oosterhout-Dordrecht": 23377.1,
+"Dordrecht-Gorinchem": 21629.1
+},
+"page": "p. 154"
+},
+{
+"no": "1-47",
+"vertices": [
+"Zaltbommel",
+"Oirschot",
+"Oosterhout"
+],
+"angles_printed": [
+"62 1 53.281",
+"56 32 17.228",
+"61 25 51.640"
+],
+"sum_minus_180_printed": 2.149,
+"spherical_excess_printed": 2.532,
+"closing_error_printed": -0.383,
+"sides_m": {
+"Zaltbommel-Oirschot": 34530.0,
+"Oirschot-Oosterhout": 34725.1,
+"Oosterhout-Zaltbommel": 32800.4
+},
+"page": "p. 154"
+},
+{
+"no": "1-48",
+"vertices": [
+"Oss",
+"Beek",
+"Oirschot"
+],
+"angles_printed": [
+"41 58 27.301",
+"81 17 3.035",
+"56 44 31.951"
+],
+"sum_minus_180_printed": 2.287,
+"spherical_excess_printed": 1.569,
+"closing_error_printed": 0.718,
+"sides_m": {
+"Oss-Beek": 27998.6,
+"Beek-Oirschot": 22393.1,
+"Oirschot-Oss": 33096.1
+},
+"page": "p. 154"
+},
+{
+"no": "1-49",
+"vertices": [
+"Venray",
+"Nederweert",
+"Beek"
+],
+"angles_printed": [
+"59 13 55.583",
+"47 44 46.166",
+"73 1 19.436"
+],
+"sum_minus_180_printed": 1.185,
+"spherical_excess_printed": 1.636,
+"closing_error_printed": -0.451,
+"sides_m": {
+"Venray-Nederweert": 31178.8,
+"Nederweert-Beek": 28011.1,
+"Beek-Venray": 24129.3
+},
+"page": "p. 154"
+},
+{
+"no": "1-50",
+"vertices": [
+"Rotterdam",
+"Middelharnis",
+"Goedereede"
+],
+"angles_printed": [
+"21 31 5.961",
+"112 53 54.974",
+"45 34 59.541"
+],
+"sum_minus_180_printed": 0.476,
+"spherical_excess_printed": 0.98,
+"closing_error_printed": -0.504,
+"sides_m": {
+"Rotterdam-Middelharnis": 28610.8,
+"Middelharnis-Goedereede": 14692.5,
+"Goedereede-Rotterdam": 36899.5
+},
+"page": "p. 155"
+},
+{
+"no": "1-51",
+"vertices": [
+"Middelharnis",
+"Oudgastel",
+"Bergen-op-Zoom"
+],
+"angles_printed": [
+"30 55 47.278",
+"83 45 4.647",
+"65 19 9.735"
+],
+"sum_minus_180_printed": 1.66,
+"spherical_excess_printed": 1.107,
+"closing_error_printed": 0.553,
+"sides_m": {
+"Middelharnis-Oudgastel": 27887.1,
+"Oudgastel-Bergen-op-Zoom": 15774.6,
+"Bergen-op-Zoom-Middelharnis": 30508.4
+},
+"page": "p. 155"
+},
+{
+"no": "1-52",
+"vertices": [
+"Oosterhout",
+"Hoogstraten",
+"Oudgastel"
+],
+"angles_printed": [
+"62 47 12.376",
+"59 21 51.814",
+"57 50 57.678"
+],
+"sum_minus_180_printed": 1.868,
+"spherical_excess_printed": 1.798,
+"closing_error_printed": 0.07,
+"sides_m": {
+"Oosterhout-Hoogstraten": 28035.7,
+"Hoogstraten-Oudgastel": 29448.3,
+"Oudgastel-Oosterhout": 28491.8
+},
+"page": "p. 155"
+},
+{
+"no": "1-53",
+"vertices": [
+"Oirschot",
+"Luiksgestel",
+"Hoogstraten"
+],
+"angles_printed": [
+"75 40 36.032",
+"69 57 38.866",
+"34 21 47.116"
+],
+"sum_minus_180_printed": 2.014,
+"spherical_excess_printed": 2.313,
+"closing_error_printed": -0.299,
+"sides_m": {
+"Oirschot-Luiksgestel": 23800.8,
+"Luiksgestel-Hoogstraten": 40856.8,
+"Hoogstraten-Oirschot": 39614.7
+},
+"page": "p. 155"
+},
+{
+"no": "1-54",
+"vertices": [
+"Naarden",
+"Utrecht",
+"Mijdrecht"
+],
+"angles_printed": [
+"57 21 7.658",
+"59 47 29.032",
+"62 51 25.804"
+],
+"sum_minus_180_printed": 2.494,
+"spherical_excess_printed": 1.094,
+"closing_error_printed": 1.4,
+"sides_m": {
+"Naarden-Utrecht": 22988.8,
+"Utrecht-Mijdrecht": 21752.1,
+"Mijdrecht-Naarden": 22325.5
+},
+"page": "p. 155"
+},
+{
+"no": "1-55",
+"vertices": [
+"Mijdrecht",
+"Gouda",
+"Berkheide"
+],
+"angles_printed": [
+"57 49 30.491",
+"75 58 11.226",
+"46 12 20.060"
+],
+"sum_minus_180_printed": 1.777,
+"spherical_excess_printed": 1.729,
+"closing_error_printed": 0.048,
+"sides_m": {
+"Mijdrecht-Gouda": 24503.7,
+"Gouda-Berkheide": 28733.5,
+"Berkheide-Mijdrecht": 32934.1
+},
+"page": "p. 156"
+},
+{
+"no": "1-56",
+"vertices": [
+"Utrecht",
+"Gorinchem",
+"Gouda"
+],
+"angles_printed": [
+"53 12 18.822",
+"61 1 7.992",
+"65 46 33.712"
+],
+"sum_minus_180_printed": 0.526,
+"spherical_excess_printed": 1.845,
+"closing_error_printed": -1.319,
+"sides_m": {
+"Utrecht-Gorinchem": 30799.1,
+"Gorinchem-Gouda": 27044.8,
+"Gouda-Utrecht": 29543.8
+},
+"page": "p. 156"
+},
+{
+"no": "1-57",
+"vertices": [
+"Rotterdam",
+"Dordrecht",
+"Oudgastel"
+],
+"angles_printed": [
+"47 59 55.628",
+"106 3 1.423",
+"25 57 4.383"
+],
+"sum_minus_180_printed": 1.434,
+"spherical_excess_printed": 1.188,
+"closing_error_printed": 0.246,
+"sides_m": {
+"Rotterdam-Dordrecht": 16960.3,
+"Dordrecht-Oudgastel": 28801.5,
+"Oudgastel-Rotterdam": 37246.4
+},
+"page": "p. 156"
+},
+{
+"no": "1-58",
+"vertices": [
+"Oudgastel",
+"Hoogstraten",
+"Bergen-op-Zoom"
+],
+"angles_printed": [
+"94 41 25.557",
+"27 5 19.049",
+"58 13 15.847"
+],
+"sum_minus_180_printed": 0.453,
+"spherical_excess_printed": 1.172,
+"closing_error_printed": -0.719,
+"sides_m": {
+"Oudgastel-Hoogstraten": 29448.3,
+"Hoogstraten-Bergen-op-Zoom": 34525.5,
+"Bergen-op-Zoom-Oudgastel": 15774.6
+},
+"page": "p. 156"
+},
+{
+"no": "1-59",
+"vertices": [
+"Oirschot",
+"Nederweert",
+"Luiksgestel"
+],
+"angles_printed": [
+"49 41 35.321",
+"37 27 57.112",
+"92 50 29.135"
+],
+"sum_minus_180_printed": 1.568,
+"spherical_excess_printed": 1.796,
+"closing_error_printed": -0.228,
+"sides_m": {
+"Oirschot-Nederweert": 39079.5,
+"Nederweert-Luiksgestel": 29838.3,
+"Luiksgestel-Oirschot": 23800.8
+},
+"page": "p. 156"
+},
+{
+"no": "1-60",
+"vertices": [
+"Hinsbeck",
+"Klifsberg",
+"Nederweert"
+],
+"angles_printed": [
+"56 0 25.825",
+"89 50 54.490",
+"34 8 41.474"
+],
+"sum_minus_180_printed": 1.789,
+"spherical_excess_printed": 1.665,
+"closing_error_printed": 0.124,
+"sides_m": {
+"Hinsbeck-Klifsberg": 21101.7,
+"Klifsberg-Nederweert": 31170.5,
+"Nederweert-Hinsbeck": 37595.2
+},
+"page": "p. 157"
+},
+{
+"no": "1-61",
+"vertices": [
+"Nederweert",
+"Ubagsberg",
+"Peer"
+],
+"angles_printed": [
+"67 9 42.865",
+"31 23 59.368",
+"81 26 20.549"
+],
+"sum_minus_180_printed": 2.782,
+"spherical_excess_printed": 3.198,
+"closing_error_printed": -0.416,
+"sides_m": {
+"Nederweert-Ubagsberg": 51002.3,
+"Ubagsberg-Peer": 47533.5,
+"Peer-Nederweert": 26871.8
+},
+"page": "p. 157"
+},
+{
+"no": "1-62",
+"vertices": [
+"Klifsberg",
+"Ubagsberg",
+"Peer"
+],
+"angles_printed": [
+"64 48 22.891",
+"68 55 55.397",
+"46 15 44.544"
+],
+"sum_minus_180_printed": 2.832,
+"spherical_excess_printed": 4.262,
+"closing_error_printed": -1.43,
+"sides_m": {
+"Klifsberg-Ubagsberg": 37953.8,
+"Ubagsberg-Peer": 47533.5,
+"Peer-Klifsberg": 49019.0
+},
+"page": "p. 157"
+},
+{
+"no": "2-1",
+"vertices": [
+"Westkapelle",
+"Middelburg",
+"Aardenburg"
+],
+"angles_printed": [
+"74 8 3.269",
+"81 4 37.510",
+"24 47 19.871"
+],
+"sum_minus_180_printed": 0.65,
+"spherical_excess_printed": 0.839,
+"closing_error_printed": -0.189,
+"sides_m": {
+"Westkapelle-Middelburg": 12093.3,
+"Middelburg-Aardenburg": 27744.5,
+"Aardenburg-Westkapelle": 28494.3
+},
+"page": "p. 241"
+},
+{
+"no": "2-2",
+"vertices": [
+"Westerschouwen",
+"Westkapelle",
+"Middelburg"
+],
+"angles_printed": [
+"27 27 1.674",
+"65 35 33.643",
+"86 57 26.335"
+],
+"sum_minus_180_printed": 1.652,
+"spherical_excess_printed": 0.73,
+"closing_error_printed": 0.922,
+"sides_m": {
+"Westerschouwen-Westkapelle": 26196.8,
+"Westkapelle-Middelburg": 12093.3,
+"Middelburg-Westerschouwen": 23889.3
+},
+"page": "p. 241"
+},
+{
+"no": "2-3",
+"vertices": [
+"Middelburg",
+"Assenede",
+"Aardenburg"
+],
+"angles_printed": [
+"42 34 15.598",
+"58 55 58.503",
+"78 29 47.888"
+],
+"sum_minus_180_printed": 1.989,
+"spherical_excess_printed": 1.508,
+"closing_error_printed": 0.481,
+"sides_m": {
+"Middelburg-Assenede": 31739.9,
+"Assenede-Aardenburg": 21912.3,
+"Aardenburg-Middelburg": 27744.5
+},
+"page": "p. 241"
+},
+{
+"no": "2-4",
+"vertices": [
+"Goedereede",
+"Middelharnis",
+"Zierikzee"
+],
+"angles_printed": [
+"75 26 19.735",
+"61 59 33.001",
+"42 34 8.794"
+],
+"sum_minus_180_printed": 1.53,
+"spherical_excess_printed": 0.69,
+"closing_error_printed": 0.84,
+"sides_m": {
+"Goedereede-Middelharnis": 14692.5,
+"Middelharnis-Zierikzee": 21021.5,
+"Zierikzee-Goedereede": 19175.5
+},
+"page": "p. 242"
+},
+{
+"no": "2-5",
+"vertices": [
+"Goedereede",
+"Westerschouwen",
+"Zierikzee"
+],
+"angles_printed": [
+"45 32 52.270",
+"54 46 12.625",
+"79 40 54.784"
+],
+"sum_minus_180_printed": -0.321,
+"spherical_excess_printed": 0.8,
+"closing_error_printed": -1.121,
+"sides_m": {
+"Goedereede-Westerschouwen": 23095.4,
+"Westerschouwen-Zierikzee": 16757.3,
+"Zierikzee-Goedereede": 19175.5
+},
+"page": "p. 242"
+},
+{
+"no": "2-6",
+"vertices": [
+"Middelharnis",
+"Bergen-op-Zoom",
+"Zierikzee"
+],
+"angles_printed": [
+"71 42 13.937",
+"39 51 16.126",
+"68 26 32.002"
+],
+"sum_minus_180_printed": 2.065,
+"spherical_excess_printed": 1.542,
+"closing_error_printed": 0.523,
+"sides_m": {
+"Middelharnis-Bergen-op-Zoom": 30508.4,
+"Bergen-op-Zoom-Zierikzee": 31144.8,
+"Zierikzee-Middelharnis": 21021.5
+},
+"page": "p. 242"
+},
+{
+"no": "2-7",
+"vertices": [
+"Kloetinge",
+"Hulst",
+"Assenede"
+],
+"angles_printed": [
+"42 22 53.611",
+"83 52 59.087",
+"53 44 8.797"
+],
+"sum_minus_180_printed": 1.495,
+"spherical_excess_printed": 1.431,
+"closing_error_printed": 0.064,
+"sides_m": {
+"Kloetinge-Hulst": 26076.0,
+"Hulst-Assenede": 21799.5,
+"Assenede-Kloetinge": 32156.3
+},
+"page": "p. 242"
+},
+{
+"no": "2-8",
+"vertices": [
+"Bergen-op-Zoom",
+"Kloetinge",
+"Hulst"
+],
+"angles_printed": [
+"56 38 30.698",
+"67 25 22.915",
+"55 56 8.607"
+],
+"sum_minus_180_printed": 2.22,
+"spherical_excess_printed": 1.576,
+"closing_error_printed": 0.644,
+"sides_m": {
+"Bergen-op-Zoom-Kloetinge": 25862.4,
+"Kloetinge-Hulst": 26076.0,
+"Hulst-Bergen-op-Zoom": 28826.9
+},
+"page": "p. 242"
+},
+{
+"no": "2-9",
+"vertices": [
+"Zierikzee",
+"Kloetinge",
+"Middelburg"
+],
+"angles_printed": [
+"51 26 4.566",
+"89 19 57.959",
+"39 13 58.109"
+],
+"sum_minus_180_printed": 0.634,
+"spherical_excess_printed": 0.894,
+"closing_error_printed": -0.26,
+"sides_m": {
+"Zierikzee-Kloetinge": 16898.2,
+"Kloetinge-Middelburg": 20890.4,
+"Middelburg-Zierikzee": 26715.9
+},
+"page": "p. 243"
+},
+{
+"no": "2-10",
+"vertices": [
+"Westerschouwen",
+"Zierikzee",
+"Middelburg"
+],
+"angles_printed": [
+"80 5 30.022",
+"61 44 46.990",
+"38 9 43.458"
+],
+"sum_minus_180_printed": 0.47,
+"spherical_excess_printed": 0.998,
+"closing_error_printed": -0.528,
+"sides_m": {
+"Westerschouwen-Zierikzee": 16757.3,
+"Zierikzee-Middelburg": 26715.9,
+"Middelburg-Westerschouwen": 23889.3
+},
+"page": "p. 243"
+},
+{
+"no": "2-11",
+"vertices": [
+"Kloetinge",
+"Middelburg",
+"Assenede"
+],
+"angles_printed": [
+"69 50 27.384",
+"71 59 58.990",
+"38 9 35.099"
+],
+"sum_minus_180_printed": 1.473,
+"spherical_excess_printed": 1.596,
+"closing_error_printed": -0.123,
+"sides_m": {
+"Kloetinge-Middelburg": 20890.4,
+"Middelburg-Assenede": 31739.9,
+"Assenede-Kloetinge": 32156.3
+},
+"page": "p. 243"
+},
+{
+"no": "2-12",
+"vertices": [
+"Bergen-op-Zoom",
+"Zierikzee",
+"Kloetinge"
+],
+"angles_printed": [
+"32 51 10.854",
+"56 7 32.864",
+"91 1 18.131"
+],
+"sum_minus_180_printed": 1.849,
+"spherical_excess_printed": 1.106,
+"closing_error_printed": 0.743,
+"sides_m": {
+"Bergen-op-Zoom-Zierikzee": 31144.8,
+"Zierikzee-Kloetinge": 16898.2,
+"Kloetinge-Bergen-op-Zoom": 25862.4
+},
+"page": "p. 243"
+}
+]
+},
+"bases": []
+}

@@ -1,0 +1,3618 @@
+{
+"id": "peru_la_condamine_1751",
+"title": "Peru, arc of the meridian of Quito (La Condamine)",
+"years": "1736 to 1743 (published 1751)",
+"region": "Ecuador, from Cotchesqui at the equator to Tarqui near Cuenca",
+"summary": "The triangles of the French expedition to Peru. Each row prints the three observed angles, the height angles at each station and the horizontal angles. La Condamine wrote that in his calculations the sum of the three horizontal angles \"has almost always exceeded 180 degrees\", because the three points form a spherical triangle (translated from French, pp. 60-61).",
+"angle_status": "The book prints angles in the sloping plane between signals. Here each observed angle is reduced to the horizon with the observed height angles from the same page.",
+"excess_formula": "Area of the triangle from the printed horizontal sides, divided by the square of the radius.",
+"refs": [
+"La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Pamba-marca",
+"Carabourou",
+"Oyambaro"
+],
+"ang": [
+"38 44 45.2",
+"77 38 33.7",
+"63 36 56.2"
+],
+"raw": 15.1,
+"obs": 15.1,
+"se": 0.533,
+"area": 104490479.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22, Triangle I",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p22.webp",
+"box": [
+0.03,
+0.216,
+0.975,
+0.347
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"38 36 14 (equation -3\", heights -5 41 20, -4 30 27)",
+"77 35 40 (equation -4\", heights +5 33 6, +1 6 19)",
+"63 48 16 (equation -3\", heights +4 20 29, -1 11 53)"
+],
+"more": [
+[
+"Reduced angles, p. 23",
+"peru_la_condamine_1751/p23.webp",
+[
+[
+0.03,
+0.225,
+0.975,
+0.356
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 23."
+]
+]
+},
+{
+"id": "II",
+"v": [
+"Pamba-marca",
+"Oyambaro",
+"Tanlagoa"
+],
+"ang": [
+"69 49 32.5",
+"74 14 6.9",
+"35 56 19.9"
+],
+"raw": -0.7,
+"obs": -0.7,
+"se": 1.43,
+"area": 280201558.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22, Triangle II",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p22.webp",
+"box": [
+0.03,
+0.341,
+0.975,
+0.472
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"69 46 37 (equation +0\", heights -4 30 27, -1 26 20)",
+"74 10 58 (equation +0\", heights +4 20 29, +1 18 39)",
+"36 2 25 (equation +0\", heights +1 11 13, -1 33 48)"
+],
+"more": [
+[
+"Reduced angles, p. 23",
+"peru_la_condamine_1751/p23.webp",
+[
+[
+0.03,
+0.35,
+0.975,
+0.481
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 23."
+]
+]
+},
+{
+"id": "III",
+"v": [
+"Pamba-marca",
+"Tanlagoa",
+"Pitchincha"
+],
+"ang": [
+"38 34 47.6",
+"89 16 40.6",
+"52 8 36.8"
+],
+"raw": 5.0,
+"obs": 5.0,
+"se": 1.972,
+"area": 386572722.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22, Triangle III",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p22.webp",
+"box": [
+0.03,
+0.466,
+0.975,
+0.597
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"38 36 34 (equation -2\", heights -1 26 20, +0 9 53)",
+"89 14 10 (equation -2\", heights +1 11 13, +2 2 56)",
+"52 9 22 (equation -2\", heights -0 28 36, -2 16 8)"
+],
+"more": [
+[
+"Reduced angles, p. 23",
+"peru_la_condamine_1751/p23.webp",
+[
+[
+0.03,
+0.475,
+0.975,
+0.606
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 23."
+]
+]
+},
+{
+"id": "IV",
+"v": [
+"Pamba-marca",
+"Pitchincha",
+"Schangailli"
+],
+"ang": [
+"39 42 52.7",
+"61 4 33.8",
+"79 12 33.1"
+],
+"raw": -0.4,
+"obs": -0.4,
+"se": 2.28,
+"area": 446970186.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22, Triangle IV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p22.webp",
+"box": [
+0.03,
+0.591,
+0.975,
+0.722
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"39 47 3 (equation +0\", heights +0 9 53, -2 21 47)",
+"61 6 24 (equation +0\", heights -0 28 36, -3 38 56)",
+"79 6 33 (equation +0\", heights +2 4 55.5, +3 25 47)"
+],
+"more": [
+[
+"Reduced angles, p. 23",
+"peru_la_condamine_1751/p23.webp",
+[
+[
+0.03,
+0.6,
+0.975,
+0.731
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 23."
+]
+]
+},
+{
+"id": "V",
+"v": [
+"Pitchincha",
+"Schangailli",
+"El Coraçon"
+],
+"ang": [
+"58 22 45.4",
+"83 5 25.7",
+"38 31 59.6"
+],
+"raw": 10.7,
+"obs": 10.7,
+"se": 2.3,
+"area": 450756166.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 22, Triangle V",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p22.webp",
+"box": [
+0.03,
+0.716,
+0.975,
+0.847
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"58 26 10 (equation -4\", heights -3 38 56, -0 11 56)",
+"82 57 50 (equation -4\", heights +3 25 47, +2 24 31.5)",
+"38 36 12 (equation -4\", heights -0 7 59, -2 42 10)"
+],
+"more": [
+[
+"Reduced angles, p. 23",
+"peru_la_condamine_1751/p23.webp",
+[
+[
+0.03,
+0.725,
+0.975,
+0.856
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 23."
+]
+]
+},
+{
+"id": "VI",
+"v": [
+"Schangailli",
+"El Coraçon",
+"Koto-pacsi"
+],
+"ang": [
+"41 17 23.1",
+"74 6 24.5",
+"64 36 18.1"
+],
+"raw": 5.7,
+"obs": 5.7,
+"se": 2.224,
+"area": 436019876.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24, Triangle VI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p24.webp",
+"box": [
+0.03,
+0.222,
+0.975,
+0.3525
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"41 15 6 (equation -1\", heights +2 24 31.5, +2 24 17)",
+"74 7 50 (equation -2\", heights -2 42 10, +0 6 50)",
+"64 37 8 (equation -1\", heights -2 42 54, -0 19 34)"
+],
+"more": [
+[
+"Reduced angles, p. 25",
+"peru_la_condamine_1751/p25.webp",
+[
+[
+0.03,
+0.223,
+0.975,
+0.3545
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 25."
+]
+]
+},
+{
+"id": "VII",
+"v": [
+"El Coraçon",
+"Koto-pacsi",
+"Papa-ourcou"
+],
+"ang": [
+"21 17 28.5",
+"81 46 31.0",
+"76 56 1.8"
+],
+"raw": 1.3,
+"obs": 1.3,
+"se": 0.623,
+"area": 122167054.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24, Triangle VII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p24.webp",
+"box": [
+0.03,
+0.3465,
+0.975,
+0.477
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"21 22 12 (equation -1\", heights +0 6 50, -1 45 19)",
+"81 46 44 (equation -1\", heights -0 19 34, -5 5 50)",
+"76 51 7 (equation -1\", heights +1 31 58, +5 0 47)"
+],
+"more": [
+[
+"Reduced angles, p. 25",
+"peru_la_condamine_1751/p25.webp",
+[
+[
+0.03,
+0.3485,
+0.975,
+0.48
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 25."
+]
+]
+},
+{
+"id": "VIII",
+"v": [
+"El Coraçon",
+"Papa-ourcou",
+"Milin"
+],
+"ang": [
+"41 38 13.9",
+"94 6 6.4",
+"44 15 50.8"
+],
+"raw": 11.1,
+"obs": 11.1,
+"se": 1.656,
+"area": 324572050.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24, Triangle VIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p24.webp",
+"box": [
+0.03,
+0.471,
+0.975,
+0.6015
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"41 37 19 (equation -3\", heights -1 45 19, -1 24 35)",
+"94 6 26 (equation -3\", heights +1 31 58, -0 15 32)",
+"44 16 24 (equation -3\", heights +1 5 47, +0 3 27.5)"
+],
+"more": [
+[
+"Reduced angles, p. 25",
+"peru_la_condamine_1751/p25.webp",
+[
+[
+0.03,
+0.474,
+0.975,
+0.6055
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 25."
+]
+]
+},
+{
+"id": "8 bis",
+"v": [
+"El Coraçon",
+"Koto-pacsi",
+"Milin"
+],
+"ang": [
+"62 55 34.6",
+"75 18 1.6",
+"41 46 16.5"
+],
+"raw": -7.3,
+"obs": -7.3,
+"se": 2.184,
+"area": 428133104.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24, verification triangle after VIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p24.webp",
+"box": [
+0.03,
+0.5955,
+0.975,
+0.726
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"62 56 18 (equation +3\", heights +0 6 50, -1 24 35)",
+"75 17 50 (equation +3\", heights -0 19 34, -1 39 14)",
+"41 45 43 (equation +3\", heights +1 5 47, +1 23 35)"
+],
+"more": [
+[
+"Reduced angles, p. 25",
+"peru_la_condamine_1751/p25.webp",
+[
+[
+0.03,
+0.5995,
+0.975,
+0.731
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 25."
+]
+]
+},
+{
+"id": "IX",
+"v": [
+"Papa-ourcou",
+"Milin",
+"Ouangotassin"
+],
+"ang": [
+"60 30 50.9",
+"60 31 33.8",
+"58 57 37.3"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 1.398,
+"area": 273972879.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 24, Triangle IX",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p24.webp",
+"box": [
+0.03,
+0.72,
+0.975,
+0.8505
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"60 31 30 (equation +0\", heights -0 15 31, +1 1 38)",
+"60 31 54 (equation +0\", heights +0 3 28, +1 11 25)",
+"58 56 36 (equation +0\", heights -1 14 45, -1 23 45)"
+],
+"more": [
+[
+"Reduced angles, p. 25",
+"peru_la_condamine_1751/p25.webp",
+[
+[
+0.03,
+0.725,
+0.975,
+0.8565
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 25."
+]
+]
+},
+{
+"id": "X",
+"v": [
+"Milin",
+"Ouangotassin",
+"Tchoulapou"
+],
+"ang": [
+"52 18 25.2",
+"78 24 16.3",
+"49 17 17.5"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 1.668,
+"area": 326954375.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 26, Triangle X",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p26.webp",
+"box": [
+0.03,
+0.216,
+0.975,
+0.3465
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"52 18 25 (equation +1\", heights +1 11 25, +0 24 32)",
+"78 23 31 (equation +1\", heights -1 23 45, -0 40 45)",
+"49 18 1 (equation +1\", heights -0 40 40, +0 27 15)"
+],
+"more": [
+[
+"Reduced angles, p. 27",
+"peru_la_condamine_1751/p27.webp",
+[
+[
+0.03,
+0.223,
+0.975,
+0.3525
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 27."
+]
+]
+},
+{
+"id": "XI",
+"v": [
+"Ouangotassin",
+"Tchoulapou",
+"Hivicatsou"
+],
+"ang": [
+"34 46 29.3",
+"73 51 38.6",
+"71 21 39.3"
+],
+"raw": -12.8,
+"obs": -12.8,
+"se": 1.028,
+"area": 201467244.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 26, Triangle XI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p26.webp",
+"box": [
+0.03,
+0.3405,
+0.975,
+0.471
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"34 47 51 (equation +4\", heights -0 40 45, -2 15 5)",
+"73 54 8 (equation +5\", heights +0 27 15, -2 42 50)",
+"71 17 48 (equation +4\", heights +2 1 0, +2 34 50)"
+],
+"more": [
+[
+"Reduced angles, p. 27",
+"peru_la_condamine_1751/p27.webp",
+[
+[
+0.03,
+0.3465,
+0.975,
+0.476
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 27."
+]
+]
+},
+{
+"id": "XII",
+"v": [
+"Tchoulapou",
+"Hivicatsou",
+"Chitchitchoco"
+],
+"ang": [
+"75 57 21.5",
+"68 54 29.7",
+"35 8 8.5"
+],
+"raw": -0.3,
+"obs": -0.3,
+"se": 1.013,
+"area": 198545616.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 26, Triangle XII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p26.webp",
+"box": [
+0.03,
+0.465,
+0.975,
+0.5955
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"75 56 26 (equation +0\", heights -2 42 50, -0 39 53)",
+"68 53 20 (equation +0\", heights +2 34 50, +0 55 30)",
+"35 10 14 (equation +0\", heights +0 27 5, -1 9 19)"
+],
+"more": [
+[
+"Reduced angles, p. 27",
+"peru_la_condamine_1751/p27.webp",
+[
+[
+0.03,
+0.47,
+0.975,
+0.5995
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 27."
+]
+]
+},
+{
+"id": "XIII",
+"v": [
+"Hivicatsou",
+"Chitchitchoco",
+"Moulmoul"
+],
+"ang": [
+"34 29 35.8",
+"72 4 3.4",
+"73 26 25.3"
+],
+"raw": 4.5,
+"obs": 4.5,
+"se": 1.029,
+"area": 201630667.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 26, Triangle XIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p26.webp",
+"box": [
+0.03,
+0.5895,
+0.975,
+0.72
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"34 29 33 (equation -2\", heights +0 55 30, +1 42 30)",
+"72 6 5 (equation -2\", heights -1 9 19, +1 13 5)",
+"73 24 28 (equation -2\", heights -1 54 50, -1 20 30)"
+],
+"more": [
+[
+"Reduced angles, p. 27",
+"peru_la_condamine_1751/p27.webp",
+[
+[
+0.03,
+0.5935,
+0.975,
+0.723
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 27."
+]
+]
+},
+{
+"id": "XIV",
+"v": [
+"Chitchitchoco",
+"Moulmoul",
+"Ygoalata"
+],
+"ang": [
+"48 50 59.2",
+"54 13 16.3",
+"76 55 41.0"
+],
+"raw": -3.5,
+"obs": -3.5,
+"se": 0.401,
+"area": 78522714.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 26, Triangle XIV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p26.webp",
+"box": [
+0.03,
+0.714,
+0.975,
+0.8445
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "The minute figure of the height angle from Chitchitchoco to Ygoalata is worn on the scan. 3° 29′ 35″ agrees with the printed height difference and with the printed horizontal angle.",
+"printed": [
+"48 51 20 (equation +1\", heights +1 13 5, +3 29 35)",
+"54 19 20 (equation +1\", heights -1 20 30, +2 7 35)",
+"76 49 17 (equation +1\", heights -3 36 0, -2 12 58)"
+],
+"more": [
+[
+"Reduced angles, p. 27",
+"peru_la_condamine_1751/p27.webp",
+[
+[
+0.03,
+0.717,
+0.975,
+0.8465
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 27."
+]
+]
+},
+{
+"id": "XV",
+"v": [
+"Moulmoul",
+"Ygoalata",
+"Ilmal"
+],
+"ang": [
+"60 47 16.0",
+"91 25 54.8",
+"27 46 40.8"
+],
+"raw": -8.4,
+"obs": -8.4,
+"se": 0.715,
+"area": 140075442.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 28, Triangle XV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p28.webp",
+"box": [
+0.03,
+0.221,
+0.975,
+0.3515
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"60 49 35 (equation +3\", heights +2 7 35, -0 22 25)",
+"91 22 11 (equation +3\", heights -2 12 58, -1 33 56)",
+"27 48 5 (equation +3\", heights +0 10 9, +1 22 59)"
+],
+"more": [
+[
+"Reduced angles, p. 29",
+"peru_la_condamine_1751/p29.webp",
+[
+[
+0.03,
+0.223,
+0.975,
+0.352
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 29."
+]
+]
+},
+{
+"id": "15.1",
+"v": [
+"Moulmoul",
+"Ygoalata",
+"Nabouço"
+],
+"ang": [
+"69 48 30.2",
+"68 44 44.9",
+"41 26 44.7"
+],
+"raw": -0.2,
+"obs": -0.2,
+"se": 0.504,
+"area": 98872359.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 28, verification triangle 1 after XV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p28.webp",
+"box": [
+0.03,
+0.3455,
+0.975,
+0.476
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"69 54 40 (equation +0\", heights +2 7 35, -1 55 50)",
+"68 39 35 (equation +0\", heights -2 12 58, -3 27 5)",
+"41 25 45 (equation +0\", heights +1 47 40, +3 18 20)"
+],
+"more": [
+[
+"Reduced angles, p. 29",
+"peru_la_condamine_1751/p29.webp",
+[
+[
+0.03,
+0.346,
+0.975,
+0.475
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 29."
+]
+]
+},
+{
+"id": "15.2",
+"v": [
+"Ygoalata",
+"Nabouço",
+"Amoula"
+],
+"ang": [
+"77 59 32.1",
+"59 53 9.8",
+"42 7 12.2"
+],
+"raw": -5.9,
+"obs": -5.9,
+"se": 0.968,
+"area": 189768679.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 28, verification triangle 2 after XV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p28.webp",
+"box": [
+0.03,
+0.47,
+0.975,
+0.6005
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"77 52 47 (equation +2\", heights -3 27 5, -2 21 16)",
+"59 55 39 (equation +2\", heights +3 18 20, +0 12 40)",
+"42 11 28 (equation +2\", heights +2 10 20, -0 25 20)"
+],
+"more": [
+[
+"Reduced angles, p. 29",
+"peru_la_condamine_1751/p29.webp",
+[
+[
+0.03,
+0.469,
+0.975,
+0.598
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 29."
+]
+]
+},
+{
+"id": "15.3",
+"v": [
+"Ygoalata",
+"Amoula",
+"Ilmal"
+],
+"ang": [
+"55 18 15.8",
+"63 38 50.1",
+"61 2 55.1"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.075,
+"area": 210689078.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 28, verification triangle 3 after XV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p28.webp",
+"box": [
+0.03,
+0.5945,
+0.975,
+0.725
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"55 16 28 (equation +0\", heights -2 21 16, -1 33 56)",
+"63 38 22 (equation +0\", heights +2 10 20, +0 43 10)",
+"61 5 10 (equation +0\", heights +1 22 59, -0 53 11)"
+],
+"more": [
+[
+"Reduced angles, p. 29",
+"peru_la_condamine_1751/p29.webp",
+[
+[
+0.03,
+0.592,
+0.975,
+0.721
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 29."
+]
+]
+},
+{
+"id": "XVI",
+"v": [
+"Ygoalata",
+"Ilmal",
+"Dolomboc"
+],
+"ang": [
+"71 36 41.9",
+"67 20 30.0",
+"41 2 39.8"
+],
+"raw": -8.3,
+"obs": -8.3,
+"se": 1.785,
+"area": 349948637.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 28, Triangle XVI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p28.webp",
+"box": [
+0.03,
+0.719,
+0.975,
+0.8495
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"71 36 6 (equation +3\", heights -1 33 56, -0 38 3.5)",
+"67 20 20 (equation +3\", heights +1 22 59, +0 23 39)",
+"41 3 25 (equation +3\", heights +0 22 43, -0 39 54)"
+],
+"more": [
+[
+"Reduced angles, p. 29",
+"peru_la_condamine_1751/p29.webp",
+[
+[
+0.03,
+0.715,
+0.975,
+0.844
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 29."
+]
+]
+},
+{
+"id": "16 bis",
+"v": [
+"Ygoalata",
+"Nabouço",
+"Dolomboc"
+],
+"ang": [
+"94 17 50.9",
+"58 23 17.4",
+"27 18 55.9"
+],
+"raw": 4.2,
+"obs": 4.2,
+"se": 1.42,
+"area": 278426237.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 30, verification triangle 16",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p30.webp",
+"box": [
+0.03,
+0.216,
+0.975,
+0.347
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"94 15 4 (equation -2\", heights -3 27 5, -0 38 3.5)",
+"58 23 7 (equation -1\", heights +3 18 20, +0 59 10)",
+"27 21 53 (equation -1\", heights +0 22 43.5, -1 17 31.5)"
+],
+"more": [
+[
+"Reduced angles, p. 31",
+"peru_la_condamine_1751/p31.webp",
+[
+[
+0.03,
+0.218,
+0.975,
+0.3465
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 31."
+]
+]
+},
+{
+"id": "XVII",
+"v": [
+"Ilmal",
+"Dolomboc",
+"Zagroum"
+],
+"ang": [
+"63 39 8.2",
+"48 31 46.3",
+"67 49 10.7"
+],
+"raw": 5.2,
+"obs": 5.2,
+"se": 2.027,
+"area": 397369829.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 30, Triangle XVII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p30.webp",
+"box": [
+0.03,
+0.341,
+0.975,
+0.472
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"63 39 35 (equation -1\", heights +0 23 39, -0 38 46)",
+"48 31 31 (equation -1\", heights -0 39 54, -1 7 45)",
+"67 48 57 (equation -1\", heights +0 26 27, +0 51 23)"
+],
+"more": [
+[
+"Reduced angles, p. 31",
+"peru_la_condamine_1751/p31.webp",
+[
+[
+0.03,
+0.3405,
+0.975,
+0.469
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 31."
+]
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Dolomboc",
+"Zagroum",
+"Lalangouço"
+],
+"ang": [
+"47 26 40.4",
+"52 1 28.7",
+"80 31 42.5"
+],
+"raw": -8.4,
+"obs": -8.4,
+"se": 1.541,
+"area": 302129256.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 30, Triangle XVIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p30.webp",
+"box": [
+0.03,
+0.466,
+0.975,
+0.597
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"47 28 12 (equation +3\", heights -1 7 45, +0 29 45)",
+"52 1 5 (equation +3\", heights +0 51 23, +1 52 36)",
+"80 30 34 (equation +3\", heights -0 42 35, -2 4 20)"
+],
+"more": [
+[
+"Reduced angles, p. 31",
+"peru_la_condamine_1751/p31.webp",
+[
+[
+0.03,
+0.463,
+0.975,
+0.5915
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 31."
+]
+]
+},
+{
+"id": "XIX",
+"v": [
+"Zagroum",
+"Lalangouço",
+"Senegoalap"
+],
+"ang": [
+"71 3 39.0",
+"47 45 34.7",
+"61 10 50.6"
+],
+"raw": 4.3,
+"obs": 4.3,
+"se": 1.167,
+"area": 228769074.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 30, Triangle XIX",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p30.webp",
+"box": [
+0.03,
+0.591,
+0.975,
+0.722
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"71 1 0 (equation -2\", heights +1 52 36, +1 53 19)",
+"47 46 35 (equation -2\", heights -2 4 20, -0 22 35)",
+"61 12 31 (equation -2\", heights -2 3 51, +0 10 39)"
+],
+"more": [
+[
+"Reduced angles, p. 31",
+"peru_la_condamine_1751/p31.webp",
+[
+[
+0.03,
+0.5855,
+0.975,
+0.714
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 31."
+]
+]
+},
+{
+"id": "XX",
+"v": [
+"Lalangouço",
+"Senegoalap",
+"Choujaï"
+],
+"ang": [
+"66 28 41.1",
+"55 40 15.7",
+"57 50 53.8"
+],
+"raw": -9.4,
+"obs": -9.4,
+"se": 1.522,
+"area": 298358742.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 30, Triangle XX",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p30.webp",
+"box": [
+0.03,
+0.716,
+0.975,
+0.847
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"66 28 33 (equation +3\", heights -0 22 35, -1 20 5)",
+"55 40 50 (equation +3\", heights +0 10 39, -0 58 31)",
+"57 50 28 (equation +3\", heights +1 7 50, +0 44 7)"
+],
+"more": [
+[
+"Reduced angles, p. 31",
+"peru_la_condamine_1751/p31.webp",
+[
+[
+0.03,
+0.708,
+0.975,
+0.8365
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 31."
+]
+]
+},
+{
+"id": "XXI",
+"v": [
+"Senegoalap",
+"Choujaï",
+"Sacha-tian-loma"
+],
+"ang": [
+"78 5 49.7",
+"45 21 43.7",
+"56 32 37.0"
+],
+"raw": 10.4,
+"obs": 10.4,
+"se": 1.666,
+"area": 326526838.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 32, Triangle XXI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p32.webp",
+"box": [
+0.03,
+0.214,
+0.975,
+0.344
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"78 6 0 (equation -3\", heights -0 58 31, +0 3 49)",
+"45 21 30 (equation -3\", heights +0 44 7, +0 42 35)",
+"56 32 39 (equation -3\", heights -0 15 36, -0 58 30)"
+],
+"more": [
+[
+"Reduced angles, p. 33",
+"peru_la_condamine_1751/p33.webp",
+[
+[
+0.03,
+0.239,
+0.975,
+0.369
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 33."
+]
+]
+},
+{
+"id": "XXII",
+"v": [
+"Choujaï",
+"Sacha-tian-loma",
+"Sinaçaouan"
+],
+"ang": [
+"50 53 23.1",
+"51 54 28.4",
+"77 12 20.9"
+],
+"raw": 12.4,
+"obs": 12.4,
+"se": 1.719,
+"area": 337029224.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 32, Triangle XXII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p32.webp",
+"box": [
+0.03,
+0.338,
+0.975,
+0.468
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"50 53 7 (equation -3\", heights +0 42 35, +1 29 12)",
+"51 55 31 (equation -3\", heights -0 58 30, +0 26 31)",
+"77 11 31 (equation -3\", heights -1 42 30, -0 40 20)"
+],
+"more": [
+[
+"Reduced angles, p. 33",
+"peru_la_condamine_1751/p33.webp",
+[
+[
+0.03,
+0.363,
+0.975,
+0.493
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 33."
+]
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Sacha-tian-loma",
+"Sinaçaouan",
+"Quinoa-loma"
+],
+"ang": [
+"56 58 58.7",
+"50 38 57.0",
+"72 22 9.3"
+],
+"raw": 5.0,
+"obs": 5.0,
+"se": 1.183,
+"area": 231826156.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 32, Triangle XXIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p32.webp",
+"box": [
+0.03,
+0.462,
+0.975,
+0.592
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"56 59 55 (equation -1\", heights +0 26 31, -0 58 59)",
+"50 38 46 (equation -1\", heights -0 40 20, -1 33 12)",
+"72 21 22 (equation -1\", heights +0 48 32.5, +1 21 4.5)"
+],
+"more": [
+[
+"Reduced angles, p. 33",
+"peru_la_condamine_1751/p33.webp",
+[
+[
+0.03,
+0.487,
+0.975,
+0.617
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 33."
+]
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Sinaçaouan",
+"Quinoa-loma",
+"Boueran"
+],
+"ang": [
+"86 42 0.3",
+"48 52 8.2",
+"44 25 52.4"
+],
+"raw": 0.9,
+"obs": 0.9,
+"se": 1.445,
+"area": 283330414.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 32, Triangle XXIV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p32.webp",
+"box": [
+0.03,
+0.586,
+0.975,
+0.716
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"86 39 22 (equation +0\", heights -1 33 12, -1 43 10)",
+"48 53 41 (equation +0\", heights +1 21 4.5, -0 20 57.5)",
+"44 26 57 (equation +0\", heights +1 30 53.5, +0 4 0.5)"
+],
+"more": [
+[
+"Reduced angles, p. 33",
+"peru_la_condamine_1751/p33.webp",
+[
+[
+0.03,
+0.611,
+0.975,
+0.741
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 33."
+]
+]
+},
+{
+"id": "XXV",
+"v": [
+"Quinoa-loma",
+"Boueran",
+"Yassouai"
+],
+"ang": [
+"47 25 2.7",
+"47 11 54.3",
+"85 23 10.6"
+],
+"raw": 7.6,
+"obs": 7.6,
+"se": 1.483,
+"area": 290745280.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 32, Triangle XXV",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p32.webp",
+"box": [
+0.03,
+0.71,
+0.975,
+0.84
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"47 25 1 (equation -1\", heights -0 20 57.5, -0 48 27.5)",
+"47 12 6 (equation -2\", heights +0 4 0.5, -0 32 27.5)",
+"85 22 58 (equation -2\", heights +0 37 24, +0 21 9)"
+],
+"more": [
+[
+"Reduced angles, p. 33",
+"peru_la_condamine_1751/p33.webp",
+[
+[
+0.03,
+0.735,
+0.975,
+0.865
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 33."
+]
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Boueran",
+"Yassouai",
+"Cahouapata"
+],
+"ang": [
+"85 7 20.5",
+"32 55 13.5",
+"61 57 21.9"
+],
+"raw": -4.1,
+"obs": -4.1,
+"se": 0.916,
+"area": 179600386.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 34, Triangle XXVI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p34.webp",
+"box": [
+0.03,
+0.231,
+0.975,
+0.361
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"85 6 43 (equation +2\", heights -0 32 27.5, -1 14 38)",
+"32 55 40 (equation +2\", heights +0 21 9, -0 21 13)",
+"61 57 31 (equation +2\", heights +1 6 55, +0 9 8)"
+],
+"more": [
+[
+"Reduced angles, p. 35",
+"peru_la_condamine_1751/p35.webp",
+[
+[
+0.03,
+0.228,
+0.975,
+0.3585
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 35."
+]
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Yassouai",
+"Cahouapata",
+"Borma"
+],
+"ang": [
+"49 20 45.5",
+"77 42 0.3",
+"52 57 7.7"
+],
+"raw": -6.5,
+"obs": -6.5,
+"se": 1.768,
+"area": 346472424.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 34, Triangle XXVII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p34.webp",
+"box": [
+0.03,
+0.355,
+0.975,
+0.485
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"49 20 47 (equation +2\", heights -0 21 13, -1 1 6)",
+"77 42 17 (equation +2\", heights +0 9 8, -0 59 40)",
+"52 56 49 (equation +3\", heights +0 45 30, +0 47 27)"
+],
+"more": [
+[
+"Reduced angles, p. 35",
+"peru_la_condamine_1751/p35.webp",
+[
+[
+0.03,
+0.3525,
+0.975,
+0.483
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 35."
+]
+]
+},
+{
+"id": "XXVIII",
+"v": [
+"Cahouapata",
+"Borma",
+"Pougin"
+],
+"ang": [
+"34 9 5.5",
+"91 44 14.4",
+"54 6 39.5"
+],
+"raw": -0.6,
+"obs": -0.6,
+"se": 1.191,
+"area": 233458064.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 34, Triangle XXVIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p34.webp",
+"box": [
+0.03,
+0.479,
+0.975,
+0.609
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"34 8 45 (equation +0\", heights -0 59 40, -1 18 54)",
+"91 44 57 (equation +0\", heights +0 47 27, -0 53 3)",
+"54 6 17 (equation +1\", heights +1 2 30, +0 44 15)"
+],
+"more": [
+[
+"Reduced angles, p. 35",
+"peru_la_condamine_1751/p35.webp",
+[
+[
+0.03,
+0.477,
+0.975,
+0.6075
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 35."
+]
+]
+},
+{
+"id": "XXIX",
+"v": [
+"Borma",
+"Pougin",
+"Pillatchiquir"
+],
+"ang": [
+"37 46 1.9",
+"83 55 3.1",
+"58 18 49.9"
+],
+"raw": -5.1,
+"obs": -5.1,
+"se": 0.591,
+"area": 115830486.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 34, Triangle XXIX",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p34.webp",
+"box": [
+0.03,
+0.603,
+0.975,
+0.733
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"37 47 33 (equation +1\", heights -0 53 3, +0 31 47)",
+"83 53 43 (equation +2\", heights +0 44 15, +2 3 47)",
+"58 18 39 (equation +2\", heights -0 41 50, -2 10 20)"
+],
+"more": [
+[
+"Reduced angles, p. 35",
+"peru_la_condamine_1751/p35.webp",
+[
+[
+0.03,
+0.6015,
+0.975,
+0.732
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 35."
+]
+]
+},
+{
+"id": "XXX",
+"v": [
+"Pougin",
+"Pillatchiquir",
+"Ailpa-roupachca"
+],
+"ang": [
+"38 4 43.5",
+"54 32 26.1",
+"87 22 46.6"
+],
+"raw": -3.8,
+"obs": -3.8,
+"se": 0.215,
+"area": 42161954.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 34, Triangle XXX",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p34.webp",
+"box": [
+0.03,
+0.727,
+0.975,
+0.857
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"38 4 36 (equation +2\", heights +2 3 47, +1 3 48)",
+"54 30 6 (equation +1\", heights -2 10 20, -2 0 4)",
+"87 25 14 (equation +1\", heights -1 9 10, +1 56 0)"
+],
+"more": [
+[
+"Reduced angles, p. 35",
+"peru_la_condamine_1751/p35.webp",
+[
+[
+0.03,
+0.726,
+0.975,
+0.8565
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 35."
+]
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Pougin",
+"Ailpa-roupachca",
+"Chinan"
+],
+"ang": [
+"16 25 0.7",
+"72 51 0.7",
+"90 43 59.2"
+],
+"raw": 0.6,
+"obs": 0.6,
+"se": 0.077,
+"area": 15055071.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 36, Triangle XXXI",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p36.webp",
+"box": [
+0.03,
+0.225,
+0.975,
+0.355
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"16 31 31 (equation +0\", heights +1 3 48, -0 50 0)",
+"72 49 55 (equation +0\", heights -1 9 10, -6 34 40)",
+"90 38 34 (equation +0\", heights +0 44 56, +6 33 11)"
+],
+"more": [
+[
+"Reduced angles, p. 37",
+"peru_la_condamine_1751/p37.webp",
+[
+[
+0.03,
+0.21,
+0.975,
+0.34
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 37."
+]
+]
+},
+{
+"id": "XXXII",
+"v": [
+"Pougin",
+"Ouaoua-tarqui",
+"Chinan"
+],
+"ang": [
+"95 15 13.5",
+"78 32 18.7",
+"6 12 31.7"
+],
+"raw": 3.9,
+"obs": 3.9,
+"se": 0.029,
+"area": 5593584.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 36, Triangle XXXII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p36.webp",
+"box": [
+0.03,
+0.349,
+0.975,
+0.479
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"94 58 37 (equation +0\", heights -11 36 50, -0 50 0)",
+"78 40 54 (equation +0\", heights +11 36 15, +0 27 40)",
+"6 20 29 (equation +0\", heights +0 44 56, -0 32 30)"
+],
+"more": [
+[
+"Reduced angles, p. 37",
+"peru_la_condamine_1751/p37.webp",
+[
+[
+0.03,
+0.334,
+0.975,
+0.464
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 37."
+]
+]
+},
+{
+"id": "31 bis",
+"v": [
+"Pougin",
+"Ailpa-roupachca",
+"Ouaoua-tarqui"
+],
+"ang": [
+"78 49 2.0",
+"6 1 51.1",
+"95 9 13.6"
+],
+"raw": 6.7,
+"obs": 6.7,
+"se": 0.029,
+"area": 5766837.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 36, verification triangle 31",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p36.webp",
+"box": [
+0.03,
+0.473,
+0.975,
+0.603
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "The horizontal angles printed at Pougin and Ailpa-roupachca differ from this reduction by 2′. Their sum is the same.",
+"printed": [
+"79 16 8 (equation -2\", heights +1 3 48, -11 36 50)",
+"6 9 41 (equation -2\", heights -1 9 10, -2 25 44)",
+"94 34 17 (equation -2\", heights +11 36 15, +2 20 30)"
+],
+"more": [
+[
+"Reduced angles, p. 37",
+"peru_la_condamine_1751/p37.webp",
+[
+[
+0.03,
+0.458,
+0.975,
+0.588
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 37."
+]
+]
+},
+{
+"id": "32 bis",
+"v": [
+"Ailpa-roupachca",
+"Ouaoua-tarqui",
+"Chinan"
+],
+"ang": [
+"78 53 6.8",
+"16 35 59.3",
+"84 30 54.2"
+],
+"raw": 0.3,
+"obs": 0.3,
+"se": 0.078,
+"area": 15228323.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 36, verification triangle 32",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p36.webp",
+"box": [
+0.03,
+0.597,
+0.975,
+0.727
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "The horizontal angles printed in column VIII differ from this reduction by up to 2′. Their sum is the same.",
+"printed": [
+"78 41 9 (equation +1\", heights -2 25 44, -6 34 40)",
+"16 42 1 (equation +0\", heights +2 20 30, +0 27 40)",
+"84 36 48 (equation +1\", heights +6 33 11, -0 32 30)"
+],
+"more": [
+[
+"Reduced angles, p. 37",
+"peru_la_condamine_1751/p37.webp",
+[
+[
+0.03,
+0.582,
+0.975,
+0.712
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 37."
+]
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Cotchesqui",
+"Tanlagoa",
+"Oyambaro"
+],
+"ang": [
+"83 23 57.1",
+"62 39 21.1",
+"33 56 53.7"
+],
+"raw": 11.9,
+"obs": 11.9,
+"se": 1.186,
+"area": 232508959.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 36, Triangle XXXIII",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p36.webp",
+"box": [
+0.03,
+0.721,
+0.975,
+0.851
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"83 25 15 (equation -3\", heights +1 34 21.5, -0 40 33.5)",
+"62 37 39 (equation -4\", heights -1 42 50, -1 33 48)",
+"33 57 16 (equation -3\", heights +0 27 34, +1 18 39)"
+],
+"more": [
+[
+"Reduced angles, p. 37",
+"peru_la_condamine_1751/p37.webp",
+[
+[
+0.03,
+0.706,
+0.975,
+0.836
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 37."
+]
+]
+},
+{
+"id": "Q1",
+"v": [
+"Pamba-marca",
+"Tanlagoa",
+"Goapoulo"
+],
+"ang": [
+"47 3 47.8",
+"65 37 40.0",
+"67 18 21.4"
+],
+"raw": -10.8,
+"obs": -10.8,
+"se": 1.805,
+"area": 353825480.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 38, Quito triangle 1",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p38.webp",
+"box": [
+0.03,
+0.232,
+0.975,
+0.3645
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"47 2 38 (equation +6\", heights -1 26 20, -2 10 17)",
+"65 39 37 (equation +5\", heights +1 11 13, -1 0 30)",
+"67 17 33 (equation +1\", heights +1 55 42.5, +0 48 20.5)"
+],
+"more": [
+[
+"Reduced angles, p. 39",
+"peru_la_condamine_1751/p39.webp",
+[
+[
+0.03,
+0.23,
+0.975,
+0.363
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 39."
+]
+]
+},
+{
+"id": "Q2",
+"v": [
+"Pamba-marca",
+"Goapoulo",
+"Goamani"
+],
+"ang": [
+"47 55 49.2",
+"72 12 3.9",
+"59 52 9.7"
+],
+"raw": 2.8,
+"obs": 2.8,
+"se": 1.989,
+"area": 389948688.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 38, Quito triangle 2",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p38.webp",
+"box": [
+0.03,
+0.3585,
+0.975,
+0.491
+],
+"src": "H",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"47 57 21 (equation +0\", heights -2 10 17, -0 14 12)",
+"72 8 54 (equation +0\", heights +1 55 42.5, +2 9 22)",
+"59 53 45 (equation +0\", heights -0 2 40, -2 22 36)"
+],
+"more": [
+[
+"Reduced angles, p. 39",
+"peru_la_condamine_1751/p39.webp",
+[
+[
+0.03,
+0.357,
+0.975,
+0.49
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 39."
+]
+]
+},
+{
+"id": "Q3",
+"v": [
+"Pamba-marca",
+"Goamani",
+"Quito"
+],
+"ang": [
+"46 39 40.4",
+"72 39 11.8",
+"60 41 9.2 (concluded, not observed)"
+],
+"raw": null,
+"obs": null,
+"se": 2.349,
+"area": 460433381.2,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 38, Quito triangle 3",
+"apa": "La Condamine, C.-M. de. (1751). Mesure des trois premiers degrés du méridien dans l’hémisphère austral. Imprimerie Royale, Paris.",
+"img": "peru_la_condamine_1751/p38.webp",
+"box": [
+0.03,
+0.485,
+0.975,
+0.6175
+],
+"src": "",
+"how": "Observed angle (column III) reduced to the horizon of its own station with the observed height angles (column VI). The equation in column IV is not applied.",
+"pc": null,
+"note": "",
+"printed": [
+"46 41 1 (equation +0\", heights -0 14 12, -2 0 48)",
+"72 40 4 (equation +0\", heights -0 2 40, -2 27 37)",
+"60 38 55 (equation +0\", heights +1 41 52, +2 13 47)"
+],
+"more": [
+[
+"Reduced angles, p. 39",
+"peru_la_condamine_1751/p39.webp",
+[
+[
+0.03,
+0.484,
+0.975,
+0.617
+]
+],
+"Marked: the horizontal angles (column VIII) and the horizontal sides in toises (column IX). The book makes the three angles add up to 180 degrees before it computes the sides.",
+"p. 39."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Carabourou",
+"lat": -0.09713,
+"lon": -78.36593
+},
+{
+"name": "Oyambaro",
+"lat": -0.2014,
+"lon": -78.32942
+},
+{
+"name": "Pamba-marca",
+"lat": -0.07768,
+"lon": -78.20992
+},
+{
+"name": "Tanlagoa",
+"lat": 0.03751,
+"lon": -78.46665
+},
+{
+"name": "Pitchincha",
+"lat": -0.16776,
+"lon": -78.55445
+},
+{
+"name": "Schangailli",
+"lat": -0.33689,
+"lon": -78.39512
+},
+{
+"name": "El Coraçon",
+"lat": -0.52674,
+"lon": -78.64932
+},
+{
+"name": "Koto-pacsi",
+"lat": -0.66854,
+"lon": -78.46599
+},
+{
+"name": "Papa-ourcou",
+"lat": -0.72906,
+"lon": -78.52773
+},
+{
+"name": "Milin",
+"lat": -0.85905,
+"lon": -78.71028
+},
+{
+"name": "Ouangotassin",
+"lat": -0.95661,
+"lon": -78.50481
+},
+{
+"name": "Tchoulapou",
+"lat": -1.14765,
+"lon": -78.64705
+},
+{
+"name": "Hivicatsou",
+"lat": -1.19848,
+"lon": -78.51351
+},
+{
+"name": "Chitchitchoco",
+"lat": -1.37904,
+"lon": -78.67392
+},
+{
+"name": "Moulmoul",
+"lat": -1.43696,
+"lon": -78.5439
+},
+{
+"name": "Ygoalata",
+"lat": -1.49286,
+"lon": -78.63875
+},
+{
+"name": "Ilmal",
+"lat": -1.6742,
+"lon": -78.5392
+},
+{
+"name": "Nabouço",
+"lat": -1.59028,
+"lon": -78.5166
+},
+{
+"name": "Amoula",
+"lat": -1.67409,
+"lon": -78.7281
+},
+{
+"name": "Dolomboc",
+"lat": -1.70685,
+"lon": -78.83493
+},
+{
+"name": "Zagroum",
+"lat": -1.90173,
+"lon": -78.62188
+},
+{
+"name": "Lalangouço",
+"lat": -1.9384,
+"lon": -78.8338
+},
+{
+"name": "Senegoalap",
+"lat": -2.08223,
+"lon": -78.65088
+},
+{
+"name": "Choujaï",
+"lat": -2.15901,
+"lon": -78.89045
+},
+{
+"name": "Sacha-tian-loma",
+"lat": -2.2969,
+"lon": -78.62934
+},
+{
+"name": "Sinaçaouan",
+"lat": -2.39373,
+"lon": -78.84335
+},
+{
+"name": "Quinoa-loma",
+"lat": -2.4862,
+"lon": -78.65849
+},
+{
+"name": "Boueran",
+"lat": -2.59923,
+"lon": -78.93066
+},
+{
+"name": "Yassouai",
+"lat": -2.6909,
+"lon": -78.73316
+},
+{
+"name": "Cahouapata",
+"lat": -2.72594,
+"lon": -78.97625
+},
+{
+"name": "Borma",
+"lat": -2.94594,
+"lon": -78.89471
+},
+{
+"name": "Pougin",
+"lat": -3.00739,
+"lon": -79.04451
+},
+{
+"name": "Pillatchiquir",
+"lat": -3.11052,
+"lon": -78.98938
+},
+{
+"name": "Ailpa-roupachca",
+"lat": -3.10148,
+"lon": -79.0607
+},
+{
+"name": "Chinan",
+"lat": -3.08924,
+"lon": -79.08462
+},
+{
+"name": "Ouaoua-tarqui",
+"lat": -3.01099,
+"lon": -79.03516
+},
+{
+"name": "Cotchesqui",
+"lat": 0.0448,
+"lon": -78.31271
+},
+{
+"name": "Goapoulo",
+"lat": -0.18704,
+"lon": -78.46529
+},
+{
+"name": "Goamani",
+"lat": -0.36844,
+"lon": -78.30951
+},
+{
+"name": "Quito",
+"lat": -0.2163,
+"lon": -78.5147
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Pamba-marca",
+"Carabourou",
+"Oyambaro"
+],
+"angles_printed": [
+"38 36 14 (equation -3\", heights -5 41 20, -4 30 27)",
+"77 35 40 (equation -4\", heights +5 33 6, +1 6 19)",
+"63 48 16 (equation -3\", heights +4 20 29, -1 11 53)"
+],
+"sum_minus_180_printed": 10.0,
+"corrections_printed": [
+-3.0,
+-4.0,
+-3.0
+],
+"sides_m": {
+"Carabourou-Oyambaro": 12225.64,
+"Oyambaro-Pamba-marca": 19081.59,
+"Pamba-marca-Carabourou": 17499.19
+},
+"page": "p. 22"
+},
+{
+"no": "II",
+"vertices": [
+"Pamba-marca",
+"Oyambaro",
+"Tanlagoa"
+],
+"angles_printed": [
+"69 46 37 (equation +0\", heights -4 30 27, -1 26 20)",
+"74 10 58 (equation +0\", heights +4 20 29, +1 18 39)",
+"36 2 25 (equation +0\", heights +1 11 13, -1 33 48)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Oyambaro-Tanlagoa": 30516.61,
+"Tanlagoa-Pamba-marca": 31288.43,
+"Pamba-marca-Oyambaro": 19081.59
+},
+"page": "p. 22"
+},
+{
+"no": "III",
+"vertices": [
+"Pamba-marca",
+"Tanlagoa",
+"Pitchincha"
+],
+"angles_printed": [
+"38 36 34 (equation -2\", heights -1 26 20, +0 9 53)",
+"89 14 10 (equation -2\", heights +1 11 13, +2 2 56)",
+"52 9 22 (equation -2\", heights -0 28 36, -2 16 8)"
+],
+"sum_minus_180_printed": 6.0,
+"corrections_printed": [
+-2.0,
+-2.0,
+-2.0
+],
+"sides_m": {
+"Tanlagoa-Pitchincha": 24712.23,
+"Pitchincha-Pamba-marca": 39625.27,
+"Pamba-marca-Tanlagoa": 31288.43
+},
+"page": "p. 22"
+},
+{
+"no": "IV",
+"vertices": [
+"Pamba-marca",
+"Pitchincha",
+"Schangailli"
+],
+"angles_printed": [
+"39 47 3 (equation +0\", heights +0 9 53, -2 21 47)",
+"61 6 24 (equation +0\", heights -0 28 36, -3 38 56)",
+"79 6 33 (equation +0\", heights +2 4 55.5, +3 25 47)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Pitchincha-Schangailli": 25774.94,
+"Schangailli-Pamba-marca": 35306.86,
+"Pamba-marca-Pitchincha": 39625.27
+},
+"page": "p. 22"
+},
+{
+"no": "V",
+"vertices": [
+"Pitchincha",
+"Schangailli",
+"El Coraçon"
+],
+"angles_printed": [
+"58 26 10 (equation -4\", heights -3 38 56, -0 11 56)",
+"82 57 50 (equation -4\", heights +3 25 47, +2 24 31.5)",
+"38 36 12 (equation -4\", heights -0 7 59, -2 42 10)"
+],
+"sum_minus_180_printed": 12.0,
+"corrections_printed": [
+-4.0,
+-4.0,
+-4.0
+],
+"sides_m": {
+"Schangailli-El Coraçon": 35232.26,
+"El Coraçon-Pitchincha": 41074.74,
+"Pitchincha-Schangailli": 25774.94
+},
+"page": "p. 22"
+},
+{
+"no": "VI",
+"vertices": [
+"Schangailli",
+"El Coraçon",
+"Koto-pacsi"
+],
+"angles_printed": [
+"41 15 6 (equation -1\", heights +2 24 31.5, +2 24 17)",
+"74 7 50 (equation -2\", heights -2 42 10, +0 6 50)",
+"64 37 8 (equation -1\", heights -2 42 54, -0 19 34)"
+],
+"sum_minus_180_printed": 4.0,
+"corrections_printed": [
+-1.0,
+-2.0,
+-1.0
+],
+"sides_m": {
+"El Coraçon-Koto-pacsi": 25734.97,
+"Koto-pacsi-Schangailli": 37509.96,
+"Schangailli-El Coraçon": 35232.26
+},
+"page": "p. 24"
+},
+{
+"no": "VII",
+"vertices": [
+"El Coraçon",
+"Koto-pacsi",
+"Papa-ourcou"
+],
+"angles_printed": [
+"21 22 12 (equation -1\", heights +0 6 50, -1 45 19)",
+"81 46 44 (equation -1\", heights -0 19 34, -5 5 50)",
+"76 51 7 (equation -1\", heights +1 31 58, +5 0 47)"
+],
+"sum_minus_180_printed": 3.0,
+"corrections_printed": [
+-1.0,
+-1.0,
+-1.0
+],
+"sides_m": {
+"Koto-pacsi-Papa-ourcou": 9592.91,
+"Papa-ourcou-El Coraçon": 26147.26,
+"El Coraçon-Koto-pacsi": 25734.97
+},
+"page": "p. 24"
+},
+{
+"no": "VIII",
+"vertices": [
+"El Coraçon",
+"Papa-ourcou",
+"Milin"
+],
+"angles_printed": [
+"41 37 19 (equation -3\", heights -1 45 19, -1 24 35)",
+"94 6 26 (equation -3\", heights +1 31 58, -0 15 32)",
+"44 16 24 (equation -3\", heights +1 5 47, +0 3 27.5)"
+],
+"sum_minus_180_printed": 9.0,
+"corrections_printed": [
+-3.0,
+-3.0,
+-3.0
+],
+"sides_m": {
+"Papa-ourcou-Milin": 24890.18,
+"Milin-El Coraçon": 37366.68,
+"El Coraçon-Papa-ourcou": 26147.26
+},
+"page": "p. 24"
+},
+{
+"no": "8 bis",
+"vertices": [
+"El Coraçon",
+"Koto-pacsi",
+"Milin"
+],
+"angles_printed": [
+"62 56 18 (equation +3\", heights +0 6 50, -1 24 35)",
+"75 17 50 (equation +3\", heights -0 19 34, -1 39 14)",
+"41 45 43 (equation +3\", heights +1 5 47, +1 23 35)"
+],
+"sum_minus_180_printed": -9.0,
+"corrections_printed": [
+3.0,
+3.0,
+3.0
+],
+"sides_m": {
+"Koto-pacsi-Milin": 34398.38,
+"Milin-El Coraçon": 37366.68,
+"El Coraçon-Koto-pacsi": 25734.97
+},
+"page": "p. 24"
+},
+{
+"no": "IX",
+"vertices": [
+"Papa-ourcou",
+"Milin",
+"Ouangotassin"
+],
+"angles_printed": [
+"60 31 30 (equation +0\", heights -0 15 31, +1 1 38)",
+"60 31 54 (equation +0\", heights +0 3 28, +1 11 25)",
+"58 56 36 (equation +0\", heights -1 14 45, -1 23 45)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Milin-Ouangotassin": 25287.19,
+"Ouangotassin-Papa-ourcou": 25290.27,
+"Papa-ourcou-Milin": 24890.18
+},
+"page": "p. 24"
+},
+{
+"no": "X",
+"vertices": [
+"Milin",
+"Ouangotassin",
+"Tchoulapou"
+],
+"angles_printed": [
+"52 18 25 (equation +1\", heights +1 11 25, +0 24 32)",
+"78 23 31 (equation +1\", heights -1 23 45, -0 40 45)",
+"49 18 1 (equation +1\", heights -0 40 40, +0 27 15)"
+],
+"sum_minus_180_printed": -3.0,
+"corrections_printed": [
+1.0,
+1.0,
+1.0
+],
+"sides_m": {
+"Ouangotassin-Tchoulapou": 26398.05,
+"Tchoulapou-Milin": 32679.48,
+"Milin-Ouangotassin": 25287.19
+},
+"page": "p. 26"
+},
+{
+"no": "XI",
+"vertices": [
+"Ouangotassin",
+"Tchoulapou",
+"Hivicatsou"
+],
+"angles_printed": [
+"34 47 51 (equation +4\", heights -0 40 45, -2 15 5)",
+"73 54 8 (equation +5\", heights +0 27 15, -2 42 50)",
+"71 17 48 (equation +4\", heights +2 1 0, +2 34 50)"
+],
+"sum_minus_180_printed": -13.0,
+"corrections_printed": [
+4.0,
+5.0,
+4.0
+],
+"sides_m": {
+"Tchoulapou-Hivicatsou": 15889.92,
+"Hivicatsou-Ouangotassin": 26761.33,
+"Ouangotassin-Tchoulapou": 26398.05
+},
+"page": "p. 26"
+},
+{
+"no": "XII",
+"vertices": [
+"Tchoulapou",
+"Hivicatsou",
+"Chitchitchoco"
+],
+"angles_printed": [
+"75 56 26 (equation +0\", heights -2 42 50, -0 39 53)",
+"68 53 20 (equation +0\", heights +2 34 50, +0 55 30)",
+"35 10 14 (equation +0\", heights +0 27 5, -1 9 19)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Hivicatsou-Chitchitchoco": 26784.53,
+"Chitchitchoco-Tchoulapou": 25760.13,
+"Tchoulapou-Hivicatsou": 15889.92
+},
+"page": "p. 26"
+},
+{
+"no": "XIII",
+"vertices": [
+"Hivicatsou",
+"Chitchitchoco",
+"Moulmoul"
+],
+"angles_printed": [
+"34 29 33 (equation -2\", heights +0 55 30, +1 42 30)",
+"72 6 5 (equation -2\", heights -1 9 19, +1 13 5)",
+"73 24 28 (equation -2\", heights -1 54 50, -1 20 30)"
+],
+"sum_minus_180_printed": 6.0,
+"corrections_printed": [
+-2.0,
+-2.0,
+-2.0
+],
+"sides_m": {
+"Chitchitchoco-Moulmoul": 15824.52,
+"Moulmoul-Hivicatsou": 26586.09,
+"Hivicatsou-Chitchitchoco": 26784.53
+},
+"page": "p. 26"
+},
+{
+"no": "XIV",
+"vertices": [
+"Chitchitchoco",
+"Moulmoul",
+"Ygoalata"
+],
+"angles_printed": [
+"48 51 20 (equation +1\", heights +1 13 5, +3 29 35)",
+"54 19 20 (equation +1\", heights -1 20 30, +2 7 35)",
+"76 49 17 (equation +1\", heights -3 36 0, -2 12 58)"
+],
+"sum_minus_180_printed": -3.0,
+"corrections_printed": [
+1.0,
+1.0,
+1.0
+],
+"sides_m": {
+"Moulmoul-Ygoalata": 12232.68,
+"Ygoalata-Chitchitchoco": 13179.7,
+"Chitchitchoco-Moulmoul": 15824.52
+},
+"page": "p. 26"
+},
+{
+"no": "XV",
+"vertices": [
+"Moulmoul",
+"Ygoalata",
+"Ilmal"
+],
+"angles_printed": [
+"60 49 35 (equation +3\", heights +2 7 35, -0 22 25)",
+"91 22 11 (equation +3\", heights -2 12 58, -1 33 56)",
+"27 48 5 (equation +3\", heights +0 10 9, +1 22 59)"
+],
+"sum_minus_180_printed": -9.0,
+"corrections_printed": [
+3.0,
+3.0,
+3.0
+],
+"sides_m": {
+"Ygoalata-Ilmal": 22909.0,
+"Ilmal-Moulmoul": 26238.76,
+"Moulmoul-Ygoalata": 12232.68
+},
+"page": "p. 28"
+},
+{
+"no": "15.1",
+"vertices": [
+"Moulmoul",
+"Ygoalata",
+"Nabouço"
+],
+"angles_printed": [
+"69 54 40 (equation +0\", heights +2 7 35, -1 55 50)",
+"68 39 35 (equation +0\", heights -2 12 58, -3 27 5)",
+"41 25 45 (equation +0\", heights +1 47 40, +3 18 20)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Ygoalata-Nabouço": 17345.06,
+"Nabouço-Moulmoul": 17223.8,
+"Moulmoul-Ygoalata": 12232.68
+},
+"page": "p. 28"
+},
+{
+"no": "15.2",
+"vertices": [
+"Ygoalata",
+"Nabouço",
+"Amoula"
+],
+"angles_printed": [
+"77 52 47 (equation +2\", heights -3 27 5, -2 21 16)",
+"59 55 39 (equation +2\", heights +3 18 20, +0 12 40)",
+"42 11 28 (equation +2\", heights +2 10 20, -0 25 20)"
+],
+"sum_minus_180_printed": -6.0,
+"corrections_printed": [
+2.0,
+2.0,
+2.0
+],
+"sides_m": {
+"Nabouço-Amoula": 25295.61,
+"Amoula-Ygoalata": 22371.02,
+"Ygoalata-Nabouço": 17345.06
+},
+"page": "p. 28"
+},
+{
+"no": "15.3",
+"vertices": [
+"Ygoalata",
+"Amoula",
+"Ilmal"
+],
+"angles_printed": [
+"55 16 28 (equation +0\", heights -2 21 16, -1 33 56)",
+"63 38 22 (equation +0\", heights +2 10 20, +0 43 10)",
+"61 5 10 (equation +0\", heights +1 22 59, -0 53 11)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Amoula-Ilmal": 21020.61,
+"Ilmal-Ygoalata": 22909.0,
+"Ygoalata-Amoula": 22371.02
+},
+"page": "p. 28"
+},
+{
+"no": "XVI",
+"vertices": [
+"Ygoalata",
+"Ilmal",
+"Dolomboc"
+],
+"angles_printed": [
+"71 36 6 (equation +3\", heights -1 33 56, -0 38 3.5)",
+"67 20 20 (equation +3\", heights +1 22 59, +0 23 39)",
+"41 3 25 (equation +3\", heights +0 22 43, -0 39 54)"
+],
+"sum_minus_180_printed": -9.0,
+"corrections_printed": [
+3.0,
+3.0,
+3.0
+],
+"sides_m": {
+"Ilmal-Dolomboc": 33106.19,
+"Dolomboc-Ygoalata": 32194.96,
+"Ygoalata-Ilmal": 22909.0
+},
+"page": "p. 28"
+},
+{
+"no": "16 bis",
+"vertices": [
+"Ygoalata",
+"Nabouço",
+"Dolomboc"
+],
+"angles_printed": [
+"94 15 4 (equation -2\", heights -3 27 5, -0 38 3.5)",
+"58 23 7 (equation -1\", heights +3 18 20, +0 59 10)",
+"27 21 53 (equation -1\", heights +0 22 43.5, -1 17 31.5)"
+],
+"sum_minus_180_printed": 4.0,
+"corrections_printed": [
+-2.0,
+-1.0,
+-1.0
+],
+"sides_m": {
+"Nabouço-Dolomboc": 37697.29,
+"Dolomboc-Ygoalata": 32194.96,
+"Ygoalata-Nabouço": 17345.06
+},
+"page": "p. 30"
+},
+{
+"no": "XVII",
+"vertices": [
+"Ilmal",
+"Dolomboc",
+"Zagroum"
+],
+"angles_printed": [
+"63 39 35 (equation -1\", heights +0 23 39, -0 38 46)",
+"48 31 31 (equation -1\", heights -0 39 54, -1 7 45)",
+"67 48 57 (equation -1\", heights +0 26 27, +0 51 23)"
+],
+"sum_minus_180_printed": 3.0,
+"corrections_printed": [
+-1.0,
+-1.0,
+-1.0
+],
+"sides_m": {
+"Dolomboc-Zagroum": 32037.9,
+"Zagroum-Ilmal": 26788.73,
+"Ilmal-Dolomboc": 33106.19
+},
+"page": "p. 30"
+},
+{
+"no": "XVIII",
+"vertices": [
+"Dolomboc",
+"Zagroum",
+"Lalangouço"
+],
+"angles_printed": [
+"47 28 12 (equation +3\", heights -1 7 45, +0 29 45)",
+"52 1 5 (equation +3\", heights +0 51 23, +1 52 36)",
+"80 30 34 (equation +3\", heights -0 42 35, -2 4 20)"
+],
+"sum_minus_180_printed": -9.0,
+"corrections_printed": [
+3.0,
+3.0,
+3.0
+],
+"sides_m": {
+"Zagroum-Lalangouço": 23926.28,
+"Lalangouço-Dolomboc": 25604.01,
+"Dolomboc-Zagroum": 32037.9
+},
+"page": "p. 30"
+},
+{
+"no": "XIX",
+"vertices": [
+"Zagroum",
+"Lalangouço",
+"Senegoalap"
+],
+"angles_printed": [
+"71 1 0 (equation -2\", heights +1 52 36, +1 53 19)",
+"47 46 35 (equation -2\", heights -2 4 20, -0 22 35)",
+"61 12 31 (equation -2\", heights -2 3 51, +0 10 39)"
+],
+"sum_minus_180_printed": 6.0,
+"corrections_printed": [
+-2.0,
+-2.0,
+-2.0
+],
+"sides_m": {
+"Lalangouço-Senegoalap": 25830.27,
+"Senegoalap-Zagroum": 20217.36,
+"Zagroum-Lalangouço": 23926.28
+},
+"page": "p. 30"
+},
+{
+"no": "XX",
+"vertices": [
+"Lalangouço",
+"Senegoalap",
+"Choujaï"
+],
+"angles_printed": [
+"66 28 33 (equation +3\", heights -0 22 35, -1 20 5)",
+"55 40 50 (equation +3\", heights +0 10 39, -0 58 31)",
+"57 50 28 (equation +3\", heights +1 7 50, +0 44 7)"
+],
+"sum_minus_180_printed": -9.0,
+"corrections_printed": [
+3.0,
+3.0,
+3.0
+],
+"sides_m": {
+"Senegoalap-Choujaï": 27973.91,
+"Choujaï-Lalangouço": 25194.85,
+"Lalangouço-Senegoalap": 25830.27
+},
+"page": "p. 30"
+},
+{
+"no": "XXI",
+"vertices": [
+"Senegoalap",
+"Choujaï",
+"Sacha-tian-loma"
+],
+"angles_printed": [
+"78 6 0 (equation -3\", heights -0 58 31, +0 3 49)",
+"45 21 30 (equation -3\", heights +0 44 7, +0 42 35)",
+"56 32 39 (equation -3\", heights -0 15 36, -0 58 30)"
+],
+"sum_minus_180_printed": 9.0,
+"corrections_printed": [
+-3.0,
+-3.0,
+-3.0
+],
+"sides_m": {
+"Choujaï-Sacha-tian-loma": 32808.83,
+"Sacha-tian-loma-Senegoalap": 23858.17,
+"Senegoalap-Choujaï": 27973.91
+},
+"page": "p. 32"
+},
+{
+"no": "XXII",
+"vertices": [
+"Choujaï",
+"Sacha-tian-loma",
+"Sinaçaouan"
+],
+"angles_printed": [
+"50 53 7 (equation -3\", heights +0 42 35, +1 29 12)",
+"51 55 31 (equation -3\", heights -0 58 30, +0 26 31)",
+"77 11 31 (equation -3\", heights -1 42 30, -0 40 20)"
+],
+"sum_minus_180_printed": 9.0,
+"corrections_printed": [
+-3.0,
+-3.0,
+-3.0
+],
+"sides_m": {
+"Sacha-tian-loma-Sinaçaouan": 26105.3,
+"Sinaçaouan-Choujaï": 26478.26,
+"Choujaï-Sacha-tian-loma": 32808.83
+},
+"page": "p. 32"
+},
+{
+"no": "XXIII",
+"vertices": [
+"Sacha-tian-loma",
+"Sinaçaouan",
+"Quinoa-loma"
+],
+"angles_printed": [
+"56 59 55 (equation -1\", heights +0 26 31, -0 58 59)",
+"50 38 46 (equation -1\", heights -0 40 20, -1 33 12)",
+"72 21 22 (equation -1\", heights +0 48 32.5, +1 21 4.5)"
+],
+"sum_minus_180_printed": 3.0,
+"corrections_printed": [
+-1.0,
+-1.0,
+-1.0
+],
+"sides_m": {
+"Sinaçaouan-Quinoa-loma": 22968.36,
+"Quinoa-loma-Sacha-tian-loma": 21181.58,
+"Sacha-tian-loma-Sinaçaouan": 26105.3
+},
+"page": "p. 32"
+},
+{
+"no": "XXIV",
+"vertices": [
+"Sinaçaouan",
+"Quinoa-loma",
+"Boueran"
+],
+"angles_printed": [
+"86 39 22 (equation +0\", heights -1 33 12, -1 43 10)",
+"48 53 41 (equation +0\", heights +1 21 4.5, -0 20 57.5)",
+"44 26 57 (equation +0\", heights +1 30 53.5, +0 4 0.5)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Quinoa-loma-Boueran": 32755.12,
+"Boueran-Sinaçaouan": 24712.34,
+"Sinaçaouan-Quinoa-loma": 22968.36
+},
+"page": "p. 32"
+},
+{
+"no": "XXV",
+"vertices": [
+"Quinoa-loma",
+"Boueran",
+"Yassouai"
+],
+"angles_printed": [
+"47 25 1 (equation -1\", heights -0 20 57.5, -0 48 27.5)",
+"47 12 6 (equation -2\", heights +0 4 0.5, -0 32 27.5)",
+"85 22 58 (equation -2\", heights +0 37 24, +0 21 9)"
+],
+"sum_minus_180_printed": 5.0,
+"corrections_printed": [
+-1.0,
+-2.0,
+-2.0
+],
+"sides_m": {
+"Boueran-Yassouai": 24195.96,
+"Yassouai-Quinoa-loma": 24110.71,
+"Quinoa-loma-Boueran": 32755.12
+},
+"page": "p. 32"
+},
+{
+"no": "XXVI",
+"vertices": [
+"Boueran",
+"Yassouai",
+"Cahouapata"
+],
+"angles_printed": [
+"85 6 43 (equation +2\", heights -0 32 27.5, -1 14 38)",
+"32 55 40 (equation +2\", heights +0 21 9, -0 21 13)",
+"61 57 31 (equation +2\", heights +1 6 55, +0 9 8)"
+],
+"sum_minus_180_printed": -6.0,
+"corrections_printed": [
+2.0,
+2.0,
+2.0
+],
+"sides_m": {
+"Yassouai-Cahouapata": 27315.43,
+"Cahouapata-Boueran": 14899.44,
+"Boueran-Yassouai": 24195.96
+},
+"page": "p. 34"
+},
+{
+"no": "XXVII",
+"vertices": [
+"Yassouai",
+"Cahouapata",
+"Borma"
+],
+"angles_printed": [
+"49 20 47 (equation +2\", heights -0 21 13, -1 1 6)",
+"77 42 17 (equation +2\", heights +0 9 8, -0 59 40)",
+"52 56 49 (equation +3\", heights +0 45 30, +0 47 27)"
+],
+"sum_minus_180_printed": -7.0,
+"corrections_printed": [
+2.0,
+2.0,
+3.0
+],
+"sides_m": {
+"Cahouapata-Borma": 25964.18,
+"Borma-Yassouai": 33438.28,
+"Yassouai-Cahouapata": 27315.43
+},
+"page": "p. 34"
+},
+{
+"no": "XXVIII",
+"vertices": [
+"Cahouapata",
+"Borma",
+"Pougin"
+],
+"angles_printed": [
+"34 8 45 (equation +0\", heights -0 59 40, -1 18 54)",
+"91 44 57 (equation +0\", heights +0 47 27, -0 53 3)",
+"54 6 17 (equation +1\", heights +1 2 30, +0 44 15)"
+],
+"sum_minus_180_printed": -1.0,
+"corrections_printed": [
+0.0,
+0.0,
+1.0
+],
+"sides_m": {
+"Borma-Pougin": 17991.36,
+"Pougin-Cahouapata": 32033.66,
+"Cahouapata-Borma": 25964.18
+},
+"page": "p. 34"
+},
+{
+"no": "XXIX",
+"vertices": [
+"Borma",
+"Pougin",
+"Pillatchiquir"
+],
+"angles_printed": [
+"37 47 33 (equation +1\", heights -0 53 3, +0 31 47)",
+"83 53 43 (equation +2\", heights +0 44 15, +2 3 47)",
+"58 18 39 (equation +2\", heights -0 41 50, -2 10 20)"
+],
+"sum_minus_180_printed": -5.0,
+"corrections_printed": [
+1.0,
+2.0,
+2.0
+],
+"sides_m": {
+"Pougin-Pillatchiquir": 12949.12,
+"Pillatchiquir-Borma": 21023.83,
+"Borma-Pougin": 17991.36
+},
+"page": "p. 34"
+},
+{
+"no": "XXX",
+"vertices": [
+"Pougin",
+"Pillatchiquir",
+"Ailpa-roupachca"
+],
+"angles_printed": [
+"38 4 36 (equation +2\", heights +2 3 47, +1 3 48)",
+"54 30 6 (equation +1\", heights -2 10 20, -2 0 4)",
+"87 25 14 (equation +1\", heights -1 9 10, +1 56 0)"
+],
+"sum_minus_180_printed": -4.0,
+"corrections_printed": [
+2.0,
+1.0,
+1.0
+],
+"sides_m": {
+"Pillatchiquir-Ailpa-roupachca": 7994.58,
+"Ailpa-roupachca-Pougin": 10558.68,
+"Pougin-Pillatchiquir": 12949.12
+},
+"page": "p. 34"
+},
+{
+"no": "XXXI",
+"vertices": [
+"Pougin",
+"Ailpa-roupachca",
+"Chinan"
+],
+"angles_printed": [
+"16 31 31 (equation +0\", heights +1 3 48, -0 50 0)",
+"72 49 55 (equation +0\", heights -1 9 10, -6 34 40)",
+"90 38 34 (equation +0\", heights +0 44 56, +6 33 11)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Ailpa-roupachca-Chinan": 2984.39,
+"Chinan-Pougin": 10090.04,
+"Pougin-Ailpa-roupachca": 10558.68
+},
+"page": "p. 36"
+},
+{
+"no": "XXXII",
+"vertices": [
+"Pougin",
+"Ouaoua-tarqui",
+"Chinan"
+],
+"angles_printed": [
+"94 58 37 (equation +0\", heights -11 36 50, -0 50 0)",
+"78 40 54 (equation +0\", heights +11 36 15, +0 27 40)",
+"6 20 29 (equation +0\", heights +0 44 56, -0 32 30)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Ouaoua-tarqui-Chinan": 10252.1,
+"Chinan-Pougin": 10090.04,
+"Pougin-Ouaoua-tarqui": 1113.41
+},
+"page": "p. 36"
+},
+{
+"no": "31 bis",
+"vertices": [
+"Pougin",
+"Ailpa-roupachca",
+"Ouaoua-tarqui"
+],
+"angles_printed": [
+"79 16 8 (equation -2\", heights +1 3 48, -11 36 50)",
+"6 9 41 (equation -2\", heights -1 9 10, -2 25 44)",
+"94 34 17 (equation -2\", heights +11 36 15, +2 20 30)"
+],
+"sum_minus_180_printed": 6.0,
+"corrections_printed": [
+-2.0,
+-2.0,
+-2.0
+],
+"sides_m": {
+"Ailpa-roupachca-Ouaoua-tarqui": 10400.63,
+"Ouaoua-tarqui-Pougin": 1113.41,
+"Pougin-Ailpa-roupachca": 10558.68
+},
+"page": "p. 36"
+},
+{
+"no": "32 bis",
+"vertices": [
+"Ailpa-roupachca",
+"Ouaoua-tarqui",
+"Chinan"
+],
+"angles_printed": [
+"78 41 9 (equation +1\", heights -2 25 44, -6 34 40)",
+"16 42 1 (equation +0\", heights +2 20 30, +0 27 40)",
+"84 36 48 (equation +1\", heights +6 33 11, -0 32 30)"
+],
+"sum_minus_180_printed": -2.0,
+"corrections_printed": [
+1.0,
+0.0,
+1.0
+],
+"sides_m": {
+"Ouaoua-tarqui-Chinan": 10252.1,
+"Chinan-Ailpa-roupachca": 2984.39,
+"Ailpa-roupachca-Ouaoua-tarqui": 10400.63
+},
+"page": "p. 36"
+},
+{
+"no": "XXXIII",
+"vertices": [
+"Cotchesqui",
+"Tanlagoa",
+"Oyambaro"
+],
+"angles_printed": [
+"83 25 15 (equation -3\", heights +1 34 21.5, -0 40 33.5)",
+"62 37 39 (equation -4\", heights -1 42 50, -1 33 48)",
+"33 57 16 (equation -3\", heights +0 27 34, +1 18 39)"
+],
+"sum_minus_180_printed": 10.0,
+"corrections_printed": [
+-3.0,
+-4.0,
+-3.0
+],
+"sides_m": {
+"Tanlagoa-Oyambaro": 30516.61,
+"Oyambaro-Cotchesqui": 27287.39,
+"Cotchesqui-Tanlagoa": 17155.25
+},
+"page": "p. 36"
+},
+{
+"no": "Q1",
+"vertices": [
+"Pamba-marca",
+"Tanlagoa",
+"Goapoulo"
+],
+"angles_printed": [
+"47 2 38 (equation +6\", heights -1 26 20, -2 10 17)",
+"65 39 37 (equation +5\", heights +1 11 13, -1 0 30)",
+"67 17 33 (equation +1\", heights +1 55 42.5, +0 48 20.5)"
+],
+"sum_minus_180_printed": -12.0,
+"corrections_printed": [
+6.0,
+5.0,
+1.0
+],
+"sides_m": {
+"Tanlagoa-Goapoulo": 24829.46,
+"Goapoulo-Pamba-marca": 30892.21,
+"Pamba-marca-Tanlagoa": 31288.43
+},
+"page": "p. 38"
+},
+{
+"no": "Q2",
+"vertices": [
+"Pamba-marca",
+"Goapoulo",
+"Goamani"
+],
+"angles_printed": [
+"47 57 21 (equation +0\", heights -2 10 17, -0 14 12)",
+"72 8 54 (equation +0\", heights +1 55 42.5, +2 9 22)",
+"59 53 45 (equation +0\", heights -0 2 40, -2 22 36)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Goapoulo-Goamani": 26514.94,
+"Goamani-Pamba-marca": 34008.79,
+"Pamba-marca-Goapoulo": 30892.21
+},
+"page": "p. 38"
+},
+{
+"no": "Q3",
+"vertices": [
+"Pamba-marca",
+"Goamani",
+"Quito"
+],
+"angles_printed": [
+"46 41 1 (equation +0\", heights -0 14 12, -2 0 48)",
+"72 40 4 (equation +0\", heights -0 2 40, -2 27 37)",
+"60 38 55 (equation +0\", heights +1 41 52, +2 13 47)"
+],
+"sum_minus_180_printed": 0.0,
+"corrections_printed": [
+0.0,
+0.0,
+0.0
+],
+"sides_m": {
+"Goamani-Quito": 28367.56,
+"Quito-Pamba-marca": 37229.35,
+"Pamba-marca-Goamani": 34008.79
+},
+"page": "p. 38"
+}
+]
+},
+"bases": []
+}

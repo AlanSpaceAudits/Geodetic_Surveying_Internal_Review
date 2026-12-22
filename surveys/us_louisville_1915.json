@@ -1,0 +1,1131 @@
+{
+"id": "us_louisville_1915",
+"title": "US Louisville connection, Indiana",
+"years": "1914",
+"region": "Southern Indiana, from the 39th-parallel arc south to the Ohio River near Louisville",
+"summary": "The chain runs from the line Miller-Stout of the 39th-parallel arc to stations near Louisville. The directions were observed in October and November 1914. The table on p. 9 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Blocher",
+"Miller",
+"Stout"
+],
+"ang": [
+"93 25 39.93",
+"23 05 39.90",
+"63 28 39.74"
+],
+"raw": -0.43,
+"obs": -0.43,
+"se": 1.41,
+"area": 277438349.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.4715,
+0.4952,
+0.5075
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.84,
+"note": "",
+"printed": [
+"93 25 40.42",
+"23 05 41.15",
+"63 28 39.84"
+]
+},
+{
+"id": "2",
+"v": [
+"Finley",
+"Miller",
+"Stout"
+],
+"ang": [
+"77 24 05.34",
+"61 36 57.47",
+"40 58 58.30"
+],
+"raw": 1.11,
+"obs": 1.11,
+"se": 2.37,
+"area": 466519338.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.5094,
+0.4952,
+0.5454
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.26,
+"note": "",
+"printed": [
+"77 24 05.62",
+"61 36 59.00",
+"40 58 57.75"
+]
+},
+{
+"id": "3",
+"v": [
+"Finley",
+"Miller",
+"Blocher"
+],
+"ang": [
+"93 00 09.97",
+"38 31 17.57",
+"48 28 34.38"
+],
+"raw": 1.92,
+"obs": 1.92,
+"se": 1.5,
+"area": 296027692.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.5473,
+0.4952,
+0.583
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.42,
+"note": "",
+"printed": [
+"93 00 09.98",
+"38 31 17.85",
+"48 28 33.67"
+]
+},
+{
+"id": "4",
+"v": [
+"Finley",
+"Stout",
+"Blocher"
+],
+"ang": [
+"15 36 04.63",
+"22 29 41.44",
+"141 54 14.31"
+],
+"raw": 0.38,
+"obs": 0.38,
+"se": 0.54,
+"area": 106946703.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.5852,
+0.4952,
+0.6212
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.16,
+"note": "",
+"printed": [
+"15 36 04.36",
+"22 29 42.09",
+"141 54 14.09"
+]
+},
+{
+"id": "5",
+"v": [
+"Summit",
+"Finley",
+"Blocher"
+],
+"ang": [
+"80 59 34.02",
+"72 39 13.16",
+"26 21 13.39"
+],
+"raw": 0.57,
+"obs": 0.57,
+"se": 0.54,
+"area": 105792881.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.6235,
+0.4952,
+0.6592
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"80 59 33.63",
+"72 39 13.79",
+"26 21 13.12"
+]
+},
+{
+"id": "6",
+"v": [
+"Marysville",
+"Summit",
+"Finley"
+],
+"ang": [
+"22 39 17.27",
+"125 46 23.05",
+"31 34 19.48"
+],
+"raw": -0.2,
+"obs": -0.2,
+"se": 0.28,
+"area": 54937851.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.661,
+0.4952,
+0.6986
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"22 39 17.00",
+"125 46 23.69",
+"31 34 19.59"
+]
+},
+{
+"id": "7",
+"v": [
+"Marysville",
+"Summit",
+"Blocher"
+],
+"ang": [
+"96 17 27.38",
+"44 46 49.03",
+"38 55 42.19"
+],
+"raw": -1.4,
+"obs": -1.4,
+"se": 0.52,
+"area": 102559663.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.6993,
+0.4952,
+0.735
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.92,
+"note": "",
+"printed": [
+"96 17 27.65",
+"44 46 50.06",
+"38 55 42.81"
+]
+},
+{
+"id": "8",
+"v": [
+"Marysville",
+"Finley",
+"Blocher"
+],
+"ang": [
+"73 38 10.11",
+"41 04 53.68",
+"65 16 55.58"
+],
+"raw": -0.63,
+"obs": -0.63,
+"se": 0.78,
+"area": 153414692.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.0265,
+0.7372,
+0.4952,
+0.7729
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.41,
+"note": "",
+"printed": [
+"73 38 10.65",
+"41 04 54.20",
+"65 16 55.93"
+]
+},
+{
+"id": "9",
+"v": [
+"O. & M.",
+"Summit",
+"Marysville"
+],
+"ang": [
+"59 02 04.68",
+"48 44 14.05",
+"72 13 43.70"
+],
+"raw": 2.43,
+"obs": 2.43,
+"se": 0.39,
+"area": 76836363.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.4707,
+0.9735,
+0.5079
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.04,
+"note": "",
+"printed": [
+"59 02 04.84",
+"48 44 13.08",
+"72 13 42.47"
+]
+},
+{
+"id": "10",
+"v": [
+"Popp",
+"Summit",
+"Marysville"
+],
+"ang": [
+"33 53 56.62",
+"102 37 02.52",
+"43 29 02.14"
+],
+"raw": 1.28,
+"obs": 1.28,
+"se": 0.56,
+"area": 110822316.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.5079,
+0.9735,
+0.5447
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.72,
+"note": "",
+"printed": [
+"33 53 56.78",
+"102 37 02.28",
+"43 29 01.50"
+]
+},
+{
+"id": "11",
+"v": [
+"Popp",
+"Summit",
+"O. & M."
+],
+"ang": [
+"57 09 10.24",
+"53 52 48.47",
+"68 58 01.00"
+],
+"raw": -0.29,
+"obs": -0.29,
+"se": 0.52,
+"area": 101878300.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.545,
+0.9735,
+0.5807
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.81,
+"note": "",
+"printed": [
+"57 09 09.80",
+"53 52 49.20",
+"68 58 01.52"
+]
+},
+{
+"id": "12",
+"v": [
+"Popp",
+"Marysville",
+"O. & M."
+],
+"ang": [
+"23 15 13.62",
+"28 44 41.56",
+"128 00 05.68"
+],
+"raw": 0.86,
+"obs": 0.86,
+"se": 0.35,
+"area": 67892347.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.5833,
+0.9735,
+0.619
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.51,
+"note": "",
+"printed": [
+"23 15 13.02",
+"28 44 40.97",
+"128 00 06.36"
+]
+},
+{
+"id": "13",
+"v": [
+"Lutz",
+"Popp",
+"O. & M."
+],
+"ang": [
+"83 42 28.23",
+"34 14 29.37",
+"62 03 00.93"
+],
+"raw": -1.47,
+"obs": -1.47,
+"se": 0.27,
+"area": 52482038.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.6216,
+0.9735,
+0.6577
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.74,
+"note": "",
+"printed": [
+"83 42 28.63",
+"34 14 30.79",
+"62 03 00.85"
+]
+},
+{
+"id": "14",
+"v": [
+"Six Mile",
+"Popp",
+"O. & M."
+],
+"ang": [
+"48 37 34.20",
+"116 54 21.35",
+"14 28 02.59"
+],
+"raw": -1.86,
+"obs": -1.86,
+"se": 0.16,
+"area": 31158338.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.6592,
+0.9735,
+0.6948
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.02,
+"note": "",
+"printed": [
+"48 37 35.16",
+"116 54 21.23",
+"14 28 03.77"
+]
+},
+{
+"id": "15",
+"v": [
+"Six Mile",
+"Popp",
+"Lutz"
+],
+"ang": [
+"76 01 09.33",
+"82 39 51.98",
+"21 18 58.97"
+],
+"raw": 0.28,
+"obs": 0.28,
+"se": 0.16,
+"area": 30797990.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.6971,
+0.9735,
+0.732
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.12,
+"note": "",
+"printed": [
+"76 01 09.95",
+"82 39 50.44",
+"21 18 59.77"
+]
+},
+{
+"id": "16",
+"v": [
+"Six Mile",
+"O. & M.",
+"Lutz"
+],
+"ang": [
+"27 23 35.13",
+"47 34 58.34",
+"105 01 27.20"
+],
+"raw": 0.67,
+"obs": 0.67,
+"se": 0.27,
+"area": 52121691.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 9",
+"apa": "Baldwin, A. L. (1915). Triangulation in West Virginia, Ohio, Kentucky, Indiana, Illinois, and Missouri (Special Publication No. 30). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_louisville_1915/p9.webp",
+"box": [
+0.5033,
+0.7346,
+0.9735,
+0.7699
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.4,
+"note": "",
+"printed": [
+"27 23 34.79",
+"47 34 57.08",
+"105 01 28.40"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Blocher",
+"lat": 38.726066,
+"lon": -85.65441
+},
+{
+"name": "Finley",
+"lat": 38.635367,
+"lon": -85.881891
+},
+{
+"name": "Louisville north base",
+"lat": 38.224723,
+"lon": -85.829756
+},
+{
+"name": "Louisville south base",
+"lat": 38.150995,
+"lon": -85.832842
+},
+{
+"name": "Lutz",
+"lat": 38.409531,
+"lon": -85.668628
+},
+{
+"name": "Marysville",
+"lat": 38.589148,
+"lon": -85.647799
+},
+{
+"name": "Miller",
+"lat": 38.843465,
+"lon": -86.035791
+},
+{
+"name": "O. & M.",
+"lat": 38.483411,
+"lon": -85.66986
+},
+{
+"name": "Popp",
+"lat": 38.420639,
+"lon": -85.815374
+},
+{
+"name": "Six Mile",
+"lat": 38.377209,
+"lon": -85.813558
+},
+{
+"name": "Stout",
+"lat": 38.853472,
+"lon": -85.578367
+},
+{
+"name": "Summit",
+"lat": 38.57107,
+"lon": -85.80179
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Blocher",
+"Miller",
+"Stout"
+],
+"angles_printed": [
+"93 25 39.93",
+"23 05 39.90",
+"63 28 39.74"
+],
+"corrections_printed": [
+"+0.49",
+"+1.25",
+"+0.10"
+],
+"spherical_excess_printed": "1.41",
+"sides_m": {
+"Blocher-Miller": 35608.8,
+"Blocher-Stout": 15610.4,
+"Miller-Stout": 39725.9
+},
+"page": 9
+},
+{
+"no": "2",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Finley",
+"Miller",
+"Stout"
+],
+"angles_printed": [
+"77 24 05.34",
+"61 36 57.47",
+"40 58 58.30"
+],
+"corrections_printed": [
+"+0.28",
+"+1.53",
+"-0.55"
+],
+"spherical_excess_printed": "2.37",
+"sides_m": {
+"Finley-Miller": 26696.2,
+"Finley-Stout": 35812.5,
+"Miller-Stout": 39725.9
+},
+"page": 9
+},
+{
+"no": "3",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Finley",
+"Miller",
+"Blocher"
+],
+"angles_printed": [
+"93 00 09.97",
+"38 31 17.57",
+"48 28 34.38"
+],
+"corrections_printed": [
+"+0.01",
+"+0.28",
+"-0.71"
+],
+"spherical_excess_printed": "1.50",
+"sides_m": {
+"Finley-Miller": 26696.2,
+"Finley-Blocher": 22208.0,
+"Miller-Blocher": 35608.8
+},
+"page": 9
+},
+{
+"no": "4",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Finley",
+"Stout",
+"Blocher"
+],
+"angles_printed": [
+"15 36 04.63",
+"22 29 41.44",
+"141 54 14.31"
+],
+"corrections_printed": [
+"-0.27",
+"+0.65",
+"-0.22"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Finley-Stout": 35812.5,
+"Finley-Blocher": 22208.0,
+"Stout-Blocher": 15610.4
+},
+"page": 9
+},
+{
+"no": "5",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Summit",
+"Finley",
+"Blocher"
+],
+"angles_printed": [
+"80 59 34.02",
+"72 39 13.16",
+"26 21 13.39"
+],
+"corrections_printed": [
+"-0.39",
+"+0.63",
+"-0.27"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Summit-Finley": 9981.4,
+"Summit-Blocher": 21462.6,
+"Finley-Blocher": 22208.0
+},
+"page": 9
+},
+{
+"no": "6",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Marysville",
+"Summit",
+"Finley"
+],
+"angles_printed": [
+"22 39 17.27",
+"125 46 23.05",
+"31 34 19.48"
+],
+"corrections_printed": [
+"-0.27",
+"+0.64",
+"+0.11"
+],
+"spherical_excess_printed": "0.28",
+"sides_m": {
+"Marysville-Summit": 13567.8,
+"Marysville-Finley": 21024.9,
+"Summit-Finley": 9981.4
+},
+"page": 9
+},
+{
+"no": "7",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Marysville",
+"Summit",
+"Blocher"
+],
+"angles_printed": [
+"96 17 27.38",
+"44 46 49.03",
+"38 55 42.19"
+],
+"corrections_printed": [
+"+0.27",
+"+1.03",
+"+0.62"
+],
+"spherical_excess_printed": "0.52",
+"sides_m": {
+"Marysville-Summit": 13567.8,
+"Marysville-Blocher": 15209.7,
+"Summit-Blocher": 21462.6
+},
+"page": 9
+},
+{
+"no": "8",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Marysville",
+"Finley",
+"Blocher"
+],
+"angles_printed": [
+"73 38 10.11",
+"41 04 53.68",
+"65 16 55.58"
+],
+"corrections_printed": [
+"+0.54",
+"+0.52",
+"+0.35"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Marysville-Finley": 21024.9,
+"Marysville-Blocher": 15209.7,
+"Finley-Blocher": 22208.0
+},
+"page": 9
+},
+{
+"no": "9",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"O. & M.",
+"Summit",
+"Marysville"
+],
+"angles_printed": [
+"59 02 04.68",
+"48 44 14.05",
+"72 13 43.70"
+],
+"corrections_printed": [
+"+0.16",
+"-0.97",
+"-1.23"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"O. & M.-Summit": 15067.8,
+"O. & M.-Marysville": 11893.9,
+"Summit-Marysville": 13567.8
+},
+"page": 9
+},
+{
+"no": "10",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Popp",
+"Summit",
+"Marysville"
+],
+"angles_printed": [
+"33 53 56.62",
+"102 37 02.52",
+"43 29 02.14"
+],
+"corrections_printed": [
+"+0.16",
+"-0.24",
+"-0.64"
+],
+"spherical_excess_printed": "0.56",
+"sides_m": {
+"Popp-Summit": 16740.4,
+"Popp-Marysville": 23739.2,
+"Summit-Marysville": 13567.8
+},
+"page": 9
+},
+{
+"no": "11",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Popp",
+"Summit",
+"O. & M."
+],
+"angles_printed": [
+"57 09 10.24",
+"53 52 48.47",
+"68 58 01.00"
+],
+"corrections_printed": [
+"-0.44",
+"+0.73",
+"+0.52"
+],
+"spherical_excess_printed": "0.52",
+"sides_m": {
+"Popp-Summit": 16740.4,
+"Popp-O. & M.": 14487.9,
+"Summit-O. & M.": 15067.8
+},
+"page": 9
+},
+{
+"no": "12",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Popp",
+"Marysville",
+"O. & M."
+],
+"angles_printed": [
+"23 15 13.62",
+"28 44 41.56",
+"128 00 05.68"
+],
+"corrections_printed": [
+"-0.60",
+"-0.59",
+"+0.68"
+],
+"spherical_excess_printed": "0.35",
+"sides_m": {
+"Popp-Marysville": 23739.2,
+"Popp-O. & M.": 14487.9,
+"Marysville-O. & M.": 11893.9
+},
+"page": 9
+},
+{
+"no": "13",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Lutz",
+"Popp",
+"O. & M."
+],
+"angles_printed": [
+"83 42 28.23",
+"34 14 29.37",
+"62 03 00.93"
+],
+"corrections_printed": [
+"+0.40",
+"+1.42",
+"-0.08"
+],
+"spherical_excess_printed": "0.27",
+"sides_m": {
+"Lutz-Popp": 12875.6,
+"Lutz-O. & M.": 8201.6,
+"Popp-O. & M.": 14487.9
+},
+"page": 9
+},
+{
+"no": "14",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Six Mile",
+"Popp",
+"O. & M."
+],
+"angles_printed": [
+"48 37 34.20",
+"116 54 21.35",
+"14 28 02.59"
+],
+"corrections_printed": [
+"+0.96",
+"-0.12",
+"+1.18"
+],
+"spherical_excess_printed": "0.16",
+"sides_m": {
+"Six Mile-Popp": 4823.4,
+"Six Mile-O. & M.": 17216.6,
+"Popp-O. & M.": 14487.9
+},
+"page": 9
+},
+{
+"no": "15",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Six Mile",
+"Popp",
+"Lutz"
+],
+"angles_printed": [
+"76 01 09.33",
+"82 39 51.98",
+"21 18 58.97"
+],
+"corrections_printed": [
+"+0.62",
+"-1.54",
+"+0.80"
+],
+"spherical_excess_printed": "0.16",
+"sides_m": {
+"Six Mile-Popp": 4823.4,
+"Six Mile-Lutz": 13160.0,
+"Popp-Lutz": 12875.6
+},
+"page": 9
+},
+{
+"no": "16",
+"section": "US Louisville connection, Indiana",
+"vertices": [
+"Six Mile",
+"O. & M.",
+"Lutz"
+],
+"angles_printed": [
+"27 23 35.13",
+"47 34 58.34",
+"105 01 27.20"
+],
+"corrections_printed": [
+"-0.34",
+"-1.26",
+"+1.20"
+],
+"spherical_excess_printed": "0.27",
+"sides_m": {
+"Six Mile-O. & M.": 17216.6,
+"Six Mile-Lutz": 13160.0,
+"O. & M.-Lutz": 8201.6
+},
+"page": 9
+}
+]
+},
+"bases": [
+{
+"id": "louisville_base",
+"type": "base",
+"survey": "us_louisville_1915",
+"name": "Louisville base",
+"country": "USA",
+"ends": [
+{
+"name": "Louisville north base",
+"lat": 38.224723,
+"lon": -85.829756
+},
+{
+"name": "Louisville south base",
+"lat": 38.150995,
+"lon": -85.832842
+}
+],
+"length_printed": "8188.057 ± 0.032 m",
+"length_m": 8188.057,
+"apparatus": "Contact-slide rods, 6 metres, two measures",
+"dates": "September to October 1879",
+"reductions": "reduced to sea level (−0.171 m)",
+"pages": "pp. 5-6"
+}
+]
+}

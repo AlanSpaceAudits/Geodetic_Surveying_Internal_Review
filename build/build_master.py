@@ -7,6 +7,12 @@ RAWD = pathlib.Path.home() / "claude/theorema-egregium/raw_excess"
 DATA = json.loads(subprocess.run(
     ["node", "-e", f"global.window={{}};eval(require('fs').readFileSync('{RAWD}/data.js','utf8'));process.stdout.write(JSON.stringify(window.DATA))"],
     capture_output=True, text=True, check=True).stdout)
+# surveys transcribed in this repository: rows in the same format, with stations and triangles for the map
+EXTRA = [json.loads(f.read_text()) for f in sorted((R / "surveys").glob("*.json"))]
+DATA += EXTRA
+# replaced by a fuller transcription of the same book in surveys/
+SUPERSEDED = {"struve_arc", "france_meridian_delambre"}
+DATA = [d for d in DATA if d["id"] not in SUPERSEDED]
 TIER = {"printed sides": "A", "one printed side and the angles": "B", "printed positions": "C"}
 ARCS = pathlib.Path.home() / "claude/gauss_egregium/project_sources/arcs_parallel"
 num = lambda x: float(str(x).replace("+", "").replace("−", "-").replace(",", ".").replace(" ", ""))
@@ -32,6 +38,8 @@ def angles(sid, r, t):
     """-> (observed angles 'd m s', source code, how each was obtained, total change printed in the book, print note)
     P = observed angle printed, D = difference of two printed observed directions, R = printed adjusted angle with the printed correction removed"""
     a, t = r["ang"], t or {}
+    if r.get("src"):
+        return a, r["src"], r["how"], r["pc"]
     if sid == "australia_nsw":
         d = [re.findall(r"(\d+ \d+ [\d.]+)", x) for x in a]
         return [dms((sec(x) - sec(y)) % 1296000) for x, y in d], "D", "Angle = printed direction − printed direction (station-adjusted).", None
@@ -104,6 +112,8 @@ def shot(sid, r):
     """page image of the row, as a path under sim/img"""
     if not r.get("img"):
         return ""
+    if (R / "sim/img" / r["img"]).exists():
+        return r["img"]
     src, name = RAWD / r["img"], f"{sid}/{pathlib.Path(r['img']).stem}.webp"
     dst = R / "sim/img" / name
     if not dst.exists():
@@ -127,10 +137,10 @@ for d in DATA:
         used = r.get("use") and raw is not None
         fa = None if se is None or after is None else round(se - after, 4)
         ang, src, how, pc = angles(d["id"], r, full[i] if aligned else None) if used else (r.get("ang") or [], "", "", None)
-        comp = not used and computed(d["id"], r)
+        comp = not used and (computed(d["id"], r) or re.search("(is|are) computed", r.get("why") or "") is not None)
         if r.get("apa") and r["apa"] not in APA:
             APA.append(r["apa"])
-        note = SLIP.get((d["id"], r["id"]), "")
+        note = r.get("note") or SLIP.get((d["id"], r["id"]), "")
         if used:
             off = 0 if src == "S" else sum(sec(x) for x in ang) - 648000 - raw
             if obs is not None and abs(obs - raw) > 1e-9 and src == "P":  # U.S. arcs: the triangle tables print the angles after the sea-level reduction
@@ -145,9 +155,18 @@ for d in DATA:
                      None if obs is None or raw is None or abs(obs - raw) < 1e-9 else round(obs - raw, 4),
                      fa, se,
                      None if se is None or raw is None else round(raw - se, 4),
-                     1 if r.get("use") and raw is not None else 0, "one angle is computed, not measured" if comp else r.get("why") or "", r.get("page") or "",
-                     src, how, pc, note, r.get("ang") if used and ang != r.get("ang") else 0,
-                     shot(d["id"], r), r.get("box") or BOXES.get(f'{d["id"]}|{r["id"]}') or 0, APA.index(r["apa"]) if r.get("apa") else -1, 1 if comp else 0])
+                     1 if r.get("use") and raw is not None else 0, "one angle is computed, not measured" if comp and not r.get("more") else r.get("why") or "", r.get("page") or "",
+                     src, how, pc, note, r.get("printed") or (r.get("ang") if used and ang != r.get("ang") else 0),
+                     shot(d["id"], r), r.get("box") or BOXES.get(f'{d["id"]}|{r["id"]}') or 0, APA.index(r["apa"]) if r.get("apa") else -1, 1 if comp else 0] + ([r["more"]] if r.get("more") else []))
+# a triangle counts once: no two counted rows of different surveys may have the same three angles (within 0.1″)
+seen, clash = {}, {}
+for r in rows:
+    if r[11] and len(r[3]) == 3:
+        k = tuple(sorted(round(sum(float(x) * m for x, m in zip(re.findall(r"\d+(?:\.\d+)?", str(a)), (3600, 60, 1))), 1) for a in r[3]))
+        o = seen.setdefault(k, r[0])
+        if o != r[0]:
+            pair = (surveys[o]["id"], surveys[r[0]]["id"]); clash[pair] = clash.get(pair, 0) + 1
+assert not clash, f"the same triangles are counted in two surveys: {clash}"
 # Schott (1900), p. 613: number of triangles with a closing error, by section
 CLOSING = [("Eastern Shore series", 28), ("Allegheny series", 52), ("Ohio series", 44), ("Indiana series", 27), ("Illinois series", 28), ("Missouri series", 64),
            ("Missouri-Kansas series", 70), ("Kansas-Colorado series", 96), ("Rocky Mountain series", 23), ("Nevada-California series", 30), ("Western or Coast Range series", 23)]
@@ -162,7 +181,7 @@ W = json.loads(re.search(r"const D=(\{.*?\}), SV=", (R / "World_Triangulation_Ma
 CH = {}
 for sv in W["surveys"]:
     CH[sv["id"]] = [dict(id=str(t["id"]), ll=[[round(a, 5), round(b, 5)] for a, b in t["ll"]], n=[c["name"] for c in t["corners"]],
-                         a=[c["obs"] for c in t["corners"]], s=[[x["a"], x["b"], x["m"], x.get("fa"), x.get("fb")] for x in t["sides"]]) for t in sv["tris"]]
+                         a=[c["obs"] + (" .." if c["obs"] and not c["measured"] and ".." not in c["obs"] else "") for c in t["corners"]], s=[[x["a"], x["b"], x["m"], x.get("fa"), x.get("fb")] for x in t["sides"]]) for t in sv["tris"]]
 land = json.load(open(R / "sim/world_countries.json"))
 doc = (R / "build/master_template.html").read_text().replace("%DATA%", json.dumps(dict(s=surveys, r=rows, ch=CH, land=land, apa=APA, cl=closing), separators=(",", ":")))
 (R / "Master_Triangle_Table.html").write_text(doc)

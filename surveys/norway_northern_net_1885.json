@@ -1,0 +1,1761 @@
+{
+"id": "norway_northern_net_1885",
+"title": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"years": "1885",
+"region": "Norway, 61.1 to 63.7 N",
+"summary": "The main net from the side Haarskallen to Stokvola near the Trondheimsfjord, south to the side Spaatind to Næverfjeld. For each triangle the book prints the three observed angles, their sum, and 180° plus the spherical excess.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle.",
+"refs": [
+"Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Haarskallen",
+"Stokvola",
+"Klevfjeld"
+],
+"ang": [
+"40 15 6.327",
+"100 31 3.036",
+"39 13 53.850"
+],
+"raw": 3.213,
+"obs": 3.213,
+"se": 1.37,
+"area": 271231340.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 251",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p251.webp",
+"box": [
+[
+0.02,
+0.2409,
+0.98,
+0.4285
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"40 15 6.327",
+"100 31 3.036",
+"39 13 53.850"
+]
+},
+{
+"id": "II",
+"v": [
+"Stokvola",
+"Klevfjeld",
+"Munken"
+],
+"ang": [
+"93 9 36.093",
+"55 28 35.734",
+"31 21 48.746"
+],
+"raw": 0.573,
+"obs": 0.573,
+"se": 2.251,
+"area": 445469755.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 251",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p251.webp",
+"box": [
+[
+0.02,
+0.5018,
+0.98,
+0.6928
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"93 9 36.093",
+"55 28 35.734",
+"31 21 48.746"
+]
+},
+{
+"id": "III",
+"v": [
+"Haarskallen",
+"Klevfjeld",
+"Munken"
+],
+"ang": [
+"48 42 38.018",
+"94 42 29.584",
+"36 34 56.210"
+],
+"raw": 3.812,
+"obs": 3.812,
+"se": 4.142,
+"area": 819959192.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 251",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p251.webp",
+"box": [
+[
+0.02,
+0.7655,
+0.98,
+0.9559
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"48 42 38.018",
+"94 42 29.584",
+"36 34 56.210"
+]
+},
+{
+"id": "V",
+"v": [
+"Stokvola",
+"Klevfjeld",
+"Graakallen"
+],
+"ang": [
+"72 2 1.838",
+"76 47 23.507",
+"31 10 36.503"
+],
+"raw": 1.848,
+"obs": 1.848,
+"se": 2.547,
+"area": 504171855.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 252",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p252.webp",
+"box": [
+[
+0.02,
+0.4999,
+0.98,
+0.6946
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"72 2 1.838",
+"76 47 23.507",
+"31 10 36.503"
+]
+},
+{
+"id": "VI",
+"v": [
+"Klevfjeld",
+"Munken",
+"Graakallen"
+],
+"ang": [
+"21 18 47.773",
+"72 48 37.782",
+"85 52 37.872"
+],
+"raw": 3.427,
+"obs": 3.427,
+"se": 1.825,
+"area": 361104660.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 252",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p252.webp",
+"box": [
+[
+0.02,
+0.7646,
+0.98,
+0.9564
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"21 18 47.773",
+"72 48 37.782",
+"85 52 37.872"
+]
+},
+{
+"id": "VIII",
+"v": [
+"Klevfjeld",
+"Munken",
+"Vasfjeld"
+],
+"ang": [
+"46 20 38.798",
+"58 54 33.508",
+"74 44 49.024"
+],
+"raw": 1.33,
+"obs": 1.33,
+"se": 3.366,
+"area": 666138002.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 253",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p253.webp",
+"box": [
+[
+0.02,
+0.497,
+0.98,
+0.6932
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 20 38.798",
+"58 54 33.508",
+"74 44 49.024"
+]
+},
+{
+"id": "IX",
+"v": [
+"Graakallen",
+"Munken",
+"Vasfjeld"
+],
+"ang": [
+"153 38 20.529",
+"13 54 4.274",
+"12 27 36.529"
+],
+"raw": 1.332,
+"obs": 1.332,
+"se": 0.345,
+"area": 68099897.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 253",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p253.webp",
+"box": [
+[
+0.02,
+0.761,
+0.98,
+0.9582
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"153 38 20.529",
+"13 54 4.274",
+"12 27 36.529"
+]
+},
+{
+"id": "XI",
+"v": [
+"Vasfjeld",
+"Munken",
+"Hestgrovhej"
+],
+"ang": [
+"45 33 54.111",
+"84 18 23.641",
+"50 7 42.692"
+],
+"raw": 0.444,
+"obs": 0.444,
+"se": 2.73,
+"area": 540061500.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 254",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p254.webp",
+"box": [
+[
+0.02,
+0.4284,
+0.98,
+0.5941
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"45 33 54.111",
+"84 18 23.641",
+"50 7 42.692"
+]
+},
+{
+"id": "XII",
+"v": [
+"Vasfjeld",
+"Graakallen",
+"Hestgrovhej"
+],
+"ang": [
+"33 6 17.582",
+"127 35 0.212",
+"19 18 41.737"
+],
+"raw": -0.469,
+"obs": -0.469,
+"se": 1.13,
+"area": 223506283.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 254",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p254.webp",
+"box": [
+[
+0.02,
+0.6562,
+0.98,
+0.8209
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"33 6 17.582",
+"127 35 0.212",
+"19 18 41.737"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Vasfjeld",
+"Hestgrovhej",
+"Igelfjeld"
+],
+"ang": [
+"99 32 9.164",
+"38 24 30.128",
+"42 3 26.041"
+],
+"raw": 5.333,
+"obs": 5.333,
+"se": 4.532,
+"area": 896896487.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 255",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p255.webp",
+"box": [
+[
+0.02,
+0.4862,
+0.98,
+0.6708
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"99 32 9.164",
+"38 24 30.128",
+"42 3 26.041"
+]
+},
+{
+"id": "XV",
+"v": [
+"Vasfjeld",
+"Graakallen",
+"Igelfjeld"
+],
+"ang": [
+"132 38 26.746",
+"33 7 32.420",
+"14 14 2.484"
+],
+"raw": 1.65,
+"obs": 1.65,
+"se": 1.411,
+"area": 279186028.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 255",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p255.webp",
+"box": [
+[
+0.02,
+0.7466,
+0.98,
+0.9295
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"132 38 26.746",
+"33 7 32.420",
+"14 14 2.484"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Igelfjeld",
+"Vasfjeld",
+"Högkittelen"
+],
+"ang": [
+"61 31 21.834",
+"44 10 38.151",
+"74 18 0.699"
+],
+"raw": 0.684,
+"obs": 0.684,
+"se": 2.711,
+"area": 536701631.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p256.webp",
+"box": [
+[
+0.02,
+0.5369,
+0.98,
+0.718
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"61 31 21.834",
+"44 10 38.151",
+"74 18 0.699"
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Igelfjeld",
+"Högkittelen",
+"Sisselhö"
+],
+"ang": [
+"101 53 48.154",
+"49 35 46.216",
+"28 30 30.666"
+],
+"raw": 5.036,
+"obs": 5.036,
+"se": 3.486,
+"area": 690028761.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 256",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p256.webp",
+"box": [
+[
+0.02,
+0.7926,
+0.98,
+0.9736
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"101 53 48.154",
+"49 35 46.216",
+"28 30 30.666"
+]
+},
+{
+"id": "XIX",
+"v": [
+"Högkittelen",
+"Igelfjeld",
+"Sværgsjöhö"
+],
+"ang": [
+"78 20 2.141",
+"55 12 6.759",
+"46 27 55.001"
+],
+"raw": 3.901,
+"obs": 3.901,
+"se": 2.477,
+"area": 490307917.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p257.webp",
+"box": [
+[
+0.02,
+0.0391,
+0.98,
+0.216
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"78 20 2.141",
+"55 12 6.759",
+"46 27 55.001"
+]
+},
+{
+"id": "XX",
+"v": [
+"Igelfjeld",
+"Sisselhö",
+"Sværgsjöhö"
+],
+"ang": [
+"46 41 41.395",
+"55 46 7.695",
+"77 32 11.631"
+],
+"raw": 0.721,
+"obs": 0.721,
+"se": 3.502,
+"area": 693236626.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 257",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p257.webp",
+"box": [
+[
+0.02,
+0.2892,
+0.98,
+0.4661
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 41 41.395",
+"55 46 7.695",
+"77 32 11.631"
+]
+},
+{
+"id": "XXII",
+"v": [
+"Sisselhö",
+"Sværgsjöhö",
+"Knudshö"
+],
+"ang": [
+"113 51 41.939",
+"26 52 9.726",
+"39 16 9.618"
+],
+"raw": 1.283,
+"obs": 1.283,
+"se": 2.062,
+"area": 408064222.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p258.webp",
+"box": [
+[
+0.02,
+0.0317,
+0.98,
+0.1867
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"113 51 41.939",
+"26 52 9.726",
+"39 16 9.618"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Sisselhö",
+"Sværgsjöhö",
+"Gien"
+],
+"ang": [
+"57 6 11.772",
+"46 16 1.857",
+"76 37 46.503"
+],
+"raw": 0.132,
+"obs": 0.132,
+"se": 1.97,
+"area": 389693427.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p258.webp",
+"box": [
+[
+0.02,
+0.2466,
+0.98,
+0.4016
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"57 6 11.772",
+"46 16 1.857",
+"76 37 46.503"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Sisselhö",
+"Gien",
+"Knudshö"
+],
+"ang": [
+"56 45 30.167",
+"59 32 6.754",
+"63 42 24.590"
+],
+"raw": 1.511,
+"obs": 1.511,
+"se": 1.401,
+"area": 277168689.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 258",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p258.webp",
+"box": [
+[
+0.02,
+0.4615,
+0.98,
+0.6148
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 45 30.167",
+"59 32 6.754",
+"63 42 24.590"
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Gien",
+"Sværgsjöhö",
+"Tron"
+],
+"ang": [
+"104 43 55.288",
+"42 57 25.196",
+"32 18 42.049"
+],
+"raw": 2.533,
+"obs": 2.533,
+"se": 2.899,
+"area": 573874032.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p259.webp",
+"box": [
+[
+0.02,
+0.4869,
+0.98,
+0.662
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"104 43 55.288",
+"42 57 25.196",
+"32 18 42.049"
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Gien",
+"Tron",
+"Ronden"
+],
+"ang": [
+"64 44 0.832",
+"69 44 5.162",
+"45 31 57.157"
+],
+"raw": 3.151,
+"obs": 3.151,
+"se": 4.54,
+"area": 899260540.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 259",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p259.webp",
+"box": [
+[
+0.02,
+0.7829,
+0.98,
+0.9587
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"64 44 0.832",
+"69 44 5.162",
+"45 31 57.157"
+]
+},
+{
+"id": "XXVIII",
+"v": [
+"Gien",
+"Knudshö",
+"Ronden"
+],
+"ang": [
+"54 22 10.623",
+"97 15 26.990",
+"28 22 26.155"
+],
+"raw": 3.768,
+"obs": 3.768,
+"se": 2.57,
+"area": 508963463.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 260",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p260.webp",
+"box": [
+[
+0.02,
+0.0376,
+0.98,
+0.2172
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"54 22 10.623",
+"97 15 26.990",
+"28 22 26.155"
+]
+},
+{
+"id": "XXX",
+"v": [
+"Tron",
+"Ronden",
+"Kvien"
+],
+"ang": [
+"51 43 40.957",
+"83 13 55.126",
+"45 2 29.851"
+],
+"raw": 5.934,
+"obs": 5.934,
+"se": 6.756,
+"area": 1338319425.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 260",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p260.webp",
+"box": [
+[
+0.02,
+0.7894,
+0.98,
+0.969
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"51 43 40.957",
+"83 13 55.126",
+"45 2 29.851"
+]
+},
+{
+"id": "XXXI",
+"v": [
+"Ronden",
+"Kvien",
+"Næverfjeld"
+],
+"ang": [
+"14 42 15.225",
+"144 39 27.260",
+"20 38 20.090"
+],
+"raw": 2.575,
+"obs": 2.575,
+"se": 3.145,
+"area": 622851005.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 261",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p261.webp",
+"box": [
+[
+0.02,
+0.0382,
+0.98,
+0.2271
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"14 42 15.225",
+"144 39 27.260",
+"20 38 20.090"
+]
+},
+{
+"id": "XXXII",
+"v": [
+"Ronden",
+"Næverfjeld",
+"Spaatind"
+],
+"ang": [
+"27 4 49.468",
+"85 26 20.525",
+"67 29 1.031"
+],
+"raw": 11.024,
+"obs": 11.024,
+"se": 9.991,
+"area": 1978294758.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 261",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p261.webp",
+"box": [
+[
+0.02,
+0.2991,
+0.98,
+0.4903
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"27 4 49.468",
+"85 26 20.525",
+"67 29 1.031"
+]
+},
+{
+"id": "XXXIII",
+"v": [
+"Kvien",
+"Ronden",
+"Spaatind"
+],
+"ang": [
+"105 11 50.484",
+"41 47 4.693",
+"33 1 13.049"
+],
+"raw": 8.226,
+"obs": 8.226,
+"se": 8.911,
+"area": 1764415129.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 261",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1885). Geodätische Arbeiten, Heft IV: Das nördliche Dreiecknetz zur Verbindung der Haupt-Dreieckseiten Haarskallen-Stokvola und Spaatind-Näverfjeld. Christiania: W. C. Fabritius.",
+"img": "norway_northern_net_1885/p261.webp",
+"box": [
+[
+0.02,
+0.5611,
+0.98,
+0.7512
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"105 11 50.484",
+"41 47 4.693",
+"33 1 13.049"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Stokvola",
+"lat": 63.590582,
+"lon": 11.065023
+},
+{
+"name": "Haarskallen",
+"lat": 63.651587,
+"lon": 11.5131
+},
+{
+"name": "Klevfjeld",
+"lat": 63.379035,
+"lon": 11.120395
+},
+{
+"name": "Munken",
+"lat": 63.567788,
+"lon": 10.310033
+},
+{
+"name": "Graakallen",
+"lat": 63.421122,
+"lon": 10.252554
+},
+{
+"name": "Vasfjeld",
+"lat": 63.26208,
+"lon": 10.356784
+},
+{
+"name": "Hestgrovhej",
+"lat": 63.518691,
+"lon": 9.680533
+},
+{
+"name": "Igelfjeld",
+"lat": 62.945608,
+"lon": 9.940108
+},
+{
+"name": "Högkittelen",
+"lat": 62.934389,
+"lon": 10.525132
+},
+{
+"name": "Sværgsjöhö",
+"lat": 62.641547,
+"lon": 10.362543
+},
+{
+"name": "Sisselhö",
+"lat": 62.532562,
+"lon": 9.71646
+},
+{
+"name": "Gien",
+"lat": 62.39111,
+"lon": 10.123345
+},
+{
+"name": "Knudshö",
+"lat": 62.306484,
+"lon": 9.686929
+},
+{
+"name": "Tron",
+"lat": 62.172884,
+"lon": 10.708076
+},
+{
+"name": "Ronden",
+"lat": 61.944231,
+"lon": 9.90131
+},
+{
+"name": "Kvien",
+"lat": 61.557404,
+"lon": 10.538275
+},
+{
+"name": "Næverfjeld",
+"lat": 61.204319,
+"lon": 10.568321
+},
+{
+"name": "Spaatind",
+"lat": 61.076785,
+"lon": 9.79084
+}
+],
+"triangles": [
+{
+"no": "I",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Haarskallen",
+"Stokvola",
+"Klevfjeld"
+],
+"angles_printed": [
+"40 15 6.327",
+"100 31 3.036",
+"39 13 53.850"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.37",
+"sides_m": {
+"Haarskallen-Stokvola": 23238.806,
+"Haarskallen-Klevfjeld": 36126.603,
+"Stokvola-Klevfjeld": 23741.823
+},
+"page": "p. 251"
+},
+{
+"no": "II",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Stokvola",
+"Klevfjeld",
+"Munken"
+],
+"angles_printed": [
+"93 9 36.093",
+"55 28 35.734",
+"31 21 48.746"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.251",
+"sides_m": {
+"Stokvola-Klevfjeld": 23741.823,
+"Stokvola-Munken": 37583.313,
+"Klevfjeld-Munken": 45547.319
+},
+"page": "p. 251"
+},
+{
+"no": "III",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Haarskallen",
+"Klevfjeld",
+"Munken"
+],
+"angles_printed": [
+"48 42 38.018",
+"94 42 29.584",
+"36 34 56.210"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.142",
+"sides_m": {
+"Haarskallen-Klevfjeld": 36126.603,
+"Haarskallen-Munken": 60413.515,
+"Klevfjeld-Munken": 45547.319
+},
+"page": "p. 251"
+},
+{
+"no": "V",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Stokvola",
+"Klevfjeld",
+"Graakallen"
+],
+"angles_printed": [
+"72 2 1.838",
+"76 47 23.507",
+"31 10 36.503"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.547",
+"sides_m": {
+"Stokvola-Klevfjeld": 23741.823,
+"Stokvola-Graakallen": 44648.344,
+"Klevfjeld-Graakallen": 43625.651
+},
+"page": "p. 252"
+},
+{
+"no": "VI",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Klevfjeld",
+"Munken",
+"Graakallen"
+],
+"angles_printed": [
+"21 18 47.773",
+"72 48 37.782",
+"85 52 37.872"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.825",
+"sides_m": {
+"Klevfjeld-Munken": 45547.319,
+"Klevfjeld-Graakallen": 43625.651,
+"Munken-Graakallen": 16597.65
+},
+"page": "p. 252"
+},
+{
+"no": "VIII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Klevfjeld",
+"Munken",
+"Vasfjeld"
+],
+"angles_printed": [
+"46 20 38.798",
+"58 54 33.508",
+"74 44 49.024"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.366",
+"sides_m": {
+"Klevfjeld-Munken": 45547.319,
+"Klevfjeld-Vasfjeld": 40428.683,
+"Munken-Vasfjeld": 34157.078
+},
+"page": "p. 253"
+},
+{
+"no": "IX",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Graakallen",
+"Munken",
+"Vasfjeld"
+],
+"angles_printed": [
+"153 38 20.529",
+"13 54 4.274",
+"12 27 36.529"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.345",
+"sides_m": {
+"Graakallen-Munken": 16597.65,
+"Graakallen-Vasfjeld": 18480.82,
+"Munken-Vasfjeld": 34157.078
+},
+"page": "p. 253"
+},
+{
+"no": "XI",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Vasfjeld",
+"Munken",
+"Hestgrovhej"
+],
+"angles_printed": [
+"45 33 54.111",
+"84 18 23.641",
+"50 7 42.692"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.73",
+"sides_m": {
+"Vasfjeld-Munken": 34157.078,
+"Vasfjeld-Hestgrovhej": 44285.78,
+"Munken-Hestgrovhej": 31779.013
+},
+"page": "p. 254"
+},
+{
+"no": "XII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Vasfjeld",
+"Graakallen",
+"Hestgrovhej"
+],
+"angles_printed": [
+"33 6 17.582",
+"127 35 0.212",
+"19 18 41.737"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.13",
+"sides_m": {
+"Vasfjeld-Graakallen": 18480.82,
+"Vasfjeld-Hestgrovhej": 44285.78,
+"Graakallen-Hestgrovhej": 30522.308
+},
+"page": "p. 254"
+},
+{
+"no": "XIV",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Vasfjeld",
+"Hestgrovhej",
+"Igelfjeld"
+],
+"angles_printed": [
+"99 32 9.164",
+"38 24 30.128",
+"42 3 26.041"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.532",
+"sides_m": {
+"Vasfjeld-Hestgrovhej": 44285.78,
+"Vasfjeld-Igelfjeld": 41072.348,
+"Hestgrovhej-Igelfjeld": 65197.878
+},
+"page": "p. 255"
+},
+{
+"no": "XV",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Vasfjeld",
+"Graakallen",
+"Igelfjeld"
+],
+"angles_printed": [
+"132 38 26.746",
+"33 7 32.420",
+"14 14 2.484"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.411",
+"sides_m": {
+"Vasfjeld-Graakallen": 18480.82,
+"Vasfjeld-Igelfjeld": 41072.348,
+"Graakallen-Igelfjeld": 55288.639
+},
+"page": "p. 255"
+},
+{
+"no": "XVII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Igelfjeld",
+"Vasfjeld",
+"Högkittelen"
+],
+"angles_printed": [
+"61 31 21.834",
+"44 10 38.151",
+"74 18 0.699"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.711",
+"sides_m": {
+"Igelfjeld-Vasfjeld": 41072.348,
+"Igelfjeld-Högkittelen": 29731.858,
+"Vasfjeld-Högkittelen": 37501.931
+},
+"page": "p. 256"
+},
+{
+"no": "XVIII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Igelfjeld",
+"Högkittelen",
+"Sisselhö"
+],
+"angles_printed": [
+"101 53 48.154",
+"49 35 46.216",
+"28 30 30.666"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.486",
+"sides_m": {
+"Igelfjeld-Högkittelen": 29731.858,
+"Igelfjeld-Sisselhö": 47435.6,
+"Högkittelen-Sisselhö": 60955.561
+},
+"page": "p. 256"
+},
+{
+"no": "XIX",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Högkittelen",
+"Igelfjeld",
+"Sværgsjöhö"
+],
+"angles_printed": [
+"78 20 2.141",
+"55 12 6.759",
+"46 27 55.001"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.477",
+"sides_m": {
+"Högkittelen-Igelfjeld": 29731.858,
+"Högkittelen-Sværgsjöhö": 33677.67,
+"Igelfjeld-Sværgsjöhö": 40165.046
+},
+"page": "p. 257"
+},
+{
+"no": "XX",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Igelfjeld",
+"Sisselhö",
+"Sværgsjöhö"
+],
+"angles_printed": [
+"46 41 41.395",
+"55 46 7.695",
+"77 32 11.631"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.502",
+"sides_m": {
+"Igelfjeld-Sisselhö": 47435.6,
+"Igelfjeld-Sværgsjöhö": 40165.046,
+"Sisselhö-Sværgsjöhö": 35352.533
+},
+"page": "p. 257"
+},
+{
+"no": "XXII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Sisselhö",
+"Sværgsjöhö",
+"Knudshö"
+],
+"angles_printed": [
+"113 51 41.939",
+"26 52 9.726",
+"39 16 9.618"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.062",
+"sides_m": {
+"Sisselhö-Sværgsjöhö": 35352.533,
+"Sisselhö-Knudshö": 25243.06,
+"Sværgsjöhö-Knudshö": 51078.56
+},
+"page": "p. 258"
+},
+{
+"no": "XXIII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Sisselhö",
+"Sværgsjöhö",
+"Gien"
+],
+"angles_printed": [
+"57 6 11.772",
+"46 16 1.857",
+"76 37 46.503"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.97",
+"sides_m": {
+"Sisselhö-Sværgsjöhö": 35352.533,
+"Sisselhö-Gien": 26256.401,
+"Sværgsjöhö-Gien": 30510.645
+},
+"page": "p. 258"
+},
+{
+"no": "XXIV",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Sisselhö",
+"Gien",
+"Knudshö"
+],
+"angles_printed": [
+"56 45 30.167",
+"59 32 6.754",
+"63 42 24.590"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.401",
+"sides_m": {
+"Sisselhö-Gien": 26256.401,
+"Sisselhö-Knudshö": 25243.06,
+"Gien-Knudshö": 24494.2
+},
+"page": "p. 258"
+},
+{
+"no": "XXVI",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Gien",
+"Sværgsjöhö",
+"Tron"
+],
+"angles_printed": [
+"104 43 55.288",
+"42 57 25.196",
+"32 18 42.049"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.899",
+"sides_m": {
+"Gien-Sværgsjöhö": 30510.645,
+"Gien-Tron": 38896.577,
+"Sværgsjöhö-Tron": 55203.34
+},
+"page": "p. 259"
+},
+{
+"no": "XXVII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Gien",
+"Tron",
+"Ronden"
+],
+"angles_printed": [
+"64 44 0.832",
+"69 44 5.162",
+"45 31 57.157"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "4.54",
+"sides_m": {
+"Gien-Tron": 38896.577,
+"Gien-Ronden": 51130.067,
+"Tron-Ronden": 49289.762
+},
+"page": "p. 259"
+},
+{
+"no": "XXVIII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Gien",
+"Knudshö",
+"Ronden"
+],
+"angles_printed": [
+"54 22 10.623",
+"97 15 26.990",
+"28 22 26.155"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "2.57",
+"sides_m": {
+"Gien-Knudshö": 24494.2,
+"Gien-Ronden": 51130.067,
+"Knudshö-Ronden": 41893.483
+},
+"page": "p. 260"
+},
+{
+"no": "XXX",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Tron",
+"Ronden",
+"Kvien"
+],
+"angles_printed": [
+"51 43 40.957",
+"83 13 55.126",
+"45 2 29.851"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "6.756",
+"sides_m": {
+"Tron-Ronden": 49289.762,
+"Tron-Kvien": 69170.733,
+"Ronden-Kvien": 54685.308
+},
+"page": "p. 260"
+},
+{
+"no": "XXXI",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Ronden",
+"Kvien",
+"Næverfjeld"
+],
+"angles_printed": [
+"14 42 15.225",
+"144 39 27.260",
+"20 38 20.090"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "3.145",
+"sides_m": {
+"Ronden-Kvien": 54685.308,
+"Ronden-Næverfjeld": 89746.052,
+"Kvien-Næverfjeld": 39378.993
+},
+"page": "p. 261"
+},
+{
+"no": "XXXII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Ronden",
+"Næverfjeld",
+"Spaatind"
+],
+"angles_printed": [
+"27 4 49.468",
+"85 26 20.525",
+"67 29 1.031"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "9.991",
+"sides_m": {
+"Ronden-Næverfjeld": 89746.052,
+"Ronden-Spaatind": 96844.788,
+"Næverfjeld-Spaatind": 44226.636
+},
+"page": "p. 261"
+},
+{
+"no": "XXXIII",
+"section": "Norway, northern net: Haarskallen-Stokvola to Spaatind-Næverfjeld",
+"vertices": [
+"Kvien",
+"Ronden",
+"Spaatind"
+],
+"angles_printed": [
+"105 11 50.484",
+"41 47 4.693",
+"33 1 13.049"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "8.911",
+"sides_m": {
+"Kvien-Ronden": 54685.308,
+"Kvien-Spaatind": 66868.052,
+"Ronden-Spaatind": 96844.788
+},
+"page": "p. 261"
+}
+]
+},
+"bases": []
+}

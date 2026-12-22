@@ -1,0 +1,5787 @@
+{
+"id": "spain_madrid_parallel_1878",
+"title": "Spain, chain of the parallel of Madrid",
+"years": "1859 to 1876 (published 1878)",
+"region": "Spain, from the Portuguese border to the Mediterranean coast, 39.7 to 41.2 N",
+"summary": "The first-order chain along the parallel of Madrid. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Colgadizos",
+"Casar",
+"Santos"
+],
+"ang": [
+"5 14 16.974",
+"164 41 3.276",
+"10 4 40.845"
+],
+"raw": 1.095,
+"obs": 1.095,
+"se": 0.888,
+"area": 174748301.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 254-255 (Colgadizos)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p254_255.webp",
+"box": [
+[
+0.0402,
+0.4968,
+0.6401,
+0.5124
+],
+[
+0.0402,
+0.5121,
+0.6401,
+0.5277
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Casar 305 28 47.108, Santos 300 14 30.134",
+"Colgadizos 195 18 56.724, Santos 0 0 0.000",
+"Colgadizos 10 4 40.845, Casar 0 0 0.000"
+],
+"more": [
+[
+"Casar, p. 267",
+"spain_madrid_parallel_1878/v1p267.webp",
+[
+[
+0.12,
+0.4871,
+0.6937,
+0.5027
+],
+[
+0.12,
+0.5499,
+0.6937,
+0.5655
+]
+],
+"Marked: the measured directions from Casar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+],
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7037,
+0.9745,
+0.7238
+],
+[
+0.1775,
+0.7219,
+0.9745,
+0.7421
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Colgadizos",
+"Santos",
+"Peñas Gordas"
+],
+"ang": [
+"9 22 25.470",
+"149 42 43.643",
+"20 54 53.885"
+],
+"raw": 2.998,
+"obs": 2.998,
+"se": 3.375,
+"area": 664026015.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 254-255 (Colgadizos)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p254_255.webp",
+"box": [
+[
+0.0402,
+0.4968,
+0.6401,
+0.5124
+],
+[
+0.0402,
+0.5275,
+0.6401,
+0.5431
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santos 300 14 30.134, Peñas Gordas 309 36 55.604",
+"Colgadizos 10 4 40.845, Peñas Gordas 220 21 57.202",
+"Colgadizos 33 57 32.857, Santos 54 52 26.742"
+],
+"more": [
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7219,
+0.9745,
+0.7421
+],
+[
+0.1775,
+0.7768,
+0.9745,
+0.7969
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.1938,
+0.8835,
+0.2139
+],
+[
+0.177,
+0.2121,
+0.8835,
+0.2322
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Hierro",
+"Casar",
+"Santos"
+],
+"ang": [
+"14 37 41.922",
+"140 42 56.392",
+"24 39 23.390"
+],
+"raw": 1.704,
+"obs": 1.704,
+"se": 1.832,
+"area": 360472028.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 264-265 (Hierro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p264_265.webp",
+"box": [
+[
+0.0402,
+0.5049,
+0.649,
+0.5205
+],
+[
+0.0402,
+0.5205,
+0.649,
+0.5362
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Casar 144 24 26.510, Santos 159 2 8.432",
+"Hierro 140 42 56.392, Santos 0 0 0.000",
+"Hierro 335 20 36.610, Casar 0 0 0.000"
+],
+"more": [
+[
+"Casar, p. 267",
+"spain_madrid_parallel_1878/v1p267.webp",
+[
+[
+0.12,
+0.4871,
+0.6937,
+0.5027
+],
+[
+0.12,
+0.5342,
+0.6937,
+0.5498
+]
+],
+"Marked: the measured directions from Casar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+],
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7037,
+0.9745,
+0.7238
+],
+[
+0.1775,
+0.8317,
+0.9745,
+0.8518
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Hierro",
+"Almodóvar",
+"Peñas Gordas"
+],
+"ang": [
+"6 55 15.607",
+"161 54 0.138",
+"11 10 45.803"
+],
+"raw": 1.548,
+"obs": 1.548,
+"se": 1.426,
+"area": 280551501.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 264-265 (Hierro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p264_265.webp",
+"box": [
+[
+0.0402,
+0.5362,
+0.649,
+0.5519
+],
+[
+0.0402,
+0.5519,
+0.649,
+0.5675
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almodóvar 187 17 9.095, Peñas Gordas 180 21 53.488",
+"Hierro 0 0 0.000, Peñas Gordas 161 54 0.138",
+"Hierro 11 10 45.803, Almodóvar 0 0 0.000"
+],
+"more": [
+[
+"Almodóvar, pp. 274-275",
+"spain_madrid_parallel_1878/v1p274_275.webp",
+[
+[
+0.04,
+0.4413,
+0.7042,
+0.4569
+],
+[
+0.04,
+0.4894,
+0.7042,
+0.505
+]
+],
+"Marked: the measured directions from Almodóvar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 274-275."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.1573,
+0.8835,
+0.1774
+],
+[
+0.177,
+0.1756,
+0.8835,
+0.1957
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Hierro",
+"Almenara",
+"Escusa"
+],
+"ang": [
+"15 31 38.646",
+"141 30 26.676",
+"22 57 59.164"
+],
+"raw": 4.486,
+"obs": 4.486,
+"se": 2.451,
+"area": 482204967.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 264-265 (Hierro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p264_265.webp",
+"box": [
+[
+0.0402,
+0.6147,
+0.649,
+0.6303
+],
+[
+0.0402,
+0.6304,
+0.649,
+0.646
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 198 prints 141° 58′ 42.262″ from Escusa to Almenara. The measured directions on p. 197 give 141° 54′ 25″ before the reduction to the station centre, and that reduction changes it by less than one minute. The minutes are therefore 53, and this row uses 141° 53′ 42.262″.",
+"printed": [
+"Almenara 254 16 37.678, Escusa 269 48 16.324",
+"Hierro 0 0 0.000, Escusa 218 29 33.324",
+"Hierro 118 55 43.098, Almenara 141 58 42.262"
+],
+"more": [
+[
+"Almenara, pp. 282-283",
+"spain_madrid_parallel_1878/v1p282_283.webp",
+[
+[
+0.0401,
+0.4731,
+0.6395,
+0.4888
+],
+[
+0.0401,
+0.6004,
+0.6395,
+0.616
+]
+],
+"Marked: the measured directions from Almenara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 282-283."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.2104,
+0.798,
+0.2307
+],
+[
+0.2566,
+0.2289,
+0.798,
+0.2492
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Hierro",
+"Valdihuelo",
+"Escusa"
+],
+"ang": [
+"18 57 26.849",
+"128 45 3.550",
+"32 17 33.549"
+],
+"raw": 3.948,
+"obs": 3.948,
+"se": 3.258,
+"area": 640902637.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 264-265 (Hierro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p264_265.webp",
+"box": [
+[
+0.0402,
+0.6304,
+0.649,
+0.646
+],
+[
+0.0402,
+0.6461,
+0.649,
+0.6617
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdihuelo 288 45 43.173, Escusa 269 48 16.324",
+"Hierro 295 22 12.187, Escusa 64 7 15.737",
+"Hierro 118 55 43.098, Valdihuelo 86 38 9.549"
+],
+"more": [
+[
+"Valdihuelo, p. 194",
+"spain_madrid_parallel_1878/v2p194.webp",
+[
+[
+0.2944,
+0.826,
+0.7867,
+0.8461
+],
+[
+0.2944,
+0.8807,
+0.7867,
+0.9008
+]
+],
+"Marked: the measured directions from Valdihuelo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 194."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.192,
+0.798,
+0.2123
+],
+[
+0.2566,
+0.2104,
+0.798,
+0.2307
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Casar",
+"Almodóvar",
+"Santos"
+],
+"ang": [
+"56 44 20.023",
+"44 19 11.616",
+"78 56 31.558"
+],
+"raw": 3.197,
+"obs": 3.197,
+"se": 2.058,
+"area": 404860433.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 267 (Casar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p267.webp",
+"box": [
+[
+0.12,
+0.4871,
+0.6937,
+0.5027
+],
+[
+0.12,
+0.5028,
+0.6937,
+0.5184
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almodóvar 56 44 20.023, Santos 0 0 0.000",
+"Casar 53 8 44.510, Santos 97 27 56.126",
+"Casar 0 0 0.000, Almodóvar 281 3 28.442"
+],
+"more": [
+[
+"Almodóvar, pp. 274-275",
+"spain_madrid_parallel_1878/v1p274_275.webp",
+[
+[
+0.04,
+0.4573,
+0.7042,
+0.4729
+],
+[
+0.04,
+0.4734,
+0.7042,
+0.489
+]
+],
+"Marked: the measured directions from Almodóvar to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 274-275."
+],
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7037,
+0.9745,
+0.7238
+],
+[
+0.1775,
+0.7951,
+0.9745,
+0.8152
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Almodóvar",
+"Almenara",
+"Santos"
+],
+"ang": [
+"148 32 57.719",
+"11 10 11.324",
+"20 16 54.883"
+],
+"raw": 3.926,
+"obs": 3.926,
+"se": 2.346,
+"area": 461516532.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 274-275 (Almodóvar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p274_275.webp",
+"box": [
+[
+0.04,
+0.4734,
+0.7042,
+0.489
+],
+[
+0.04,
+0.5536,
+0.7042,
+0.5692
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almenara 308 54 58.407, Santos 97 27 56.126",
+"Almodóvar 61 55 34.134, Santos 50 45 22.810",
+"Almodóvar 281 3 28.442, Almenara 301 20 23.325"
+],
+"more": [
+[
+"Almenara, pp. 282-283",
+"spain_madrid_parallel_1878/v1p282_283.webp",
+[
+[
+0.0401,
+0.505,
+0.6395,
+0.5206
+],
+[
+0.0401,
+0.5368,
+0.6395,
+0.5524
+]
+],
+"Marked: the measured directions from Almenara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 282-283."
+],
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7951,
+0.9745,
+0.8152
+],
+[
+0.1775,
+0.8134,
+0.9745,
+0.8335
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Almodóvar",
+"Almenara",
+"Peñas Gordas"
+],
+"ang": [
+"147 0 58.269",
+"12 12 13.727",
+"20 46 51.156"
+],
+"raw": 3.152,
+"obs": 3.152,
+"se": 2.611,
+"area": 513598815.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 274-275 (Almodóvar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p274_275.webp",
+"box": [
+[
+0.04,
+0.4894,
+0.7042,
+0.505
+],
+[
+0.04,
+0.5536,
+0.7042,
+0.5692
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almenara 308 54 58.407, Peñas Gordas 161 54 0.138",
+"Almodóvar 61 55 34.134, Peñas Gordas 74 7 47.861",
+"Almodóvar 0 0 0.000, Almenara 339 13 8.844"
+],
+"more": [
+[
+"Almenara, pp. 282-283",
+"spain_madrid_parallel_1878/v1p282_283.webp",
+[
+[
+0.0401,
+0.5368,
+0.6395,
+0.5524
+],
+[
+0.0401,
+0.5527,
+0.6395,
+0.5683
+]
+],
+"Marked: the measured directions from Almenara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 282-283."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.1573,
+0.8835,
+0.1774
+],
+[
+0.177,
+0.3035,
+0.8835,
+0.3236
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Almodóvar",
+"Buey",
+"Peñas Gordas"
+],
+"ang": [
+"56 10 34.642",
+"24 52 28.275",
+"98 57 2.460"
+],
+"raw": 5.377,
+"obs": 5.377,
+"se": 5.572,
+"area": 1096185127.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 274-275 (Almodóvar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p274_275.webp",
+"box": [
+[
+0.04,
+0.4894,
+0.7042,
+0.505
+],
+[
+0.04,
+0.5215,
+0.7042,
+0.5371
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Buey 218 4 34.780, Peñas Gordas 161 54 0.138",
+"Almodóvar 271 46 3.213, Peñas Gordas 296 38 31.488",
+"Almodóvar 0 0 0.000, Buey 261 2 57.540"
+],
+"more": [
+[
+"Buey, pp. 304-305",
+"spain_madrid_parallel_1878/v1p304_305.webp",
+[
+[
+0.0401,
+0.5593,
+0.726,
+0.5749
+],
+[
+0.0401,
+0.5909,
+0.726,
+0.6065
+]
+],
+"Marked: the measured directions from Buey to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 304-305."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.1573,
+0.8835,
+0.1774
+],
+[
+0.177,
+0.2852,
+0.8835,
+0.3053
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Almodóvar",
+"Santos",
+"Peñas Gordas"
+],
+"ang": [
+"64 26 4.012",
+"60 41 31.240",
+"54 52 26.742"
+],
+"raw": 1.994,
+"obs": 1.994,
+"se": 2.417,
+"area": 475453218.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 274-275 (Almodóvar)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p274_275.webp",
+"box": [
+[
+0.04,
+0.4734,
+0.7042,
+0.489
+],
+[
+0.04,
+0.4894,
+0.7042,
+0.505
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santos 97 27 56.126, Peñas Gordas 161 54 0.138",
+"Almodóvar 281 3 28.442, Peñas Gordas 220 21 57.202",
+"Almodóvar 0 0 0.000, Santos 54 52 26.742"
+],
+"more": [
+[
+"Santos, pp. 202-203",
+"spain_madrid_parallel_1878/v2p202_203.webp",
+[
+[
+0.1775,
+0.7768,
+0.9745,
+0.7969
+],
+[
+0.1775,
+0.7951,
+0.9745,
+0.8152
+]
+],
+"Marked: the measured directions from Santos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 202-203."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.1573,
+0.8835,
+0.1774
+],
+[
+0.177,
+0.2121,
+0.8835,
+0.2322
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Almenara",
+"Madrid",
+"Escusa"
+],
+"ang": [
+"158 19 4.519",
+"8 42 8.393",
+"12 58 48.477"
+],
+"raw": 1.389,
+"obs": 1.389,
+"se": 1.487,
+"area": 292561588.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 282-283 (Almenara)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p282_283.webp",
+"box": [
+[
+0.0401,
+0.5209,
+0.6395,
+0.5365
+],
+[
+0.0401,
+0.6004,
+0.6395,
+0.616
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 198 prints 141° 58′ 42.262″ from Escusa to Almenara. The measured directions on p. 197 give 141° 54′ 25″ before the reduction to the station centre, and that reduction changes it by less than one minute. The minutes are therefore 53, and this row uses 141° 53′ 42.262″.",
+"printed": [
+"Madrid 60 10 28.805, Escusa 218 29 33.324",
+"Almenara 300 59 40.055, Escusa 292 17 31.662",
+"Almenara 141 58 42.262, Madrid 154 52 30.739"
+],
+"more": [
+[
+"Madrid, p. 286",
+"spain_madrid_parallel_1878/v1p286.webp",
+[
+[
+0.12,
+0.696,
+0.6651,
+0.7116
+],
+[
+0.12,
+0.7121,
+0.6651,
+0.7277
+]
+],
+"Marked: the measured directions from Madrid to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 286."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.2289,
+0.798,
+0.2492
+],
+[
+0.2566,
+0.2473,
+0.798,
+0.2676
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Almenara",
+"Villaluenga",
+"Escusa"
+],
+"ang": [
+"105 23 19.085",
+"25 19 11.034",
+"49 17 31.730"
+],
+"raw": 1.849,
+"obs": 1.849,
+"se": 4.627,
+"area": 910265576.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 282-283 (Almenara)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p282_283.webp",
+"box": [
+[
+0.0401,
+0.5845,
+0.6395,
+0.6001
+],
+[
+0.0401,
+0.6004,
+0.6395,
+0.616
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 198 prints 141° 58′ 42.262″ from Escusa to Almenara. The measured directions on p. 197 give 141° 54′ 25″ before the reduction to the station centre, and that reduction changes it by less than one minute. The minutes are therefore 53, and this row uses 141° 53′ 42.262″.",
+"printed": [
+"Villaluenga 113 6 14.239, Escusa 218 29 33.324",
+"Almenara 173 19 52.330, Escusa 148 0 41.296",
+"Almenara 141 58 42.262, Villaluenga 191 11 13.992"
+],
+"more": [
+[
+"Villaluenga, p. 292",
+"spain_madrid_parallel_1878/v1p292.webp",
+[
+[
+0.12,
+0.5642,
+0.6707,
+0.5799
+],
+[
+0.12,
+0.5801,
+0.6707,
+0.5957
+]
+],
+"Marked: the measured directions from Villaluenga to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 292."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.2289,
+0.798,
+0.2492
+],
+[
+0.2566,
+0.2658,
+0.798,
+0.2861
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Almenara",
+"Serrota",
+"Escusa"
+],
+"ang": [
+"21 23 5.142",
+"16 43 10.859",
+"141 53 42.262"
+],
+"raw": -1.737,
+"obs": -1.737,
+"se": 2.12,
+"area": 417044359.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 282-283 (Almenara)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p282_283.webp",
+"box": [
+[
+0.0401,
+0.6004,
+0.6395,
+0.616
+],
+[
+0.0401,
+0.6163,
+0.6395,
+0.6319
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 198 prints 141° 58′ 42.262″ from Escusa to Almenara. The measured directions on p. 197 give 141° 54′ 25″ before the reduction to the station centre, and that reduction changes it by less than one minute. The minutes are therefore 53, and this row uses 141° 53′ 42.262″.",
+"printed": [
+"Serrota 239 52 38.466, Escusa 218 29 33.324",
+"Almenara 206 20 49.186, Escusa 223 4 0.045",
+"Almenara 141 58 42.262, Serrota 0 0 0.000"
+],
+"more": [
+[
+"Serrota, pp. 186-187",
+"spain_madrid_parallel_1878/v2p186_187.webp",
+[
+[
+0.1776,
+0.2641,
+0.9183,
+0.2842
+],
+[
+0.1776,
+0.2824,
+0.9183,
+0.3024
+]
+],
+"Marked: the measured directions from Serrota to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 186-187."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.1735,
+0.798,
+0.1938
+],
+[
+0.2566,
+0.2289,
+0.798,
+0.2492
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Almenara",
+"Valdihuelo",
+"Escusa"
+],
+"ang": [
+"60 37 14.264",
+"64 7 15.737",
+"55 15 32.713"
+],
+"raw": 2.714,
+"obs": 2.714,
+"se": 2.154,
+"area": 423822165.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 282-283 (Almenara)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p282_283.webp",
+"box": [
+[
+0.0401,
+0.6004,
+0.6395,
+0.616
+],
+[
+0.0401,
+0.6322,
+0.6395,
+0.6478
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 198 prints 141° 58′ 42.262″ from Escusa to Almenara. The measured directions on p. 197 give 141° 54′ 25″ before the reduction to the station centre, and that reduction changes it by less than one minute. The minutes are therefore 53, and this row uses 141° 53′ 42.262″.",
+"printed": [
+"Valdihuelo 279 6 47.588, Escusa 218 29 33.324",
+"Almenara 0 0 0.000, Escusa 64 7 15.737",
+"Almenara 141 58 42.262, Valdihuelo 86 38 9.549"
+],
+"more": [
+[
+"Valdihuelo, p. 194",
+"spain_madrid_parallel_1878/v2p194.webp",
+[
+[
+0.2944,
+0.8078,
+0.7867,
+0.8278
+],
+[
+0.2944,
+0.826,
+0.7867,
+0.8461
+]
+],
+"Marked: the measured directions from Valdihuelo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 194."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.192,
+0.798,
+0.2123
+],
+[
+0.2566,
+0.2289,
+0.798,
+0.2492
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Buey",
+"Romeral",
+"Peñas Gordas"
+],
+"ang": [
+"63 21 28.512",
+"93 46 40.977",
+"22 51 55.716"
+],
+"raw": 5.205,
+"obs": 5.205,
+"se": 3.875,
+"area": 762253062.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 304-305 (Buey)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p304_305.webp",
+"box": [
+[
+0.0401,
+0.4645,
+0.726,
+0.4801
+],
+[
+0.0401,
+0.5909,
+0.726,
+0.6065
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Romeral 0 0 0.000, Peñas Gordas 296 38 31.488",
+"Buey 83 55 31.041, Peñas Gordas 177 42 12.018",
+"Buey 261 2 57.540, Romeral 238 11 1.824"
+],
+"more": [
+[
+"Romeral, pp. 316-317",
+"spain_madrid_parallel_1878/v1p316_317.webp",
+[
+[
+0.0401,
+0.482,
+0.6647,
+0.4976
+],
+[
+0.0401,
+0.5292,
+0.6647,
+0.5448
+]
+],
+"Marked: the measured directions from Romeral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 316-317."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.2669,
+0.8835,
+0.287
+],
+[
+0.177,
+0.2852,
+0.8835,
+0.3053
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Gollino",
+"Romeral",
+"Peñas Gordas"
+],
+"ang": [
+"112 27 40.019",
+"50 52 45.442",
+"16 39 38.630"
+],
+"raw": 4.091,
+"obs": 4.091,
+"se": 2.15,
+"area": 423044503.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 310-311 (Gollino)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p310_311.webp",
+"box": [
+[
+0.0401,
+0.1433,
+0.6338,
+0.1589
+],
+[
+0.0401,
+0.1904,
+0.6338,
+0.206
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Romeral 0 0 0.000, Peñas Gordas 112 27 40.019",
+"Gollino 228 34 57.460, Peñas Gordas 177 42 12.018",
+"Gollino 221 31 23.194, Romeral 238 11 1.824"
+],
+"more": [
+[
+"Romeral, pp. 316-317",
+"spain_madrid_parallel_1878/v1p316_317.webp",
+[
+[
+0.0401,
+0.5292,
+0.6647,
+0.5448
+],
+[
+0.0401,
+0.5449,
+0.6647,
+0.5605
+]
+],
+"Marked: the measured directions from Romeral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 316-317."
+],
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.2487,
+0.8835,
+0.2688
+],
+[
+0.177,
+0.2669,
+0.8835,
+0.287
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Castillejo",
+"Corral",
+"Flores"
+],
+"ang": [
+"68 4 16.615",
+"57 56 3.695",
+"53 59 45.655"
+],
+"raw": 5.965,
+"obs": 5.965,
+"se": 4.252,
+"area": 836401393.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 58 (Castillejo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p58.webp",
+"box": [
+[
+0.2675,
+0.1807,
+0.7652,
+0.1978
+],
+[
+0.2675,
+0.1963,
+0.7652,
+0.2134
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Corral 273 54 13.477, Flores 205 49 56.862",
+"Castillejo 247 21 13.836, Flores 305 17 17.531",
+"Castillejo 182 7 21.814, Corral 128 7 36.159"
+],
+"more": [
+[
+"Corral, p. 64",
+"spain_madrid_parallel_1878/v1p64.webp",
+[
+[
+0.0825,
+0.6385,
+0.9071,
+0.6559
+],
+[
+0.0825,
+0.6543,
+0.9071,
+0.6718
+]
+],
+"Marked: the measured directions from Corral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 64."
+],
+[
+"Flores, p. 190",
+"spain_madrid_parallel_1878/v2p190.webp",
+[
+[
+0.2801,
+0.8566,
+0.7609,
+0.8771
+],
+[
+0.2801,
+0.8752,
+0.7609,
+0.8958
+]
+],
+"Marked: the measured directions from Flores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 190."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Corral",
+"Calvitero",
+"Serrota"
+],
+"ang": [
+"62 43 19.998",
+"57 10 56.956",
+"60 5 51.799"
+],
+"raw": 8.753,
+"obs": 8.753,
+"se": 7.681,
+"area": 1511101599.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 64 (Corral)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p64.webp",
+"box": [
+[
+0.0825,
+0.5592,
+0.9071,
+0.5766
+],
+[
+0.0825,
+0.5751,
+0.9071,
+0.5925
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Calvitero 62 43 19.998, Serrota 0 0 0.000",
+"Corral 66 16 26.333, Serrota 123 27 23.289",
+"Corral 60 5 51.799, Calvitero 0 0 0.000"
+],
+"more": [
+[
+"Calvitero, p. 75",
+"spain_madrid_parallel_1878/v1p75.webp",
+[
+[
+0.2263,
+0.1659,
+0.689,
+0.1837
+],
+[
+0.2263,
+0.1821,
+0.689,
+0.1999
+]
+],
+"Marked: the measured directions from Calvitero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 75."
+],
+[
+"Serrota, pp. 186-187",
+"spain_madrid_parallel_1878/v2p186_187.webp",
+[
+[
+0.1776,
+0.1549,
+0.9183,
+0.1749
+],
+[
+0.1776,
+0.1913,
+0.9183,
+0.2114
+]
+],
+"Marked: the measured directions from Serrota to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 186-187."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Corral",
+"Serrota",
+"Flores"
+],
+"ang": [
+"54 42 42.469",
+"52 22 3.559",
+"72 55 19.799"
+],
+"raw": 5.827,
+"obs": 5.827,
+"se": 5.668,
+"area": 1114992417.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 64 (Corral)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p64.webp",
+"box": [
+[
+0.0825,
+0.5592,
+0.9071,
+0.5766
+],
+[
+0.0825,
+0.6543,
+0.9071,
+0.6718
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Serrota 0 0 0.000, Flores 305 17 17.531",
+"Corral 60 5 51.799, Flores 112 27 55.358",
+"Corral 128 7 36.159, Serrota 55 12 16.360"
+],
+"more": [
+[
+"Serrota, pp. 186-187",
+"spain_madrid_parallel_1878/v2p186_187.webp",
+[
+[
+0.1776,
+0.1913,
+0.9183,
+0.2114
+],
+[
+0.1776,
+0.2095,
+0.9183,
+0.2296
+]
+],
+"Marked: the measured directions from Serrota to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 186-187."
+],
+[
+"Flores, p. 190",
+"spain_madrid_parallel_1878/v2p190.webp",
+[
+[
+0.2801,
+0.8379,
+0.7609,
+0.8584
+],
+[
+0.2801,
+0.8566,
+0.7609,
+0.8771
+]
+],
+"Marked: the measured directions from Flores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 190."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Diego-Gomez",
+"Francia",
+"Berzosa"
+],
+"ang": [
+"69 49 54.680",
+"46 36 42.550",
+"63 33 27.940"
+],
+"raw": 5.17,
+"obs": 5.17,
+"se": 4.238,
+"area": 833650772.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 67 (Diego-Gomez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p67.webp",
+"box": [
+[
+0.217,
+0.4012,
+0.9598,
+0.419
+],
+[
+0.217,
+0.4174,
+0.9598,
+0.4352
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Francia 167 27 6.275, Berzosa 237 17 0.955",
+"Diego-Gomez 199 0 0.140, Berzosa 152 23 17.590",
+"Diego-Gomez 0 0 0.000, Francia 63 33 27.940"
+],
+"more": [
+[
+"Francia, p. 72",
+"spain_madrid_parallel_1878/v1p72.webp",
+[
+[
+0.1698,
+0.6251,
+0.9735,
+0.6427
+],
+[
+0.1698,
+0.6411,
+0.9735,
+0.6586
+]
+],
+"Marked: the measured directions from Francia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 72."
+],
+[
+"Berzosa, p. 178",
+"spain_madrid_parallel_1878/v2p178.webp",
+[
+[
+0.2523,
+0.1737,
+0.8529,
+0.1937
+],
+[
+0.2523,
+0.2101,
+0.8529,
+0.23
+]
+],
+"Marked: the measured directions from Berzosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 178."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Francia",
+"Calvitero",
+"Serrota"
+],
+"ang": [
+"33 15 29.183",
+"123 27 23.289",
+"23 17 16.756"
+],
+"raw": 9.228,
+"obs": 9.228,
+"se": 5.641,
+"area": 1109685235.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 72 (Francia)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p72.webp",
+"box": [
+[
+0.1698,
+0.6729,
+0.9735,
+0.6905
+],
+[
+0.1698,
+0.6889,
+0.9735,
+0.7064
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Calvitero 312 36 33.433, Serrota 279 21 4.250",
+"Francia 0 0 0.000, Serrota 123 27 23.289",
+"Francia 23 17 16.756, Calvitero 0 0 0.000"
+],
+"more": [
+[
+"Calvitero, p. 75",
+"spain_madrid_parallel_1878/v1p75.webp",
+[
+[
+0.2263,
+0.1497,
+0.689,
+0.1676
+],
+[
+0.2263,
+0.1821,
+0.689,
+0.1999
+]
+],
+"Marked: the measured directions from Calvitero to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 75."
+],
+[
+"Serrota, pp. 186-187",
+"spain_madrid_parallel_1878/v2p186_187.webp",
+[
+[
+0.1776,
+0.1549,
+0.9183,
+0.1749
+],
+[
+0.1776,
+0.1731,
+0.9183,
+0.1931
+]
+],
+"Marked: the measured directions from Serrota to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 186-187."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"Francia",
+"Guinaldo",
+"Berzosa"
+],
+"ang": [
+"62 16 58.799",
+"64 56 37.903",
+"52 46 26.419"
+],
+"raw": 3.121,
+"obs": 3.121,
+"se": 4.758,
+"area": 935952746.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 72 (Francia)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_madrid_parallel_1878/v1p72.webp",
+"box": [
+[
+0.1698,
+0.6092,
+0.9735,
+0.6267
+],
+[
+0.1698,
+0.6251,
+0.9735,
+0.6427
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Guinaldo 90 6 18.791, Berzosa 152 23 17.590",
+"Francia 185 21 43.272, Berzosa 120 25 5.369",
+"Francia 63 33 27.940, Guinaldo 116 19 54.359"
+],
+"more": [
+[
+"Guinaldo, p. 172",
+"spain_madrid_parallel_1878/v2p172.webp",
+[
+[
+0.1292,
+0.4949,
+0.8061,
+0.5147
+],
+[
+0.1292,
+0.5129,
+0.8061,
+0.5327
+]
+],
+"Marked: the measured directions from Guinaldo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 172."
+],
+[
+"Berzosa, p. 178",
+"spain_madrid_parallel_1878/v2p178.webp",
+[
+[
+0.2523,
+0.2101,
+0.8529,
+0.23
+],
+[
+0.2523,
+0.2282,
+0.8529,
+0.2482
+]
+],
+"Marked: the measured directions from Berzosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 178."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"San Cornelio",
+"Jarmello",
+"Guinaldo"
+],
+"ang": [
+"66 36 0.070",
+"77 22 8.852",
+"36 1 56.110"
+],
+"raw": 5.032,
+"obs": 5.032,
+"se": 2.809,
+"area": 552592033.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 167 (San Cornelio)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p167.webp",
+"box": [
+[
+0.2117,
+0.1408,
+0.9475,
+0.1624
+],
+[
+0.2117,
+0.1604,
+0.9475,
+0.182
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Jarmello 0 0 0.000, Guinaldo 66 36 0.070",
+"San Cornelio 77 22 8.852, Guinaldo 0 0 0.000",
+"San Cornelio 0 0 0.000, Jarmello 36 1 56.110"
+],
+"more": [
+[
+"Jarmello, p. 169",
+"spain_madrid_parallel_1878/v2p169.webp",
+[
+[
+0.1868,
+0.6553,
+0.7874,
+0.6752
+],
+[
+0.1868,
+0.6734,
+0.7874,
+0.6933
+]
+],
+"Marked: the measured directions from Jarmello to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 169."
+],
+[
+"Guinaldo, p. 172",
+"spain_madrid_parallel_1878/v2p172.webp",
+[
+[
+0.1292,
+0.4409,
+0.8061,
+0.4607
+],
+[
+0.1292,
+0.4589,
+0.8061,
+0.4787
+]
+],
+"Marked: the measured directions from Guinaldo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 172."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Jarmello",
+"Guinaldo",
+"Marofa"
+],
+"ang": [
+"89 55 33.588",
+"37 47 46.700",
+"52 16 42.406"
+],
+"raw": 2.694,
+"obs": 2.694,
+"se": 3.476,
+"area": 683764644.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 169 (Jarmello)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p169.webp",
+"box": [
+[
+0.1868,
+0.6553,
+0.7874,
+0.6752
+],
+[
+0.1868,
+0.6915,
+0.7874,
+0.7115
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Guinaldo 0 0 0.000, Marofa 270 4 26.412",
+"Jarmello 36 1 56.110, Marofa 73 49 42.810",
+"Jarmello 52 16 42.406, Guinaldo 0 0 0.000"
+],
+"more": [
+[
+"Guinaldo, p. 172",
+"spain_madrid_parallel_1878/v2p172.webp",
+[
+[
+0.1292,
+0.4589,
+0.8061,
+0.4787
+],
+[
+0.1292,
+0.4769,
+0.8061,
+0.4967
+]
+],
+"Marked: the measured directions from Guinaldo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 172."
+],
+[
+"Marofa, p. 175",
+"spain_madrid_parallel_1878/v2p175.webp",
+[
+[
+0.0844,
+0.1822,
+0.7268,
+0.2022
+],
+[
+0.0844,
+0.2186,
+0.7268,
+0.2386
+]
+],
+"Marked: the measured directions from Marofa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 175."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Jarmello",
+"Marofa",
+"Berzosa"
+],
+"ang": [
+"37 58 17.258",
+"112 10 47.758",
+"29 50 57.956"
+],
+"raw": 2.972,
+"obs": 2.972,
+"se": 3.083,
+"area": 606498679.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 169 (Jarmello)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p169.webp",
+"box": [
+[
+0.1868,
+0.6915,
+0.7874,
+0.7115
+],
+[
+0.1868,
+0.7096,
+0.7874,
+0.7296
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Marofa 270 4 26.412, Berzosa 308 2 43.670",
+"Jarmello 52 16 42.406, Berzosa 300 5 54.648",
+"Jarmello 159 59 34.759, Marofa 189 50 32.715"
+],
+"more": [
+[
+"Marofa, p. 175",
+"spain_madrid_parallel_1878/v2p175.webp",
+[
+[
+0.0844,
+0.2186,
+0.7268,
+0.2386
+],
+[
+0.0844,
+0.2368,
+0.7268,
+0.2568
+]
+],
+"Marked: the measured directions from Marofa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 175."
+],
+[
+"Berzosa, p. 178",
+"spain_madrid_parallel_1878/v2p178.webp",
+[
+[
+0.2523,
+0.2464,
+0.8529,
+0.2664
+],
+[
+0.2523,
+0.2646,
+0.8529,
+0.2846
+]
+],
+"Marked: the measured directions from Berzosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 178."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Guinaldo",
+"Marofa",
+"Berzosa"
+],
+"ang": [
+"46 35 22.559",
+"59 54 5.352",
+"73 30 38.356"
+],
+"raw": 6.267,
+"obs": 6.267,
+"se": 4.701,
+"area": 924806902.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 172 (Guinaldo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p172.webp",
+"box": [
+[
+0.1292,
+0.4769,
+0.8061,
+0.4967
+],
+[
+0.1292,
+0.4949,
+0.8061,
+0.5147
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Marofa 73 49 42.810, Berzosa 120 25 5.369",
+"Guinaldo 0 0 0.000, Berzosa 300 5 54.648",
+"Guinaldo 116 19 54.359, Marofa 189 50 32.715"
+],
+"more": [
+[
+"Marofa, p. 175",
+"spain_madrid_parallel_1878/v2p175.webp",
+[
+[
+0.0844,
+0.1822,
+0.7268,
+0.2022
+],
+[
+0.0844,
+0.2368,
+0.7268,
+0.2568
+]
+],
+"Marked: the measured directions from Marofa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 175."
+],
+[
+"Berzosa, p. 178",
+"spain_madrid_parallel_1878/v2p178.webp",
+[
+[
+0.2523,
+0.2282,
+0.8529,
+0.2482
+],
+[
+0.2523,
+0.2646,
+0.8529,
+0.2846
+]
+],
+"Marked: the measured directions from Berzosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 178."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Serrota",
+"Flores",
+"Valdihuelo"
+],
+"ang": [
+"71 59 17.660",
+"55 12 16.360",
+"52 48 33.441"
+],
+"raw": 7.461,
+"obs": 7.461,
+"se": 5.992,
+"area": 1178815608.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 186-187 (Serrota)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p186_187.webp",
+"box": [
+[
+0.1776,
+0.2095,
+0.9183,
+0.2296
+],
+[
+0.1776,
+0.2459,
+0.9183,
+0.266
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Flores 112 27 55.358, Valdihuelo 184 27 13.018",
+"Serrota 55 12 16.360, Valdihuelo 0 0 0.000",
+"Serrota 118 52 17.684, Flores 171 40 51.125"
+],
+"more": [
+[
+"Flores, p. 190",
+"spain_madrid_parallel_1878/v2p190.webp",
+[
+[
+0.2801,
+0.8193,
+0.7609,
+0.8398
+],
+[
+0.2801,
+0.8379,
+0.7609,
+0.8584
+]
+],
+"Marked: the measured directions from Flores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 190."
+],
+[
+"Valdihuelo, p. 194",
+"spain_madrid_parallel_1878/v2p194.webp",
+[
+[
+0.2944,
+0.8443,
+0.7867,
+0.8643
+],
+[
+0.2944,
+0.8625,
+0.7867,
+0.8826
+]
+],
+"Marked: the measured directions from Valdihuelo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 194."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Serrota",
+"Valdihuelo",
+"Escusa"
+],
+"ang": [
+"38 36 47.027",
+"54 45 1.947",
+"86 38 9.549"
+],
+"raw": -1.477,
+"obs": -1.477,
+"se": 3.318,
+"area": 652679231.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 186-187 (Serrota)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p186_187.webp",
+"box": [
+[
+0.1776,
+0.2459,
+0.9183,
+0.266
+],
+[
+0.1776,
+0.2824,
+0.9183,
+0.3024
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdihuelo 184 27 13.018, Escusa 223 4 0.045",
+"Serrota 118 52 17.684, Escusa 64 7 15.737",
+"Serrota 0 0 0.000, Valdihuelo 86 38 9.549"
+],
+"more": [
+[
+"Valdihuelo, p. 194",
+"spain_madrid_parallel_1878/v2p194.webp",
+[
+[
+0.2944,
+0.826,
+0.7867,
+0.8461
+],
+[
+0.2944,
+0.8443,
+0.7867,
+0.8643
+]
+],
+"Marked: the measured directions from Valdihuelo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 194."
+],
+[
+"Escusa, p. 198",
+"spain_madrid_parallel_1878/v2p198.webp",
+[
+[
+0.2566,
+0.1735,
+0.798,
+0.1938
+],
+[
+0.2566,
+0.192,
+0.798,
+0.2123
+]
+],
+"Marked: the measured directions from Escusa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Santos",
+"Peñas Gordas",
+"Altomira"
+],
+"ang": [
+"51 43 57.343",
+"85 44 47.952",
+"42 31 15.627"
+],
+"raw": 0.922,
+"obs": 0.922,
+"se": 3.541,
+"area": 696622203.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 202-203 (Santos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p202_203.webp",
+"box": [
+[
+0.1775,
+0.7585,
+0.9745,
+0.7786
+],
+[
+0.1775,
+0.7768,
+0.9745,
+0.7969
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Peñas Gordas 220 21 57.202, Altomira 168 37 59.859",
+"Santos 54 52 26.742, Altomira 140 37 14.694",
+"Santos 42 31 15.627, Peñas Gordas 0 0 0.000"
+],
+"more": [
+[
+"Peñas Gordas, pp. 210-211",
+"spain_madrid_parallel_1878/v2p210_211.webp",
+[
+[
+0.177,
+0.2121,
+0.8835,
+0.2322
+],
+[
+0.177,
+0.2304,
+0.8835,
+0.2505
+]
+],
+"Marked: the measured directions from Peñas Gordas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 210-211."
+],
+[
+"Altomira, p. 214",
+"spain_madrid_parallel_1878/v2p214.webp",
+[
+[
+0.1264,
+0.8065,
+0.9697,
+0.8267
+],
+[
+0.1264,
+0.8248,
+0.9697,
+0.845
+]
+],
+"Marked: the measured directions from Altomira to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 214."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Santos",
+"Altomira",
+"Berninches"
+],
+"ang": [
+"58 44 51.336",
+"46 56 19.705",
+"74 18 51.329"
+],
+"raw": 2.37,
+"obs": 2.37,
+"se": 4.318,
+"area": 849466846.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 202-203 (Santos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p202_203.webp",
+"box": [
+[
+0.1775,
+0.7402,
+0.9745,
+0.7603
+],
+[
+0.1775,
+0.7585,
+0.9745,
+0.7786
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Altomira 168 37 59.859, Berninches 109 53 8.523",
+"Santos 42 31 15.627, Berninches 89 27 35.332",
+"Santos 163 57 28.455, Altomira 89 38 37.126"
+],
+"more": [
+[
+"Altomira, p. 214",
+"spain_madrid_parallel_1878/v2p214.webp",
+[
+[
+0.1264,
+0.8248,
+0.9697,
+0.845
+],
+[
+0.1264,
+0.8431,
+0.9697,
+0.8633
+]
+],
+"Marked: the measured directions from Altomira to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 214."
+],
+[
+"Berninches, p. 218",
+"spain_madrid_parallel_1878/v2p218.webp",
+[
+[
+0.0461,
+0.2018,
+0.8154,
+0.2216
+],
+[
+0.0461,
+0.2198,
+0.8154,
+0.2397
+]
+],
+"Marked: the measured directions from Berninches to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 218."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Altomira",
+"Berninches",
+"Bienvenida"
+],
+"ang": [
+"41 9 6.959",
+"89 38 37.126",
+"49 12 22.659"
+],
+"raw": 6.744,
+"obs": 6.744,
+"se": 4.56,
+"area": 897118799.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 214 (Altomira)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p214.webp",
+"box": [
+[
+0.1264,
+0.8431,
+0.9697,
+0.8633
+],
+[
+0.1264,
+0.8614,
+0.9697,
+0.8816
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Berninches 89 27 35.332, Bienvenida 130 36 42.291",
+"Altomira 89 38 37.126, Bienvenida 0 0 0.000",
+"Altomira 106 37 29.516, Berninches 155 49 52.175"
+],
+"more": [
+[
+"Berninches, p. 218",
+"spain_madrid_parallel_1878/v2p218.webp",
+[
+[
+0.0461,
+0.1658,
+0.8154,
+0.1856
+],
+[
+0.0461,
+0.2018,
+0.8154,
+0.2216
+]
+],
+"Marked: the measured directions from Berninches to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 218."
+],
+[
+"Bienvenida, p. 221",
+"spain_madrid_parallel_1878/v2p221.webp",
+[
+[
+0.1027,
+0.6162,
+0.8465,
+0.6362
+],
+[
+0.1027,
+0.6344,
+0.8465,
+0.6544
+]
+],
+"Marked: the measured directions from Bienvenida to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 221."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Altomira",
+"Bienvenida",
+"Losares"
+],
+"ang": [
+"43 36 46.112",
+"59 13 3.193",
+"77 10 15.646"
+],
+"raw": 4.951,
+"obs": 4.951,
+"se": 5.565,
+"area": 1094679850.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 214 (Altomira)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p214.webp",
+"box": [
+[
+0.1264,
+0.8614,
+0.9697,
+0.8816
+],
+[
+0.1264,
+0.8798,
+0.9697,
+0.8999
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bienvenida 130 36 42.291, Losares 174 13 28.403",
+"Altomira 106 37 29.516, Losares 47 24 26.323",
+"Altomira 0 0 0.000, Bienvenida 77 10 15.646"
+],
+"more": [
+[
+"Bienvenida, p. 221",
+"spain_madrid_parallel_1878/v2p221.webp",
+[
+[
+0.1027,
+0.5979,
+0.8465,
+0.618
+],
+[
+0.1027,
+0.6162,
+0.8465,
+0.6362
+]
+],
+"Marked: the measured directions from Bienvenida to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 221."
+],
+[
+"Losares, p. 224",
+"spain_madrid_parallel_1878/v2p224.webp",
+[
+[
+0.281,
+0.6155,
+0.7757,
+0.6354
+],
+[
+0.281,
+0.6517,
+0.7757,
+0.6716
+]
+],
+"Marked: the measured directions from Losares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 224."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Berninches",
+"Bienvenida",
+"Losares"
+],
+"ang": [
+"37 16 57.611",
+"108 25 25.852",
+"34 17 43.776"
+],
+"raw": 7.239,
+"obs": 7.239,
+"se": 4.044,
+"area": 795616828.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 218 (Berninches)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p218.webp",
+"box": [
+[
+0.0461,
+0.1658,
+0.8154,
+0.1856
+],
+[
+0.0461,
+0.1838,
+0.8154,
+0.2036
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bienvenida 0 0 0.000, Losares 37 16 57.611",
+"Berninches 155 49 52.175, Losares 47 24 26.323",
+"Berninches 42 52 31.870, Bienvenida 77 10 15.646"
+],
+"more": [
+[
+"Bienvenida, p. 221",
+"spain_madrid_parallel_1878/v2p221.webp",
+[
+[
+0.1027,
+0.5979,
+0.8465,
+0.618
+],
+[
+0.1027,
+0.6344,
+0.8465,
+0.6544
+]
+],
+"Marked: the measured directions from Bienvenida to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 221."
+],
+[
+"Losares, p. 224",
+"spain_madrid_parallel_1878/v2p224.webp",
+[
+[
+0.281,
+0.6336,
+0.7757,
+0.6535
+],
+[
+0.281,
+0.6517,
+0.7757,
+0.6716
+]
+],
+"Marked: the measured directions from Losares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 224."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Bienvenida",
+"Losares",
+"San Felipe"
+],
+"ang": [
+"47 24 26.323",
+"71 53 36.595",
+"60 42 2.128"
+],
+"raw": 5.046,
+"obs": 5.046,
+"se": 3.675,
+"area": 722869534.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 221 (Bienvenida)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p221.webp",
+"box": [
+[
+0.1027,
+0.5797,
+0.8465,
+0.5998
+],
+[
+0.1027,
+0.5979,
+0.8465,
+0.618
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Losares 47 24 26.323, San Felipe 0 0 0.000",
+"Bienvenida 77 10 15.646, San Felipe 149 3 52.241",
+"Bienvenida 227 56 28.693, Losares 167 14 26.565"
+],
+"more": [
+[
+"Losares, p. 224",
+"spain_madrid_parallel_1878/v2p224.webp",
+[
+[
+0.281,
+0.6517,
+0.7757,
+0.6716
+],
+[
+0.281,
+0.6698,
+0.7757,
+0.6896
+]
+],
+"Marked: the measured directions from Losares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 224."
+],
+[
+"San Felipe, p. 227",
+"spain_madrid_parallel_1878/v2p227.webp",
+[
+[
+0.1985,
+0.4601,
+0.8624,
+0.4797
+],
+[
+0.1985,
+0.4779,
+0.8624,
+0.4975
+]
+],
+"Marked: the measured directions from San Felipe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 227."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Losares",
+"San Felipe",
+"Collado Bajo"
+],
+"ang": [
+"42 51 36.281",
+"73 22 30.736",
+"63 45 53.044"
+],
+"raw": 0.061,
+"obs": 0.061,
+"se": 2.371,
+"area": 466479125.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 224 (Losares)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p224.webp",
+"box": [
+[
+0.281,
+0.6698,
+0.7757,
+0.6896
+],
+[
+0.281,
+0.6878,
+0.7757,
+0.7077
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"San Felipe 149 3 52.241, Collado Bajo 191 55 28.522",
+"Losares 167 14 26.565, Collado Bajo 93 51 55.829",
+"Losares 0 0 0.000, San Felipe 63 45 53.044"
+],
+"more": [
+[
+"San Felipe, p. 227",
+"spain_madrid_parallel_1878/v2p227.webp",
+[
+[
+0.1985,
+0.4422,
+0.8624,
+0.4618
+],
+[
+0.1985,
+0.4601,
+0.8624,
+0.4797
+]
+],
+"Marked: the measured directions from San Felipe to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 227."
+],
+[
+"Collado Bajo, p. 230",
+"spain_madrid_parallel_1878/v2p230.webp",
+[
+[
+0.1085,
+0.7326,
+0.8586,
+0.7526
+],
+[
+0.1085,
+0.7508,
+0.8586,
+0.7709
+]
+],
+"Marked: the measured directions from Collado Bajo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 230."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"San Felipe",
+"Collado Bajo",
+"Sierra-Alta"
+],
+"ang": [
+"93 51 55.829",
+"40 28 17.314",
+"45 39 51.677"
+],
+"raw": 4.82,
+"obs": 4.82,
+"se": 1.708,
+"area": 335990699.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 227 (San Felipe)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p227.webp",
+"box": [
+[
+0.1985,
+0.4244,
+0.8624,
+0.444
+],
+[
+0.1985,
+0.4422,
+0.8624,
+0.4618
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Collado Bajo 93 51 55.829, Sierra-Alta 0 0 0.000",
+"San Felipe 63 45 53.044, Sierra-Alta 104 14 10.358",
+"San Felipe 179 41 21.566, Collado Bajo 134 1 29.889"
+],
+"more": [
+[
+"Collado Bajo, p. 230",
+"spain_madrid_parallel_1878/v2p230.webp",
+[
+[
+0.1085,
+0.7508,
+0.8586,
+0.7709
+],
+[
+0.1085,
+0.7691,
+0.8586,
+0.7891
+]
+],
+"Marked: the measured directions from Collado Bajo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 230."
+],
+[
+"Sierra-Alta, p. 234",
+"spain_madrid_parallel_1878/v2p234.webp",
+[
+[
+0.0987,
+0.7826,
+0.8341,
+0.8027
+],
+[
+0.0987,
+0.8008,
+0.8341,
+0.8209
+]
+],
+"Marked: the measured directions from Sierra-Alta to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 234."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Collado Bajo",
+"Sierra-Alta",
+"Javalon"
+],
+"ang": [
+"54 11 58.099",
+"49 55 36.836",
+"75 52 29.018"
+],
+"raw": 3.953,
+"obs": 3.953,
+"se": 2.333,
+"area": 459025931.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230 (Collado Bajo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p230.webp",
+"box": [
+[
+0.1085,
+0.7691,
+0.8586,
+0.7891
+],
+[
+0.1085,
+0.7873,
+0.8586,
+0.8074
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Sierra-Alta 104 14 10.358, Javalon 158 26 8.457",
+"Collado Bajo 134 1 29.889, Javalon 84 5 53.053",
+"Collado Bajo 0 0 0.000, Sierra-Alta 75 52 29.018"
+],
+"more": [
+[
+"Sierra-Alta, p. 234",
+"spain_madrid_parallel_1878/v2p234.webp",
+[
+[
+0.0987,
+0.7644,
+0.8341,
+0.7844
+],
+[
+0.0987,
+0.7826,
+0.8341,
+0.8027
+]
+],
+"Marked: the measured directions from Sierra-Alta to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 234."
+],
+[
+"Javalon, pp. 240-241",
+"spain_madrid_parallel_1878/v2p240_241.webp",
+[
+[
+0.1757,
+0.7208,
+0.9693,
+0.7408
+],
+[
+0.1757,
+0.739,
+0.9693,
+0.759
+]
+],
+"Marked: the measured directions from Javalon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 240-241."
+]
+]
+},
+{
+"id": "39",
+"v": [
+"Collado Bajo",
+"Javalon",
+"Javalambre"
+],
+"ang": [
+"20 15 0.477",
+"143 19 51.937",
+"16 25 4.669"
+],
+"raw": -2.917,
+"obs": -2.917,
+"se": 1.665,
+"area": 327619242.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 230 (Collado Bajo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p230.webp",
+"box": [
+[
+0.1085,
+0.7873,
+0.8586,
+0.8074
+],
+[
+0.1085,
+0.8055,
+0.8586,
+0.8256
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalon 158 26 8.457, Javalambre 178 41 8.934",
+"Collado Bajo 0 0 0.000, Javalambre 216 40 8.063",
+"Collado Bajo 343 34 55.331, Javalon 0 0 0.000"
+],
+"more": [
+[
+"Javalon, pp. 240-241",
+"spain_madrid_parallel_1878/v2p240_241.webp",
+[
+[
+0.1757,
+0.7208,
+0.9693,
+0.7408
+],
+[
+0.1757,
+0.8117,
+0.9693,
+0.8318
+]
+],
+"Marked: the measured directions from Javalon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 240-241."
+],
+[
+"Javalambre, pp. 252-253",
+"spain_madrid_parallel_1878/v2p252_253.webp",
+[
+[
+0.177,
+0.188,
+0.9112,
+0.208
+],
+[
+0.177,
+0.3153,
+0.9112,
+0.3353
+]
+],
+"Marked: the measured directions from Javalambre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 252-253."
+]
+]
+},
+{
+"id": "40",
+"v": [
+"Sierra-Alta",
+"Javalon",
+"Palomera"
+],
+"ang": [
+"84 5 53.053",
+"51 9 14.009",
+"44 44 52.327"
+],
+"raw": -0.611,
+"obs": -0.611,
+"se": 2.797,
+"area": 550217690.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 234 (Sierra-Alta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p234.webp",
+"box": [
+[
+0.0987,
+0.7279,
+0.8341,
+0.748
+],
+[
+0.0987,
+0.7644,
+0.8341,
+0.7844
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalon 84 5 53.053, Palomera 0 0 0.000",
+"Sierra-Alta 75 52 29.018, Palomera 127 1 43.027",
+"Sierra-Alta 132 9 44.696, Javalon 87 24 52.369"
+],
+"more": [
+[
+"Javalon, pp. 240-241",
+"spain_madrid_parallel_1878/v2p240_241.webp",
+[
+[
+0.1757,
+0.739,
+0.9693,
+0.759
+],
+[
+0.1757,
+0.7572,
+0.9693,
+0.7772
+]
+],
+"Marked: the measured directions from Javalon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 240-241."
+],
+[
+"Palomera, p. 246",
+"spain_madrid_parallel_1878/v2p246.webp",
+[
+[
+0.1777,
+0.6794,
+0.8006,
+0.6992
+],
+[
+0.1777,
+0.6974,
+0.8006,
+0.7172
+]
+],
+"Marked: the measured directions from Palomera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 246."
+]
+]
+},
+{
+"id": "41",
+"v": [
+"Sierra-Alta",
+"Javalon",
+"Javalambre"
+],
+"ang": [
+"21 4 34.367",
+"140 47 39.045",
+"18 7 50.794"
+],
+"raw": 4.206,
+"obs": 4.206,
+"se": 1.869,
+"area": 367718464.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 234 (Sierra-Alta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p234.webp",
+"box": [
+[
+0.0987,
+0.7462,
+0.8341,
+0.7662
+],
+[
+0.0987,
+0.7644,
+0.8341,
+0.7844
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalon 84 5 53.053, Javalambre 63 1 18.686",
+"Sierra-Alta 75 52 29.018, Javalambre 216 40 8.063",
+"Sierra-Alta 18 7 50.794, Javalon 0 0 0.000"
+],
+"more": [
+[
+"Javalon, pp. 240-241",
+"spain_madrid_parallel_1878/v2p240_241.webp",
+[
+[
+0.1757,
+0.739,
+0.9693,
+0.759
+],
+[
+0.1757,
+0.8117,
+0.9693,
+0.8318
+]
+],
+"Marked: the measured directions from Javalon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 240-241."
+],
+[
+"Javalambre, pp. 252-253",
+"spain_madrid_parallel_1878/v2p252_253.webp",
+[
+[
+0.177,
+0.188,
+0.9112,
+0.208
+],
+[
+0.177,
+0.2062,
+0.9112,
+0.2262
+]
+],
+"Marked: the measured directions from Javalambre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 252-253."
+]
+]
+},
+{
+"id": "42",
+"v": [
+"Javalon",
+"Palomera",
+"Javalambre"
+],
+"ang": [
+"89 38 25.036",
+"39 25 21.938",
+"50 56 21.129"
+],
+"raw": 8.103,
+"obs": 8.103,
+"se": 4.171,
+"area": 820551711.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 240-241 (Javalon)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p240_241.webp",
+"box": [
+[
+0.1757,
+0.7572,
+0.9693,
+0.7772
+],
+[
+0.1757,
+0.8117,
+0.9693,
+0.8318
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Palomera 127 1 43.027, Javalambre 216 40 8.063",
+"Javalon 87 24 52.369, Javalambre 47 59 30.431",
+"Javalon 0 0 0.000, Palomera 50 56 21.129"
+],
+"more": [
+[
+"Palomera, p. 246",
+"spain_madrid_parallel_1878/v2p246.webp",
+[
+[
+0.1777,
+0.6614,
+0.8006,
+0.6812
+],
+[
+0.1777,
+0.6794,
+0.8006,
+0.6992
+]
+],
+"Marked: the measured directions from Palomera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 246."
+],
+[
+"Javalambre, pp. 252-253",
+"spain_madrid_parallel_1878/v2p252_253.webp",
+[
+[
+0.177,
+0.188,
+0.9112,
+0.208
+],
+[
+0.177,
+0.2244,
+0.9112,
+0.2444
+]
+],
+"Marked: the measured directions from Javalambre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 252-253."
+]
+]
+},
+{
+"id": "43",
+"v": [
+"Javalon",
+"Javalambre",
+"Peñarroya"
+],
+"ang": [
+"39 22 26.001",
+"109 16 32.313",
+"31 21 6.582"
+],
+"raw": 4.896,
+"obs": 4.896,
+"se": 3.927,
+"area": 772577901.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 240-241 (Javalon)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p240_241.webp",
+"box": [
+[
+0.1757,
+0.7754,
+0.9693,
+0.7954
+],
+[
+0.1757,
+0.8117,
+0.9693,
+0.8318
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalambre 216 40 8.063, Peñarroya 177 17 42.062",
+"Javalon 0 0 0.000, Peñarroya 109 16 32.313",
+"Javalon 130 4 45.183, Javalambre 98 43 38.601"
+],
+"more": [
+[
+"Javalambre, pp. 252-253",
+"spain_madrid_parallel_1878/v2p252_253.webp",
+[
+[
+0.177,
+0.188,
+0.9112,
+0.208
+],
+[
+0.177,
+0.2426,
+0.9112,
+0.2626
+]
+],
+"Marked: the measured directions from Javalambre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 252-253."
+],
+[
+"Peñarroya, p. 256",
+"spain_madrid_parallel_1878/v2p256.webp",
+[
+[
+0.1052,
+0.2103,
+0.8577,
+0.2304
+],
+[
+0.1052,
+0.2285,
+0.8577,
+0.2486
+]
+],
+"Marked: the measured directions from Peñarroya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 256."
+]
+]
+},
+{
+"id": "44",
+"v": [
+"Palomera",
+"Javalambre",
+"Peñarroya"
+],
+"ang": [
+"47 59 30.431",
+"58 20 11.184",
+"73 40 21.939"
+],
+"raw": 3.554,
+"obs": 3.554,
+"se": 5.574,
+"area": 1096578981.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 246 (Palomera)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p246.webp",
+"box": [
+[
+0.1777,
+0.6434,
+0.8006,
+0.6632
+],
+[
+0.1777,
+0.6614,
+0.8006,
+0.6812
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Javalambre 47 59 30.431, Peñarroya 0 0 0.000",
+"Palomera 50 56 21.129, Peñarroya 109 16 32.313",
+"Palomera 172 24 0.540, Javalambre 98 43 38.601"
+],
+"more": [
+[
+"Javalambre, pp. 252-253",
+"spain_madrid_parallel_1878/v2p252_253.webp",
+[
+[
+0.177,
+0.2244,
+0.9112,
+0.2444
+],
+[
+0.177,
+0.2426,
+0.9112,
+0.2626
+]
+],
+"Marked: the measured directions from Javalambre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 252-253."
+],
+[
+"Peñarroya, p. 256",
+"spain_madrid_parallel_1878/v2p256.webp",
+[
+[
+0.1052,
+0.2103,
+0.8577,
+0.2304
+],
+[
+0.1052,
+0.265,
+0.8577,
+0.2851
+]
+],
+"Marked: the measured directions from Peñarroya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 256."
+]
+]
+},
+{
+"id": "45",
+"v": [
+"Javalambre",
+"Peñarroya",
+"Pina"
+],
+"ang": [
+"59 24 17.390",
+"47 48 35.665",
+"72 47 8.642"
+],
+"raw": 1.697,
+"obs": 1.697,
+"se": 3.386,
+"area": 666121548.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 252-253 (Javalambre)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p252_253.webp",
+"box": [
+[
+0.177,
+0.2426,
+0.9112,
+0.2626
+],
+[
+0.177,
+0.279,
+0.9112,
+0.299
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Peñarroya 109 16 32.313, Pina 168 40 49.703",
+"Javalambre 98 43 38.601, Pina 50 55 2.936",
+"Javalambre 0 0 0.000, Peñarroya 72 47 8.642"
+],
+"more": [
+[
+"Peñarroya, p. 256",
+"spain_madrid_parallel_1878/v2p256.webp",
+[
+[
+0.1052,
+0.1921,
+0.8577,
+0.2121
+],
+[
+0.1052,
+0.2103,
+0.8577,
+0.2304
+]
+],
+"Marked: the measured directions from Peñarroya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 256."
+],
+[
+"Pina, p. 260",
+"spain_madrid_parallel_1878/v2p260.webp",
+[
+[
+0.2543,
+0.4621,
+0.8489,
+0.4821
+],
+[
+0.2543,
+0.4803,
+0.8489,
+0.5003
+]
+],
+"Marked: the measured directions from Pina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 260."
+]
+]
+},
+{
+"id": "46",
+"v": [
+"Javalambre",
+"Pina",
+"Peñagolosa"
+],
+"ang": [
+"26 23 25.146",
+"124 54 55.672",
+"28 41 43.972"
+],
+"raw": 4.79,
+"obs": 4.79,
+"se": 2.317,
+"area": 455755729.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 252-253 (Javalambre)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p252_253.webp",
+"box": [
+[
+0.177,
+0.2608,
+0.9112,
+0.2808
+],
+[
+0.177,
+0.279,
+0.9112,
+0.299
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pina 168 40 49.703, Peñagolosa 142 17 24.557",
+"Javalambre 0 0 0.000, Peñagolosa 124 54 55.672",
+"Javalambre 141 31 14.514, Pina 112 49 30.542"
+],
+"more": [
+[
+"Pina, p. 260",
+"spain_madrid_parallel_1878/v2p260.webp",
+[
+[
+0.2543,
+0.4621,
+0.8489,
+0.4821
+],
+[
+0.2543,
+0.4985,
+0.8489,
+0.5186
+]
+],
+"Marked: the measured directions from Pina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 260."
+],
+[
+"Peñagolosa, p. 263",
+"spain_madrid_parallel_1878/v2p263.webp",
+[
+[
+0.1845,
+0.2355,
+0.7317,
+0.2558
+],
+[
+0.1845,
+0.254,
+0.7317,
+0.2743
+]
+],
+"Marked: the measured directions from Peñagolosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 263."
+]
+]
+},
+{
+"id": "47",
+"v": [
+"Javalambre",
+"Pina",
+"Espadan"
+],
+"ang": [
+"8 22 30.716",
+"160 2 25.594",
+"11 35 4.703"
+],
+"raw": 1.013,
+"obs": 1.013,
+"se": 0.757,
+"area": 148873803.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 252-253 (Javalambre)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p252_253.webp",
+"box": [
+[
+0.177,
+0.279,
+0.9112,
+0.299
+],
+[
+0.177,
+0.2971,
+0.9112,
+0.3171
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pina 168 40 49.703, Espadan 177 3 20.419",
+"Javalambre 0 0 0.000, Espadan 199 57 34.406",
+"Javalambre 348 24 55.297, Pina 0 0 0.000"
+],
+"more": [
+[
+"Pina, p. 260",
+"spain_madrid_parallel_1878/v2p260.webp",
+[
+[
+0.2543,
+0.4621,
+0.8489,
+0.4821
+],
+[
+0.2543,
+0.535,
+0.8489,
+0.555
+]
+],
+"Marked: the measured directions from Pina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 260."
+],
+[
+"Espadan, p. 267",
+"spain_madrid_parallel_1878/v2p267.webp",
+[
+[
+0.2097,
+0.4922,
+0.9683,
+0.5122
+],
+[
+0.2097,
+0.6012,
+0.9683,
+0.6212
+]
+],
+"Marked: the measured directions from Espadan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+]
+]
+},
+{
+"id": "48",
+"v": [
+"Peñarroya",
+"Pina",
+"Peñagolosa"
+],
+"ang": [
+"50 55 2.936",
+"52 7 47.030",
+"76 57 13.579"
+],
+"raw": 3.545,
+"obs": 3.545,
+"se": 2.589,
+"area": 509312610.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 256 (Peñarroya)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p256.webp",
+"box": [
+[
+0.1052,
+0.1738,
+0.8577,
+0.1939
+],
+[
+0.1052,
+0.1921,
+0.8577,
+0.2121
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pina 50 55 2.936, Peñagolosa 0 0 0.000",
+"Peñarroya 72 47 8.642, Peñagolosa 124 54 55.672",
+"Peñarroya 189 46 44.121, Pina 112 49 30.542"
+],
+"more": [
+[
+"Pina, p. 260",
+"spain_madrid_parallel_1878/v2p260.webp",
+[
+[
+0.2543,
+0.4803,
+0.8489,
+0.5003
+],
+[
+0.2543,
+0.4985,
+0.8489,
+0.5186
+]
+],
+"Marked: the measured directions from Pina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 260."
+],
+[
+"Peñagolosa, p. 263",
+"spain_madrid_parallel_1878/v2p263.webp",
+[
+[
+0.1845,
+0.2355,
+0.7317,
+0.2558
+],
+[
+0.1845,
+0.2724,
+0.7317,
+0.2927
+]
+],
+"Marked: the measured directions from Peñagolosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 263."
+]
+]
+},
+{
+"id": "49",
+"v": [
+"Pina",
+"Peñagolosa",
+"Espadan"
+],
+"ang": [
+"75 2 38.734",
+"43 29 56.894",
+"61 27 26.340"
+],
+"raw": 1.968,
+"obs": 1.968,
+"se": 1.98,
+"area": 389487054.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 260 (Pina)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p260.webp",
+"box": [
+[
+0.2543,
+0.4985,
+0.8489,
+0.5186
+],
+[
+0.2543,
+0.535,
+0.8489,
+0.555
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Peñagolosa 124 54 55.672, Espadan 199 57 34.406",
+"Pina 112 49 30.542, Espadan 69 19 33.648",
+"Pina 0 0 0.000, Peñagolosa 61 27 26.340"
+],
+"more": [
+[
+"Peñagolosa, p. 263",
+"spain_madrid_parallel_1878/v2p263.webp",
+[
+[
+0.1845,
+0.2171,
+0.7317,
+0.2374
+],
+[
+0.1845,
+0.2355,
+0.7317,
+0.2558
+]
+],
+"Marked: the measured directions from Peñagolosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 263."
+],
+[
+"Espadan, p. 267",
+"spain_madrid_parallel_1878/v2p267.webp",
+[
+[
+0.2097,
+0.4922,
+0.9683,
+0.5122
+],
+[
+0.2097,
+0.5104,
+0.9683,
+0.5303
+]
+],
+"Marked: the measured directions from Espadan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+]
+]
+},
+{
+"id": "50",
+"v": [
+"Pina",
+"Peñagolosa",
+"Desierto"
+],
+"ang": [
+"35 41 41.670",
+"112 49 30.542",
+"31 28 50.236"
+],
+"raw": 2.448,
+"obs": 2.448,
+"se": 2.694,
+"area": 529873735.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 260 (Pina)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p260.webp",
+"box": [
+[
+0.2543,
+0.4985,
+0.8489,
+0.5186
+],
+[
+0.2543,
+0.5167,
+0.8489,
+0.5368
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Peñagolosa 124 54 55.672, Desierto 160 36 37.342",
+"Pina 112 49 30.542, Desierto 0 0 0.000",
+"Pina 23 12 6.171, Peñagolosa 54 40 56.407"
+],
+"more": [
+[
+"Peñagolosa, p. 263",
+"spain_madrid_parallel_1878/v2p263.webp",
+[
+[
+0.1845,
+0.1986,
+0.7317,
+0.2189
+],
+[
+0.1845,
+0.2355,
+0.7317,
+0.2558
+]
+],
+"Marked: the measured directions from Peñagolosa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 263."
+],
+[
+"Desierto, p. 270",
+"spain_madrid_parallel_1878/v2p270.webp",
+[
+[
+0.0294,
+0.6208,
+0.784,
+0.6408
+],
+[
+0.0294,
+0.639,
+0.784,
+0.6591
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 270."
+]
+]
+},
+{
+"id": "51",
+"v": [
+"Pina",
+"Espadan",
+"Desierto"
+],
+"ang": [
+"39 20 57.064",
+"117 26 57.165",
+"23 12 6.171"
+],
+"raw": 0.4,
+"obs": 0.4,
+"se": 2.292,
+"area": 450977859.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 260 (Pina)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_madrid_parallel_1878/v2p260.webp",
+"box": [
+[
+0.2543,
+0.5167,
+0.8489,
+0.5368
+],
+[
+0.2543,
+0.535,
+0.8489,
+0.555
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espadan 199 57 34.406, Desierto 160 36 37.342",
+"Pina 0 0 0.000, Desierto 117 26 57.165",
+"Pina 23 12 6.171, Espadan 0 0 0.000"
+],
+"more": [
+[
+"Espadan, p. 267",
+"spain_madrid_parallel_1878/v2p267.webp",
+[
+[
+0.2097,
+0.4922,
+0.9683,
+0.5122
+],
+[
+0.2097,
+0.5467,
+0.9683,
+0.5667
+]
+],
+"Marked: the measured directions from Espadan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+],
+[
+"Desierto, p. 270",
+"spain_madrid_parallel_1878/v2p270.webp",
+[
+[
+0.0294,
+0.6025,
+0.784,
+0.6226
+],
+[
+0.0294,
+0.6208,
+0.784,
+0.6408
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 270."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Colgadizos",
+"lat": 41.12167,
+"lon": -3.63083
+},
+{
+"name": "Hierro",
+"lat": 40.79917,
+"lon": -3.92306
+},
+{
+"name": "Casar",
+"lat": 40.695,
+"lon": -3.42806
+},
+{
+"name": "Almodóvar",
+"lat": 40.38611,
+"lon": -3.58833
+},
+{
+"name": "Almenara",
+"lat": 40.44889,
+"lon": -4.24611
+},
+{
+"name": "Madrid",
+"lat": 40.40833,
+"lon": -3.67778
+},
+{
+"name": "Villaluenga",
+"lat": 40.00611,
+"lon": -3.88806
+},
+{
+"name": "Buey",
+"lat": 39.68167,
+"lon": -3.69194
+},
+{
+"name": "Gollino",
+"lat": 39.74639,
+"lon": -3.2075
+},
+{
+"name": "Romeral",
+"lat": 39.6625,
+"lon": -3.3925
+},
+{
+"name": "Santos",
+"lat": 40.50139,
+"lon": -3.25
+},
+{
+"name": "Peñas Gordas",
+"lat": 40.19028,
+"lon": -3.28806
+},
+{
+"name": "Altomira",
+"lat": 40.18222,
+"lon": -2.81528
+},
+{
+"name": "Castillejo",
+"lat": 41.1775,
+"lon": -5.47611
+},
+{
+"name": "Corral",
+"lat": 40.81667,
+"lon": -5.60472
+},
+{
+"name": "Diego-Gomez",
+"lat": 40.92694,
+"lon": -6.06056
+},
+{
+"name": "Francia",
+"lat": 40.51222,
+"lon": -6.15889
+},
+{
+"name": "Calvitero",
+"lat": 40.29194,
+"lon": -5.73083
+},
+{
+"name": "San Cornelio",
+"lat": 40.35111,
+"lon": -7.17083
+},
+{
+"name": "Jarmello",
+"lat": 40.59111,
+"lon": -7.12278
+},
+{
+"name": "Guinaldo",
+"lat": 40.4525,
+"lon": -6.66139
+},
+{
+"name": "Marofa",
+"lat": 40.86389,
+"lon": -6.98167
+},
+{
+"name": "Berzosa",
+"lat": 40.86722,
+"lon": -6.50417
+},
+{
+"name": "Serrota",
+"lat": 40.49917,
+"lon": -5.06889
+},
+{
+"name": "Flores",
+"lat": 40.94083,
+"lon": -5.06444
+},
+{
+"name": "Valdihuelo",
+"lat": 40.63528,
+"lon": -4.49917
+},
+{
+"name": "Escusa",
+"lat": 40.36444,
+"lon": -4.61444
+},
+{
+"name": "Berninches",
+"lat": 40.59139,
+"lon": -2.80694
+},
+{
+"name": "Bienvenida",
+"lat": 40.58278,
+"lon": -2.34056
+},
+{
+"name": "Losares",
+"lat": 40.21667,
+"lon": -2.19583
+},
+{
+"name": "San Felipe",
+"lat": 40.40083,
+"lon": -1.84972
+},
+{
+"name": "Collado Bajo",
+"lat": 40.16806,
+"lon": -1.75083
+},
+{
+"name": "Sierra-Alta",
+"lat": 40.48333,
+"lon": -1.57833
+},
+{
+"name": "Javalon",
+"lat": 40.22972,
+"lon": -1.40889
+},
+{
+"name": "Palomera",
+"lat": 40.59806,
+"lon": -1.19389
+},
+{
+"name": "Javalambre",
+"lat": 40.09694,
+"lon": -1.015
+},
+{
+"name": "Peñarroya",
+"lat": 40.39,
+"lon": -0.65528
+},
+{
+"name": "Pina",
+"lat": 40.02861,
+"lon": -0.61861
+},
+{
+"name": "Peñagolosa",
+"lat": 40.22278,
+"lon": -0.34
+},
+{
+"name": "Espadan",
+"lat": 39.90583,
+"lon": -0.37139
+},
+{
+"name": "Desierto",
+"lat": 40.08528,
+"lon": 0.04056
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Colgadizos",
+"Casar",
+"Santos"
+],
+"angles_printed": [
+"Casar 305 28 47.108, Santos 300 14 30.134",
+"Colgadizos 195 18 56.724, Santos 0 0 0.000",
+"Colgadizos 10 4 40.845, Casar 0 0 0.000"
+],
+"sum_minus_180_printed": 1.095,
+"corrections_printed": null,
+"sides_m": {
+"Colgadizos-Casar": 50363,
+"Casar-Santos": 26253,
+"Colgadizos-Santos": 75999
+},
+"page": "Colgadizos pp. 254-255; Casar p. 267; Santos pp. 202-203"
+},
+{
+"no": "2",
+"vertices": [
+"Colgadizos",
+"Santos",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Santos 300 14 30.134, Peñas Gordas 309 36 55.604",
+"Colgadizos 10 4 40.845, Peñas Gordas 220 21 57.202",
+"Colgadizos 33 57 32.857, Santos 54 52 26.742"
+],
+"sum_minus_180_printed": 2.998,
+"corrections_printed": null,
+"sides_m": {
+"Colgadizos-Santos": 75999,
+"Santos-Peñas Gordas": 34693,
+"Colgadizos-Peñas Gordas": 107402
+},
+"page": "Colgadizos pp. 254-255; Santos pp. 202-203; Peñas Gordas pp. 210-211"
+},
+{
+"no": "3",
+"vertices": [
+"Hierro",
+"Casar",
+"Santos"
+],
+"angles_printed": [
+"Casar 144 24 26.510, Santos 159 2 8.432",
+"Hierro 140 42 56.392, Santos 0 0 0.000",
+"Hierro 335 20 36.610, Casar 0 0 0.000"
+],
+"sum_minus_180_printed": 1.704,
+"corrections_printed": null,
+"sides_m": {
+"Hierro-Casar": 43371,
+"Casar-Santos": 26253,
+"Hierro-Santos": 65825
+},
+"page": "Hierro pp. 264-265; Casar p. 267; Santos pp. 202-203"
+},
+{
+"no": "4",
+"vertices": [
+"Hierro",
+"Almodóvar",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Almodóvar 187 17 9.095, Peñas Gordas 180 21 53.488",
+"Hierro 0 0 0.000, Peñas Gordas 161 54 0.138",
+"Hierro 11 10 45.803, Almodóvar 0 0 0.000"
+],
+"sum_minus_180_printed": 1.548,
+"corrections_printed": null,
+"sides_m": {
+"Hierro-Almodóvar": 53908,
+"Almodóvar-Peñas Gordas": 33535,
+"Hierro-Peñas Gordas": 86416
+},
+"page": "Hierro pp. 264-265; Almodóvar pp. 274-275; Peñas Gordas pp. 210-211"
+},
+{
+"no": "5",
+"vertices": [
+"Hierro",
+"Almenara",
+"Escusa"
+],
+"angles_printed": [
+"Almenara 254 16 37.678, Escusa 269 48 16.324",
+"Hierro 0 0 0.000, Escusa 218 29 33.324",
+"Hierro 118 55 43.098, Almenara 141 58 42.262"
+],
+"sum_minus_180_printed": 4.486,
+"corrections_printed": null,
+"sides_m": {
+"Hierro-Almenara": 47536,
+"Almenara-Escusa": 32638,
+"Hierro-Escusa": 75865
+},
+"page": "Hierro pp. 264-265; Almenara pp. 282-283; Escusa p. 198"
+},
+{
+"no": "6",
+"vertices": [
+"Hierro",
+"Valdihuelo",
+"Escusa"
+],
+"angles_printed": [
+"Valdihuelo 288 45 43.173, Escusa 269 48 16.324",
+"Hierro 295 22 12.187, Escusa 64 7 15.737",
+"Hierro 118 55 43.098, Valdihuelo 86 38 9.549"
+],
+"sum_minus_180_printed": 3.948,
+"corrections_printed": null,
+"sides_m": {
+"Hierro-Valdihuelo": 51962,
+"Valdihuelo-Escusa": 31619,
+"Hierro-Escusa": 75865
+},
+"page": "Hierro pp. 264-265; Valdihuelo p. 194; Escusa p. 198"
+},
+{
+"no": "7",
+"vertices": [
+"Casar",
+"Almodóvar",
+"Santos"
+],
+"angles_printed": [
+"Almodóvar 56 44 20.023, Santos 0 0 0.000",
+"Casar 53 8 44.510, Santos 97 27 56.126",
+"Casar 0 0 0.000, Almodóvar 281 3 28.442"
+],
+"sum_minus_180_printed": 3.197,
+"corrections_printed": null,
+"sides_m": {
+"Casar-Almodóvar": 36886,
+"Almodóvar-Santos": 31425,
+"Casar-Santos": 26253
+},
+"page": "Casar p. 267; Almodóvar pp. 274-275; Santos pp. 202-203"
+},
+{
+"no": "8",
+"vertices": [
+"Almodóvar",
+"Almenara",
+"Santos"
+],
+"angles_printed": [
+"Almenara 308 54 58.407, Santos 97 27 56.126",
+"Almodóvar 61 55 34.134, Santos 50 45 22.810",
+"Almodóvar 281 3 28.442, Almenara 301 20 23.325"
+],
+"sum_minus_180_printed": 3.926,
+"corrections_printed": null,
+"sides_m": {
+"Almodóvar-Almenara": 56253,
+"Almenara-Santos": 84660,
+"Almodóvar-Santos": 31425
+},
+"page": "Almodóvar pp. 274-275; Almenara pp. 282-283; Santos pp. 202-203"
+},
+{
+"no": "9",
+"vertices": [
+"Almodóvar",
+"Almenara",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Almenara 308 54 58.407, Peñas Gordas 161 54 0.138",
+"Almodóvar 61 55 34.134, Peñas Gordas 74 7 47.861",
+"Almodóvar 0 0 0.000, Almenara 339 13 8.844"
+],
+"sum_minus_180_printed": 3.152,
+"corrections_printed": null,
+"sides_m": {
+"Almodóvar-Almenara": 56253,
+"Almenara-Peñas Gordas": 86334,
+"Almodóvar-Peñas Gordas": 33535
+},
+"page": "Almodóvar pp. 274-275; Almenara pp. 282-283; Peñas Gordas pp. 210-211"
+},
+{
+"no": "10",
+"vertices": [
+"Almodóvar",
+"Buey",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Buey 218 4 34.780, Peñas Gordas 161 54 0.138",
+"Almodóvar 271 46 3.213, Peñas Gordas 296 38 31.488",
+"Almodóvar 0 0 0.000, Buey 261 2 57.540"
+],
+"sum_minus_180_printed": 5.377,
+"corrections_printed": null,
+"sides_m": {
+"Almodóvar-Buey": 78708,
+"Buey-Peñas Gordas": 66181,
+"Almodóvar-Peñas Gordas": 33535
+},
+"page": "Almodóvar pp. 274-275; Buey pp. 304-305; Peñas Gordas pp. 210-211"
+},
+{
+"no": "11",
+"vertices": [
+"Almodóvar",
+"Santos",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Santos 97 27 56.126, Peñas Gordas 161 54 0.138",
+"Almodóvar 281 3 28.442, Peñas Gordas 220 21 57.202",
+"Almodóvar 0 0 0.000, Santos 54 52 26.742"
+],
+"sum_minus_180_printed": 1.994,
+"corrections_printed": null,
+"sides_m": {
+"Almodóvar-Santos": 31425,
+"Santos-Peñas Gordas": 34693,
+"Almodóvar-Peñas Gordas": 33535
+},
+"page": "Almodóvar pp. 274-275; Santos pp. 202-203; Peñas Gordas pp. 210-211"
+},
+{
+"no": "12",
+"vertices": [
+"Almenara",
+"Madrid",
+"Escusa"
+],
+"angles_printed": [
+"Madrid 60 10 28.805, Escusa 218 29 33.324",
+"Almenara 300 59 40.055, Escusa 292 17 31.662",
+"Almenara 141 58 42.262, Madrid 154 52 30.739"
+],
+"sum_minus_180_printed": 1.389,
+"corrections_printed": null,
+"sides_m": {
+"Almenara-Madrid": 48431,
+"Madrid-Escusa": 79672,
+"Almenara-Escusa": 32638
+},
+"page": "Almenara pp. 282-283; Madrid p. 286; Escusa p. 198"
+},
+{
+"no": "13",
+"vertices": [
+"Almenara",
+"Villaluenga",
+"Escusa"
+],
+"angles_printed": [
+"Villaluenga 113 6 14.239, Escusa 218 29 33.324",
+"Almenara 173 19 52.330, Escusa 148 0 41.296",
+"Almenara 141 58 42.262, Villaluenga 191 11 13.992"
+],
+"sum_minus_180_printed": 1.849,
+"corrections_printed": null,
+"sides_m": {
+"Almenara-Villaluenga": 57837,
+"Villaluenga-Escusa": 73543,
+"Almenara-Escusa": 32638
+},
+"page": "Almenara pp. 282-283; Villaluenga p. 292; Escusa p. 198"
+},
+{
+"no": "14",
+"vertices": [
+"Almenara",
+"Serrota",
+"Escusa"
+],
+"angles_printed": [
+"Serrota 239 52 38.466, Escusa 218 29 33.324",
+"Almenara 206 20 49.186, Escusa 223 4 0.045",
+"Almenara 141 58 42.262, Serrota 0 0 0.000"
+],
+"sum_minus_180_printed": -1.737,
+"corrections_printed": null,
+"sides_m": {
+"Almenara-Serrota": 69986,
+"Serrota-Escusa": 41356,
+"Almenara-Escusa": 32638
+},
+"page": "Almenara pp. 282-283; Serrota pp. 186-187; Escusa p. 198"
+},
+{
+"no": "15",
+"vertices": [
+"Almenara",
+"Valdihuelo",
+"Escusa"
+],
+"angles_printed": [
+"Valdihuelo 279 6 47.588, Escusa 218 29 33.324",
+"Almenara 0 0 0.000, Escusa 64 7 15.737",
+"Almenara 141 58 42.262, Valdihuelo 86 38 9.549"
+],
+"sum_minus_180_printed": 2.714,
+"corrections_printed": null,
+"sides_m": {
+"Almenara-Valdihuelo": 29795,
+"Valdihuelo-Escusa": 31619,
+"Almenara-Escusa": 32638
+},
+"page": "Almenara pp. 282-283; Valdihuelo p. 194; Escusa p. 198"
+},
+{
+"no": "16",
+"vertices": [
+"Buey",
+"Romeral",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Romeral 0 0 0.000, Peñas Gordas 296 38 31.488",
+"Buey 83 55 31.041, Peñas Gordas 177 42 12.018",
+"Buey 261 2 57.540, Romeral 238 11 1.824"
+],
+"sum_minus_180_printed": 5.205,
+"corrections_printed": null,
+"sides_m": {
+"Buey-Romeral": 25777,
+"Romeral-Peñas Gordas": 59271,
+"Buey-Peñas Gordas": 66181
+},
+"page": "Buey pp. 304-305; Romeral pp. 316-317; Peñas Gordas pp. 210-211"
+},
+{
+"no": "17",
+"vertices": [
+"Gollino",
+"Romeral",
+"Peñas Gordas"
+],
+"angles_printed": [
+"Romeral 0 0 0.000, Peñas Gordas 112 27 40.019",
+"Gollino 228 34 57.460, Peñas Gordas 177 42 12.018",
+"Gollino 221 31 23.194, Romeral 238 11 1.824"
+],
+"sum_minus_180_printed": 4.091,
+"corrections_printed": null,
+"sides_m": {
+"Gollino-Romeral": 18396,
+"Romeral-Peñas Gordas": 59271,
+"Gollino-Peñas Gordas": 49760
+},
+"page": "Gollino pp. 310-311; Romeral pp. 316-317; Peñas Gordas pp. 210-211"
+},
+{
+"no": "18",
+"vertices": [
+"Castillejo",
+"Corral",
+"Flores"
+],
+"angles_printed": [
+"Corral 273 54 13.477, Flores 205 49 56.862",
+"Castillejo 247 21 13.836, Flores 305 17 17.531",
+"Castillejo 182 7 21.814, Corral 128 7 36.159"
+],
+"sum_minus_180_printed": 5.965,
+"corrections_printed": null,
+"sides_m": {
+"Castillejo-Corral": 41503,
+"Corral-Flores": 47576,
+"Castillejo-Flores": 43449
+},
+"page": "Castillejo p. 58; Corral p. 64; Flores p. 190"
+},
+{
+"no": "19",
+"vertices": [
+"Corral",
+"Calvitero",
+"Serrota"
+],
+"angles_printed": [
+"Calvitero 62 43 19.998, Serrota 0 0 0.000",
+"Corral 66 16 26.333, Serrota 123 27 23.289",
+"Corral 60 5 51.799, Calvitero 0 0 0.000"
+],
+"sum_minus_180_printed": 8.753,
+"corrections_printed": null,
+"sides_m": {
+"Corral-Calvitero": 59232,
+"Calvitero-Serrota": 60719,
+"Corral-Serrota": 57408
+},
+"page": "Corral p. 64; Calvitero p. 75; Serrota pp. 186-187"
+},
+{
+"no": "20",
+"vertices": [
+"Corral",
+"Serrota",
+"Flores"
+],
+"angles_printed": [
+"Serrota 0 0 0.000, Flores 305 17 17.531",
+"Corral 60 5 51.799, Flores 112 27 55.358",
+"Corral 128 7 36.159, Serrota 55 12 16.360"
+],
+"sum_minus_180_printed": 5.827,
+"corrections_printed": null,
+"sides_m": {
+"Corral-Serrota": 57408,
+"Serrota-Flores": 49043,
+"Corral-Flores": 47576
+},
+"page": "Corral p. 64; Serrota pp. 186-187; Flores p. 190"
+},
+{
+"no": "21",
+"vertices": [
+"Diego-Gomez",
+"Francia",
+"Berzosa"
+],
+"angles_printed": [
+"Francia 167 27 6.275, Berzosa 237 17 0.955",
+"Diego-Gomez 199 0 0.140, Berzosa 152 23 17.590",
+"Diego-Gomez 0 0 0.000, Francia 63 33 27.940"
+],
+"sum_minus_180_printed": 5.17,
+"corrections_printed": null,
+"sides_m": {
+"Diego-Gomez-Francia": 46793,
+"Francia-Berzosa": 49044,
+"Diego-Gomez-Berzosa": 37960
+},
+"page": "Diego-Gomez p. 67; Francia p. 72; Berzosa p. 178"
+},
+{
+"no": "22",
+"vertices": [
+"Francia",
+"Calvitero",
+"Serrota"
+],
+"angles_printed": [
+"Calvitero 312 36 33.433, Serrota 279 21 4.250",
+"Francia 0 0 0.000, Serrota 123 27 23.289",
+"Francia 23 17 16.756, Calvitero 0 0 0.000"
+],
+"sum_minus_180_printed": 9.228,
+"corrections_printed": null,
+"sides_m": {
+"Francia-Calvitero": 43798,
+"Calvitero-Serrota": 60719,
+"Francia-Serrota": 92389
+},
+"page": "Francia p. 72; Calvitero p. 75; Serrota pp. 186-187"
+},
+{
+"no": "23",
+"vertices": [
+"Francia",
+"Guinaldo",
+"Berzosa"
+],
+"angles_printed": [
+"Guinaldo 90 6 18.791, Berzosa 152 23 17.590",
+"Francia 185 21 43.272, Berzosa 120 25 5.369",
+"Francia 63 33 27.940, Guinaldo 116 19 54.359"
+],
+"sum_minus_180_printed": 3.121,
+"corrections_printed": null,
+"sides_m": {
+"Francia-Guinaldo": 43115,
+"Guinaldo-Berzosa": 47929,
+"Francia-Berzosa": 49044
+},
+"page": "Francia p. 72; Guinaldo p. 172; Berzosa p. 178"
+},
+{
+"no": "24",
+"vertices": [
+"San Cornelio",
+"Jarmello",
+"Guinaldo"
+],
+"angles_printed": [
+"Jarmello 0 0 0.000, Guinaldo 66 36 0.070",
+"San Cornelio 77 22 8.852, Guinaldo 0 0 0.000",
+"San Cornelio 0 0 0.000, Jarmello 36 1 56.110"
+],
+"sum_minus_180_printed": 5.032,
+"corrections_printed": null,
+"sides_m": {
+"San Cornelio-Jarmello": 26957,
+"Jarmello-Guinaldo": 42014,
+"San Cornelio-Guinaldo": 44683
+},
+"page": "San Cornelio p. 167; Jarmello p. 169; Guinaldo p. 172"
+},
+{
+"no": "25",
+"vertices": [
+"Jarmello",
+"Guinaldo",
+"Marofa"
+],
+"angles_printed": [
+"Guinaldo 0 0 0.000, Marofa 270 4 26.412",
+"Jarmello 36 1 56.110, Marofa 73 49 42.810",
+"Jarmello 52 16 42.406, Guinaldo 0 0 0.000"
+],
+"sum_minus_180_printed": 2.694,
+"corrections_printed": null,
+"sides_m": {
+"Jarmello-Guinaldo": 42014,
+"Guinaldo-Marofa": 53103,
+"Jarmello-Marofa": 32549
+},
+"page": "Jarmello p. 169; Guinaldo p. 172; Marofa p. 175"
+},
+{
+"no": "26",
+"vertices": [
+"Jarmello",
+"Marofa",
+"Berzosa"
+],
+"angles_printed": [
+"Marofa 270 4 26.412, Berzosa 308 2 43.670",
+"Jarmello 52 16 42.406, Berzosa 300 5 54.648",
+"Jarmello 159 59 34.759, Marofa 189 50 32.715"
+],
+"sum_minus_180_printed": 2.972,
+"corrections_printed": null,
+"sides_m": {
+"Jarmello-Marofa": 32549,
+"Marofa-Berzosa": 40253,
+"Jarmello-Berzosa": 60583
+},
+"page": "Jarmello p. 169; Marofa p. 175; Berzosa p. 178"
+},
+{
+"no": "27",
+"vertices": [
+"Guinaldo",
+"Marofa",
+"Berzosa"
+],
+"angles_printed": [
+"Marofa 73 49 42.810, Berzosa 120 25 5.369",
+"Guinaldo 0 0 0.000, Berzosa 300 5 54.648",
+"Guinaldo 116 19 54.359, Marofa 189 50 32.715"
+],
+"sum_minus_180_printed": 6.267,
+"corrections_printed": null,
+"sides_m": {
+"Guinaldo-Marofa": 53103,
+"Marofa-Berzosa": 40253,
+"Guinaldo-Berzosa": 47929
+},
+"page": "Guinaldo p. 172; Marofa p. 175; Berzosa p. 178"
+},
+{
+"no": "28",
+"vertices": [
+"Serrota",
+"Flores",
+"Valdihuelo"
+],
+"angles_printed": [
+"Flores 112 27 55.358, Valdihuelo 184 27 13.018",
+"Serrota 55 12 16.360, Valdihuelo 0 0 0.000",
+"Serrota 118 52 17.684, Flores 171 40 51.125"
+],
+"sum_minus_180_printed": 7.461,
+"corrections_printed": null,
+"sides_m": {
+"Serrota-Flores": 49043,
+"Flores-Valdihuelo": 58540,
+"Serrota-Valdihuelo": 50552
+},
+"page": "Serrota pp. 186-187; Flores p. 190; Valdihuelo p. 194"
+},
+{
+"no": "29",
+"vertices": [
+"Serrota",
+"Valdihuelo",
+"Escusa"
+],
+"angles_printed": [
+"Valdihuelo 184 27 13.018, Escusa 223 4 0.045",
+"Serrota 118 52 17.684, Escusa 64 7 15.737",
+"Serrota 0 0 0.000, Valdihuelo 86 38 9.549"
+],
+"sum_minus_180_printed": -1.477,
+"corrections_printed": null,
+"sides_m": {
+"Serrota-Valdihuelo": 50552,
+"Valdihuelo-Escusa": 31619,
+"Serrota-Escusa": 41356
+},
+"page": "Serrota pp. 186-187; Valdihuelo p. 194; Escusa p. 198"
+},
+{
+"no": "30",
+"vertices": [
+"Santos",
+"Peñas Gordas",
+"Altomira"
+],
+"angles_printed": [
+"Peñas Gordas 220 21 57.202, Altomira 168 37 59.859",
+"Santos 54 52 26.742, Altomira 140 37 14.694",
+"Santos 42 31 15.627, Peñas Gordas 0 0 0.000"
+],
+"sum_minus_180_printed": 0.922,
+"corrections_printed": null,
+"sides_m": {
+"Santos-Peñas Gordas": 34693,
+"Peñas Gordas-Altomira": 40267,
+"Santos-Altomira": 51184
+},
+"page": "Santos pp. 202-203; Peñas Gordas pp. 210-211; Altomira p. 214"
+},
+{
+"no": "31",
+"vertices": [
+"Santos",
+"Altomira",
+"Berninches"
+],
+"angles_printed": [
+"Altomira 168 37 59.859, Berninches 109 53 8.523",
+"Santos 42 31 15.627, Berninches 89 27 35.332",
+"Santos 163 57 28.455, Altomira 89 38 37.126"
+],
+"sum_minus_180_printed": 2.37,
+"corrections_printed": null,
+"sides_m": {
+"Santos-Altomira": 51184,
+"Altomira-Berninches": 45435,
+"Santos-Berninches": 38834
+},
+"page": "Santos pp. 202-203; Altomira p. 214; Berninches p. 218"
+},
+{
+"no": "32",
+"vertices": [
+"Altomira",
+"Berninches",
+"Bienvenida"
+],
+"angles_printed": [
+"Berninches 89 27 35.332, Bienvenida 130 36 42.291",
+"Altomira 89 38 37.126, Bienvenida 0 0 0.000",
+"Altomira 106 37 29.516, Berninches 155 49 52.175"
+],
+"sum_minus_180_printed": 6.744,
+"corrections_printed": null,
+"sides_m": {
+"Altomira-Berninches": 45435,
+"Berninches-Bienvenida": 39490,
+"Altomira-Bienvenida": 60021
+},
+"page": "Altomira p. 214; Berninches p. 218; Bienvenida p. 221"
+},
+{
+"no": "33",
+"vertices": [
+"Altomira",
+"Bienvenida",
+"Losares"
+],
+"angles_printed": [
+"Bienvenida 130 36 42.291, Losares 174 13 28.403",
+"Altomira 106 37 29.516, Losares 47 24 26.323",
+"Altomira 0 0 0.000, Bienvenida 77 10 15.646"
+],
+"sum_minus_180_printed": 4.951,
+"corrections_printed": null,
+"sides_m": {
+"Altomira-Bienvenida": 60021,
+"Bienvenida-Losares": 42465,
+"Altomira-Losares": 52875
+},
+"page": "Altomira p. 214; Bienvenida p. 221; Losares p. 224"
+},
+{
+"no": "34",
+"vertices": [
+"Berninches",
+"Bienvenida",
+"Losares"
+],
+"angles_printed": [
+"Bienvenida 0 0 0.000, Losares 37 16 57.611",
+"Berninches 155 49 52.175, Losares 47 24 26.323",
+"Berninches 42 52 31.870, Bienvenida 77 10 15.646"
+],
+"sum_minus_180_printed": 7.239,
+"corrections_printed": null,
+"sides_m": {
+"Berninches-Bienvenida": 39490,
+"Bienvenida-Losares": 42465,
+"Berninches-Losares": 66494
+},
+"page": "Berninches p. 218; Bienvenida p. 221; Losares p. 224"
+},
+{
+"no": "35",
+"vertices": [
+"Bienvenida",
+"Losares",
+"San Felipe"
+],
+"angles_printed": [
+"Losares 47 24 26.323, San Felipe 0 0 0.000",
+"Bienvenida 77 10 15.646, San Felipe 149 3 52.241",
+"Bienvenida 227 56 28.693, Losares 167 14 26.565"
+],
+"sum_minus_180_printed": 5.046,
+"corrections_printed": null,
+"sides_m": {
+"Bienvenida-Losares": 42465,
+"Losares-San Felipe": 35827,
+"Bienvenida-San Felipe": 46252
+},
+"page": "Bienvenida p. 221; Losares p. 224; San Felipe p. 227"
+},
+{
+"no": "36",
+"vertices": [
+"Losares",
+"San Felipe",
+"Collado Bajo"
+],
+"angles_printed": [
+"San Felipe 149 3 52.241, Collado Bajo 191 55 28.522",
+"Losares 167 14 26.565, Collado Bajo 93 51 55.829",
+"Losares 0 0 0.000, San Felipe 63 45 53.044"
+],
+"sum_minus_180_printed": 0.061,
+"corrections_printed": null,
+"sides_m": {
+"Losares-San Felipe": 35827,
+"San Felipe-Collado Bajo": 27178,
+"Losares-Collado Bajo": 38271
+},
+"page": "Losares p. 224; San Felipe p. 227; Collado Bajo p. 230"
+},
+{
+"no": "37",
+"vertices": [
+"San Felipe",
+"Collado Bajo",
+"Sierra-Alta"
+],
+"angles_printed": [
+"Collado Bajo 93 51 55.829, Sierra-Alta 0 0 0.000",
+"San Felipe 63 45 53.044, Sierra-Alta 104 14 10.358",
+"San Felipe 179 41 21.566, Collado Bajo 134 1 29.889"
+],
+"sum_minus_180_printed": 4.82,
+"corrections_printed": null,
+"sides_m": {
+"San Felipe-Collado Bajo": 27178,
+"Collado Bajo-Sierra-Alta": 37950,
+"San Felipe-Sierra-Alta": 24777
+},
+"page": "San Felipe p. 227; Collado Bajo p. 230; Sierra-Alta p. 234"
+},
+{
+"no": "38",
+"vertices": [
+"Collado Bajo",
+"Sierra-Alta",
+"Javalon"
+],
+"angles_printed": [
+"Sierra-Alta 104 14 10.358, Javalon 158 26 8.457",
+"Collado Bajo 134 1 29.889, Javalon 84 5 53.053",
+"Collado Bajo 0 0 0.000, Sierra-Alta 75 52 29.018"
+],
+"sum_minus_180_printed": 3.953,
+"corrections_printed": null,
+"sides_m": {
+"Collado Bajo-Sierra-Alta": 37950,
+"Sierra-Alta-Javalon": 31623,
+"Collado Bajo-Javalon": 29906
+},
+"page": "Collado Bajo p. 230; Sierra-Alta p. 234; Javalon pp. 240-241"
+},
+{
+"no": "39",
+"vertices": [
+"Collado Bajo",
+"Javalon",
+"Javalambre"
+],
+"angles_printed": [
+"Javalon 158 26 8.457, Javalambre 178 41 8.934",
+"Collado Bajo 0 0 0.000, Javalambre 216 40 8.063",
+"Collado Bajo 343 34 55.331, Javalon 0 0 0.000"
+],
+"sum_minus_180_printed": -2.917,
+"corrections_printed": null,
+"sides_m": {
+"Collado Bajo-Javalon": 29906,
+"Javalon-Javalambre": 36647,
+"Collado Bajo-Javalambre": 63201
+},
+"page": "Collado Bajo p. 230; Javalon pp. 240-241; Javalambre pp. 252-253"
+},
+{
+"no": "40",
+"vertices": [
+"Sierra-Alta",
+"Javalon",
+"Palomera"
+],
+"angles_printed": [
+"Javalon 84 5 53.053, Palomera 0 0 0.000",
+"Sierra-Alta 75 52 29.018, Palomera 127 1 43.027",
+"Sierra-Alta 132 9 44.696, Javalon 87 24 52.369"
+],
+"sum_minus_180_printed": -0.611,
+"corrections_printed": null,
+"sides_m": {
+"Sierra-Alta-Javalon": 31623,
+"Javalon-Palomera": 44782,
+"Sierra-Alta-Palomera": 34967
+},
+"page": "Sierra-Alta p. 234; Javalon pp. 240-241; Palomera p. 246"
+},
+{
+"no": "41",
+"vertices": [
+"Sierra-Alta",
+"Javalon",
+"Javalambre"
+],
+"angles_printed": [
+"Javalon 84 5 53.053, Javalambre 63 1 18.686",
+"Sierra-Alta 75 52 29.018, Javalambre 216 40 8.063",
+"Sierra-Alta 18 7 50.794, Javalon 0 0 0.000"
+],
+"sum_minus_180_printed": 4.206,
+"corrections_printed": null,
+"sides_m": {
+"Sierra-Alta-Javalon": 31623,
+"Javalon-Javalambre": 36647,
+"Sierra-Alta-Javalambre": 64299
+},
+"page": "Sierra-Alta p. 234; Javalon pp. 240-241; Javalambre pp. 252-253"
+},
+{
+"no": "42",
+"vertices": [
+"Javalon",
+"Palomera",
+"Javalambre"
+],
+"angles_printed": [
+"Palomera 127 1 43.027, Javalambre 216 40 8.063",
+"Javalon 87 24 52.369, Javalambre 47 59 30.431",
+"Javalon 0 0 0.000, Palomera 50 56 21.129"
+],
+"sum_minus_180_printed": 8.103,
+"corrections_printed": null,
+"sides_m": {
+"Javalon-Palomera": 44782,
+"Palomera-Javalambre": 57676,
+"Javalon-Javalambre": 36647
+},
+"page": "Javalon pp. 240-241; Palomera p. 246; Javalambre pp. 252-253"
+},
+{
+"no": "43",
+"vertices": [
+"Javalon",
+"Javalambre",
+"Peñarroya"
+],
+"angles_printed": [
+"Javalambre 216 40 8.063, Peñarroya 177 17 42.062",
+"Javalon 0 0 0.000, Peñarroya 109 16 32.313",
+"Javalon 130 4 45.183, Javalambre 98 43 38.601"
+],
+"sum_minus_180_printed": 4.896,
+"corrections_printed": null,
+"sides_m": {
+"Javalon-Javalambre": 36647,
+"Javalambre-Peñarroya": 44669,
+"Javalon-Peñarroya": 66480
+},
+"page": "Javalon pp. 240-241; Javalambre pp. 252-253; Peñarroya p. 256"
+},
+{
+"no": "44",
+"vertices": [
+"Palomera",
+"Javalambre",
+"Peñarroya"
+],
+"angles_printed": [
+"Javalambre 47 59 30.431, Peñarroya 0 0 0.000",
+"Palomera 50 56 21.129, Peñarroya 109 16 32.313",
+"Palomera 172 24 0.540, Javalambre 98 43 38.601"
+],
+"sum_minus_180_printed": 3.554,
+"corrections_printed": null,
+"sides_m": {
+"Palomera-Javalambre": 57676,
+"Javalambre-Peñarroya": 44669,
+"Palomera-Peñarroya": 51167
+},
+"page": "Palomera p. 246; Javalambre pp. 252-253; Peñarroya p. 256"
+},
+{
+"no": "45",
+"vertices": [
+"Javalambre",
+"Peñarroya",
+"Pina"
+],
+"angles_printed": [
+"Peñarroya 109 16 32.313, Pina 168 40 49.703",
+"Javalambre 98 43 38.601, Pina 50 55 2.936",
+"Javalambre 0 0 0.000, Peñarroya 72 47 8.642"
+],
+"sum_minus_180_printed": 1.697,
+"corrections_printed": null,
+"sides_m": {
+"Javalambre-Peñarroya": 44669,
+"Peñarroya-Pina": 40245,
+"Javalambre-Pina": 34655
+},
+"page": "Javalambre pp. 252-253; Peñarroya p. 256; Pina p. 260"
+},
+{
+"no": "46",
+"vertices": [
+"Javalambre",
+"Pina",
+"Peñagolosa"
+],
+"angles_printed": [
+"Pina 168 40 49.703, Peñagolosa 142 17 24.557",
+"Javalambre 0 0 0.000, Peñagolosa 124 54 55.672",
+"Javalambre 141 31 14.514, Pina 112 49 30.542"
+],
+"sum_minus_180_printed": 4.79,
+"corrections_printed": null,
+"sides_m": {
+"Javalambre-Pina": 34655,
+"Pina-Peñagolosa": 32071,
+"Javalambre-Peñagolosa": 59172
+},
+"page": "Javalambre pp. 252-253; Pina p. 260; Peñagolosa p. 263"
+},
+{
+"no": "47",
+"vertices": [
+"Javalambre",
+"Pina",
+"Espadan"
+],
+"angles_printed": [
+"Pina 168 40 49.703, Espadan 177 3 20.419",
+"Javalambre 0 0 0.000, Espadan 199 57 34.406",
+"Javalambre 348 24 55.297, Pina 0 0 0.000"
+],
+"sum_minus_180_printed": 1.013,
+"corrections_printed": null,
+"sides_m": {
+"Javalambre-Pina": 34655,
+"Pina-Espadan": 25136,
+"Javalambre-Espadan": 58906
+},
+"page": "Javalambre pp. 252-253; Pina p. 260; Espadan p. 267"
+},
+{
+"no": "48",
+"vertices": [
+"Peñarroya",
+"Pina",
+"Peñagolosa"
+],
+"angles_printed": [
+"Pina 50 55 2.936, Peñagolosa 0 0 0.000",
+"Peñarroya 72 47 8.642, Peñagolosa 124 54 55.672",
+"Peñarroya 189 46 44.121, Pina 112 49 30.542"
+],
+"sum_minus_180_printed": 3.545,
+"corrections_printed": null,
+"sides_m": {
+"Peñarroya-Pina": 40245,
+"Pina-Peñagolosa": 32071,
+"Peñarroya-Peñagolosa": 32602
+},
+"page": "Peñarroya p. 256; Pina p. 260; Peñagolosa p. 263"
+},
+{
+"no": "49",
+"vertices": [
+"Pina",
+"Peñagolosa",
+"Espadan"
+],
+"angles_printed": [
+"Peñagolosa 124 54 55.672, Espadan 199 57 34.406",
+"Pina 112 49 30.542, Espadan 69 19 33.648",
+"Pina 0 0 0.000, Peñagolosa 61 27 26.340"
+],
+"sum_minus_180_printed": 1.968,
+"corrections_printed": null,
+"sides_m": {
+"Pina-Peñagolosa": 32071,
+"Peñagolosa-Espadan": 35290,
+"Pina-Espadan": 25136
+},
+"page": "Pina p. 260; Peñagolosa p. 263; Espadan p. 267"
+},
+{
+"no": "50",
+"vertices": [
+"Pina",
+"Peñagolosa",
+"Desierto"
+],
+"angles_printed": [
+"Peñagolosa 124 54 55.672, Desierto 160 36 37.342",
+"Pina 112 49 30.542, Desierto 0 0 0.000",
+"Pina 23 12 6.171, Peñagolosa 54 40 56.407"
+],
+"sum_minus_180_printed": 2.448,
+"corrections_printed": null,
+"sides_m": {
+"Pina-Peñagolosa": 32071,
+"Peñagolosa-Desierto": 35834,
+"Pina-Desierto": 56586
+},
+"page": "Pina p. 260; Peñagolosa p. 263; Desierto p. 270"
+},
+{
+"no": "51",
+"vertices": [
+"Pina",
+"Espadan",
+"Desierto"
+],
+"angles_printed": [
+"Espadan 199 57 34.406, Desierto 160 36 37.342",
+"Pina 0 0 0.000, Desierto 117 26 57.165",
+"Pina 23 12 6.171, Espadan 0 0 0.000"
+],
+"sum_minus_180_printed": 0.4,
+"corrections_printed": null,
+"sides_m": {
+"Pina-Espadan": 25136,
+"Espadan-Desierto": 40425,
+"Pina-Desierto": 56586
+},
+"page": "Pina p. 260; Espadan p. 267; Desierto p. 270"
+}
+]
+},
+"bases": []
+}

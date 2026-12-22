@@ -1,0 +1,4633 @@
+{
+"id": "us_california_oregon_1922",
+"title": "US California-Oregon arc",
+"years": "1920",
+"region": "From Mount Shasta in northern California across southern Oregon to the Idaho line near Boise",
+"summary": "The arc joins the California-Washington arc at the line Bally-Boliver to the Utah-Washington arc at the line Dry-Squaw. The Paisley base was measured with invar tapes. Each triangle in the table on pp. 44-46 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle. The directions were reduced to center and to sea level (pp. 37-38).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Vale",
+"Dry",
+"Squaw"
+],
+"ang": [
+"142 28 48.37",
+"22 32 09.42",
+"14 59 04.91"
+],
+"raw": 2.7,
+"obs": 2.7,
+"se": 4.23,
+"area": 833772194.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.4255,
+0.5,
+0.4569
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.53,
+"note": "",
+"printed": [
+"142 28 49.50",
+"22 32 09.30",
+"14 59 05.43"
+]
+},
+{
+"id": "2",
+"v": [
+"Freezeout",
+"Dry",
+"Vale"
+],
+"ang": [
+"44 25 01.01",
+"52 54 46.39",
+"82 40 18.60"
+],
+"raw": 6.0,
+"obs": 6.0,
+"se": 5.29,
+"area": 1044078346.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.4624,
+0.5,
+0.4916
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.71,
+"note": "",
+"printed": [
+"44 25 01.32",
+"52 54 45.70",
+"82 40 18.27"
+]
+},
+{
+"id": "3",
+"v": [
+"Freezeout",
+"Dry",
+"Squaw"
+],
+"ang": [
+"70 06 08.98",
+"75 26 55.81",
+"34 27 11.54"
+],
+"raw": 16.33,
+"obs": 16.33,
+"se": 15.13,
+"area": 2984148516.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.4993,
+0.5,
+0.5307
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.2,
+"note": "",
+"printed": [
+"70 06 08.66",
+"75 26 55.00",
+"34 27 11.47"
+]
+},
+{
+"id": "4",
+"v": [
+"Freezeout",
+"Vale",
+"Squaw"
+],
+"ang": [
+"25 41 07.97",
+"134 50 53.03",
+"19 28 06.63"
+],
+"raw": 7.63,
+"obs": 7.63,
+"se": 5.61,
+"area": 1106297975.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.5361,
+0.5,
+0.5682
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.02,
+"note": "",
+"printed": [
+"25 41 07.34",
+"134 50 52.23",
+"19 28 06.04"
+]
+},
+{
+"id": "5",
+"v": [
+"Star",
+"Dry",
+"Freezeout"
+],
+"ang": [
+"33 10 18.48",
+"22 11 06.18",
+"124 38 41.57"
+],
+"raw": 6.23,
+"obs": 6.23,
+"se": 5.34,
+"area": 1053105091.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.5737,
+0.5,
+0.6051
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.89,
+"note": "",
+"printed": [
+"33 10 17.78",
+"22 11 06.19",
+"124 38 41.37"
+]
+},
+{
+"id": "6",
+"v": [
+"Beulah",
+"Dry",
+"Freezeout"
+],
+"ang": [
+"76 48 09.70",
+"52 54 16.52",
+"50 17 41.35"
+],
+"raw": 7.57,
+"obs": 7.57,
+"se": 5.93,
+"area": 1169086036.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.6109,
+0.5,
+0.642
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.64,
+"note": "",
+"printed": [
+"76 48 09.15",
+"52 54 15.36",
+"50 17 41.42"
+]
+},
+{
+"id": "7",
+"v": [
+"Beulah",
+"Dry",
+"Star"
+],
+"ang": [
+"123 11 27.60",
+"30 43 10.34",
+"26 05 28.36"
+],
+"raw": 6.3,
+"obs": 6.3,
+"se": 5.71,
+"area": 1125802578.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.6478,
+0.5,
+0.6792
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.59,
+"note": "Beulah: the correction is printed +0.16. The printed closure and the two neighbouring angles at Beulah need −0.16.",
+"printed": [
+"123 11 27.44",
+"30 43 09.17",
+"26 05 29.10"
+]
+},
+{
+"id": "8",
+"v": [
+"Beulah",
+"Freezeout",
+"Star"
+],
+"ang": [
+"46 23 17.90",
+"74 21 00.22",
+"59 15 46.84"
+],
+"raw": 4.96,
+"obs": 4.96,
+"se": 5.12,
+"area": 1009821633.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.6843,
+0.5,
+0.7146
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.16,
+"note": "",
+"printed": [
+"46 23 18.29",
+"74 20 59.95",
+"59 15 46.88"
+]
+},
+{
+"id": "9",
+"v": [
+"Riddle",
+"Beulah",
+"Star"
+],
+"ang": [
+"33 42 55.68",
+"31 35 49.71",
+"114 41 22.96"
+],
+"raw": 8.35,
+"obs": 8.35,
+"se": 6.8,
+"area": 1340075602.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.7219,
+0.5,
+0.7529
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.55,
+"note": "",
+"printed": [
+"33 42 56.06",
+"31 35 48.32",
+"114 41 22.42"
+]
+},
+{
+"id": "10",
+"v": [
+"Crow",
+"Beulah",
+"Star"
+],
+"ang": [
+"70 09 39.69",
+"51 21 59.65",
+"58 28 26.99"
+],
+"raw": 6.33,
+"obs": 6.33,
+"se": 5.61,
+"area": 1106058527.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.7584,
+0.5,
+0.7905
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.72,
+"note": "",
+"printed": [
+"70 09 39.57",
+"51 21 58.74",
+"58 28 27.30"
+]
+},
+{
+"id": "11",
+"v": [
+"Crow",
+"Beulah",
+"Riddle"
+],
+"ang": [
+"138 52 54.35",
+"19 46 09.94",
+"21 20 58.69"
+],
+"raw": 2.98,
+"obs": 2.98,
+"se": 3.97,
+"area": 783948719.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.7956,
+0.5,
+0.827
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.99,
+"note": "",
+"printed": [
+"138 52 54.66",
+"19 46 10.41",
+"21 20 58.90"
+]
+},
+{
+"id": "12",
+"v": [
+"Crow",
+"Star",
+"Riddle"
+],
+"ang": [
+"68 43 14.66",
+"56 12 55.97",
+"55 03 54.37"
+],
+"raw": 5.0,
+"obs": 5.0,
+"se": 5.16,
+"area": 1017965794.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.8328,
+0.5,
+0.8642
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.16,
+"note": "",
+"printed": [
+"68 43 15.09",
+"56 12 55.11",
+"55 03 54.96"
+]
+},
+{
+"id": "13",
+"v": [
+"Jack",
+"Crow",
+"Riddle"
+],
+"ang": [
+"45 55 54.87",
+"34 55 23.63",
+"99 08 48.92"
+],
+"raw": 7.42,
+"obs": 7.42,
+"se": 4.42,
+"area": 871212736.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.8701,
+0.5,
+0.9015
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.0,
+"note": "",
+"printed": [
+"45 55 54.04",
+"34 55 22.31",
+"99 08 48.07"
+]
+},
+{
+"id": "14",
+"v": [
+"Burns",
+"Crow",
+"Riddle"
+],
+"ang": [
+"39 28 57.13",
+"95 25 44.27",
+"45 05 23.86"
+],
+"raw": 5.26,
+"obs": 5.26,
+"se": 6.23,
+"area": 1228075121.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.0925,
+0.9069,
+0.5,
+0.9387
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.97,
+"note": "",
+"printed": [
+"39 28 58.25",
+"95 25 43.96",
+"45 05 24.02"
+]
+},
+{
+"id": "15",
+"v": [
+"Burns",
+"Crow",
+"Jack"
+],
+"ang": [
+"69 54 58.78",
+"60 30 20.64",
+"49 34 45.76"
+],
+"raw": 5.18,
+"obs": 5.18,
+"se": 7.48,
+"area": 1475398724.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.4241,
+0.9063,
+0.4558
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.3,
+"note": "",
+"printed": [
+"69 54 59.59",
+"60 30 21.65",
+"49 34 46.24"
+]
+},
+{
+"id": "16",
+"v": [
+"Burns",
+"Riddle",
+"Jack"
+],
+"ang": [
+"30 26 01.65",
+"54 03 25.06",
+"95 30 40.63"
+],
+"raw": 7.34,
+"obs": 7.34,
+"se": 5.67,
+"area": 1118536339.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.4609,
+0.9063,
+0.4923
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.67,
+"note": "",
+"printed": [
+"30 26 01.35",
+"54 03 24.04",
+"95 30 40.28"
+]
+},
+{
+"id": "17",
+"v": [
+"Juniper",
+"Burns",
+"Jack"
+],
+"ang": [
+"38 57 37.26",
+"58 07 42.44",
+"82 54 52.20"
+],
+"raw": 11.9,
+"obs": 11.9,
+"se": 12.21,
+"area": 2407279396.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.4978,
+0.9063,
+0.5292
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.31,
+"note": "",
+"printed": [
+"38 57 37.42",
+"58 07 42.48",
+"82 54 52.31"
+]
+},
+{
+"id": "18",
+"v": [
+"Wagontire",
+"Burns",
+"Jack"
+],
+"ang": [
+"45 30 27.29",
+"84 30 23.71",
+"49 59 18.33"
+],
+"raw": 9.33,
+"obs": 9.33,
+"se": 9.74,
+"area": 1919571247.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.5347,
+0.9063,
+0.5668
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.41,
+"note": "",
+"printed": [
+"45 30 27.97",
+"84 30 23.36",
+"49 59 18.41"
+]
+},
+{
+"id": "19",
+"v": [
+"Wagontire",
+"Burns",
+"Juniper"
+],
+"ang": [
+"115 53 06.20",
+"26 22 41.27",
+"37 44 18.95"
+],
+"raw": 6.42,
+"obs": 6.42,
+"se": 6.86,
+"area": 1352202187.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.5723,
+0.9063,
+0.6036
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.44,
+"note": "",
+"printed": [
+"115 53 07.04",
+"26 22 40.88",
+"37 44 18.94"
+]
+},
+{
+"id": "20",
+"v": [
+"Wagontire",
+"Jack",
+"Juniper"
+],
+"ang": [
+"70 22 38.91",
+"32 55 33.87",
+"76 41 56.21"
+],
+"raw": 8.99,
+"obs": 8.99,
+"se": 9.33,
+"area": 1839910336.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.6091,
+0.9063,
+0.6405
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"70 22 39.07",
+"32 55 33.90",
+"76 41 56.36"
+]
+},
+{
+"id": "21",
+"v": [
+"Grays",
+"Wagontire",
+"Juniper"
+],
+"ang": [
+"139 16 59.07",
+"5 04 18.99",
+"35 38 42.41"
+],
+"raw": 0.47,
+"obs": 0.47,
+"se": 0.44,
+"area": 86162304.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.6464,
+0.9063,
+0.6777
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"139 16 59.37",
+"5 04 18.58",
+"35 38 42.49"
+]
+},
+{
+"id": "22",
+"v": [
+"Diablo",
+"Wagontire",
+"Grays"
+],
+"ang": [
+"36 12 46.06",
+"43 07 28.42",
+"100 39 50.87"
+],
+"raw": 5.35,
+"obs": 5.35,
+"se": 5.02,
+"area": 990109927.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.6828,
+0.9063,
+0.7146
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.33,
+"note": "",
+"printed": [
+"36 12 46.20",
+"43 07 28.35",
+"100 39 50.47"
+]
+},
+{
+"id": "23",
+"v": [
+"Diablo",
+"Wagontire",
+"Juniper"
+],
+"ang": [
+"42 17 28.67",
+"48 11 47.41",
+"89 30 50.94"
+],
+"raw": 7.02,
+"obs": 7.02,
+"se": 6.13,
+"area": 1208560698.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.7201,
+0.9063,
+0.7518
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.89,
+"note": "Juniper: seconds printed 50.07. The printed excess and the two neighbouring angles at Juniper need 50.67.",
+"printed": [
+"42 17 28.53",
+"48 11 46.93",
+"89 30 50.07"
+]
+},
+{
+"id": "24",
+"v": [
+"Diablo",
+"Grays",
+"Juniper"
+],
+"ang": [
+"6 04 42.61",
+"120 03 10.06",
+"53 52 08.53"
+],
+"raw": 1.2,
+"obs": 1.2,
+"se": 0.67,
+"area": 132288467.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.7569,
+0.9063,
+0.7887
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.53,
+"note": "",
+"printed": [
+"6 04 42.33",
+"120 03 10.16",
+"53 52 08.18"
+]
+},
+{
+"id": "25",
+"v": [
+"White",
+"Diablo",
+"Juniper"
+],
+"ang": [
+"75 59 28.72",
+"62 51 26.32",
+"41 09 07.78"
+],
+"raw": 2.81,
+"obs": 2.81,
+"se": 4.09,
+"area": 808063812.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.7938,
+0.9063,
+0.8255
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.28,
+"note": "",
+"printed": [
+"75 59 29.04",
+"62 51 27.14",
+"41 09 07.91"
+]
+},
+{
+"id": "26",
+"v": [
+"Round",
+"Diablo",
+"Juniper"
+],
+"ang": [
+"49 04 50.66",
+"80 36 25.41",
+"50 18 50.12"
+],
+"raw": 6.19,
+"obs": 6.19,
+"se": 6.82,
+"area": 1345265372.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.831,
+0.9063,
+0.8628
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.63,
+"note": "",
+"printed": [
+"49 04 51.16",
+"80 36 25.90",
+"50 18 49.76"
+]
+},
+{
+"id": "27",
+"v": [
+"Round",
+"Diablo",
+"White"
+],
+"ang": [
+"29 02 05.92",
+"17 44 59.09",
+"133 12 57.36"
+],
+"raw": 2.37,
+"obs": 2.37,
+"se": 1.43,
+"area": 281928999.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.8686,
+0.9063,
+0.9004
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.94,
+"note": "",
+"printed": [
+"29 02 05.45",
+"17 44 58.76",
+"133 12 57.22"
+]
+},
+{
+"id": "28",
+"v": [
+"Round",
+"White",
+"Juniper"
+],
+"ang": [
+"20 02 44.74",
+"150 47 33.92",
+"9 09 42.34"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.29,
+"area": 255272560.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p44.webp",
+"box": [
+0.5023,
+0.9058,
+0.9063,
+0.938
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.29,
+"note": "",
+"printed": [
+"20 02 45.70",
+"150 47 33.75",
+"9 09 41.84"
+]
+},
+{
+"id": "29",
+"v": [
+"Sharp",
+"Diablo",
+"Juniper"
+],
+"ang": [
+"105 16 06.88",
+"58 23 29.97",
+"16 20 24.00"
+],
+"raw": 0.85,
+"obs": 0.85,
+"se": 1.69,
+"area": 332533496.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.2333,
+0.4931,
+0.2644
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.84,
+"note": "",
+"printed": [
+"105 16 06.67",
+"58 23 30.51",
+"16 20 24.51"
+]
+},
+{
+"id": "30",
+"v": [
+"Sharp",
+"Juniper",
+"White"
+],
+"ang": [
+"82 33 03.43",
+"24 48 43.78",
+"72 38 14.79"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 2.31,
+"area": 454910829.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.2702,
+0.4931,
+0.3013
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.31,
+"note": "",
+"printed": [
+"82 33 03.49",
+"24 48 43.41",
+"72 38 15.41"
+]
+},
+{
+"id": "31",
+"v": [
+"Sharp",
+"White",
+"Diablo"
+],
+"ang": [
+"172 10 49.69",
+"3 21 13.93",
+"4 27 56.35"
+],
+"raw": -0.03,
+"obs": -0.03,
+"se": 0.1,
+"area": 20619486.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.3067,
+0.4931,
+0.3382
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.13,
+"note": "",
+"printed": [
+"172 10 49.84",
+"3 21 13.63",
+"4 27 56.63"
+]
+},
+{
+"id": "32",
+"v": [
+"Paisley north base",
+"Diablo",
+"White"
+],
+"ang": [
+"124 24 52.62",
+"34 12 14.79",
+"21 22 53.31"
+],
+"raw": 0.72,
+"obs": 0.72,
+"se": 0.78,
+"area": 152998420.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.3439,
+0.4931,
+0.3834
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.06,
+"note": "",
+"printed": [
+"124 24 52.77",
+"34 12 14.39",
+"21 22 53.62"
+]
+},
+{
+"id": "33",
+"v": [
+"Paisley north base",
+"Diablo",
+"Sharp"
+],
+"ang": [
+"68 25 49.77",
+"38 40 11.14",
+"72 53 59.49"
+],
+"raw": 0.4,
+"obs": 0.4,
+"se": 0.37,
+"area": 73123980.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.3895,
+0.4931,
+0.4297
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"68 25 49.67",
+"38 40 11.02",
+"72 53 59.68"
+]
+},
+{
+"id": "34",
+"v": [
+"Paisley north base",
+"Sharp",
+"White"
+],
+"ang": [
+"55 59 02.85",
+"99 16 50.20",
+"24 44 07.24"
+],
+"raw": 0.29,
+"obs": 0.29,
+"se": 0.51,
+"area": 100493927.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.4354,
+0.4931,
+0.4749
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.22,
+"note": "",
+"printed": [
+"55 59 03.10",
+"99 16 50.16",
+"24 44 07.25"
+]
+},
+{
+"id": "35",
+"v": [
+"Paisley south base",
+"Paisley north base",
+"Sharp"
+],
+"ang": [
+"37 12 20.98",
+"82 45 10.97",
+"60 02 28.03"
+],
+"raw": -0.02,
+"obs": -0.02,
+"se": 0.37,
+"area": 73061498.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.4825,
+0.4931,
+0.5244
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.39,
+"note": "",
+"printed": [
+"37 12 21.35",
+"82 45 11.19",
+"60 02 27.83"
+]
+},
+{
+"id": "36",
+"v": [
+"Paisley south base",
+"Paisley north base",
+"White"
+],
+"ang": [
+"122 21 27.30",
+"26 46 08.12",
+"30 52 25.87"
+],
+"raw": 1.29,
+"obs": 1.29,
+"se": 0.4,
+"area": 78238677.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.5378,
+0.4931,
+0.5783
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.89,
+"note": "",
+"printed": [
+"122 21 27.29",
+"26 46 08.09",
+"30 52 25.02"
+]
+},
+{
+"id": "37",
+"v": [
+"Paisley south base",
+"Sharp",
+"White"
+],
+"ang": [
+"85 09 06.32",
+"39 14 22.18",
+"55 36 33.10"
+],
+"raw": 1.6,
+"obs": 1.6,
+"se": 0.54,
+"area": 105671106.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.5906,
+0.4931,
+0.6307
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.06,
+"note": "",
+"printed": [
+"85 09 05.94",
+"39 14 22.33",
+"55 36 32.27"
+]
+},
+{
+"id": "38",
+"v": [
+"Hart",
+"Round",
+"Diablo"
+],
+"ang": [
+"36 25 19.93",
+"98 17 17.98",
+"45 17 32.69"
+],
+"raw": 10.6,
+"obs": 10.6,
+"se": 8.34,
+"area": 1644895164.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.6362,
+0.4931,
+0.6669
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.26,
+"note": "",
+"printed": [
+"36 25 20.26",
+"98 17 17.56",
+"45 17 30.52"
+]
+},
+{
+"id": "39",
+"v": [
+"Hart",
+"Round",
+"Juniper"
+],
+"ang": [
+"69 40 52.61",
+"49 12 27.32",
+"61 06 47.66"
+],
+"raw": 7.59,
+"obs": 7.59,
+"se": 8.18,
+"area": 1613370643.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.6731,
+0.4931,
+0.7034
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.59,
+"note": "",
+"printed": [
+"69 40 52.92",
+"49 12 26.40",
+"61 06 48.86"
+]
+},
+{
+"id": "40",
+"v": [
+"Hart",
+"Diablo",
+"Juniper"
+],
+"ang": [
+"33 15 32.68",
+"35 18 52.72",
+"111 25 37.78"
+],
+"raw": 3.18,
+"obs": 3.18,
+"se": 6.66,
+"area": 1313740851.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.7092,
+0.4931,
+0.74
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.48,
+"note": "",
+"printed": [
+"33 15 32.66",
+"35 18 55.38",
+"111 25 38.62"
+]
+},
+{
+"id": "41",
+"v": [
+"Drake",
+"Round",
+"Hart"
+],
+"ang": [
+"116 56 07.99",
+"32 15 26.90",
+"30 48 30.18"
+],
+"raw": 5.07,
+"obs": 5.07,
+"se": 3.09,
+"area": 610070372.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.7458,
+0.4931,
+0.7747
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.98,
+"note": "",
+"printed": [
+"116 56 07.05",
+"32 15 26.98",
+"30 48 29.06"
+]
+},
+{
+"id": "42",
+"v": [
+"Crane",
+"Round",
+"Hart"
+],
+"ang": [
+"67 30 18.64",
+"62 06 44.22",
+"50 23 05.01"
+],
+"raw": 7.87,
+"obs": 7.87,
+"se": 7.44,
+"area": 1466313499.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.7823,
+0.4931,
+0.8134
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"67 30 18.27",
+"62 06 44.67",
+"50 23 04.50"
+]
+},
+{
+"id": "43",
+"v": [
+"Crane",
+"Round",
+"Drake"
+],
+"ang": [
+"40 26 27.99",
+"29 51 17.32",
+"109 42 17.03"
+],
+"raw": 2.34,
+"obs": 2.34,
+"se": 2.41,
+"area": 474428568.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.8192,
+0.4931,
+0.8485
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"40 26 27.58",
+"29 51 17.70",
+"109 42 17.13"
+]
+},
+{
+"id": "44",
+"v": [
+"Crane",
+"Drake",
+"Hart"
+],
+"ang": [
+"27 03 50.65",
+"133 21 34.99",
+"19 34 34.82"
+],
+"raw": 0.46,
+"obs": 0.46,
+"se": 1.94,
+"area": 381814557.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.8561,
+0.4931,
+0.885
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.48,
+"note": "",
+"printed": [
+"27 03 50.69",
+"133 21 35.82",
+"19 34 35.43"
+]
+},
+{
+"id": "45",
+"v": [
+"Cougar",
+"Round",
+"Crane"
+],
+"ang": [
+"103 54 59.58",
+"50 56 33.95",
+"25 08 28.34"
+],
+"raw": 1.87,
+"obs": 1.87,
+"se": 2.39,
+"area": 470122800.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.0945,
+0.8926,
+0.4931,
+0.9219
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.52,
+"note": "",
+"printed": [
+"103 55 00.01",
+"50 56 33.91",
+"25 08 28.47"
+]
+},
+{
+"id": "46",
+"v": [
+"Yonna",
+"Round",
+"Crane"
+],
+"ang": [
+"35 22 40.31",
+"98 34 54.13",
+"46 02 34.80"
+],
+"raw": 9.24,
+"obs": 9.24,
+"se": 8.63,
+"area": 1700607109.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.2322,
+0.8906,
+0.2633
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.61,
+"note": "",
+"printed": [
+"35 22 39.97",
+"98 34 54.34",
+"46 02 34.32"
+]
+},
+{
+"id": "47",
+"v": [
+"Yonna",
+"Round",
+"Cougar"
+],
+"ang": [
+"18 49 46.87",
+"47 38 20.18",
+"113 31 56.55"
+],
+"raw": 3.6,
+"obs": 3.6,
+"se": 2.82,
+"area": 556229051.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.2691,
+0.8906,
+0.2998
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.78,
+"note": "",
+"printed": [
+"18 49 46.43",
+"47 38 20.43",
+"113 31 55.96"
+]
+},
+{
+"id": "48",
+"v": [
+"Yonna",
+"Cougar",
+"Crane"
+],
+"ang": [
+"16 32 53.44",
+"142 33 03.87",
+"20 54 06.46"
+],
+"raw": 3.77,
+"obs": 3.77,
+"se": 3.42,
+"area": 674255257.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.3052,
+0.8906,
+0.3363
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.35,
+"note": "",
+"printed": [
+"16 32 53.54",
+"142 33 04.03",
+"20 54 05.85"
+]
+},
+{
+"id": "49",
+"v": [
+"Dog",
+"Cougar",
+"Crane"
+],
+"ang": [
+"79 38 12.00",
+"69 10 48.95",
+"31 11 01.05"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 2.21,
+"area": 435539596.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.3421,
+0.8906,
+0.3729
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.21,
+"note": "",
+"printed": [
+"79 38 12.06",
+"69 10 48.96",
+"31 11 01.19"
+]
+},
+{
+"id": "50",
+"v": [
+"Lakeview bench mark M 16",
+"Crane",
+"Dog"
+],
+"ang": [
+"109 05 10.82",
+"46 19 40.34",
+"24 35 10.57"
+],
+"raw": 1.73,
+"obs": 1.73,
+"se": 1.29,
+"area": 254523562.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.3855,
+0.8906,
+0.4275
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.44,
+"note": "",
+"printed": [
+"109 05 10.82",
+"46 19 40.39",
+"24 35 10.08"
+]
+},
+{
+"id": "51",
+"v": [
+"Lakeview bench mark M 16",
+"Crane",
+"Cougar"
+],
+"ang": [
+"154 28 04.57",
+"15 08 39.29",
+"10 23 15.43"
+],
+"raw": -0.71,
+"obs": -0.71,
+"se": 0.49,
+"area": 96748935.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.4398,
+0.8906,
+0.4828
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.2,
+"note": "",
+"printed": [
+"154 28 05.06",
+"15 08 39.20",
+"10 23 16.23"
+]
+},
+{
+"id": "52",
+"v": [
+"Lakeview bench mark M 16",
+"Dog",
+"Cougar"
+],
+"ang": [
+"45 22 53.75",
+"55 03 01.43",
+"79 34 04.38"
+],
+"raw": -0.44,
+"obs": -0.44,
+"se": 1.41,
+"area": 277764970.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.4951,
+0.8906,
+0.5374
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.85,
+"note": "",
+"printed": [
+"45 22 54.24",
+"55 03 01.98",
+"79 34 05.19"
+]
+},
+{
+"id": "53",
+"v": [
+"Hoffman",
+"Yonna",
+"Cougar"
+],
+"ang": [
+"27 58 16.07",
+"104 30 47.47",
+"47 31 06.87"
+],
+"raw": 10.41,
+"obs": 10.41,
+"se": 10.72,
+"area": 2114380890.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.5432,
+0.8906,
+0.5736
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.31,
+"note": "",
+"printed": [
+"27 58 15.32",
+"104 30 48.60",
+"47 31 06.80"
+]
+},
+{
+"id": "54",
+"v": [
+"Hoffman",
+"Yonna",
+"Crane"
+],
+"ang": [
+"48 24 32.69",
+"87 57 54.03",
+"43 37 48.75"
+],
+"raw": 15.47,
+"obs": 15.47,
+"se": 18.87,
+"area": 3720186103.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.579,
+0.8906,
+0.6101
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.4,
+"note": "",
+"printed": [
+"48 24 33.78",
+"87 57 55.06",
+"43 37 50.03"
+]
+},
+{
+"id": "55",
+"v": [
+"Hoffman",
+"Cougar",
+"Crane"
+],
+"ang": [
+"20 26 16.62",
+"95 01 56.99",
+"64 31 55.21"
+],
+"raw": 8.83,
+"obs": 8.83,
+"se": 11.57,
+"area": 2280060471.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.6184,
+0.8906,
+0.6492
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.74,
+"note": "",
+"printed": [
+"20 26 18.46",
+"95 01 57.23",
+"64 31 55.88"
+]
+},
+{
+"id": "56",
+"v": [
+"Aspen",
+"Yonna",
+"Hoffman"
+],
+"ang": [
+"61 37 02.55",
+"72 37 53.65",
+"45 45 16.60"
+],
+"raw": 12.8,
+"obs": 12.8,
+"se": 13.54,
+"area": 2668773886.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.6575,
+0.8906,
+0.6882
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.74,
+"note": "",
+"printed": [
+"61 37 03.49",
+"72 37 53.62",
+"45 45 16.43"
+]
+},
+{
+"id": "57",
+"v": [
+"Goosenest",
+"Aspen",
+"Yonna"
+],
+"ang": [
+"39 40 45.63",
+"100 54 45.13",
+"39 24 40.34"
+],
+"raw": 11.1,
+"obs": 11.1,
+"se": 11.28,
+"area": 2223013737.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.6966,
+0.8906,
+0.7277
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.18,
+"note": "",
+"printed": [
+"39 40 45.12",
+"100 54 45.92",
+"39 24 40.24"
+]
+},
+{
+"id": "58",
+"v": [
+"Goosenest",
+"Aspen",
+"Hoffman"
+],
+"ang": [
+"92 29 37.86",
+"39 17 42.58",
+"48 12 49.12"
+],
+"raw": 9.56,
+"obs": 9.56,
+"se": 9.69,
+"area": 1910225129.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.7356,
+0.8906,
+0.7667
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.13,
+"note": "",
+"printed": [
+"92 29 38.71",
+"39 17 42.43",
+"48 12 48.55"
+]
+},
+{
+"id": "59",
+"v": [
+"Goosenest",
+"Yonna",
+"Hoffman"
+],
+"ang": [
+"52 48 52.23",
+"33 13 13.30",
+"93 58 05.72"
+],
+"raw": 11.26,
+"obs": 11.26,
+"se": 11.95,
+"area": 2355985278.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.7743,
+0.8906,
+0.8054
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.69,
+"note": "",
+"printed": [
+"52 48 53.60",
+"33 13 13.37",
+"93 58 04.98"
+]
+},
+{
+"id": "60",
+"v": [
+"Whaleback",
+"Goosenest",
+"Hoffman"
+],
+"ang": [
+"96 54 07.58",
+"60 11 44.68",
+"22 54 09.69"
+],
+"raw": 1.95,
+"obs": 1.95,
+"se": 2.8,
+"area": 552413083.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.8134,
+0.8906,
+0.8448
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.85,
+"note": "",
+"printed": [
+"96 54 07.55",
+"60 11 44.11",
+"22 54 11.14"
+]
+},
+{
+"id": "61",
+"v": [
+"Eddy",
+"Goosenest",
+"Whaleback"
+],
+"ang": [
+"24 55 12.24",
+"43 35 58.22",
+"111 28 51.56"
+],
+"raw": 2.02,
+"obs": 2.02,
+"se": 1.93,
+"area": 380084414.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.8524,
+0.8906,
+0.8839
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.09,
+"note": "",
+"printed": [
+"24 55 11.81",
+"43 35 59.38",
+"111 28 50.74"
+]
+},
+{
+"id": "62",
+"v": [
+"Grizzly",
+"Eddy",
+"Whaleback"
+],
+"ang": [
+"47 22 14.31",
+"64 06 28.13",
+"68 31 20.92"
+],
+"raw": 3.36,
+"obs": 3.36,
+"se": 3.86,
+"area": 760649126.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p45.webp",
+"box": [
+0.4954,
+0.8915,
+0.8906,
+0.9226
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.5,
+"note": "",
+"printed": [
+"47 22 13.77",
+"64 06 28.94",
+"68 31 21.15"
+]
+},
+{
+"id": "63",
+"v": [
+"Grizzly",
+"Whaleback",
+"Hoffman"
+],
+"ang": [
+"51 56 24.59",
+"83 05 39.94",
+"44 58 01.63"
+],
+"raw": 6.16,
+"obs": 6.16,
+"se": 5.61,
+"area": 1105494652.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.0993,
+0.2193,
+0.5156,
+0.2506
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.55,
+"note": "",
+"printed": [
+"51 56 25.27",
+"83 05 40.55",
+"44 57 59.79"
+]
+},
+{
+"id": "64",
+"v": [
+"Boliver",
+"Whaleback",
+"Grizzly"
+],
+"ang": [
+"39 49 55.71",
+"78 47 01.83",
+"61 23 09.74"
+],
+"raw": 7.28,
+"obs": 7.28,
+"se": 6.82,
+"area": 1343618239.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.0993,
+0.2557,
+0.5156,
+0.2877
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.46,
+"note": "",
+"printed": [
+"39 49 57.02",
+"78 47 01.73",
+"61 23 08.07"
+]
+},
+{
+"id": "65",
+"v": [
+"Boliver",
+"Whaleback",
+"Eddy"
+],
+"ang": [
+"14 26 26.56",
+"10 15 40.91",
+"155 17 54.53"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 1.01,
+"area": 199555201.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.0993,
+0.2929,
+0.5156,
+0.3238
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.99,
+"note": "",
+"printed": [
+"14 26 27.15",
+"10 15 40.58",
+"155 17 53.28"
+]
+},
+{
+"id": "66",
+"v": [
+"Boliver",
+"Eddy",
+"Grizzly"
+],
+"ang": [
+"25 23 29.15",
+"140 35 37.34",
+"14 00 55.43"
+],
+"raw": 1.92,
+"obs": 1.92,
+"se": 1.95,
+"area": 383413911.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.0993,
+0.33,
+0.5156,
+0.3609
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.03,
+"note": "",
+"printed": [
+"25 23 29.87",
+"140 35 37.78",
+"14 00 54.30"
+]
+},
+{
+"id": "67",
+"v": [
+"Bally",
+"Boliver",
+"Eddy"
+],
+"ang": [
+"18 42 56.44",
+"96 22 08.95",
+"64 54 56.85"
+],
+"raw": 2.24,
+"obs": 2.24,
+"se": 4.86,
+"area": 956872482.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.5179,
+0.2204,
+0.9306,
+0.252
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.62,
+"note": "",
+"printed": [
+"18 42 56.75",
+"96 22 11.42",
+"64 54 56.69"
+]
+},
+{
+"id": "68",
+"v": [
+"Bally",
+"Boliver",
+"Grizzly"
+],
+"ang": [
+"51 32 37.72",
+"70 58 39.80",
+"57 28 51.97"
+],
+"raw": 9.48,
+"obs": 9.48,
+"se": 12.11,
+"area": 2386033107.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.5179,
+0.2568,
+0.9306,
+0.2892
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.63,
+"note": "",
+"printed": [
+"51 32 37.79",
+"70 58 41.55",
+"57 28 52.77"
+]
+},
+{
+"id": "69",
+"v": [
+"Bally",
+"Eddy",
+"Grizzly"
+],
+"ang": [
+"32 49 41.27",
+"75 40 40.49",
+"71 29 47.40"
+],
+"raw": 9.16,
+"obs": 9.16,
+"se": 9.2,
+"area": 1812574537.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Mitchell, H. C., & Eickelberg, E. W. (1922). California-Oregon arc of precise triangulation (Special Publication No. 84). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_oregon_1922/p46.webp",
+"box": [
+0.5179,
+0.294,
+0.9306,
+0.326
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.04,
+"note": "",
+"printed": [
+"32 49 41.03",
+"75 40 41.10",
+"71 29 47.07"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Squaw",
+"lat": 44.033169,
+"lon": -116.411204
+},
+{
+"name": "Dry",
+"lat": 44.169252,
+"lon": -117.661346
+},
+{
+"name": "Vale",
+"lat": 43.970902,
+"lon": -117.20079
+},
+{
+"name": "Freezeout",
+"lat": 43.624462,
+"lon": -117.577271
+},
+{
+"name": "Beulah",
+"lat": 43.870296,
+"lon": -118.095714
+},
+{
+"name": "Star",
+"lat": 43.375666,
+"lon": -117.968789
+},
+{
+"name": "Crow",
+"lat": 43.524221,
+"lon": -118.50483
+},
+{
+"name": "Riddle",
+"lat": 43.100615,
+"lon": -118.498392
+},
+{
+"name": "Burns",
+"lat": 43.5618,
+"lon": -119.151378
+},
+{
+"name": "Drake",
+"lat": 42.304061,
+"lon": -120.148019
+},
+{
+"name": "Yonna",
+"lat": 42.326667,
+"lon": -121.268315
+},
+{
+"name": "Lakeview bench mark M 16",
+"lat": 42.193608,
+"lon": -120.361081
+},
+{
+"name": "Dog",
+"lat": 42.118996,
+"lon": -120.717496
+},
+{
+"name": "Hoffman",
+"lat": 41.611368,
+"lon": -121.552856
+},
+{
+"name": "Goosenest",
+"lat": 41.72024,
+"lon": -122.221565
+},
+{
+"name": "Aspen",
+"lat": 42.315918,
+"lon": -122.086772
+},
+{
+"name": "Whaleback",
+"lat": 41.528661,
+"lon": -122.139838
+},
+{
+"name": "Eddy",
+"lat": 41.320059,
+"lon": -122.478246
+},
+{
+"name": "Bally",
+"lat": 40.603316,
+"lon": -122.650103
+},
+{
+"name": "Boliver",
+"lat": 41.259882,
+"lon": -122.77967
+},
+{
+"name": "Grizzly",
+"lat": 41.145085,
+"lon": -121.977693
+},
+{
+"name": "Jack",
+"lat": 43.042376,
+"lon": -118.951883
+},
+{
+"name": "Cougar",
+"lat": 42.307362,
+"lon": -120.629526
+},
+{
+"name": "Crane",
+"lat": 42.063223,
+"lon": -120.240077
+},
+{
+"name": "Round",
+"lat": 42.493447,
+"lon": -120.506422
+},
+{
+"name": "Hart",
+"lat": 42.460109,
+"lon": -119.740611
+},
+{
+"name": "Juniper",
+"lat": 42.930269,
+"lon": -119.932551
+},
+{
+"name": "Diablo",
+"lat": 42.965902,
+"lon": -120.564756
+},
+{
+"name": "Wagontire",
+"lat": 43.349646,
+"lon": -119.891192
+},
+{
+"name": "White",
+"lat": 42.674899,
+"lon": -120.397666
+},
+{
+"name": "Grays",
+"lat": 42.978834,
+"lon": -119.973132
+},
+{
+"name": "Sharp",
+"lat": 42.845304,
+"lon": -120.479697
+},
+{
+"name": "Paisley north base",
+"lat": 42.828953,
+"lon": -120.601706
+},
+{
+"name": "Paisley south base",
+"lat": 42.704291,
+"lon": -120.548069
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US California-Oregon arc",
+"vertices": [
+"Vale",
+"Dry",
+"Squaw"
+],
+"angles_printed": [
+"142 28 48.37",
+"22 32 09.42",
+"14 59 04.91"
+],
+"corrections_printed": [
+"+1.13",
+"-0.12",
+"+0.52"
+],
+"spherical_excess_printed": "4.23",
+"sides_m": {
+"Vale-Dry": 42978.0,
+"Vale-Squaw": 63705.9,
+"Dry-Squaw": 101235.9
+},
+"page": 44
+},
+{
+"no": "2",
+"section": "US California-Oregon arc",
+"vertices": [
+"Freezeout",
+"Dry",
+"Vale"
+],
+"angles_printed": [
+"44 25 01.01",
+"52 54 46.39",
+"82 40 18.60"
+],
+"corrections_printed": [
+"+0.31",
+"-0.69",
+"-0.33"
+],
+"spherical_excess_printed": "5.29",
+"sides_m": {
+"Freezeout-Dry": 60906.9,
+"Freezeout-Vale": 48986.4,
+"Dry-Vale": 42978.0
+},
+"page": 44
+},
+{
+"no": "3",
+"section": "US California-Oregon arc",
+"vertices": [
+"Freezeout",
+"Dry",
+"Squaw"
+],
+"angles_printed": [
+"70 06 08.98",
+"75 26 55.81",
+"34 27 11.54"
+],
+"corrections_printed": [
+"-0.32",
+"-0.81",
+"-0.07"
+],
+"spherical_excess_printed": "15.13",
+"sides_m": {
+"Freezeout-Dry": 60906.9,
+"Freezeout-Squaw": 104209.9,
+"Dry-Squaw": 101235.9
+},
+"page": 44
+},
+{
+"no": "4",
+"section": "US California-Oregon arc",
+"vertices": [
+"Freezeout",
+"Vale",
+"Squaw"
+],
+"angles_printed": [
+"25 41 07.97",
+"134 50 53.03",
+"19 28 06.63"
+],
+"corrections_printed": [
+"-0.63",
+"-0.80",
+"-0.59"
+],
+"spherical_excess_printed": "5.61",
+"sides_m": {
+"Freezeout-Vale": 48986.4,
+"Freezeout-Squaw": 104209.9,
+"Vale-Squaw": 63705.9
+},
+"page": 44
+},
+{
+"no": "5",
+"section": "US California-Oregon arc",
+"vertices": [
+"Star",
+"Dry",
+"Freezeout"
+],
+"angles_printed": [
+"33 10 18.48",
+"22 11 06.18",
+"124 38 41.57"
+],
+"corrections_printed": [
+"-0.70",
+"+0.01",
+"-0.20"
+],
+"spherical_excess_printed": "5.34",
+"sides_m": {
+"Star-Dry": 91581.4,
+"Star-Freezeout": 42032.9,
+"Dry-Freezeout": 60906.9
+},
+"page": 44
+},
+{
+"no": "6",
+"section": "US California-Oregon arc",
+"vertices": [
+"Beulah",
+"Dry",
+"Freezeout"
+],
+"angles_printed": [
+"76 48 09.70",
+"52 54 16.52",
+"50 17 41.35"
+],
+"corrections_printed": [
+"-0.55",
+"-1.16",
+"+0.07"
+],
+"spherical_excess_printed": "5.93",
+"sides_m": {
+"Beulah-Dry": 48129.1,
+"Beulah-Freezeout": 49898.8,
+"Dry-Freezeout": 60906.9
+},
+"page": 44
+},
+{
+"no": "7",
+"section": "US California-Oregon arc",
+"vertices": [
+"Beulah",
+"Dry",
+"Star"
+],
+"angles_printed": [
+"123 11 27.60",
+"30 43 10.34",
+"26 05 28.36"
+],
+"corrections_printed": [
+"-0.16",
+"-1.17",
+"+0.74"
+],
+"spherical_excess_printed": "5.71",
+"sides_m": {
+"Beulah-Dry": 48129.1,
+"Beulah-Star": 55902.0,
+"Dry-Star": 91581.4
+},
+"page": 44
+},
+{
+"no": "8",
+"section": "US California-Oregon arc",
+"vertices": [
+"Beulah",
+"Freezeout",
+"Star"
+],
+"angles_printed": [
+"46 23 17.90",
+"74 21 00.22",
+"59 15 46.84"
+],
+"corrections_printed": [
+"+0.39",
+"-0.27",
+"+0.04"
+],
+"spherical_excess_printed": "5.12",
+"sides_m": {
+"Beulah-Freezeout": 49898.8,
+"Beulah-Star": 55902.0,
+"Freezeout-Star": 42032.9
+},
+"page": 44
+},
+{
+"no": "9",
+"section": "US California-Oregon arc",
+"vertices": [
+"Riddle",
+"Beulah",
+"Star"
+],
+"angles_printed": [
+"33 42 55.68",
+"31 35 49.71",
+"114 41 22.96"
+],
+"corrections_printed": [
+"+0.38",
+"-1.39",
+"-0.54"
+],
+"spherical_excess_printed": "6.80",
+"sides_m": {
+"Riddle-Beulah": 91506.8,
+"Riddle-Star": 52766.5,
+"Beulah-Star": 55902.0
+},
+"page": 44
+},
+{
+"no": "10",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crow",
+"Beulah",
+"Star"
+],
+"angles_printed": [
+"70 09 39.69",
+"51 21 59.65",
+"58 28 26.99"
+],
+"corrections_printed": [
+"-0.12",
+"-0.91",
+"+0.31"
+],
+"spherical_excess_printed": "5.61",
+"sides_m": {
+"Crow-Beulah": 50657.5,
+"Crow-Star": 46423.1,
+"Beulah-Star": 55902.0
+},
+"page": 44
+},
+{
+"no": "11",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crow",
+"Beulah",
+"Riddle"
+],
+"angles_printed": [
+"138 52 54.35",
+"19 46 09.94",
+"21 20 58.69"
+],
+"corrections_printed": [
+"+0.31",
+"+0.47",
+"+0.21"
+],
+"spherical_excess_printed": "3.97",
+"sides_m": {
+"Crow-Beulah": 50657.5,
+"Crow-Riddle": 47064.5,
+"Beulah-Riddle": 91506.8
+},
+"page": 44
+},
+{
+"no": "12",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crow",
+"Star",
+"Riddle"
+],
+"angles_printed": [
+"68 43 14.66",
+"56 12 55.97",
+"55 03 54.37"
+],
+"corrections_printed": [
+"+0.43",
+"-0.86",
+"+0.59"
+],
+"spherical_excess_printed": "5.16",
+"sides_m": {
+"Crow-Star": 46423.1,
+"Crow-Riddle": 47064.5,
+"Star-Riddle": 52766.5
+},
+"page": 44
+},
+{
+"no": "13",
+"section": "US California-Oregon arc",
+"vertices": [
+"Jack",
+"Crow",
+"Riddle"
+],
+"angles_printed": [
+"45 55 54.87",
+"34 55 23.63",
+"99 08 48.92"
+],
+"corrections_printed": [
+"-0.83",
+"-1.32",
+"-0.85"
+],
+"spherical_excess_printed": "4.42",
+"sides_m": {
+"Jack-Crow": 64670.6,
+"Jack-Riddle": 37498.5,
+"Crow-Riddle": 47064.5
+},
+"page": 44
+},
+{
+"no": "14",
+"section": "US California-Oregon arc",
+"vertices": [
+"Burns",
+"Crow",
+"Riddle"
+],
+"angles_printed": [
+"39 28 57.13",
+"95 25 44.27",
+"45 05 23.86"
+],
+"corrections_printed": [
+"+1.12",
+"-0.31",
+"+0.16"
+],
+"spherical_excess_printed": "6.23",
+"sides_m": {
+"Burns-Crow": 52421.4,
+"Burns-Riddle": 73687.6,
+"Crow-Riddle": 47064.5
+},
+"page": 44
+},
+{
+"no": "15",
+"section": "US California-Oregon arc",
+"vertices": [
+"Burns",
+"Crow",
+"Jack"
+],
+"angles_printed": [
+"69 54 58.78",
+"60 30 20.64",
+"49 34 45.76"
+],
+"corrections_printed": [
+"+0.81",
+"+1.01",
+"+0.48"
+],
+"spherical_excess_printed": "7.48",
+"sides_m": {
+"Burns-Crow": 52421.4,
+"Burns-Jack": 59934.0,
+"Crow-Jack": 64670.6
+},
+"page": 44
+},
+{
+"no": "16",
+"section": "US California-Oregon arc",
+"vertices": [
+"Burns",
+"Riddle",
+"Jack"
+],
+"angles_printed": [
+"30 26 01.65",
+"54 03 25.06",
+"95 30 40.63"
+],
+"corrections_printed": [
+"-0.30",
+"-1.02",
+"-0.35"
+],
+"spherical_excess_printed": "5.67",
+"sides_m": {
+"Burns-Riddle": 73687.6,
+"Burns-Jack": 59934.0,
+"Riddle-Jack": 37498.5
+},
+"page": 44
+},
+{
+"no": "17",
+"section": "US California-Oregon arc",
+"vertices": [
+"Juniper",
+"Burns",
+"Jack"
+],
+"angles_printed": [
+"38 57 37.26",
+"58 07 42.44",
+"82 54 52.20"
+],
+"corrections_printed": [
+"+0.16",
+"+0.04",
+"+0.11"
+],
+"spherical_excess_printed": "12.21",
+"sides_m": {
+"Juniper-Burns": 94591.6,
+"Juniper-Jack": 80947.9,
+"Burns-Jack": 59934.0
+},
+"page": 44
+},
+{
+"no": "18",
+"section": "US California-Oregon arc",
+"vertices": [
+"Wagontire",
+"Burns",
+"Jack"
+],
+"angles_printed": [
+"45 30 27.29",
+"84 30 23.71",
+"49 59 18.33"
+],
+"corrections_printed": [
+"+0.68",
+"-0.35",
+"+0.08"
+],
+"spherical_excess_printed": "9.74",
+"sides_m": {
+"Wagontire-Burns": 64350.9,
+"Wagontire-Jack": 83633.4,
+"Burns-Jack": 59934.0
+},
+"page": 44
+},
+{
+"no": "19",
+"section": "US California-Oregon arc",
+"vertices": [
+"Wagontire",
+"Burns",
+"Juniper"
+],
+"angles_printed": [
+"115 53 06.20",
+"26 22 41.27",
+"37 44 18.95"
+],
+"corrections_printed": [
+"+0.84",
+"-0.39",
+"-0.01"
+],
+"spherical_excess_printed": "6.86",
+"sides_m": {
+"Wagontire-Burns": 64350.9,
+"Wagontire-Juniper": 46711.6,
+"Burns-Juniper": 94591.6
+},
+"page": 44
+},
+{
+"no": "20",
+"section": "US California-Oregon arc",
+"vertices": [
+"Wagontire",
+"Jack",
+"Juniper"
+],
+"angles_printed": [
+"70 22 38.91",
+"32 55 33.87",
+"76 41 56.21"
+],
+"corrections_printed": [
+"+0.16",
+"+0.03",
+"+0.15"
+],
+"spherical_excess_printed": "9.33",
+"sides_m": {
+"Wagontire-Jack": 83633.4,
+"Wagontire-Juniper": 46711.6,
+"Jack-Juniper": 80947.9
+},
+"page": 44
+},
+{
+"no": "21",
+"section": "US California-Oregon arc",
+"vertices": [
+"Grays",
+"Wagontire",
+"Juniper"
+],
+"angles_printed": [
+"139 16 59.07",
+"5 04 18.99",
+"35 38 42.41"
+],
+"corrections_printed": [
+"+0.30",
+"-0.41",
+"+0.08"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Grays-Wagontire": 41730.7,
+"Grays-Juniper": 6330.4,
+"Wagontire-Juniper": 46711.6
+},
+"page": 44
+},
+{
+"no": "22",
+"section": "US California-Oregon arc",
+"vertices": [
+"Diablo",
+"Wagontire",
+"Grays"
+],
+"angles_printed": [
+"36 12 46.06",
+"43 07 28.42",
+"100 39 50.87"
+],
+"corrections_printed": [
+"+0.14",
+"-0.07",
+"-0.40"
+],
+"spherical_excess_printed": "5.02",
+"sides_m": {
+"Diablo-Wagontire": 69416.8,
+"Diablo-Grays": 48285.8,
+"Wagontire-Grays": 41730.7
+},
+"page": 44
+},
+{
+"no": "23",
+"section": "US California-Oregon arc",
+"vertices": [
+"Diablo",
+"Wagontire",
+"Juniper"
+],
+"angles_printed": [
+"42 17 28.67",
+"48 11 47.41",
+"89 30 50.94"
+],
+"corrections_printed": [
+"-0.14",
+"-0.48",
+"-0.27"
+],
+"spherical_excess_printed": "6.13",
+"sides_m": {
+"Diablo-Wagontire": 69416.8,
+"Diablo-Juniper": 51746.9,
+"Wagontire-Juniper": 46711.6
+},
+"page": 44
+},
+{
+"no": "24",
+"section": "US California-Oregon arc",
+"vertices": [
+"Diablo",
+"Grays",
+"Juniper"
+],
+"angles_printed": [
+"6 04 42.61",
+"120 03 10.06",
+"53 52 08.53"
+],
+"corrections_printed": [
+"-0.28",
+"+0.10",
+"-0.35"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Diablo-Grays": 48285.8,
+"Diablo-Juniper": 51746.9,
+"Grays-Juniper": 6330.4
+},
+"page": 44
+},
+{
+"no": "25",
+"section": "US California-Oregon arc",
+"vertices": [
+"White",
+"Diablo",
+"Juniper"
+],
+"angles_printed": [
+"75 59 28.72",
+"62 51 26.32",
+"41 09 07.78"
+],
+"corrections_printed": [
+"+0.32",
+"+0.82",
+"+0.13"
+],
+"spherical_excess_printed": "4.09",
+"sides_m": {
+"White-Diablo": 35096.3,
+"White-Juniper": 47459.7,
+"Diablo-Juniper": 51746.9
+},
+"page": 44
+},
+{
+"no": "26",
+"section": "US California-Oregon arc",
+"vertices": [
+"Round",
+"Diablo",
+"Juniper"
+],
+"angles_printed": [
+"49 04 50.66",
+"80 36 25.41",
+"50 18 50.12"
+],
+"corrections_printed": [
+"+0.50",
+"+0.49",
+"-0.36"
+],
+"spherical_excess_printed": "6.82",
+"sides_m": {
+"Round-Diablo": 52700.1,
+"Round-Juniper": 67563.8,
+"Diablo-Juniper": 51746.9
+},
+"page": 44
+},
+{
+"no": "27",
+"section": "US California-Oregon arc",
+"vertices": [
+"Round",
+"Diablo",
+"White"
+],
+"angles_printed": [
+"29 02 05.92",
+"17 44 59.09",
+"133 12 57.36"
+],
+"corrections_printed": [
+"-0.47",
+"-0.33",
+"-0.14"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"Round-Diablo": 52700.1,
+"Round-White": 22045.0,
+"Diablo-White": 35096.3
+},
+"page": 44
+},
+{
+"no": "28",
+"section": "US California-Oregon arc",
+"vertices": [
+"Round",
+"White",
+"Juniper"
+],
+"angles_printed": [
+"20 02 44.74",
+"150 47 33.92",
+"9 09 42.34"
+],
+"corrections_printed": [
+"+0.96",
+"-0.17",
+"-0.50"
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"Round-White": 22045.0,
+"Round-Juniper": 67563.8,
+"White-Juniper": 47459.7
+},
+"page": 44
+},
+{
+"no": "29",
+"section": "US California-Oregon arc",
+"vertices": [
+"Sharp",
+"Diablo",
+"Juniper"
+],
+"angles_printed": [
+"105 16 06.88",
+"58 23 29.97",
+"16 20 24.00"
+],
+"corrections_printed": [
+"-0.21",
+"+0.54",
+"+0.51"
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"Sharp-Diablo": 15091.0,
+"Sharp-Juniper": 45682.8,
+"Diablo-Juniper": 51746.9
+},
+"page": 45
+},
+{
+"no": "30",
+"section": "US California-Oregon arc",
+"vertices": [
+"Sharp",
+"Juniper",
+"White"
+],
+"angles_printed": [
+"82 33 03.43",
+"24 48 43.78",
+"72 38 14.79"
+],
+"corrections_printed": [
+"+0.06",
+"-0.37",
+"+0.62"
+],
+"spherical_excess_printed": "2.31",
+"sides_m": {
+"Sharp-Juniper": 45682.8,
+"Sharp-White": 20085.5,
+"Juniper-White": 47459.7
+},
+"page": 45
+},
+{
+"no": "31",
+"section": "US California-Oregon arc",
+"vertices": [
+"Sharp",
+"White",
+"Diablo"
+],
+"angles_printed": [
+"172 10 49.69",
+"3 21 13.93",
+"4 27 56.35"
+],
+"corrections_printed": [
+"+0.15",
+"-0.30",
+"+0.28"
+],
+"spherical_excess_printed": "0.10",
+"sides_m": {
+"Sharp-White": 20085.5,
+"Sharp-Diablo": 15091.0,
+"White-Diablo": 35096.3
+},
+"page": 45
+},
+{
+"no": "32",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley north base",
+"Diablo",
+"White"
+],
+"angles_printed": [
+"124 24 52.62",
+"34 12 14.79",
+"21 22 53.31"
+],
+"corrections_printed": [
+"+0.15",
+"-0.40",
+"+0.31"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Paisley north base-Diablo": 15510.0,
+"Paisley north base-White": 23914.8,
+"Diablo-White": 35096.3
+},
+"page": 45
+},
+{
+"no": "33",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley north base",
+"Diablo",
+"Sharp"
+],
+"angles_printed": [
+"68 25 49.77",
+"38 40 11.14",
+"72 53 59.49"
+],
+"corrections_printed": [
+"-0.10",
+"-0.12",
+"+0.19"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Paisley north base-Diablo": 15510.0,
+"Paisley north base-Sharp": 10139.3,
+"Diablo-Sharp": 15091.0
+},
+"page": 45
+},
+{
+"no": "34",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley north base",
+"Sharp",
+"White"
+],
+"angles_printed": [
+"55 59 02.85",
+"99 16 50.20",
+"24 44 07.24"
+],
+"corrections_printed": [
+"+0.25",
+"-0.04",
+"+0.01"
+],
+"spherical_excess_printed": "0.51",
+"sides_m": {
+"Paisley north base-Sharp": 10139.3,
+"Paisley north base-White": 23914.8,
+"Sharp-White": 20085.5
+},
+"page": 45
+},
+{
+"no": "35",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley south base",
+"Paisley north base",
+"Sharp"
+],
+"angles_printed": [
+"37 12 20.98",
+"82 45 10.97",
+"60 02 28.03"
+],
+"corrections_printed": [
+"+0.37",
+"+0.22",
+"-0.20"
+],
+"spherical_excess_printed": "0.37",
+"sides_m": {
+"Paisley south base-Paisley north base": 14527.6,
+"Paisley south base-Sharp": 16634.1,
+"Paisley north base-Sharp": 10139.3
+},
+"page": 45
+},
+{
+"no": "36",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley south base",
+"Paisley north base",
+"White"
+],
+"angles_printed": [
+"122 21 27.30",
+"26 46 08.12",
+"30 52 25.87"
+],
+"corrections_printed": [
+"-0.01",
+"-0.03",
+"-0.85"
+],
+"spherical_excess_printed": "0.40",
+"sides_m": {
+"Paisley south base-Paisley north base": 14527.6,
+"Paisley south base-White": 12751.0,
+"Paisley north base-White": 23914.8
+},
+"page": 45
+},
+{
+"no": "37",
+"section": "US California-Oregon arc",
+"vertices": [
+"Paisley south base",
+"Sharp",
+"White"
+],
+"angles_printed": [
+"85 09 06.32",
+"39 14 22.18",
+"55 36 33.10"
+],
+"corrections_printed": [
+"-0.38",
+"+0.15",
+"-0.83"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Paisley south base-Sharp": 16634.1,
+"Paisley south base-White": 12751.0,
+"Sharp-White": 20085.5
+},
+"page": 45
+},
+{
+"no": "38",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hart",
+"Round",
+"Diablo"
+],
+"angles_printed": [
+"36 25 19.93",
+"98 17 17.98",
+"45 17 32.69"
+],
+"corrections_printed": [
+"+0.33",
+"-0.42",
+"-2.17"
+],
+"spherical_excess_printed": "8.34",
+"sides_m": {
+"Hart-Round": 63082.5,
+"Hart-Diablo": 87835.5,
+"Round-Diablo": 52700.1
+},
+"page": 45
+},
+{
+"no": "39",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hart",
+"Round",
+"Juniper"
+],
+"angles_printed": [
+"69 40 52.61",
+"49 12 27.32",
+"61 06 47.66"
+],
+"corrections_printed": [
+"+0.31",
+"-0.92",
+"+1.20"
+],
+"spherical_excess_printed": "8.18",
+"sides_m": {
+"Hart-Round": 63082.5,
+"Hart-Juniper": 54544.7,
+"Round-Juniper": 67563.8
+},
+"page": 45
+},
+{
+"no": "40",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hart",
+"Diablo",
+"Juniper"
+],
+"angles_printed": [
+"33 15 32.68",
+"35 18 52.72",
+"111 25 37.78"
+],
+"corrections_printed": [
+"-0.02",
+"+2.66",
+"+0.84"
+],
+"spherical_excess_printed": "6.66",
+"sides_m": {
+"Hart-Diablo": 87835.5,
+"Hart-Juniper": 54544.7,
+"Diablo-Juniper": 51746.9
+},
+"page": 45
+},
+{
+"no": "41",
+"section": "US California-Oregon arc",
+"vertices": [
+"Drake",
+"Round",
+"Hart"
+],
+"angles_printed": [
+"116 56 07.99",
+"32 15 26.90",
+"30 48 30.18"
+],
+"corrections_printed": [
+"-0.94",
+"+0.08",
+"-1.12"
+],
+"spherical_excess_printed": "3.09",
+"sides_m": {
+"Drake-Round": 36239.6,
+"Drake-Hart": 37765.2,
+"Round-Hart": 63082.5
+},
+"page": 45
+},
+{
+"no": "42",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crane",
+"Round",
+"Hart"
+],
+"angles_printed": [
+"67 30 18.64",
+"62 06 44.22",
+"50 23 05.01"
+],
+"corrections_printed": [
+"-0.37",
+"+0.45",
+"-0.51"
+],
+"spherical_excess_printed": "7.44",
+"sides_m": {
+"Crane-Round": 52596.8,
+"Crane-Hart": 60348.2,
+"Round-Hart": 63082.5
+},
+"page": 45
+},
+{
+"no": "43",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crane",
+"Round",
+"Drake"
+],
+"angles_printed": [
+"40 26 27.99",
+"29 51 17.32",
+"109 42 17.03"
+],
+"corrections_printed": [
+"-0.41",
+"+0.38",
+"+0.10"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Crane-Round": 52596.8,
+"Crane-Drake": 27811.3,
+"Round-Drake": 36239.6
+},
+"page": 45
+},
+{
+"no": "44",
+"section": "US California-Oregon arc",
+"vertices": [
+"Crane",
+"Drake",
+"Hart"
+],
+"angles_printed": [
+"27 03 50.65",
+"133 21 34.99",
+"19 34 34.82"
+],
+"corrections_printed": [
+"+0.04",
+"+0.83",
+"+0.61"
+],
+"spherical_excess_printed": "1.94",
+"sides_m": {
+"Crane-Drake": 27811.3,
+"Crane-Hart": 60348.2,
+"Drake-Hart": 37765.2
+},
+"page": 45
+},
+{
+"no": "45",
+"section": "US California-Oregon arc",
+"vertices": [
+"Cougar",
+"Round",
+"Crane"
+],
+"angles_printed": [
+"103 54 59.58",
+"50 56 33.95",
+"25 08 28.34"
+],
+"corrections_printed": [
+"+0.43",
+"-0.04",
+"+0.13"
+],
+"spherical_excess_printed": "2.39",
+"sides_m": {
+"Cougar-Round": 23021.3,
+"Cougar-Crane": 42077.2,
+"Round-Crane": 52596.8
+},
+"page": 45
+},
+{
+"no": "46",
+"section": "US California-Oregon arc",
+"vertices": [
+"Yonna",
+"Round",
+"Crane"
+],
+"angles_printed": [
+"35 22 40.31",
+"98 34 54.13",
+"46 02 34.80"
+],
+"corrections_printed": [
+"-0.34",
+"+0.21",
+"-0.48"
+],
+"spherical_excess_printed": "8.63",
+"sides_m": {
+"Yonna-Round": 65396.9,
+"Yonna-Crane": 89831.0,
+"Round-Crane": 52596.8
+},
+"page": 45
+},
+{
+"no": "47",
+"section": "US California-Oregon arc",
+"vertices": [
+"Yonna",
+"Round",
+"Cougar"
+],
+"angles_printed": [
+"18 49 46.87",
+"47 38 20.18",
+"113 31 56.55"
+],
+"corrections_printed": [
+"-0.44",
+"+0.25",
+"-0.59"
+],
+"spherical_excess_printed": "2.82",
+"sides_m": {
+"Yonna-Round": 65396.9,
+"Yonna-Cougar": 52705.6,
+"Round-Cougar": 23021.3
+},
+"page": 45
+},
+{
+"no": "48",
+"section": "US California-Oregon arc",
+"vertices": [
+"Yonna",
+"Cougar",
+"Crane"
+],
+"angles_printed": [
+"16 32 53.44",
+"142 33 03.87",
+"20 54 06.46"
+],
+"corrections_printed": [
+"+0.10",
+"+0.16",
+"-0.61"
+],
+"spherical_excess_printed": "3.42",
+"sides_m": {
+"Yonna-Cougar": 52705.6,
+"Yonna-Crane": 89831.0,
+"Cougar-Crane": 42077.2
+},
+"page": 45
+},
+{
+"no": "49",
+"section": "US California-Oregon arc",
+"vertices": [
+"Dog",
+"Cougar",
+"Crane"
+],
+"angles_printed": [
+"79 38 12.00",
+"69 10 48.95",
+"31 11 01.05"
+],
+"corrections_printed": [
+"+0.06",
+"+0.01",
+"+0.14"
+],
+"spherical_excess_printed": "2.21",
+"sides_m": {
+"Dog-Cougar": 22148.1,
+"Dog-Crane": 39981.9,
+"Cougar-Crane": 42077.2
+},
+"page": 45
+},
+{
+"no": "50",
+"section": "US California-Oregon arc",
+"vertices": [
+"Lakeview bench mark M 16",
+"Crane",
+"Dog"
+],
+"angles_printed": [
+"109 05 10.82",
+"46 19 40.34",
+"24 35 10.57"
+],
+"corrections_printed": [
+"+0.00",
+"+0.05",
+"-0.49"
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"Lakeview bench mark M 16-Crane": 17602.5,
+"Lakeview bench mark M 16-Dog": 30601.2,
+"Crane-Dog": 39981.9
+},
+"page": 45
+},
+{
+"no": "51",
+"section": "US California-Oregon arc",
+"vertices": [
+"Lakeview bench mark M 16",
+"Crane",
+"Cougar"
+],
+"angles_printed": [
+"154 28 04.57",
+"15 08 39.29",
+"10 23 15.43"
+],
+"corrections_printed": [
+"+0.49",
+"-0.09",
+"+0.80"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Lakeview bench mark M 16-Crane": 17602.5,
+"Lakeview bench mark M 16-Cougar": 25504.1,
+"Crane-Cougar": 42077.2
+},
+"page": 45
+},
+{
+"no": "52",
+"section": "US California-Oregon arc",
+"vertices": [
+"Lakeview bench mark M 16",
+"Dog",
+"Cougar"
+],
+"angles_printed": [
+"45 22 53.75",
+"55 03 01.43",
+"79 34 04.38"
+],
+"corrections_printed": [
+"+0.49",
+"+0.55",
+"+0.81"
+],
+"spherical_excess_printed": "1.41",
+"sides_m": {
+"Lakeview bench mark M 16-Dog": 30601.2,
+"Lakeview bench mark M 16-Cougar": 25504.1,
+"Dog-Cougar": 22148.1
+},
+"page": 45
+},
+{
+"no": "53",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hoffman",
+"Yonna",
+"Cougar"
+],
+"angles_printed": [
+"27 58 16.07",
+"104 30 47.47",
+"47 31 06.87"
+],
+"corrections_printed": [
+"-0.75",
+"+1.13",
+"-0.07"
+],
+"spherical_excess_printed": "10.72",
+"sides_m": {
+"Hoffman-Yonna": 82876.1,
+"Hoffman-Cougar": 108791.2,
+"Yonna-Cougar": 52705.6
+},
+"page": 45
+},
+{
+"no": "54",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hoffman",
+"Yonna",
+"Crane"
+],
+"angles_printed": [
+"48 24 32.69",
+"87 57 54.03",
+"43 37 48.75"
+],
+"corrections_printed": [
+"+1.09",
+"+1.03",
+"+1.28"
+],
+"spherical_excess_printed": "18.87",
+"sides_m": {
+"Hoffman-Yonna": 82876.1,
+"Hoffman-Crane": 120037.3,
+"Yonna-Crane": 89831.0
+},
+"page": 45
+},
+{
+"no": "55",
+"section": "US California-Oregon arc",
+"vertices": [
+"Hoffman",
+"Cougar",
+"Crane"
+],
+"angles_printed": [
+"20 26 16.62",
+"95 01 56.99",
+"64 31 55.21"
+],
+"corrections_printed": [
+"+1.84",
+"+0.24",
+"+0.67"
+],
+"spherical_excess_printed": "11.57",
+"sides_m": {
+"Hoffman-Cougar": 108791.2,
+"Hoffman-Crane": 120037.3,
+"Cougar-Crane": 42077.2
+},
+"page": 45
+},
+{
+"no": "56",
+"section": "US California-Oregon arc",
+"vertices": [
+"Aspen",
+"Yonna",
+"Hoffman"
+],
+"angles_printed": [
+"61 37 02.55",
+"72 37 53.65",
+"45 45 16.60"
+],
+"corrections_printed": [
+"+0.94",
+"-0.03",
+"-0.17"
+],
+"spherical_excess_printed": "13.54",
+"sides_m": {
+"Aspen-Yonna": 67479.8,
+"Aspen-Hoffman": 89904.8,
+"Yonna-Hoffman": 82876.1
+},
+"page": 45
+},
+{
+"no": "57",
+"section": "US California-Oregon arc",
+"vertices": [
+"Goosenest",
+"Aspen",
+"Yonna"
+],
+"angles_printed": [
+"39 40 45.63",
+"100 54 45.13",
+"39 24 40.34"
+],
+"corrections_printed": [
+"-0.51",
+"+0.79",
+"-0.10"
+],
+"spherical_excess_printed": "11.28",
+"sides_m": {
+"Goosenest-Aspen": 67098.6,
+"Goosenest-Yonna": 103778.2,
+"Aspen-Yonna": 67479.8
+},
+"page": 45
+},
+{
+"no": "58",
+"section": "US California-Oregon arc",
+"vertices": [
+"Goosenest",
+"Aspen",
+"Hoffman"
+],
+"angles_printed": [
+"92 29 37.86",
+"39 17 42.58",
+"48 12 49.12"
+],
+"corrections_printed": [
+"+0.85",
+"-0.15",
+"-0.57"
+],
+"spherical_excess_printed": "9.69",
+"sides_m": {
+"Goosenest-Aspen": 67098.6,
+"Goosenest-Hoffman": 56990.9,
+"Aspen-Hoffman": 89904.8
+},
+"page": 45
+},
+{
+"no": "59",
+"section": "US California-Oregon arc",
+"vertices": [
+"Goosenest",
+"Yonna",
+"Hoffman"
+],
+"angles_printed": [
+"52 48 52.23",
+"33 13 13.30",
+"93 58 05.72"
+],
+"corrections_printed": [
+"+1.37",
+"+0.07",
+"-0.74"
+],
+"spherical_excess_printed": "11.95",
+"sides_m": {
+"Goosenest-Yonna": 103778.2,
+"Goosenest-Hoffman": 56990.9,
+"Yonna-Hoffman": 82876.1
+},
+"page": 45
+},
+{
+"no": "60",
+"section": "US California-Oregon arc",
+"vertices": [
+"Whaleback",
+"Goosenest",
+"Hoffman"
+],
+"angles_printed": [
+"96 54 07.58",
+"60 11 44.68",
+"22 54 09.69"
+],
+"corrections_printed": [
+"-0.03",
+"-0.57",
+"+1.45"
+],
+"spherical_excess_printed": "2.80",
+"sides_m": {
+"Whaleback-Goosenest": 22341.1,
+"Whaleback-Hoffman": 49813.4,
+"Goosenest-Hoffman": 56990.9
+},
+"page": 45
+},
+{
+"no": "61",
+"section": "US California-Oregon arc",
+"vertices": [
+"Eddy",
+"Goosenest",
+"Whaleback"
+],
+"angles_printed": [
+"24 55 12.24",
+"43 35 58.22",
+"111 28 51.56"
+],
+"corrections_printed": [
+"-0.43",
+"+1.16",
+"-0.82"
+],
+"spherical_excess_printed": "1.93",
+"sides_m": {
+"Eddy-Goosenest": 49339.8,
+"Eddy-Whaleback": 36565.2,
+"Goosenest-Whaleback": 22341.1
+},
+"page": 45
+},
+{
+"no": "62",
+"section": "US California-Oregon arc",
+"vertices": [
+"Grizzly",
+"Eddy",
+"Whaleback"
+],
+"angles_printed": [
+"47 22 14.31",
+"64 06 28.13",
+"68 31 20.92"
+],
+"corrections_printed": [
+"-0.54",
+"+0.81",
+"+0.23"
+],
+"spherical_excess_printed": "3.86",
+"sides_m": {
+"Grizzly-Eddy": 46247.3,
+"Grizzly-Whaleback": 44709.4,
+"Eddy-Whaleback": 36565.2
+},
+"page": 45
+},
+{
+"no": "63",
+"section": "US California-Oregon arc",
+"vertices": [
+"Grizzly",
+"Whaleback",
+"Hoffman"
+],
+"angles_printed": [
+"51 56 24.59",
+"83 05 39.94",
+"44 58 01.63"
+],
+"corrections_printed": [
+"+0.68",
+"+0.61",
+"-1.84"
+],
+"spherical_excess_printed": "5.61",
+"sides_m": {
+"Grizzly-Whaleback": 44709.4,
+"Grizzly-Hoffman": 62807.1,
+"Whaleback-Hoffman": 49813.4
+},
+"page": 46
+},
+{
+"no": "64",
+"section": "US California-Oregon arc",
+"vertices": [
+"Boliver",
+"Whaleback",
+"Grizzly"
+],
+"angles_printed": [
+"39 49 55.71",
+"78 47 01.83",
+"61 23 09.74"
+],
+"corrections_printed": [
+"+1.31",
+"-0.10",
+"-1.67"
+],
+"spherical_excess_printed": "6.82",
+"sides_m": {
+"Boliver-Whaleback": 61274.3,
+"Boliver-Grizzly": 68466.5,
+"Whaleback-Grizzly": 44709.4
+},
+"page": 46
+},
+{
+"no": "65",
+"section": "US California-Oregon arc",
+"vertices": [
+"Boliver",
+"Whaleback",
+"Eddy"
+],
+"angles_printed": [
+"14 26 26.56",
+"10 15 40.91",
+"155 17 54.53"
+],
+"corrections_printed": [
+"+0.59",
+"-0.33",
+"-1.25"
+],
+"spherical_excess_printed": "1.01",
+"sides_m": {
+"Boliver-Whaleback": 61274.3,
+"Boliver-Eddy": 26119.1,
+"Whaleback-Eddy": 36565.2
+},
+"page": 46
+},
+{
+"no": "66",
+"section": "US California-Oregon arc",
+"vertices": [
+"Boliver",
+"Eddy",
+"Grizzly"
+],
+"angles_printed": [
+"25 23 29.15",
+"140 35 37.34",
+"14 00 55.43"
+],
+"corrections_printed": [
+"+0.72",
+"+0.44",
+"-1.13"
+],
+"spherical_excess_printed": "1.95",
+"sides_m": {
+"Boliver-Eddy": 26119.1,
+"Boliver-Grizzly": 68466.5,
+"Eddy-Grizzly": 46247.3
+},
+"page": 46
+},
+{
+"no": "67",
+"section": "US California-Oregon arc",
+"vertices": [
+"Bally",
+"Boliver",
+"Eddy"
+],
+"angles_printed": [
+"18 42 56.44",
+"96 22 08.95",
+"64 54 56.85"
+],
+"corrections_printed": [
+"+0.31",
+"+2.47",
+"-0.16"
+],
+"spherical_excess_printed": "4.86",
+"sides_m": {
+"Bally-Boliver": 73724.2,
+"Bally-Eddy": 80899.5,
+"Boliver-Eddy": 26119.1
+},
+"page": 46
+},
+{
+"no": "68",
+"section": "US California-Oregon arc",
+"vertices": [
+"Bally",
+"Boliver",
+"Grizzly"
+],
+"angles_printed": [
+"51 32 37.72",
+"70 58 39.80",
+"57 28 51.97"
+],
+"corrections_printed": [
+"+0.07",
+"+1.75",
+"+0.80"
+],
+"spherical_excess_printed": "12.11",
+"sides_m": {
+"Bally-Boliver": 73724.2,
+"Bally-Grizzly": 82658.4,
+"Boliver-Grizzly": 68466.5
+},
+"page": 46
+},
+{
+"no": "69",
+"section": "US California-Oregon arc",
+"vertices": [
+"Bally",
+"Eddy",
+"Grizzly"
+],
+"angles_printed": [
+"32 49 41.27",
+"75 40 40.49",
+"71 29 47.40"
+],
+"corrections_printed": [
+"-0.24",
+"+0.61",
+"-0.33"
+],
+"spherical_excess_printed": "9.20",
+"sides_m": {
+"Bally-Eddy": 80899.5,
+"Bally-Grizzly": 82658.4,
+"Eddy-Grizzly": 46247.3
+},
+"page": 46
+}
+]
+},
+"bases": [
+{
+"id": "paisley_base",
+"type": "base",
+"survey": "us_california_oregon_1922",
+"name": "Paisley base",
+"country": "USA (Oregon)",
+"ends": [
+{
+"name": "Paisley north base",
+"lat": 42.828953,
+"lon": -120.601706
+},
+{
+"name": "Paisley south base",
+"lat": 42.704291,
+"lon": -120.548069
+}
+],
+"length_printed": "14 527.5683 ± 0.0119 m",
+"length_m": 14527.5683,
+"apparatus": "Invar tapes, 50 metres",
+"dates": "12 to 15 October 1920",
+"reductions": "corrected for temperature, inclination and sea level",
+"pages": "Mitchell & Eickelberg (1922), p. 35"
+}
+]
+}

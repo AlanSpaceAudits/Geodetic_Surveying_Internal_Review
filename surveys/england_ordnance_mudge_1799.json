@@ -1,0 +1,6693 @@
+{
+"id": "england_ordnance_mudge_1799",
+"title": "England, Ordnance Survey 1791-1802 (Mudge)",
+"years": "1791 to 1802 (published 1799 to 1803)",
+"region": "England, 50.2 to 53.6 N",
+"summary": "Triangles of the first Ordnance Survey that are not in the 50 N arc above: the net from Hounslow Heath to Salisbury Plain and the south coast, the net to Sedgemoor, the net north to Arbury Hill and Corley, and the meridian arc on to Clifton in Yorkshire. The books print the observed angles, their sum, the spherical excess, the error and the distances.",
+"angle_status": "Observed angles as printed, before the correction for calculation.",
+"excess_formula": "Printed as “spherical excess” in the same line as the sum.",
+"refs": [
+"Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508."
+],
+"rows": [
+{
+"id": "1799 I",
+"v": [
+"St. Ann's Hill",
+"Hampton Poor House",
+"King's Arbour"
+],
+"ang": [
+"44 18 52.25",
+"61 26 34.5",
+"74 14 35.25"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 0.21,
+"area": 42212097.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 276",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v276.webp",
+"box": [
+0.17,
+0.4162,
+0.93,
+0.4902
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.79,
+"note": "",
+"printed": [
+"44 18 52.25",
+"61 26 34.5",
+"74 14 35.25"
+]
+},
+{
+"id": "1799 II",
+"v": [
+"Banstead",
+"King's Arbour",
+"St. Ann's Hill"
+],
+"ang": [
+"25 15 42.25",
+"71 46 23.25",
+"82 57 58.25"
+],
+"raw": 3.75,
+"obs": 3.75,
+"se": 0.62,
+"area": 121815197.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 276",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v276.webp",
+"box": [
+0.17,
+0.5102,
+0.93,
+0.5842
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -3.13,
+"note": "",
+"printed": [
+"25 15 42.25",
+"71 46 23.25",
+"82 57 58.25"
+]
+},
+{
+"id": "1799 III",
+"v": [
+"Hanger Hill",
+"Hampton Poor House",
+"St. Ann's Hill"
+],
+"ang": [
+"24 39 16.5",
+"130 3 3.25",
+"25 17 40.75"
+],
+"raw": 0.5,
+"obs": 0.5,
+"se": 0.26,
+"area": 51911009.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 276",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v276.webp",
+"box": [
+0.17,
+0.5987,
+0.93,
+0.6727
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.24,
+"note": "",
+"printed": [
+"24 39 16.5",
+"130 3 3.25",
+"25 17 40.75"
+]
+},
+{
+"id": "1799 IV",
+"v": [
+"Banstead",
+"Hanger Hill",
+"St. Ann's Hill"
+],
+"ang": [
+"53 22 39.75",
+"62 40 34.75",
+"63 56 46.75"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 1.1,
+"area": 221711119.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 276",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v276.webp",
+"box": [
+0.17,
+0.688,
+0.93,
+0.765
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.15,
+"note": "",
+"printed": [
+"53 22 39.75",
+"62 40 34.75",
+"63 56 46.75"
+]
+},
+{
+"id": "1799 V",
+"v": [
+"Leith Hill",
+"Banstead",
+"St. Ann's Hill"
+],
+"ang": [
+"58 19 22.5",
+"77 37 35.5",
+"44 3 3"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.1,
+"area": 218010485.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 277",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v277.webp",
+"box": [
+0.17,
+0.268,
+0.93,
+0.345
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.1,
+"note": "",
+"printed": [
+"58 19 22.5",
+"77 37 35.5",
+"44 3 3"
+]
+},
+{
+"id": "1799 VI",
+"v": [
+"Hind Head",
+"St. Ann's Hill",
+"Leith Hill"
+],
+"ang": [
+"51 10 39.75",
+"46 40 30.5",
+"82 8 51"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 1.7,
+"area": 332884916.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 277",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v277.webp",
+"box": [
+0.17,
+0.4675,
+0.93,
+0.5415
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.45,
+"note": "",
+"printed": [
+"51 10 39.75",
+"46 40 30.5",
+"82 8 51"
+]
+},
+{
+"id": "1799 VII",
+"v": [
+"Bagshot Heath",
+"Leith Hill",
+"Hind Head"
+],
+"ang": [
+"47 57 7",
+"56 37 29.5",
+"75 25 25.25"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 1.7,
+"area": 341500745.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 277",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v277.webp",
+"box": [
+0.17,
+0.5595,
+0.93,
+0.6335
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.05,
+"note": "",
+"printed": [
+"47 57 7",
+"56 37 29.5",
+"75 25 25.25"
+]
+},
+{
+"id": "1799 VIII",
+"v": [
+"Bagshot Heath",
+"Leith Hill",
+"St. Ann's Hill"
+],
+"ang": [
+"53 52 14.25",
+"25 31 21.5",
+"100 36 23.5"
+],
+"raw": -0.75,
+"obs": -0.75,
+"se": 0.96,
+"area": 188705074.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 277",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v277.webp",
+"box": [
+0.17,
+0.6504,
+0.93,
+0.7244
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 1.71,
+"note": "",
+"printed": [
+"53 52 14.25",
+"25 31 21.5",
+"100 36 23.5"
+]
+},
+{
+"id": "1799 IX",
+"v": [
+"Bagshot Heath",
+"Hind Head",
+"St. Ann's Hill"
+],
+"ang": [
+"101 49 22.25",
+"24 14 45.5",
+"53 55 53"
+],
+"raw": 0.75,
+"obs": 0.75,
+"se": 1.0,
+"area": 197315872.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 277",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v277.webp",
+"box": [
+0.17,
+0.7279,
+0.93,
+0.8019
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.25,
+"note": "",
+"printed": [
+"101 49 22.25",
+"24 14 45.5",
+"53 55 53"
+]
+},
+{
+"id": "1799 X",
+"v": [
+"Highclere",
+"Bagshot Heath",
+"Hind Head"
+],
+"ang": [
+"34 46 15.75",
+"83 20 14.25",
+"61 53 31.75"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 3.09,
+"area": 609597680.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 278",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v278.webp",
+"box": [
+0.17,
+0.2814,
+0.93,
+0.356
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the angle at Hind Head as 34 46 15.75. The printed sum and the corrected angle 61 53 31 give 61 53 31.75.",
+"printed": [
+"34 46 15.75",
+"83 20 14.25",
+"61 53 31.75"
+]
+},
+{
+"id": "1799 XI",
+"v": [
+"Butser Hill",
+"Hind Head",
+"Highclere"
+],
+"ang": [
+"84 31 45.5",
+"66 15 54.5",
+"29 12 22"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 2.7,
+"area": 540104946.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 278",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v278.webp",
+"box": [
+0.17,
+0.3504,
+0.93,
+0.425
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.7,
+"note": "",
+"printed": [
+"84 31 45.5",
+"66 15 54.5",
+"29 12 22"
+]
+},
+{
+"id": "1799 XII",
+"v": [
+"Dean Hill",
+"Butser Hill",
+"Highclere"
+],
+"ang": [
+"62 22 48.75",
+"48 28 41.5",
+"69 8 35"
+],
+"raw": 5.25,
+"obs": 5.25,
+"se": 4.07,
+"area": 803752452.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 278",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v278.webp",
+"box": [
+0.17,
+0.4637,
+0.93,
+0.5383
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.18,
+"note": "",
+"printed": [
+"62 22 48.75",
+"48 28 41.5",
+"69 8 35"
+]
+},
+{
+"id": "1799 XIII",
+"v": [
+"Beacon Hill",
+"Highclere",
+"Dean Hill"
+],
+"ang": [
+"102 45 23.5",
+"26 55 51.5",
+"50 18 47.5"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 1.3,
+"area": 259724202.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 278",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v278.webp",
+"box": [
+0.17,
+0.556,
+0.93,
+0.6306
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.2,
+"note": "",
+"printed": [
+"102 45 23.5",
+"26 55 51.5",
+"50 18 47.5"
+]
+},
+{
+"id": "1799 XIV",
+"v": [
+"Thorney Down",
+"Highclere",
+"Beacon Hill"
+],
+"ang": [
+"53 22 30",
+"12 59 10",
+"113 38 16.75"
+],
+"raw": -3.25,
+"obs": -3.25,
+"se": 0.6,
+"area": 116059852.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 278",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v278.webp",
+"box": [
+0.17,
+0.704,
+0.93,
+0.7786
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 3.85,
+"note": "",
+"printed": [
+"53 22 30",
+"12 59 10",
+"113 38 16.75"
+]
+},
+{
+"id": "1799 XV",
+"v": [
+"Old Sarum",
+"Thorney Down",
+"Beacon Hill"
+],
+"ang": [
+"48 26 4.5",
+"98 0 31",
+"33 33 24.75"
+],
+"raw": 0.25,
+"obs": 0.25,
+"se": 0.13,
+"area": 25951714.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 279",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v279.webp",
+"box": [
+0.17,
+0.25,
+0.93,
+0.328
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.12,
+"note": "",
+"printed": [
+"48 26 4.5",
+"98 0 31",
+"33 33 24.75"
+]
+},
+{
+"id": "1799 XVI",
+"v": [
+"Four Mile-stone",
+"Dean Hill",
+"Beacon Hill"
+],
+"ang": [
+"72 4 48",
+"39 29 3.25",
+"68 26 10"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 0.5,
+"area": 97408099.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 279",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v279.webp",
+"box": [
+0.17,
+0.33,
+0.93,
+0.402
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.75,
+"note": "",
+"printed": [
+"72 4 48",
+"39 29 3.25",
+"68 26 10"
+]
+},
+{
+"id": "1799 XVII",
+"v": [
+"Old Sarum",
+"Four Mile-stone",
+"Beacon Hill"
+],
+"ang": [
+"85 58 22.5",
+"70 1 47.5",
+"23 59 51.75"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 0.14,
+"area": 26821722.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 279",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v279.webp",
+"box": [
+0.17,
+0.42,
+0.93,
+0.492
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.61,
+"note": "",
+"printed": [
+"85 58 22.5",
+"70 1 47.5",
+"23 59 51.75"
+]
+},
+{
+"id": "1799 XVIII",
+"v": [
+"Chanctonbury Ring",
+"Leith Hill",
+"Hind Head"
+],
+"ang": [
+"45 10 46.5",
+"72 56 50.25",
+"61 52 25.5"
+],
+"raw": 2.25,
+"obs": 2.25,
+"se": 1.8,
+"area": 372966524.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 281",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v281.webp",
+"box": [
+0.17,
+0.2895,
+0.93,
+0.3637
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.45,
+"note": "",
+"printed": [
+"45 10 46.5",
+"72 56 50.25",
+"61 52 25.5"
+]
+},
+{
+"id": "1799 XXI",
+"v": [
+"Butser Hill",
+"Hind Head",
+"Rook's Hill"
+],
+"ang": [
+"70 25 13",
+"44 28 6.25",
+"65 6 40.75"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 1.1,
+"area": 210425634.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 281",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v281.webp",
+"box": [
+0.17,
+0.566,
+0.93,
+0.6402
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 1.1,
+"note": "",
+"printed": [
+"70 25 13",
+"44 28 6.25",
+"65 6 40.75"
+]
+},
+{
+"id": "1799 XXV",
+"v": [
+"Wingreen",
+"Beacon Hill",
+"Dean Hill"
+],
+"ang": [
+"30 13 23",
+"66 49 52.25",
+"82 56 47"
+],
+"raw": 2.25,
+"obs": 2.25,
+"se": 1.43,
+"area": 284081758.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 282",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v282.webp",
+"box": [
+0.17,
+0.3459,
+0.93,
+0.4208
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.82,
+"note": "",
+"printed": [
+"30 13 23",
+"66 49 52.25",
+"82 56 47"
+]
+},
+{
+"id": "1799 XXVII",
+"v": [
+"Motteston Down",
+"Nine Barrow Down",
+"Dean Hill"
+],
+"ang": [
+"not observed ..",
+"56 9 55.25",
+"51 1 30"
+],
+"raw": null,
+"obs": null,
+"se": 4.41,
+"area": 870416194.8,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 282",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v282.webp",
+"box": [
+0.17,
+0.5277,
+0.93,
+0.6026
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"not observed ..",
+"56 9 55.25",
+"51 1 30"
+]
+},
+{
+"id": "1799 XXVIII",
+"v": [
+"Motteston Down",
+"Dean Hill",
+"Butser Hill"
+],
+"ang": [
+"not observed ..",
+"61 53 20.75",
+"55 27 12"
+],
+"raw": null,
+"obs": null,
+"se": 4.7,
+"area": 925996635.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 282",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v282.webp",
+"box": [
+0.17,
+0.6173,
+0.93,
+0.6922
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"not observed ..",
+"61 53 20.75",
+"55 27 12"
+]
+},
+{
+"id": "1799 XXIX",
+"v": [
+"Motteston Down",
+"Butser Hill",
+"Dunnose"
+],
+"ang": [
+"64 41 2",
+"20 45 10",
+"94 33 47.5"
+],
+"raw": -0.5,
+"obs": -0.5,
+"se": 1.8,
+"area": 358695482.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 282",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v282.webp",
+"box": [
+0.17,
+0.6981,
+0.93,
+0.773
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 2.3,
+"note": "",
+"printed": [
+"64 41 2",
+"20 45 10",
+"94 33 47.5"
+]
+},
+{
+"id": "1799 XXX",
+"v": [
+"Shooter's Hill",
+"Hanger Hill",
+"Banstead"
+],
+"ang": [
+"54 43 49.75",
+"62 18 50",
+"62 57 22"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 1.4,
+"area": 269841955.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 283",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v283.webp",
+"box": [
+0.17,
+0.7239,
+0.93,
+0.7987
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.35,
+"note": "",
+"printed": [
+"54 43 49.75",
+"62 18 50",
+"62 57 22"
+]
+},
+{
+"id": "1799 XXXI",
+"v": [
+"Botley Hill",
+"Shooter's Hill",
+"Banstead"
+],
+"ang": [
+"85 39 58.5",
+"37 8 25.75",
+"57 11 36"
+],
+"raw": 0.25,
+"obs": 0.25,
+"se": 0.9,
+"area": 167232040.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 284",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v284.webp",
+"box": [
+0.17,
+0.2331,
+0.93,
+0.3077
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.65,
+"note": "",
+"printed": [
+"85 39 58.5",
+"37 8 25.75",
+"57 11 36"
+]
+},
+{
+"id": "1799 XXXII",
+"v": [
+"Leith Hill",
+"Banstead",
+"Botley Hill"
+],
+"ang": [
+"31 21 10",
+"108 50 48.25",
+"39 48 2.5"
+],
+"raw": 0.75,
+"obs": 0.75,
+"se": 0.7,
+"area": 140270661.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 284",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v284.webp",
+"box": [
+0.17,
+0.3266,
+0.93,
+0.4012
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.05,
+"note": "",
+"printed": [
+"31 21 10",
+"108 50 48.25",
+"39 48 2.5"
+]
+},
+{
+"id": "1799 XXXIII",
+"v": [
+"Crowborough Beacon",
+"Botley Hill",
+"Leith Hill"
+],
+"ang": [
+"46 12 11.75",
+"89 35 1",
+"44 12 49"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 1.9,
+"area": 385067341.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 284",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v284.webp",
+"box": [
+0.17,
+0.4525,
+0.93,
+0.527
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.15,
+"note": "",
+"printed": [
+"46 12 11.75",
+"89 35 1",
+"44 12 49"
+]
+},
+{
+"id": "1799 XXXIV",
+"v": [
+"Ditchling Beacon",
+"Crowborough Beacon",
+"Leith Hill"
+],
+"ang": [
+"78 18 27",
+"63 24 37.25",
+"38 16 59.75"
+],
+"raw": 4.0,
+"obs": 4.0,
+"se": 2.2,
+"area": 432811692.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 284",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v284.webp",
+"box": [
+0.17,
+0.5495,
+0.93,
+0.6241
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.8,
+"note": "",
+"printed": [
+"78 18 27",
+"63 24 37.25",
+"38 16 59.75"
+]
+},
+{
+"id": "1799 XXXV",
+"v": [
+"Brightling",
+"Crowborough Beacon",
+"Ditchling Beacon"
+],
+"ang": [
+"43 29 1.5",
+"105 2 44",
+"31 28 17.75"
+],
+"raw": 3.25,
+"obs": 3.25,
+"se": 1.14,
+"area": 224351339.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 284",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v284.webp",
+"box": [
+0.17,
+0.6426,
+0.93,
+0.7172
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -2.11,
+"note": "",
+"printed": [
+"43 29 1.5",
+"105 2 44",
+"31 28 17.75"
+]
+},
+{
+"id": "1799 121-1",
+"v": [
+"Leith Hill",
+"Botley Hill",
+"Shooter's Hill"
+],
+"ang": [
+"23 20 51",
+"125 28 1",
+"31 11 7.5"
+],
+"raw": -0.5,
+"obs": -0.5,
+"se": 1.23,
+"area": 248447549.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 290",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v290.webp",
+"box": [
+0.17,
+0.3385,
+0.93,
+0.4122
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"23 20 51",
+"125 28 1",
+"31 11 7.5"
+]
+},
+{
+"id": "1799 121-2",
+"v": [
+"Shooter's Hill",
+"St. Ann's Hill",
+"Leith Hill"
+],
+"ang": [
+"36 8 50.75",
+"77 31 32.75",
+"66 19 41.5"
+],
+"raw": 5.0,
+"obs": 5.0,
+"se": 2.77,
+"area": 545584527.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 290",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v290.webp",
+"box": [
+0.17,
+0.446,
+0.93,
+0.5197
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"36 8 50.75",
+"77 31 32.75",
+"66 19 41.5"
+]
+},
+{
+"id": "1799 121-3",
+"v": [
+"Nettlebed",
+"Hind Head",
+"Leith Hill"
+],
+"ang": [
+"not observed ..",
+"94 9 57.5",
+"62 5 6"
+],
+"raw": null,
+"obs": null,
+"se": 3.48,
+"area": 686617392.7,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 290",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v290.webp",
+"box": [
+0.17,
+0.6311,
+0.93,
+0.7047
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"not observed ..",
+"94 9 57.5",
+"62 5 6"
+]
+},
+{
+"id": "1799 121-4",
+"v": [
+"Shooter's Hill",
+"Leith Hill",
+"Nettlebed"
+],
+"ang": [
+"56 48 31",
+"86 23 25.75",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 6.97,
+"area": 1374737032.0,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 291",
+"apa": "Mudge, W. and Dalby, I. (1799) An account of the operations carried on for accomplishing a trigonometrical survey of England and Wales; from the commencement, in the year 1784, to the end of the year 1796, Vol. I. London: W. Faden.",
+"img": "england_ordnance_mudge_1799/v291.webp",
+"box": [
+0.17,
+0.2594,
+0.93,
+0.3331
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "",
+"printed": [
+"56 48 31",
+"86 23 25.75",
+"not observed .."
+]
+},
+{
+"id": "1800 1",
+"v": [
+"St. Agnes Beacon",
+"Hensbarrow Beacon",
+"Trevose Head"
+],
+"ang": [
+"47 10 0.75",
+"67 6 13.25",
+"65 43 47"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.31,
+"area": 324464505.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 588",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p588.webp",
+"box": [
+0.1,
+0.6717,
+0.9,
+0.7604
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The printed excess is 1.31″. The printed sides give 1.64″.",
+"printed": [
+"47 10 0.75",
+"67 6 13.25",
+"65 43 47"
+]
+},
+{
+"id": "1800 2",
+"v": [
+"Hensbarrow Beacon",
+"Bodmin Down",
+"Trevose Head"
+],
+"ang": [
+"77 20 18.5",
+"68 21 58.25",
+"34 17 45.5"
+],
+"raw": 2.25,
+"obs": 2.25,
+"se": 0.86,
+"area": 167541028.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p589.webp",
+"box": [
+0.1,
+0.2327,
+0.9,
+0.3214
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.39,
+"note": "",
+"printed": [
+"77 20 18.5",
+"68 21 58.25",
+"34 17 45.5"
+]
+},
+{
+"id": "1800 3",
+"v": [
+"Trevose Head",
+"Bodmin Down",
+"Cadon Barrow"
+],
+"ang": [
+"42 33 52",
+"71 55 27",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 1.12,
+"area": 220525233.9,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 589",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p589.webp",
+"box": [
+0.1,
+0.3956,
+0.9,
+0.4844
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"42 33 52",
+"71 55 27",
+"not observed .."
+]
+},
+{
+"id": "1800 4",
+"v": [
+"Bodmin Down",
+"Cadon Barrow",
+"Brown Willy"
+],
+"ang": [
+"30 58 13",
+"43 49 50.5",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.32,
+"area": 63673638.1,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 589",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p589.webp",
+"box": [
+0.1,
+0.5395,
+0.9,
+0.6283
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"30 58 13",
+"43 49 50.5",
+"not observed .."
+]
+},
+{
+"id": "1800 5",
+"v": [
+"Carraton Hill",
+"Maker Heights",
+"Black Down (Devon)"
+],
+"ang": [
+"74 5 22.5",
+"53 4 29",
+"52 50 9.75"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 1.57,
+"area": 305748010.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p589.webp",
+"box": [
+0.1,
+0.6984,
+0.9,
+0.7872
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.32,
+"note": "",
+"printed": [
+"74 5 22.5",
+"53 4 29",
+"52 50 9.75"
+]
+},
+{
+"id": "1800 6",
+"v": [
+"Carraton Hill",
+"Black Down (Devon)",
+"St. Stephen's Down"
+],
+"ang": [
+"48 57 8.25",
+"39 44 39",
+"91 18 12.75"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.89,
+"area": 153822075.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p590.webp",
+"box": [
+0.1,
+0.2201,
+0.9,
+0.3089
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.89,
+"note": "",
+"printed": [
+"48 57 8.25",
+"39 44 39",
+"91 18 12.75"
+]
+},
+{
+"id": "1800 7",
+"v": [
+"Carraton Hill",
+"St. Stephen's Down",
+"Kit Hill"
+],
+"ang": [
+"70 15 32",
+"37 1 56",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.39,
+"area": 77449760.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 590",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p590.webp",
+"box": [
+0.1,
+0.3806,
+0.9,
+0.4694
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"70 15 32",
+"37 1 56",
+"not observed .."
+]
+},
+{
+"id": "1800 8",
+"v": [
+"St. Stephen's Down",
+"Black Down (Devon)",
+"Kit Hill"
+],
+"ang": [
+"54 16 13",
+"52 57 37",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.62,
+"area": 123137094.9,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 590",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p590.webp",
+"box": [
+0.1,
+0.5428,
+0.9,
+0.6315
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"54 16 13",
+"52 57 37",
+"not observed .."
+]
+},
+{
+"id": "1800 9",
+"v": [
+"Wingreen",
+"Beacon Hill",
+"Bradley Knoll"
+],
+"ang": [
+"89 57 37.75",
+"32 11 43.25",
+"57 50 38.25"
+],
+"raw": -0.75,
+"obs": -0.75,
+"se": 1.93,
+"area": 383413077.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p591.webp",
+"box": [
+0.1,
+0.5703,
+0.9,
+0.6591
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 2.68,
+"note": "",
+"printed": [
+"89 57 37.75",
+"32 11 43.25",
+"57 50 38.25"
+]
+},
+{
+"id": "1800 10",
+"v": [
+"Bradley Knoll",
+"Wingreen",
+"Bull Barrow"
+],
+"ang": [
+"40 43 52",
+"96 20 37",
+"42 55 32.75"
+],
+"raw": 1.75,
+"obs": 1.75,
+"se": 1.16,
+"area": 229772063.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p591.webp",
+"box": [
+0.1,
+0.713,
+0.9,
+0.8018
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.55,
+"note": "",
+"printed": [
+"40 43 52",
+"96 20 37",
+"42 55 32.75"
+]
+},
+{
+"id": "1800 11",
+"v": [
+"Bull Barrow",
+"Bradley Knoll",
+"Ash Beacon"
+],
+"ang": [
+"40 38 47.75",
+"45 43 3.5",
+"93 38 12.5"
+],
+"raw": 3.75,
+"obs": 3.75,
+"se": 1.25,
+"area": 240123112.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p592.webp",
+"box": [
+0.1,
+0.2132,
+0.9,
+0.302
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -2.5,
+"note": "",
+"printed": [
+"40 38 47.75",
+"45 43 3.5",
+"93 38 12.5"
+]
+},
+{
+"id": "1800 12",
+"v": [
+"Beacon Hill",
+"Bradley Knoll",
+"Westbury Down"
+],
+"ang": [
+"23 4 15",
+"42 43 29.75",
+"114 12 18.5"
+],
+"raw": 3.25,
+"obs": 3.25,
+"se": 1.17,
+"area": 247772989.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p592.webp",
+"box": [
+0.1,
+0.3551,
+0.9,
+0.4439
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -2.08,
+"note": "",
+"printed": [
+"23 4 15",
+"42 43 29.75",
+"114 12 18.5"
+]
+},
+{
+"id": "1800 13",
+"v": [
+"Westbury Down",
+"Bradley Knoll",
+"Mendip Hills"
+],
+"ang": [
+"40 48 1.75",
+"101 23 59",
+"37 47 58.5"
+],
+"raw": -0.75,
+"obs": -0.75,
+"se": 0.77,
+"area": 163975271.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p592.webp",
+"box": [
+0.1,
+0.4994,
+0.9,
+0.5882
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 1.52,
+"note": "",
+"printed": [
+"40 48 1.75",
+"101 23 59",
+"37 47 58.5"
+]
+},
+{
+"id": "1800 14",
+"v": [
+"Lugshorn Corner",
+"Greylock's Foss",
+"Dundon Beacon"
+],
+"ang": [
+"107 44 31",
+"8 30 0",
+"63 45 29"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.03,
+"area": 5586148.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p592.webp",
+"box": [
+0.1,
+0.6846,
+0.9,
+0.7734
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": -0.0,
+"note": "",
+"printed": [
+"107 44 31",
+"8 30 0",
+"63 45 29"
+]
+},
+{
+"id": "1800 15",
+"v": [
+"Greylock's Foss",
+"Moor Lynch",
+"Dundon Beacon"
+],
+"ang": [
+"105 40 0.25",
+"59 58 14",
+"14 21 44.75"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 0.06,
+"area": 11071058.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p593.webp",
+"box": [
+0.1,
+0.2144,
+0.9,
+0.3032
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": 1.0,
+"note": "",
+"printed": [
+"105 40 0.25",
+"59 58 14",
+"14 21 44.75"
+]
+},
+{
+"id": "1800 16",
+"v": [
+"Lugshorn Corner",
+"Greylock's Foss",
+"Moor Lynch"
+],
+"ang": [
+"13 51 59",
+"114 9 59",
+"51 58 3.25"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 0.05,
+"area": 9879279.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p593.webp",
+"box": [
+0.1,
+0.3555,
+0.9,
+0.4443
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": -1.25,
+"note": "",
+"printed": [
+"13 51 59",
+"114 9 59",
+"51 58 3.25"
+]
+},
+{
+"id": "1800 17",
+"v": [
+"Lugshorn Corner",
+"Moor Lynch",
+"Dundon Beacon"
+],
+"ang": [
+"93 52 33.75",
+"8 0 10.25",
+"78 7 14.5"
+],
+"raw": -1.5,
+"obs": -1.5,
+"se": 0.03,
+"area": 6778089.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p593.webp",
+"box": [
+0.1,
+0.4986,
+0.9,
+0.5874
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": 1.5,
+"note": "",
+"printed": [
+"93 52 33.75",
+"8 0 10.25",
+"78 7 14.5"
+]
+},
+{
+"id": "1800 18",
+"v": [
+"Moor Lynch",
+"Dundon Beacon",
+"Mendip Hills"
+],
+"ang": [
+"54 38 50",
+"101 22 54.5",
+"23 58 17"
+],
+"raw": 1.5,
+"obs": 1.5,
+"se": 0.5,
+"area": 97684761.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p593.webp",
+"box": [
+0.1,
+0.6846,
+0.9,
+0.7734
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.0,
+"note": "",
+"printed": [
+"54 38 50",
+"101 22 54.5",
+"23 58 17"
+]
+},
+{
+"id": "1800 19",
+"v": [
+"Moor Lynch",
+"Mendip Hills",
+"Ash Beacon"
+],
+"ang": [
+"54 3 22.5",
+"69 26 48.25",
+"56 29 51.5"
+],
+"raw": 2.25,
+"obs": 2.25,
+"se": 1.33,
+"area": 262727908.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 594",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p594.webp",
+"box": [
+0.1,
+0.2079,
+0.9,
+0.2967
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the distance Ash Beacon to Mendip Hills as 76851 feet. The printed angles, and triangle 20, give 76581 feet.",
+"printed": [
+"54 3 22.5",
+"69 26 48.25",
+"56 29 51.5"
+]
+},
+{
+"id": "1800 20",
+"v": [
+"Mendip Hills",
+"Ash Beacon",
+"Bradley Knoll"
+],
+"ang": [
+"58 16 22",
+"50 8 45.5",
+"71 34 55"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 0.95,
+"area": 187483269.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 594",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p594.webp",
+"box": [
+0.1,
+0.3567,
+0.9,
+0.4455
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.55,
+"note": "",
+"printed": [
+"58 16 22",
+"50 8 45.5",
+"71 34 55"
+]
+},
+{
+"id": "1800 21",
+"v": [
+"Ash Beacon",
+"Bull Barrow",
+"Mintern"
+],
+"ang": [
+"34 18 56.25",
+"51 26 42",
+"94 14 23"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 0.59,
+"area": 116907729.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 595",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p595.webp",
+"box": [
+0.1,
+0.5241,
+0.9,
+0.6129
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.66,
+"note": "",
+"printed": [
+"34 18 56.25",
+"51 26 42",
+"94 14 23"
+]
+},
+{
+"id": "1800 22",
+"v": [
+"Pilsden",
+"Ash Beacon",
+"Mintern"
+],
+"ang": [
+"35 3 1",
+"49 21 38.25",
+"95 35 22"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 1.08,
+"area": 213839636.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 595",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p595.webp",
+"box": [
+0.1,
+0.6656,
+0.9,
+0.7544
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.17,
+"note": "",
+"printed": [
+"35 3 1",
+"49 21 38.25",
+"95 35 22"
+]
+},
+{
+"id": "1800 23",
+"v": [
+"Moor Lynch",
+"Ash Beacon",
+"Pilsden"
+],
+"ang": [
+"57 19 3.5",
+"76 2 36.5",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 2.07,
+"area": 409424166.1,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 596",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p596.webp",
+"box": [
+0.1,
+0.2079,
+0.9,
+0.2967
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"57 19 3.5",
+"76 2 36.5",
+"not observed .."
+]
+},
+{
+"id": "1800 24",
+"v": [
+"Moor Lynch",
+"Dundon Beacon",
+"Pilsden"
+],
+"ang": [
+"56 43 36.75",
+"108 1 52",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.76,
+"area": 150098811.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 596",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p596.webp",
+"box": [
+0.1,
+0.3652,
+0.9,
+0.454
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"56 43 36.75",
+"108 1 52",
+"not observed .."
+]
+},
+{
+"id": "1800 25",
+"v": [
+"Farley Down",
+"Westbury Down",
+"Mendip Hills"
+],
+"ang": [
+"77 21 53.75",
+"63 42 51.25",
+"38 55 17.5"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 1.1,
+"area": 231702580.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 596",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p596.webp",
+"box": [
+0.1,
+0.7191,
+0.9,
+0.8079
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.4,
+"note": "",
+"printed": [
+"77 21 53.75",
+"63 42 51.25",
+"38 55 17.5"
+]
+},
+{
+"id": "1800 26",
+"v": [
+"Mendip Hills",
+"Dundry",
+"Farley Down"
+],
+"ang": [
+"60 36 15.5",
+"69 52 22",
+"49 31 23.5"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 1.21,
+"area": 239189765.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 597",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p597.webp",
+"box": [
+0.1,
+0.2096,
+0.9,
+0.2983
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.21,
+"note": "",
+"printed": [
+"60 36 15.5",
+"69 52 22",
+"49 31 23.5"
+]
+},
+{
+"id": "1800 27",
+"v": [
+"Mendip Hills",
+"Dundry",
+"Lansdown"
+],
+"ang": [
+"41 3 58.5",
+"83 34 18",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.89,
+"area": 176468152.5,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 597",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p597.webp",
+"box": [
+0.1,
+0.3458,
+0.9,
+0.4345
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"41 3 58.5",
+"83 34 18",
+"not observed .."
+]
+},
+{
+"id": "1800 28",
+"v": [
+"Dundry",
+"Farley Down",
+"Lansdown"
+],
+"ang": [
+"13 41 56.25",
+"27 5 27.5",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.24,
+"area": 48169046.7,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 597",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p597.webp",
+"box": [
+0.1,
+0.4747,
+0.9,
+0.5634
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"13 41 56.25",
+"27 5 27.5",
+"not observed .."
+]
+},
+{
+"id": "1800 29",
+"v": [
+"Bagshot Heath",
+"Highclere",
+"Nuffield"
+],
+"ang": [
+"55 32 26",
+"46 10 18.25",
+"78 17 18.25"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 2.94,
+"area": 576648763.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 597",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p597.webp",
+"box": [
+0.1,
+0.7304,
+0.9,
+0.8192
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.43,
+"note": "",
+"printed": [
+"55 32 26",
+"46 10 18.25",
+"78 17 18.25"
+]
+},
+{
+"id": "1800 30",
+"v": [
+"White Horse Hill",
+"Highclere",
+"Nuffield"
+],
+"ang": [
+"63 7 53.25",
+"63 18 16.75",
+"53 33 49.5"
+],
+"raw": -0.5,
+"obs": -0.5,
+"se": 2.74,
+"area": 542331028.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 598",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p598.webp",
+"box": [
+0.1,
+0.2079,
+0.9,
+0.2967
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 3.24,
+"note": "",
+"printed": [
+"63 7 53.25",
+"63 18 16.75",
+"53 33 49.5"
+]
+},
+{
+"id": "1800 31",
+"v": [
+"Beacon Hill",
+"Highclere",
+"Inkpin Hill"
+],
+"ang": [
+"17 42 38.5",
+"56 0 29.75",
+"106 16 53.25"
+],
+"raw": 1.5,
+"obs": 1.5,
+"se": 0.5,
+"area": 118893530.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 598",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p598.webp",
+"box": [
+0.1,
+0.3604,
+0.9,
+0.4491
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -1.0,
+"note": "",
+"printed": [
+"17 42 38.5",
+"56 0 29.75",
+"106 16 53.25"
+]
+},
+{
+"id": "1800 32",
+"v": [
+"Highclere",
+"Inkpin Hill",
+"White Horse Hill"
+],
+"ang": [
+"34 27 50.75",
+"133 27 57.5",
+"12 4 11.5"
+],
+"raw": -0.25,
+"obs": -0.25,
+"se": 0.49,
+"area": 89262166.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 598",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p598.webp",
+"box": [
+0.1,
+0.503,
+0.9,
+0.5918
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the error as −1.24″. The printed sum and excess give −0.74″.",
+"printed": [
+"34 27 50.75",
+"133 27 57.5",
+"12 4 11.5"
+]
+},
+{
+"id": "1800 33",
+"v": [
+"White Horse Hill",
+"Nuffield",
+"Brill"
+],
+"ang": [
+"38 48 13.25",
+"86 4 16.25",
+"55 7 33.5"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 2.6,
+"area": 514475519.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 599",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p599.webp",
+"box": [
+0.1,
+0.2862,
+0.9,
+0.3749
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.4,
+"note": "",
+"printed": [
+"38 48 13.25",
+"86 4 16.25",
+"55 7 33.5"
+]
+},
+{
+"id": "1800 34",
+"v": [
+"Brill",
+"White Horse Hill",
+"Stow on the Wold"
+],
+"ang": [
+"50 14 44.5",
+"64 45 43.75",
+"64 59 32"
+],
+"raw": 0.25,
+"obs": 0.25,
+"se": 3.88,
+"area": 766074002.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 599",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p599.webp",
+"box": [
+0.1,
+0.4309,
+0.9,
+0.5197
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 3.63,
+"note": "",
+"printed": [
+"50 14 44.5",
+"64 45 43.75",
+"64 59 32"
+]
+},
+{
+"id": "1800 35",
+"v": [
+"Brill",
+"Stow on the Wold",
+"Epwell"
+],
+"ang": [
+"32 34 43",
+"60 56 6.25",
+"86 29 13.5"
+],
+"raw": 2.75,
+"obs": 2.75,
+"se": 2.37,
+"area": 468980675.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 599",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p599.webp",
+"box": [
+0.1,
+0.5736,
+0.9,
+0.6623
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.38,
+"note": "",
+"printed": [
+"32 34 43",
+"60 56 6.25",
+"86 29 13.5"
+]
+},
+{
+"id": "1800 36",
+"v": [
+"Epwell",
+"Stow on the Wold",
+"Broadway Beacon"
+],
+"ang": [
+"38 10 44",
+"72 38 49.5",
+"69 10 31.75"
+],
+"raw": 5.25,
+"obs": 5.25,
+"se": 0.92,
+"area": 182705710.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 599",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p599.webp",
+"box": [
+0.1,
+0.7183,
+0.9,
+0.8071
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -4.33,
+"note": "",
+"printed": [
+"38 10 44",
+"72 38 49.5",
+"69 10 31.75"
+]
+},
+{
+"id": "1800 37",
+"v": [
+"Broadway Beacon",
+"Epwell",
+"Corley"
+],
+"ang": [
+"56 32 45",
+"95 34 25.25",
+"27 52 49.75"
+],
+"raw": null,
+"obs": null,
+"se": 1.58,
+"area": 536004268.1,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 600",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p600.webp",
+"box": [
+0.1,
+0.2006,
+0.9,
+0.2894
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The book states that the distance was found “through the means of two observed angles only” (p. 600). The printed excess is 1.58″. The printed sides give 2.72″.",
+"printed": [
+"56 32 45",
+"95 34 25.25",
+"27 52 49.75"
+]
+},
+{
+"id": "1800 38",
+"v": [
+"Brill",
+"Epwell",
+"Arbury Hill"
+],
+"ang": [
+"34 23 58.5",
+"85 0 18.5",
+"60 35 45.5"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 2.46,
+"area": 492748941.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 600",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p600.webp",
+"box": [
+0.1,
+0.3316,
+0.9,
+0.4203
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.04,
+"note": "",
+"printed": [
+"34 23 58.5",
+"85 0 18.5",
+"60 35 45.5"
+]
+},
+{
+"id": "1800 39",
+"v": [
+"Arbury Hill",
+"Epwell",
+"Corley"
+],
+"ang": [
+"89 57 4.5",
+"54 45 18.75",
+"35 17 36.75"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 2.29,
+"area": 453414658.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 600",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p600.webp",
+"box": [
+0.1,
+0.4726,
+0.9,
+0.5614
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 2.29,
+"note": "",
+"printed": [
+"89 57 4.5",
+"54 45 18.75",
+"35 17 36.75"
+]
+},
+{
+"id": "1800 40",
+"v": [
+"Bow Brickhill",
+"Arbury Hill",
+"Brill"
+],
+"ang": [
+"68 22 56.75",
+"43 16 55.5",
+"68 20 7.75"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 3.43,
+"area": 683545731.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 600",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p600.webp",
+"box": [
+0.1,
+0.7183,
+0.9,
+0.8071
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 3.43,
+"note": "",
+"printed": [
+"68 22 56.75",
+"43 16 55.5",
+"68 20 7.75"
+]
+},
+{
+"id": "1800 41",
+"v": [
+"Nuffield",
+"White Horse Hill",
+"Shotover Hill"
+],
+"ang": [
+"62 32 5.25",
+"35 34 23.25",
+"81 53 29.75"
+],
+"raw": -1.75,
+"obs": -1.75,
+"se": 1.75,
+"area": 352008872.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 601",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p601.webp",
+"box": [
+0.1,
+0.3908,
+0.9,
+0.4795
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 3.5,
+"note": "",
+"printed": [
+"62 32 5.25",
+"35 34 23.25",
+"81 53 29.75"
+]
+},
+{
+"id": "1800 42",
+"v": [
+"Shotover Hill",
+"White Horse Hill",
+"Scutchamfly Barrow"
+],
+"ang": [
+"26 8 8",
+"42 4 2",
+"111 47 50"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.86,
+"area": 172383777.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 601",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p601.webp",
+"box": [
+0.1,
+0.531,
+0.9,
+0.6198
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.86,
+"note": "",
+"printed": [
+"26 8 8",
+"42 4 2",
+"111 47 50"
+]
+},
+{
+"id": "1800 43",
+"v": [
+"Shotover Hill",
+"Scutchamfly Barrow",
+"Wendover"
+],
+"ang": [
+"117 30 56",
+"34 26 52",
+"28 2 12.75"
+],
+"raw": 0.75,
+"obs": 0.75,
+"se": 1.52,
+"area": 301384335.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 601",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p601.webp",
+"box": [
+0.1,
+0.6753,
+0.9,
+0.7641
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.77,
+"note": "",
+"printed": [
+"117 30 56",
+"34 26 52",
+"28 2 12.75"
+]
+},
+{
+"id": "1800 44",
+"v": [
+"Wendover",
+"Shotover Hill",
+"Brill"
+],
+"ang": [
+"23 23 57.5",
+"48 30 39.75",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 1.21,
+"area": 127983446.8,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 602",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p602.webp",
+"box": [
+0.1,
+0.2047,
+0.9,
+0.2935
+],
+"src": "",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The printed excess is 1.21″. The printed sides give 0.65″.",
+"printed": [
+"23 23 57.5",
+"48 30 39.75",
+"not observed .."
+]
+},
+{
+"id": "1800 45",
+"v": [
+"Wendover",
+"Brill",
+"Bow Brickhill"
+],
+"ang": [
+"80 11 9.25",
+"57 25 1.5",
+"42 23 50.75"
+],
+"raw": 1.5,
+"obs": 1.5,
+"se": 1.58,
+"area": 312717563.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 602",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p602.webp",
+"box": [
+0.1,
+0.3462,
+0.9,
+0.4349
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.07,
+"note": "",
+"printed": [
+"80 11 9.25",
+"57 25 1.5",
+"42 23 50.75"
+]
+},
+{
+"id": "1800 46",
+"v": [
+"Kinsworth",
+"Bow Brickhill",
+"Brill"
+],
+"ang": [
+"62 55 38.75",
+"88 42 0",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 1.47,
+"area": 289385217.4,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 602",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p602.webp",
+"box": [
+0.1,
+0.5468,
+0.9,
+0.6356
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"62 55 38.75",
+"88 42 0",
+"not observed .."
+]
+},
+{
+"id": "1800 47",
+"v": [
+"Wendover",
+"Quainton",
+"Brill"
+],
+"ang": [
+"33 26 48",
+"94 58 37",
+"51 34 33"
+],
+"raw": -2.0,
+"obs": -2.0,
+"se": 0.55,
+"area": 110075423.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 602",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p602.webp",
+"box": [
+0.1,
+0.6907,
+0.9,
+0.7795
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 2.55,
+"note": "",
+"printed": [
+"33 26 48",
+"94 58 37",
+"51 34 33"
+]
+},
+{
+"id": "1800 48",
+"v": [
+"Bow Brickhill",
+"Wendover",
+"Quainton"
+],
+"ang": [
+"38 51 40.75",
+"46 44 29.5",
+"94 23 50.25"
+],
+"raw": 0.5,
+"obs": 0.5,
+"se": 0.83,
+"area": 181758207.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 603",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p603.webp",
+"box": [
+0.1,
+0.2124,
+0.9,
+0.3012
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the error as +0.42″. The printed sum and excess give −0.33″.",
+"printed": [
+"38 51 40.75",
+"46 44 29.5",
+"94 23 50.25"
+]
+},
+{
+"id": "1800 49",
+"v": [
+"Bow Brickhill",
+"Kinsworth",
+"Quainton"
+],
+"ang": [
+"85 9 52.75",
+"52 17 56.75",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.91,
+"area": 180147359.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 603",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p603.webp",
+"box": [
+0.1,
+0.4066,
+0.9,
+0.4953
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"85 9 52.75",
+"52 17 56.75",
+"not observed .."
+]
+},
+{
+"id": "1800 50",
+"v": [
+"Bow Brickhill",
+"Kinsworth",
+"Lillyhoe"
+],
+"ang": [
+"42 10 36.75",
+"82 50 30.5",
+"54 58 53"
+],
+"raw": 0.25,
+"obs": 0.25,
+"se": 1.26,
+"area": 125661759.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 603",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p603.webp",
+"box": [
+0.1,
+0.5845,
+0.9,
+0.6733
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the angle at Lillyhoe as 54 38 53. The printed sum and distances give 54 58 53. The printed error is −1.50″; the printed sum and excess give −1.01″. The printed excess is 1.26″. The printed sides give 0.64″.",
+"printed": [
+"42 10 36.75",
+"82 50 30.5",
+"54 58 53"
+]
+},
+{
+"id": "1800 51",
+"v": [
+"Kinsworth",
+"Bow Brickhill",
+"Lidlington"
+],
+"ang": [
+"31 4 5",
+"80 39 37.25",
+"68 16 22.25"
+],
+"raw": 4.5,
+"obs": 4.5,
+"se": 0.42,
+"area": 84678065.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 604",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p604.webp",
+"box": [
+0.1,
+0.2079,
+0.9,
+0.2967
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the error as +4.92″. The printed sum and excess give +4.08″.",
+"printed": [
+"31 4 5",
+"80 39 37.25",
+"68 16 22.25"
+]
+},
+{
+"id": "1800 52",
+"v": [
+"Lillyhoe",
+"Kinsworth",
+"Lidlington"
+],
+"ang": [
+"78 58 26",
+"51 46 22",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.54,
+"area": 105682495.1,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 604",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p604.webp",
+"box": [
+0.1,
+0.3498,
+0.9,
+0.4386
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"78 58 26",
+"51 46 22",
+"not observed .."
+]
+},
+{
+"id": "1800 53",
+"v": [
+"Bow Brickhill",
+"Lillyhoe",
+"Lidlington"
+],
+"ang": [
+"38 28 56",
+"23 59 31",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.33,
+"area": 64699148.5,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 604",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p604.webp",
+"box": [
+0.1,
+0.5213,
+0.9,
+0.6101
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"38 28 56",
+"23 59 31",
+"not observed .."
+]
+},
+{
+"id": "1800 54",
+"v": [
+"Lillyhoe",
+"Bow Brickhill",
+"Trusler Hill"
+],
+"ang": [
+"5 52 11.5",
+"14 54 42.75",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.09,
+"area": 16819291.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 604",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p604.webp",
+"box": [
+0.1,
+0.7057,
+0.9,
+0.7945
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"5 52 11.5",
+"14 54 42.75",
+"not observed .."
+]
+},
+{
+"id": "1800 54 b",
+"v": [
+"Crouch Hill",
+"Epwell",
+"Brill"
+],
+"ang": [
+"145 23 26.25",
+"27 3 10",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.41,
+"area": 80318015.7,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 605",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p605.webp",
+"box": [
+0.1,
+0.2075,
+0.9,
+0.2963
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"145 23 26.25",
+"27 3 10",
+"not observed .."
+]
+},
+{
+"id": "1800 55",
+"v": [
+"Shotover Hill",
+"White Horse Hill",
+"Whiteham Hill"
+],
+"ang": [
+"48 5 32.75",
+"16 59 53.75",
+"114 54 34.75"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 0.66,
+"area": 130093106.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 605",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p605.webp",
+"box": [
+0.1,
+0.3944,
+0.9,
+0.4832
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"48 5 32.75",
+"16 59 53.75",
+"114 54 34.75"
+]
+},
+{
+"id": "1800 56",
+"v": [
+"Whiteham Hill",
+"Shotover Hill",
+"Cumner Hill"
+],
+"ang": [
+"55 52 35",
+"24 37 36",
+"99 29 48.5"
+],
+"raw": -0.5,
+"obs": -0.5,
+"se": 0.1,
+"area": 19705947.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 605",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p605.webp",
+"box": [
+0.1,
+0.527,
+0.9,
+0.6157
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"55 52 35",
+"24 37 36",
+"99 29 48.5"
+]
+},
+{
+"id": "1800 57",
+"v": [
+"Shotover Hill",
+"Cumner Hill",
+"Oxford Observatory"
+],
+"ang": [
+"23 11 5",
+"29 23 33",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.05,
+"area": 9657924.3,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 606",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p606.webp",
+"box": [
+0.1,
+0.2242,
+0.9,
+0.3129
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"23 11 5",
+"29 23 33",
+"not observed .."
+]
+},
+{
+"id": "1800 58",
+"v": [
+"Whiteham Hill",
+"White Horse Hill",
+"Blenheim Observatory"
+],
+"ang": [
+"131 25 36.5",
+"10 30 43.5",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 0.41,
+"area": 81022475.6,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 606",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p606.webp",
+"box": [
+0.1,
+0.3871,
+0.9,
+0.4759
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"131 25 36.5",
+"10 30 43.5",
+"not observed .."
+]
+},
+{
+"id": "1800 59",
+"v": [
+"St. Ann's Hill",
+"Bagshot Heath",
+"Pen Church Tower"
+],
+"ang": [
+"80 43 48",
+"70 30 37",
+"not observed .."
+],
+"raw": null,
+"obs": null,
+"se": 1.0,
+"area": 198046333.7,
+"ab": "printed sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 607",
+"apa": "Mudge, W. (1800) An account of the trigonometrical survey, carried on in the years 1797, 1798, and 1799, by order of Marquis Cornwallis, Master-General of the Ordnance. Philosophical Transactions of the Royal Society of London, 90, pp. 539-728.",
+"img": "england_ordnance_mudge_1799/p607.webp",
+"box": [
+0.1,
+0.315,
+0.9,
+0.4037
+],
+"src": "",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"80 43 48",
+"70 30 37",
+"not observed .."
+]
+},
+{
+"id": "1803 XII",
+"v": [
+"Beacon Hill (Clifton)",
+"Base north end",
+"Base south end"
+],
+"ang": [
+"20 47 19.75",
+"60 17 16.5",
+"98 55 27.5"
+],
+"raw": 3.75,
+"obs": 3.75,
+"se": 0.39,
+"area": 77923959.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 431",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m431.webp",
+"box": [
+0.1,
+0.6143,
+0.9,
+0.7135
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "The page prints the two distances under exchanged names. The printed angles, and triangles XIII and XIV, give 73,321.9 feet to the north end and 64,461.7 feet to the south end.",
+"printed": [
+"20 47 19.75",
+"60 17 16.5",
+"98 55 27.5"
+]
+},
+{
+"id": "1803 XIII",
+"v": [
+"Beacon Hill (Clifton)",
+"Base north end",
+"Gringley"
+],
+"ang": [
+"34 44 42.25",
+"74 46 56.5",
+"70 28 22.25"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 0.74,
+"area": 145715650.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 431",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m431.webp",
+"box": [
+0.1,
+0.761,
+0.9,
+0.8602
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"34 44 42.25",
+"74 46 56.5",
+"70 28 22.25"
+]
+},
+{
+"id": "1803 XIV",
+"v": [
+"Beacon Hill (Clifton)",
+"Gringley",
+"Base south end"
+],
+"ang": [
+"13 57 24",
+"51 11 6.5",
+"114 51 32.5"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 0.27,
+"area": 54214981.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 432",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m432.webp",
+"box": [
+0.1,
+0.2008,
+0.9,
+0.3
+],
+"src": "P",
+"how": "The page prints the observed angles and their sum. The excess is computed from the printed sides.",
+"pc": null,
+"note": "",
+"printed": [
+"13 57 24",
+"51 11 6.5",
+"114 51 32.5"
+]
+},
+{
+"id": "1803 XV",
+"v": [
+"Heathersedge",
+"Beacon Hill (Clifton)",
+"Gringley"
+],
+"ang": [
+"18 40 38.5",
+"138 9 16",
+"23 10 6"
+],
+"raw": 0.5,
+"obs": 0.5,
+"se": 1.08,
+"area": 214548888.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 432",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m432.webp",
+"box": [
+0.1,
+0.4024,
+0.9,
+0.5016
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.58,
+"note": "",
+"printed": [
+"18 40 38.5",
+"138 9 16",
+"23 10 6"
+]
+},
+{
+"id": "1803 XVI",
+"v": [
+"Sutton Ashfield",
+"Heathersedge",
+"Gringley"
+],
+"ang": [
+"78 47 2",
+"54 52 37.5",
+"46 20 24"
+],
+"raw": 3.5,
+"obs": 3.5,
+"se": 2.45,
+"area": 685299730.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 432",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m432.webp",
+"box": [
+0.1,
+0.5598,
+0.9,
+0.659
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The printed excess is 2.45″. The printed sides give 3.47″.",
+"printed": [
+"78 47 2",
+"54 52 37.5",
+"46 20 24"
+]
+},
+{
+"id": "1803 XVII",
+"v": [
+"Orpit",
+"Heathersedge",
+"Sutton Ashfield"
+],
+"ang": [
+"80 28 57.25",
+"39 8 38.5",
+"60 22 25.5"
+],
+"raw": 1.25,
+"obs": 1.25,
+"se": 2.03,
+"area": 343830659.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 432",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m432.webp",
+"box": [
+0.1,
+0.7367,
+0.9,
+0.8359
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The page prints the sum as 180 0 1 and the error as −1.03″. The printed angles give 180 0 1.25 and −0.78″. The printed excess is 2.03″. The printed sides give 1.74″.",
+"printed": [
+"80 28 57.25",
+"39 8 38.5",
+"60 22 25.5"
+]
+},
+{
+"id": "1803 XVIII",
+"v": [
+"Hollan Hill",
+"Sutton Ashfield",
+"Orpit"
+],
+"ang": [
+"44 43 32",
+"113 49 9",
+"21 27 20.5"
+],
+"raw": 1.5,
+"obs": 1.5,
+"se": 0.73,
+"area": 120393696.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m433.webp",
+"box": [
+0.1,
+0.1841,
+0.9,
+0.2833
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": -0.77,
+"note": "",
+"printed": [
+"44 43 32",
+"113 49 9",
+"21 27 20.5"
+]
+},
+{
+"id": "1803 XIX",
+"v": [
+"Bardon Hill",
+"Hollan Hill",
+"Orpit"
+],
+"ang": [
+"42 58 59.5",
+"74 52 38",
+"62 8 25"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 2.75,
+"area": 535624549.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m433.webp",
+"box": [
+0.1,
+0.3398,
+0.9,
+0.439
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 0.2,
+"note": "",
+"printed": [
+"42 58 59.5",
+"74 52 38",
+"62 8 25"
+]
+},
+{
+"id": "1803 XX",
+"v": [
+"Castle Ring",
+"Bardon Hill",
+"Orpit"
+],
+"ang": [
+"55 32 44",
+"68 24 4.75",
+"56 3 14.75"
+],
+"raw": 3.5,
+"obs": 3.5,
+"se": 2.85,
+"area": 802440204.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m433.webp",
+"box": [
+0.1,
+0.4805,
+0.9,
+0.5797
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The printed excess is 2.85″. The printed sides give 4.07″.",
+"printed": [
+"55 32 44",
+"68 24 4.75",
+"56 3 14.75"
+]
+},
+{
+"id": "1803 XXI",
+"v": [
+"Corley",
+"Castle Ring",
+"Bardon Hill"
+],
+"ang": [
+"72 32 46.5",
+"47 54 42.25",
+"59 32 32.25"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 2.93,
+"area": 582241872.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m433.webp",
+"box": [
+0.1,
+0.6438,
+0.9,
+0.743
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": 1.93,
+"note": "",
+"printed": [
+"72 32 46.5",
+"47 54 42.25",
+"59 32 32.25"
+]
+},
+{
+"id": "1803 XXII",
+"v": [
+"Arbury Hill",
+"Corley",
+"Bardon Hill"
+],
+"ang": [
+"34 14 33.5",
+"107 20 14.25",
+"38 25 13.25"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 3.37,
+"area": 553927881.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 433",
+"apa": "Mudge, W. (1803) An account of the measurement of an arc of the meridian, extending from Dunnose, in the Isle of Wight, latitude 50° 37′ 8″, to Clifton, in Yorkshire, latitude 53° 27′ 31″, in course of the operations carried on for the trigonometrical survey of England, in the years 1800, 1801, and 1802. Philosophical Transactions of the Royal Society of London, 93, pp. 383-508.",
+"img": "england_ordnance_mudge_1799/m433.webp",
+"box": [
+0.1,
+0.7964,
+0.9,
+0.8956
+],
+"src": "P",
+"how": "The page prints the observed angles, their sum, the spherical excess and the error.",
+"pc": null,
+"note": "The printed excess is 3.37″. The printed sides give 2.81″.",
+"printed": [
+"34 14 33.5",
+"107 20 14.25",
+"38 25 13.25"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Arbury Hill",
+"lat": 52.224856,
+"lon": -1.206156
+},
+{
+"name": "Ash Beacon",
+"lat": 51.009187,
+"lon": -2.519776
+},
+{
+"name": "Bagshot Heath",
+"lat": 51.368911,
+"lon": -0.719749
+},
+{
+"name": "Banstead",
+"lat": 51.317477,
+"lon": -0.209457
+},
+{
+"name": "Bardon Hill",
+"lat": 52.714525,
+"lon": -1.315598
+},
+{
+"name": "Base north end",
+"lat": 53.529198,
+"lon": -0.90115
+},
+{
+"name": "Base south end",
+"lat": 53.457925,
+"lon": -0.919888
+},
+{
+"name": "Beacon Hill",
+"lat": 51.183914,
+"lon": -1.717175
+},
+{
+"name": "Beacon Hill (Clifton)",
+"lat": 53.457502,
+"lon": -1.215685
+},
+{
+"name": "Black Down (Devon)",
+"lat": 50.61122,
+"lon": -4.10129
+},
+{
+"name": "Blenheim Observatory",
+"lat": 51.841699,
+"lon": -1.355333
+},
+{
+"name": "Bodmin Down",
+"lat": 50.486867,
+"lon": -4.67743
+},
+{
+"name": "Botley Hill",
+"lat": 51.278447,
+"lon": 0.004216
+},
+{
+"name": "Bow Brickhill",
+"lat": 51.998095,
+"lon": -0.668484
+},
+{
+"name": "Bradley Knoll",
+"lat": 51.137855,
+"lon": -2.302005
+},
+{
+"name": "Brightling",
+"lat": 50.962073,
+"lon": 0.382185
+},
+{
+"name": "Brill",
+"lat": 51.832923,
+"lon": -1.065706
+},
+{
+"name": "Broadway Beacon",
+"lat": 52.024248,
+"lon": -1.830511
+},
+{
+"name": "Brown Willy",
+"lat": 50.591533,
+"lon": -4.585975
+},
+{
+"name": "Bull Barrow",
+"lat": 50.84974,
+"lon": -2.311571
+},
+{
+"name": "Butser Hill",
+"lat": 50.978114,
+"lon": -0.975148
+},
+{
+"name": "Cadon Barrow",
+"lat": 50.653711,
+"lon": -4.686113
+},
+{
+"name": "Carraton Hill",
+"lat": 50.511689,
+"lon": -4.42165
+},
+{
+"name": "Castle Ring",
+"lat": 52.713895,
+"lon": -1.93223
+},
+{
+"name": "Chanctonbury Ring",
+"lat": 50.89689,
+"lon": -0.377444
+},
+{
+"name": "Corley",
+"lat": 52.46354,
+"lon": -1.558439
+},
+{
+"name": "Crouch Hill",
+"lat": 51.996106,
+"lon": -1.435793
+},
+{
+"name": "Crowborough Beacon",
+"lat": 51.052738,
+"lon": 0.156566
+},
+{
+"name": "Cumner Hill",
+"lat": 51.734238,
+"lon": -1.305853
+},
+{
+"name": "Dean Hill",
+"lat": 51.030861,
+"lon": -1.64791
+},
+{
+"name": "Ditchling Beacon",
+"lat": 50.902019,
+"lon": -0.102604
+},
+{
+"name": "Dundon Beacon",
+"lat": 51.085011,
+"lon": -2.730804
+},
+{
+"name": "Dundry",
+"lat": 51.397833,
+"lon": -2.638226
+},
+{
+"name": "Dunnose",
+"lat": 50.618649,
+"lon": -1.193468
+},
+{
+"name": "Epwell",
+"lat": 52.072446,
+"lon": -1.481
+},
+{
+"name": "Farley Down",
+"lat": 51.393353,
+"lon": -2.291211
+},
+{
+"name": "Four Mile-stone",
+"lat": 51.119104,
+"lon": -1.85125
+},
+{
+"name": "Greylock's Foss",
+"lat": 51.107374,
+"lon": -2.853663
+},
+{
+"name": "Gringley",
+"lat": 53.408343,
+"lon": -0.88141
+},
+{
+"name": "Hampton Poor House",
+"lat": 51.426771,
+"lon": -0.360628
+},
+{
+"name": "Hanger Hill",
+"lat": 51.523597,
+"lon": -0.291788
+},
+{
+"name": "Heathersedge",
+"lat": 53.337777,
+"lon": -1.587794
+},
+{
+"name": "Hensbarrow Beacon",
+"lat": 50.384326,
+"lon": -4.801795
+},
+{
+"name": "Highclere",
+"lat": 51.313084,
+"lon": -1.338671
+},
+{
+"name": "Hind Head",
+"lat": 51.115756,
+"lon": -0.710703
+},
+{
+"name": "Hollan Hill",
+"lat": 53.031425,
+"lon": -1.108059
+},
+{
+"name": "Inkpin Hill",
+"lat": 51.35275,
+"lon": -1.459927
+},
+{
+"name": "King's Arbour",
+"lat": 51.480111,
+"lon": -0.445191
+},
+{
+"name": "Kinsworth",
+"lat": 51.864722,
+"lon": -0.53153
+},
+{
+"name": "Kit Hill",
+"lat": 50.51929,
+"lon": -4.2785
+},
+{
+"name": "Lansdown",
+"lat": 51.430748,
+"lon": -2.401965
+},
+{
+"name": "Leith Hill",
+"lat": 51.176771,
+"lon": -0.366115
+},
+{
+"name": "Lidlington",
+"lat": 52.032481,
+"lon": -0.53763
+},
+{
+"name": "Lillyhoe",
+"lat": 51.947012,
+"lon": -0.369833
+},
+{
+"name": "Lugshorn Corner",
+"lat": 51.075784,
+"lon": -2.744185
+},
+{
+"name": "Maker Heights",
+"lat": 50.343343,
+"lon": -4.18483
+},
+{
+"name": "Mendip Hills",
+"lat": 51.218633,
+"lon": -2.539547
+},
+{
+"name": "Mintern",
+"lat": 50.847769,
+"lon": -2.496139
+},
+{
+"name": "Moor Lynch",
+"lat": 51.130447,
+"lon": -2.8534
+},
+{
+"name": "Motteston Down",
+"lat": 50.661065,
+"lon": -1.421339
+},
+{
+"name": "Nettlebed",
+"lat": 51.579618,
+"lon": -0.982166
+},
+{
+"name": "Nine Barrow Down",
+"lat": 50.634199,
+"lon": -2.003691
+},
+{
+"name": "Nuffield",
+"lat": 51.581523,
+"lon": -1.032112
+},
+{
+"name": "Old Sarum",
+"lat": 51.095835,
+"lon": -1.793129
+},
+{
+"name": "Orpit",
+"lat": 53.06074,
+"lon": -1.541528
+},
+{
+"name": "Oxford Observatory",
+"lat": 51.76106,
+"lon": -1.258702
+},
+{
+"name": "Pen Church Tower",
+"lat": 51.631138,
+"lon": -0.672629
+},
+{
+"name": "Pilsden",
+"lat": 50.806904,
+"lon": -2.828121
+},
+{
+"name": "Quainton",
+"lat": 51.885828,
+"lon": -0.906161
+},
+{
+"name": "Rook's Hill",
+"lat": 50.892475,
+"lon": -0.748354
+},
+{
+"name": "Scutchamfly Barrow",
+"lat": 51.562568,
+"lon": -1.337755
+},
+{
+"name": "Shooter's Hill",
+"lat": 51.46842,
+"lon": 0.068829
+},
+{
+"name": "Shotover Hill",
+"lat": 51.752357,
+"lon": -1.180199
+},
+{
+"name": "St. Agnes Beacon",
+"lat": 50.307085,
+"lon": -5.199616
+},
+{
+"name": "St. Ann's Hill",
+"lat": 51.397917,
+"lon": -0.519459
+},
+{
+"name": "St. Stephen's Down",
+"lat": 50.651978,
+"lon": -4.362837
+},
+{
+"name": "Stow on the Wold",
+"lat": 51.905025,
+"lon": -1.702671
+},
+{
+"name": "Sutton Ashfield",
+"lat": 53.113402,
+"lon": -1.21727
+},
+{
+"name": "Thorney Down",
+"lat": 51.108496,
+"lon": -1.706592
+},
+{
+"name": "Trevose Head",
+"lat": 50.548963,
+"lon": -5.015967
+},
+{
+"name": "Trusler Hill",
+"lat": 51.970255,
+"lon": -0.591349
+},
+{
+"name": "Wendover",
+"lat": 51.752282,
+"lon": -0.766061
+},
+{
+"name": "Westbury Down",
+"lat": 51.259882,
+"lon": -2.139199
+},
+{
+"name": "White Horse Hill",
+"lat": 51.575693,
+"lon": -1.562116
+},
+{
+"name": "Whiteham Hill",
+"lat": 51.771444,
+"lon": -1.330844
+},
+{
+"name": "Wingreen",
+"lat": 50.985367,
+"lon": -2.102919
+}
+],
+"triangles": [
+{
+"no": "1799 I",
+"vertices": [
+"St. Ann's Hill",
+"Hampton Poor House",
+"King's Arbour"
+],
+"angles_printed": [
+"44 18 52.25",
+"61 26 34.5",
+"74 14 35.25"
+],
+"sum_minus_180_printed": 2.0,
+"spherical_excess_printed": 0.21,
+"closing_error_printed": 1.79,
+"sides_m": {
+"St. Ann's Hill-Hampton Poor House": 11507.3,
+"St. Ann's Hill-King's Arbour": 10501.9,
+"Hampton Poor House-King's Arbour": 8352.8
+},
+"page": "p. 276"
+},
+{
+"no": "1799 II",
+"vertices": [
+"Banstead",
+"King's Arbour",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"25 15 42.25",
+"71 46 23.25",
+"82 57 58.25"
+],
+"sum_minus_180_printed": 3.75,
+"spherical_excess_printed": 0.62,
+"closing_error_printed": 3.13,
+"sides_m": {
+"Banstead-King's Arbour": 24424.0,
+"Banstead-St. Ann's Hill": 23374.5,
+"King's Arbour-St. Ann's Hill": 10502.0
+},
+"page": "p. 276"
+},
+{
+"no": "1799 III",
+"vertices": [
+"Hanger Hill",
+"Hampton Poor House",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"24 39 16.5",
+"130 3 3.25",
+"25 17 40.75"
+],
+"sum_minus_180_printed": 0.5,
+"spherical_excess_printed": 0.26,
+"closing_error_printed": 0.24,
+"sides_m": {
+"Hanger Hill-Hampton Poor House": 11786.6,
+"Hanger Hill-St. Ann's Hill": 21116.1,
+"Hampton Poor House-St. Ann's Hill": 11507.2
+},
+"page": "p. 276"
+},
+{
+"no": "1799 IV",
+"vertices": [
+"Banstead",
+"Hanger Hill",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"53 22 39.75",
+"62 40 34.75",
+"63 56 46.75"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 1.1,
+"closing_error_printed": 0.15,
+"sides_m": {
+"Banstead-Hanger Hill": 23636.5,
+"Banstead-St. Ann's Hill": 23374.6,
+"Hanger Hill-St. Ann's Hill": 21116.1
+},
+"page": "p. 276"
+},
+{
+"no": "1799 V",
+"vertices": [
+"Leith Hill",
+"Banstead",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"58 19 22.5",
+"77 37 35.5",
+"44 3 3"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": 1.1,
+"closing_error_printed": -0.1,
+"sides_m": {
+"Leith Hill-Banstead": 19097.3,
+"Leith Hill-St. Ann's Hill": 26828.4,
+"Banstead-St. Ann's Hill": 23374.5
+},
+"page": "p. 277"
+},
+{
+"no": "1799 VI",
+"vertices": [
+"Hind Head",
+"St. Ann's Hill",
+"Leith Hill"
+],
+"angles_printed": [
+"51 10 39.75",
+"46 40 30.5",
+"82 8 51"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 1.7,
+"closing_error_printed": -0.45,
+"sides_m": {
+"Hind Head-St. Ann's Hill": 34112.5,
+"Hind Head-Leith Hill": 25050.8,
+"St. Ann's Hill-Leith Hill": 26828.3
+},
+"page": "p. 277"
+},
+{
+"no": "1799 VII",
+"vertices": [
+"Bagshot Heath",
+"Leith Hill",
+"Hind Head"
+],
+"angles_printed": [
+"47 57 7",
+"56 37 29.5",
+"75 25 25.25"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 1.7,
+"closing_error_printed": 0.05,
+"sides_m": {
+"Bagshot Heath-Leith Hill": 32648.9,
+"Bagshot Heath-Hind Head": 28171.4,
+"Leith Hill-Hind Head": 25050.8
+},
+"page": "p. 277"
+},
+{
+"no": "1799 VIII",
+"vertices": [
+"Bagshot Heath",
+"Leith Hill",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"53 52 14.25",
+"25 31 21.5",
+"100 36 23.5"
+],
+"sum_minus_180_printed": -0.75,
+"spherical_excess_printed": 0.96,
+"closing_error_printed": -1.71,
+"sides_m": {
+"Bagshot Heath-Leith Hill": 32649.0,
+"Bagshot Heath-St. Ann's Hill": 14312.0,
+"Leith Hill-St. Ann's Hill": 26828.6
+},
+"page": "p. 277"
+},
+{
+"no": "1799 IX",
+"vertices": [
+"Bagshot Heath",
+"Hind Head",
+"St. Ann's Hill"
+],
+"angles_printed": [
+"101 49 22.25",
+"24 14 45.5",
+"53 55 53"
+],
+"sum_minus_180_printed": 0.75,
+"spherical_excess_printed": 1.0,
+"closing_error_printed": -0.25,
+"sides_m": {
+"Bagshot Heath-Hind Head": 28171.1,
+"Bagshot Heath-St. Ann's Hill": 14312.0,
+"Hind Head-St. Ann's Hill": 34112.4
+},
+"page": "p. 277"
+},
+{
+"no": "1799 X",
+"vertices": [
+"Highclere",
+"Bagshot Heath",
+"Hind Head"
+],
+"angles_printed": [
+"34 46 15.75",
+"83 20 14.25",
+"61 53 31.75"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 3.09,
+"closing_error_printed": -1.34,
+"sides_m": {
+"Highclere-Bagshot Heath": 43572.0,
+"Highclere-Hind Head": 49064.3,
+"Bagshot Heath-Hind Head": 28171.4
+},
+"page": "p. 278"
+},
+{
+"no": "1799 XI",
+"vertices": [
+"Butser Hill",
+"Hind Head",
+"Highclere"
+],
+"angles_printed": [
+"84 31 45.5",
+"66 15 54.5",
+"29 12 22"
+],
+"sum_minus_180_printed": 2.0,
+"spherical_excess_printed": 2.7,
+"closing_error_printed": -0.7,
+"sides_m": {
+"Butser Hill-Hind Head": 24050.5,
+"Butser Hill-Highclere": 45119.8,
+"Hind Head-Highclere": 49064.3
+},
+"page": "p. 278"
+},
+{
+"no": "1799 XII",
+"vertices": [
+"Dean Hill",
+"Butser Hill",
+"Highclere"
+],
+"angles_printed": [
+"62 22 48.75",
+"48 28 41.5",
+"69 8 35"
+],
+"sum_minus_180_printed": 5.25,
+"spherical_excess_printed": 4.07,
+"closing_error_printed": 1.18,
+"sides_m": {
+"Dean Hill-Butser Hill": 47586.0,
+"Dean Hill-Highclere": 38125.9,
+"Butser Hill-Highclere": 45119.8
+},
+"page": "p. 278"
+},
+{
+"no": "1799 XIII",
+"vertices": [
+"Beacon Hill",
+"Highclere",
+"Dean Hill"
+],
+"angles_printed": [
+"102 45 23.5",
+"26 55 51.5",
+"50 18 47.5"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 1.3,
+"closing_error_printed": 1.2,
+"sides_m": {
+"Beacon Hill-Highclere": 30082.0,
+"Beacon Hill-Dean Hill": 17704.7,
+"Highclere-Dean Hill": 38125.9
+},
+"page": "p. 278"
+},
+{
+"no": "1799 XIV",
+"vertices": [
+"Thorney Down",
+"Highclere",
+"Beacon Hill"
+],
+"angles_printed": [
+"53 22 30",
+"12 59 10",
+"113 38 16.75"
+],
+"sum_minus_180_printed": -3.25,
+"spherical_excess_printed": 0.6,
+"closing_error_printed": -3.85,
+"sides_m": {
+"Thorney Down-Highclere": 34337.3,
+"Thorney Down-Beacon Hill": 8423.0,
+"Highclere-Beacon Hill": 30081.8
+},
+"page": "p. 278"
+},
+{
+"no": "1799 XV",
+"vertices": [
+"Old Sarum",
+"Thorney Down",
+"Beacon Hill"
+],
+"angles_printed": [
+"48 26 4.5",
+"98 0 31",
+"33 33 24.75"
+],
+"sum_minus_180_printed": 0.25,
+"spherical_excess_printed": 0.13,
+"closing_error_printed": 0.12,
+"sides_m": {
+"Old Sarum-Thorney Down": 6222.8,
+"Old Sarum-Beacon Hill": 11147.9,
+"Thorney Down-Beacon Hill": 8423.0
+},
+"page": "p. 279"
+},
+{
+"no": "1799 XVI",
+"vertices": [
+"Four Mile-stone",
+"Dean Hill",
+"Beacon Hill"
+],
+"angles_printed": [
+"72 4 48",
+"39 29 3.25",
+"68 26 10"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 0.5,
+"closing_error_printed": 0.75,
+"sides_m": {
+"Four Mile-stone-Dean Hill": 17305.0,
+"Four Mile-stone-Beacon Hill": 11831.8,
+"Dean Hill-Beacon Hill": 17704.7
+},
+"page": "p. 279"
+},
+{
+"no": "1799 XVII",
+"vertices": [
+"Old Sarum",
+"Four Mile-stone",
+"Beacon Hill"
+],
+"angles_printed": [
+"85 58 22.5",
+"70 1 47.5",
+"23 59 51.75"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 0.14,
+"closing_error_printed": 1.61,
+"sides_m": {
+"Old Sarum-Four Mile-stone": 4823.9,
+"Old Sarum-Beacon Hill": 11147.9,
+"Four Mile-stone-Beacon Hill": 11831.8
+},
+"page": "p. 279"
+},
+{
+"no": "1799 XVIII",
+"vertices": [
+"Chanctonbury Ring",
+"Leith Hill",
+"Hind Head"
+],
+"angles_printed": [
+"45 10 46.5",
+"72 56 50.25",
+"61 52 25.5"
+],
+"sum_minus_180_printed": 2.25,
+"spherical_excess_printed": 1.8,
+"closing_error_printed": 0.45,
+"sides_m": {
+"Chanctonbury Ring-Leith Hill": 31146.2,
+"Chanctonbury Ring-Hind Head": 33764.0,
+"Leith Hill-Hind Head": 25050.8
+},
+"page": "p. 281"
+},
+{
+"no": "1799 XXI",
+"vertices": [
+"Butser Hill",
+"Hind Head",
+"Rook's Hill"
+],
+"angles_printed": [
+"70 25 13",
+"44 28 6.25",
+"65 6 40.75"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 1.1,
+"closing_error_printed": -1.1,
+"sides_m": {
+"Butser Hill-Hind Head": 24050.5,
+"Butser Hill-Rook's Hill": 18572.6,
+"Hind Head-Rook's Hill": 24979.7
+},
+"page": "p. 281"
+},
+{
+"no": "1799 XXV",
+"vertices": [
+"Wingreen",
+"Beacon Hill",
+"Dean Hill"
+],
+"angles_printed": [
+"30 13 23",
+"66 49 52.25",
+"82 56 47"
+],
+"sum_minus_180_printed": 2.25,
+"spherical_excess_printed": 1.43,
+"closing_error_printed": 0.82,
+"sides_m": {
+"Wingreen-Beacon Hill": 34906.4,
+"Wingreen-Dean Hill": 32335.9,
+"Beacon Hill-Dean Hill": 17704.7
+},
+"page": "p. 282"
+},
+{
+"no": "1799 XXVII",
+"vertices": [
+"Motteston Down",
+"Nine Barrow Down",
+"Dean Hill"
+],
+"angles_printed": [
+"not observed ..",
+"56 9 55.25",
+"51 1 30"
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": 4.41,
+"closing_error_printed": null,
+"sides_m": {
+"Motteston Down-Nine Barrow Down": 41297.2,
+"Motteston Down-Dean Hill": 44124.7,
+"Nine Barrow Down-Dean Hill": 50748.3
+},
+"page": "p. 282"
+},
+{
+"no": "1799 XXVIII",
+"vertices": [
+"Motteston Down",
+"Dean Hill",
+"Butser Hill"
+],
+"angles_printed": [
+"not observed ..",
+"61 53 20.75",
+"55 27 12"
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": 4.7,
+"closing_error_printed": null,
+"sides_m": {
+"Motteston Down-Dean Hill": 44124.0,
+"Motteston Down-Butser Hill": 47251.1,
+"Dean Hill-Butser Hill": 47586.0
+},
+"page": "p. 282"
+},
+{
+"no": "1799 XXIX",
+"vertices": [
+"Motteston Down",
+"Butser Hill",
+"Dunnose"
+],
+"angles_printed": [
+"64 41 2",
+"20 45 10",
+"94 33 47.5"
+],
+"sum_minus_180_printed": -0.5,
+"spherical_excess_printed": 1.8,
+"closing_error_printed": -2.3,
+"sides_m": {
+"Motteston Down-Butser Hill": 47250.3,
+"Motteston Down-Dunnose": 16795.8,
+"Butser Hill-Dunnose": 42848.4
+},
+"page": "p. 282"
+},
+{
+"no": "1799 XXX",
+"vertices": [
+"Shooter's Hill",
+"Hanger Hill",
+"Banstead"
+],
+"angles_printed": [
+"54 43 49.75",
+"62 18 50",
+"62 57 22"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 1.4,
+"closing_error_printed": 0.35,
+"sides_m": {
+"Shooter's Hill-Hanger Hill": 25785.0,
+"Shooter's Hill-Banstead": 25635.8,
+"Hanger Hill-Banstead": 23636.4
+},
+"page": "p. 283"
+},
+{
+"no": "1799 XXXI",
+"vertices": [
+"Botley Hill",
+"Shooter's Hill",
+"Banstead"
+],
+"angles_printed": [
+"85 39 58.5",
+"37 8 25.75",
+"57 11 36"
+],
+"sum_minus_180_printed": 0.25,
+"spherical_excess_printed": 0.9,
+"closing_error_printed": -0.65,
+"sides_m": {
+"Botley Hill-Shooter's Hill": 21608.8,
+"Botley Hill-Banstead": 15522.5,
+"Shooter's Hill-Banstead": 25635.8
+},
+"page": "p. 284"
+},
+{
+"no": "1799 XXXII",
+"vertices": [
+"Leith Hill",
+"Banstead",
+"Botley Hill"
+],
+"angles_printed": [
+"31 21 10",
+"108 50 48.25",
+"39 48 2.5"
+],
+"sum_minus_180_printed": 0.75,
+"spherical_excess_printed": 0.7,
+"closing_error_printed": 0.05,
+"sides_m": {
+"Leith Hill-Banstead": 19097.0,
+"Leith Hill-Botley Hill": 28234.1,
+"Banstead-Botley Hill": 15522.6
+},
+"page": "p. 284"
+},
+{
+"no": "1799 XXXIII",
+"vertices": [
+"Crowborough Beacon",
+"Botley Hill",
+"Leith Hill"
+],
+"angles_printed": [
+"46 12 11.75",
+"89 35 1",
+"44 12 49"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 1.9,
+"closing_error_printed": -0.15,
+"sides_m": {
+"Crowborough Beacon-Botley Hill": 27277.3,
+"Crowborough Beacon-Leith Hill": 39115.6,
+"Botley Hill-Leith Hill": 28234.3
+},
+"page": "p. 284"
+},
+{
+"no": "1799 XXXIV",
+"vertices": [
+"Ditchling Beacon",
+"Crowborough Beacon",
+"Leith Hill"
+],
+"angles_printed": [
+"78 18 27",
+"63 24 37.25",
+"38 16 59.75"
+],
+"sum_minus_180_printed": 4.0,
+"spherical_excess_printed": 2.2,
+"closing_error_printed": 1.8,
+"sides_m": {
+"Ditchling Beacon-Crowborough Beacon": 24747.4,
+"Ditchling Beacon-Leith Hill": 35719.6,
+"Crowborough Beacon-Leith Hill": 39115.5
+},
+"page": "p. 284"
+},
+{
+"no": "1799 XXXV",
+"vertices": [
+"Brightling",
+"Crowborough Beacon",
+"Ditchling Beacon"
+],
+"angles_printed": [
+"43 29 1.5",
+"105 2 44",
+"31 28 17.75"
+],
+"sum_minus_180_printed": 3.25,
+"spherical_excess_printed": 1.14,
+"closing_error_printed": 2.11,
+"sides_m": {
+"Brightling-Crowborough Beacon": 18774.9,
+"Brightling-Ditchling Beacon": 34729.6,
+"Crowborough Beacon-Ditchling Beacon": 24747.3
+},
+"page": "p. 284"
+},
+{
+"no": "1799 121-1",
+"vertices": [
+"Leith Hill",
+"Botley Hill",
+"Shooter's Hill"
+],
+"angles_printed": [
+"23 20 51",
+"125 28 1",
+"31 11 7.5"
+],
+"sum_minus_180_printed": -0.5,
+"spherical_excess_printed": 1.23,
+"closing_error_printed": null,
+"sides_m": {
+"Leith Hill-Botley Hill": 28233.8,
+"Leith Hill-Shooter's Hill": 44408.2,
+"Botley Hill-Shooter's Hill": 21608.8
+},
+"page": "p. 290"
+},
+{
+"no": "1799 121-2",
+"vertices": [
+"Shooter's Hill",
+"St. Ann's Hill",
+"Leith Hill"
+],
+"angles_printed": [
+"36 8 50.75",
+"77 31 32.75",
+"66 19 41.5"
+],
+"sum_minus_180_printed": 5.0,
+"spherical_excess_printed": 2.77,
+"closing_error_printed": null,
+"sides_m": {
+"Shooter's Hill-St. Ann's Hill": 41655.7,
+"Shooter's Hill-Leith Hill": 44408.9,
+"St. Ann's Hill-Leith Hill": 26828.4
+},
+"page": "p. 290"
+},
+{
+"no": "1799 121-3",
+"vertices": [
+"Nettlebed",
+"Hind Head",
+"Leith Hill"
+],
+"angles_printed": [
+"not observed ..",
+"94 9 57.5",
+"62 5 6"
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": 3.48,
+"closing_error_printed": null,
+"sides_m": {
+"Nettlebed-Hind Head": 54963.1,
+"Nettlebed-Leith Hill": 62036.5,
+"Hind Head-Leith Hill": 25050.8
+},
+"page": "p. 290"
+},
+{
+"no": "1799 121-4",
+"vertices": [
+"Shooter's Hill",
+"Leith Hill",
+"Nettlebed"
+],
+"angles_printed": [
+"56 48 31",
+"86 23 25.75",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": 6.97,
+"closing_error_printed": null,
+"sides_m": {
+"Shooter's Hill-Leith Hill": 44408.7,
+"Shooter's Hill-Nettlebed": 73984.2,
+"Leith Hill-Nettlebed": 62036.1
+},
+"page": "p. 291"
+},
+{
+"no": "1800 1",
+"vertices": [
+"St. Agnes Beacon",
+"Hensbarrow Beacon",
+"Trevose Head"
+],
+"angles_printed": [
+"47 10 0.75",
+"67 6 13.25",
+"65 43 47"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": 1.31,
+"closing_error_printed": -0.31,
+"sides_m": {
+"St. Agnes Beacon-Hensbarrow Beacon": 29592.0,
+"St. Agnes Beacon-Trevose Head": 29903.4,
+"Hensbarrow Beacon-Trevose Head": 23804.8
+},
+"page": "p. 588"
+},
+{
+"no": "1800 2",
+"vertices": [
+"Hensbarrow Beacon",
+"Bodmin Down",
+"Trevose Head"
+],
+"angles_printed": [
+"77 20 18.5",
+"68 21 58.25",
+"34 17 45.5"
+],
+"sum_minus_180_printed": 2.25,
+"spherical_excess_printed": 0.86,
+"closing_error_printed": 1.39,
+"sides_m": {
+"Hensbarrow Beacon-Bodmin Down": 14428.4,
+"Hensbarrow Beacon-Trevose Head": 23802.7,
+"Bodmin Down-Trevose Head": 24983.8
+},
+"page": "p. 589"
+},
+{
+"no": "1800 3",
+"vertices": [
+"Trevose Head",
+"Bodmin Down",
+"Cadon Barrow"
+],
+"angles_printed": [
+"42 33 52",
+"71 55 27",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Trevose Head-Bodmin Down": 24983.8,
+"Trevose Head-Cadon Barrow": 26098.4,
+"Bodmin Down-Cadon Barrow": 18570.0
+},
+"page": "p. 589"
+},
+{
+"no": "1800 4",
+"vertices": [
+"Bodmin Down",
+"Cadon Barrow",
+"Brown Willy"
+],
+"angles_printed": [
+"30 58 13",
+"43 49 50.5",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Bodmin Down-Cadon Barrow": 18570.0,
+"Bodmin Down-Brown Willy": 13326.4,
+"Cadon Barrow-Brown Willy": 9902.4
+},
+"page": "p. 589"
+},
+{
+"no": "1800 5",
+"vertices": [
+"Carraton Hill",
+"Maker Heights",
+"Black Down (Devon)"
+],
+"angles_printed": [
+"74 5 22.5",
+"53 4 29",
+"52 50 9.75"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 1.57,
+"closing_error_printed": -0.32,
+"sides_m": {
+"Carraton Hill-Maker Heights": 25176.6,
+"Carraton Hill-Black Down (Devon)": 25255.8,
+"Maker Heights-Black Down (Devon)": 30382.5
+},
+"page": "p. 589"
+},
+{
+"no": "1800 6",
+"vertices": [
+"Carraton Hill",
+"Black Down (Devon)",
+"St. Stephen's Down"
+],
+"angles_printed": [
+"48 57 8.25",
+"39 44 39",
+"91 18 12.75"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 0.89,
+"closing_error_printed": -0.89,
+"sides_m": {
+"Carraton Hill-Black Down (Devon)": 25255.9,
+"Carraton Hill-St. Stephen's Down": 16151.8,
+"Black Down (Devon)-St. Stephen's Down": 19052.0
+},
+"page": "p. 590"
+},
+{
+"no": "1800 7",
+"vertices": [
+"Carraton Hill",
+"St. Stephen's Down",
+"Kit Hill"
+],
+"angles_printed": [
+"70 15 32",
+"37 1 56",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Carraton Hill-St. Stephen's Down": 16152.6,
+"Carraton Hill-Kit Hill": 10188.6,
+"St. Stephen's Down-Kit Hill": 15922.9
+},
+"page": "p. 590"
+},
+{
+"no": "1800 8",
+"vertices": [
+"St. Stephen's Down",
+"Black Down (Devon)",
+"Kit Hill"
+],
+"angles_printed": [
+"54 16 13",
+"52 57 37",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"St. Stephen's Down-Black Down (Devon)": 19052.8,
+"St. Stephen's Down-Kit Hill": 15922.9,
+"Black Down (Devon)-Kit Hill": 16193.4
+},
+"page": "p. 590"
+},
+{
+"no": "1800 9",
+"vertices": [
+"Wingreen",
+"Beacon Hill",
+"Bradley Knoll"
+],
+"angles_printed": [
+"89 57 37.75",
+"32 11 43.25",
+"57 50 38.25"
+],
+"sum_minus_180_printed": -0.75,
+"spherical_excess_printed": 1.93,
+"closing_error_printed": -2.68,
+"sides_m": {
+"Wingreen-Beacon Hill": 34906.2,
+"Wingreen-Bradley Knoll": 21968.2,
+"Beacon Hill-Bradley Knoll": 41230.9
+},
+"page": "p. 591"
+},
+{
+"no": "1800 10",
+"vertices": [
+"Bradley Knoll",
+"Wingreen",
+"Bull Barrow"
+],
+"angles_printed": [
+"40 43 52",
+"96 20 37",
+"42 55 32.75"
+],
+"sum_minus_180_printed": 1.75,
+"spherical_excess_printed": 1.16,
+"closing_error_printed": 0.55,
+"sides_m": {
+"Bradley Knoll-Wingreen": 21968.1,
+"Bradley Knoll-Bull Barrow": 32058.9,
+"Wingreen-Bull Barrow": 21047.5
+},
+"page": "p. 591"
+},
+{
+"no": "1800 11",
+"vertices": [
+"Bull Barrow",
+"Bradley Knoll",
+"Ash Beacon"
+],
+"angles_printed": [
+"40 38 47.75",
+"45 43 3.5",
+"93 38 12.5"
+],
+"sum_minus_180_printed": 3.75,
+"spherical_excess_printed": 1.25,
+"closing_error_printed": 2.5,
+"sides_m": {
+"Bull Barrow-Bradley Knoll": 32058.8,
+"Bull Barrow-Ash Beacon": 22997.3,
+"Bradley Knoll-Ash Beacon": 20924.8
+},
+"page": "p. 592"
+},
+{
+"no": "1800 12",
+"vertices": [
+"Beacon Hill",
+"Bradley Knoll",
+"Westbury Down"
+],
+"angles_printed": [
+"23 4 15",
+"42 43 29.75",
+"114 12 18.5"
+],
+"sum_minus_180_printed": 3.25,
+"spherical_excess_printed": 1.17,
+"closing_error_printed": 2.08,
+"sides_m": {
+"Beacon Hill-Bradley Knoll": 41231.1,
+"Beacon Hill-Westbury Down": 30670.7,
+"Bradley Knoll-Westbury Down": 17714.3
+},
+"page": "p. 592"
+},
+{
+"no": "1800 13",
+"vertices": [
+"Westbury Down",
+"Bradley Knoll",
+"Mendip Hills"
+],
+"angles_printed": [
+"40 48 1.75",
+"101 23 59",
+"37 47 58.5"
+],
+"sum_minus_180_printed": -0.75,
+"spherical_excess_printed": 0.77,
+"closing_error_printed": -1.52,
+"sides_m": {
+"Westbury Down-Bradley Knoll": 17714.4,
+"Westbury Down-Mendip Hills": 28332.4,
+"Bradley Knoll-Mendip Hills": 18885.7
+},
+"page": "p. 592"
+},
+{
+"no": "1800 14",
+"vertices": [
+"Lugshorn Corner",
+"Greylock's Foss",
+"Dundon Beacon"
+],
+"angles_printed": [
+"107 44 31",
+"8 30 0",
+"63 45 29"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": null,
+"closing_error_printed": 0.0,
+"sides_m": {
+"Lugshorn Corner-Greylock's Foss": 8436.9,
+"Lugshorn Corner-Dundon Beacon": 1390.3,
+"Greylock's Foss-Dundon Beacon": 8959.0
+},
+"page": "p. 592"
+},
+{
+"no": "1800 15",
+"vertices": [
+"Greylock's Foss",
+"Moor Lynch",
+"Dundon Beacon"
+],
+"angles_printed": [
+"105 40 0.25",
+"59 58 14",
+"14 21 44.75"
+],
+"sum_minus_180_printed": -1.0,
+"spherical_excess_printed": null,
+"closing_error_printed": -1.0,
+"sides_m": {
+"Greylock's Foss-Moor Lynch": 2566.9,
+"Greylock's Foss-Dundon Beacon": 8958.9,
+"Moor Lynch-Dundon Beacon": 9963.5
+},
+"page": "p. 593"
+},
+{
+"no": "1800 16",
+"vertices": [
+"Lugshorn Corner",
+"Greylock's Foss",
+"Moor Lynch"
+],
+"angles_printed": [
+"13 51 59",
+"114 9 59",
+"51 58 3.25"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": null,
+"closing_error_printed": 1.25,
+"sides_m": {
+"Lugshorn Corner-Greylock's Foss": 8436.6,
+"Lugshorn Corner-Moor Lynch": 9772.3,
+"Greylock's Foss-Moor Lynch": 2567.0
+},
+"page": "p. 593"
+},
+{
+"no": "1800 17",
+"vertices": [
+"Lugshorn Corner",
+"Moor Lynch",
+"Dundon Beacon"
+],
+"angles_printed": [
+"93 52 33.75",
+"8 0 10.25",
+"78 7 14.5"
+],
+"sum_minus_180_printed": -1.5,
+"spherical_excess_printed": null,
+"closing_error_printed": -1.5,
+"sides_m": {
+"Lugshorn Corner-Moor Lynch": 9772.5,
+"Lugshorn Corner-Dundon Beacon": 1390.4,
+"Moor Lynch-Dundon Beacon": 9963.6
+},
+"page": "p. 593"
+},
+{
+"no": "1800 18",
+"vertices": [
+"Moor Lynch",
+"Dundon Beacon",
+"Mendip Hills"
+],
+"angles_printed": [
+"54 38 50",
+"101 22 54.5",
+"23 58 17"
+],
+"sum_minus_180_printed": 1.5,
+"spherical_excess_printed": 0.5,
+"closing_error_printed": 1.0,
+"sides_m": {
+"Moor Lynch-Dundon Beacon": 9963.5,
+"Moor Lynch-Mendip Hills": 24041.6,
+"Dundon Beacon-Mendip Hills": 20001.8
+},
+"page": "p. 593"
+},
+{
+"no": "1800 19",
+"vertices": [
+"Moor Lynch",
+"Mendip Hills",
+"Ash Beacon"
+],
+"angles_printed": [
+"54 3 22.5",
+"69 26 48.25",
+"56 29 51.5"
+],
+"sum_minus_180_printed": 2.25,
+"spherical_excess_printed": 1.33,
+"closing_error_printed": 0.92,
+"sides_m": {
+"Moor Lynch-Mendip Hills": 24041.6,
+"Moor Lynch-Ash Beacon": 26996.4,
+"Mendip Hills-Ash Beacon": 23341.9
+},
+"page": "p. 594"
+},
+{
+"no": "1800 20",
+"vertices": [
+"Mendip Hills",
+"Ash Beacon",
+"Bradley Knoll"
+],
+"angles_printed": [
+"58 16 22",
+"50 8 45.5",
+"71 34 55"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 0.95,
+"closing_error_printed": 1.55,
+"sides_m": {
+"Mendip Hills-Ash Beacon": 23341.9,
+"Mendip Hills-Bradley Knoll": 18886.5,
+"Ash Beacon-Bradley Knoll": 20925.6
+},
+"page": "p. 594"
+},
+{
+"no": "1800 21",
+"vertices": [
+"Ash Beacon",
+"Bull Barrow",
+"Mintern"
+],
+"angles_printed": [
+"34 18 56.25",
+"51 26 42",
+"94 14 23"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 0.59,
+"closing_error_printed": 0.66,
+"sides_m": {
+"Ash Beacon-Bull Barrow": 22998.1,
+"Ash Beacon-Mintern": 18034.1,
+"Bull Barrow-Mintern": 13000.8
+},
+"page": "p. 595"
+},
+{
+"no": "1800 22",
+"vertices": [
+"Pilsden",
+"Ash Beacon",
+"Mintern"
+],
+"angles_printed": [
+"35 3 1",
+"49 21 38.25",
+"95 35 22"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 1.08,
+"closing_error_printed": 0.17,
+"sides_m": {
+"Pilsden-Ash Beacon": 31252.7,
+"Pilsden-Mintern": 23828.5,
+"Ash Beacon-Mintern": 18033.9
+},
+"page": "p. 595"
+},
+{
+"no": "1800 23",
+"vertices": [
+"Moor Lynch",
+"Ash Beacon",
+"Pilsden"
+],
+"angles_printed": [
+"57 19 3.5",
+"76 2 36.5",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Moor Lynch-Ash Beacon": 26997.0,
+"Moor Lynch-Pilsden": 36036.5,
+"Ash Beacon-Pilsden": 31253.7
+},
+"page": "p. 596"
+},
+{
+"no": "1800 24",
+"vertices": [
+"Moor Lynch",
+"Dundon Beacon",
+"Pilsden"
+],
+"angles_printed": [
+"56 43 36.75",
+"108 1 52",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Moor Lynch-Dundon Beacon": 9963.5,
+"Moor Lynch-Pilsden": 36037.6,
+"Dundon Beacon-Pilsden": 31685.9
+},
+"page": "p. 596"
+},
+{
+"no": "1800 25",
+"vertices": [
+"Farley Down",
+"Westbury Down",
+"Mendip Hills"
+],
+"angles_printed": [
+"77 21 53.75",
+"63 42 51.25",
+"38 55 17.5"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 1.1,
+"closing_error_printed": 1.4,
+"sides_m": {
+"Farley Down-Westbury Down": 18242.0,
+"Farley Down-Mendip Hills": 26033.6,
+"Westbury Down-Mendip Hills": 28332.9
+},
+"page": "p. 596"
+},
+{
+"no": "1800 26",
+"vertices": [
+"Mendip Hills",
+"Dundry",
+"Farley Down"
+],
+"angles_printed": [
+"60 36 15.5",
+"69 52 22",
+"49 31 23.5"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": 1.21,
+"closing_error_printed": -0.21,
+"sides_m": {
+"Mendip Hills-Dundry": 21090.9,
+"Mendip Hills-Farley Down": 26033.6,
+"Dundry-Farley Down": 24157.0
+},
+"page": "p. 597"
+},
+{
+"no": "1800 27",
+"vertices": [
+"Mendip Hills",
+"Dundry",
+"Lansdown"
+],
+"angles_printed": [
+"41 3 58.5",
+"83 34 18",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Mendip Hills-Dundry": 21090.9,
+"Mendip Hills-Lansdown": 25473.1,
+"Dundry-Lansdown": 16840.0
+},
+"page": "p. 597"
+},
+{
+"no": "1800 28",
+"vertices": [
+"Dundry",
+"Farley Down",
+"Lansdown"
+],
+"angles_printed": [
+"13 41 56.25",
+"27 5 27.5",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Dundry-Farley Down": 24157.0,
+"Dundry-Lansdown": 16839.8,
+"Farley Down-Lansdown": 8757.0
+},
+"page": "p. 597"
+},
+{
+"no": "1800 29",
+"vertices": [
+"Bagshot Heath",
+"Highclere",
+"Nuffield"
+],
+"angles_printed": [
+"55 32 26",
+"46 10 18.25",
+"78 17 18.25"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 2.94,
+"closing_error_printed": -0.43,
+"sides_m": {
+"Bagshot Heath-Highclere": 43572.0,
+"Bagshot Heath-Nuffield": 32101.9,
+"Highclere-Nuffield": 36690.0
+},
+"page": "p. 597"
+},
+{
+"no": "1800 30",
+"vertices": [
+"White Horse Hill",
+"Highclere",
+"Nuffield"
+],
+"angles_printed": [
+"63 7 53.25",
+"63 18 16.75",
+"53 33 49.5"
+],
+"sum_minus_180_printed": -0.5,
+"spherical_excess_printed": 2.74,
+"closing_error_printed": -3.24,
+"sides_m": {
+"White Horse Hill-Highclere": 33090.0,
+"White Horse Hill-Nuffield": 36746.0,
+"Highclere-Nuffield": 36690.0
+},
+"page": "p. 598"
+},
+{
+"no": "1800 31",
+"vertices": [
+"Beacon Hill",
+"Highclere",
+"Inkpin Hill"
+],
+"angles_printed": [
+"17 42 38.5",
+"56 0 29.75",
+"106 16 53.25"
+],
+"sum_minus_180_printed": 1.5,
+"spherical_excess_printed": 0.5,
+"closing_error_printed": 1.0,
+"sides_m": {
+"Beacon Hill-Highclere": 30082.4,
+"Beacon Hill-Inkpin Hill": 25983.9,
+"Highclere-Inkpin Hill": 9533.7
+},
+"page": "p. 598"
+},
+{
+"no": "1800 32",
+"vertices": [
+"Highclere",
+"Inkpin Hill",
+"White Horse Hill"
+],
+"angles_printed": [
+"34 27 50.75",
+"133 27 57.5",
+"12 4 11.5"
+],
+"sum_minus_180_printed": -0.25,
+"spherical_excess_printed": 0.49,
+"closing_error_printed": -1.24,
+"sides_m": {
+"Highclere-Inkpin Hill": 9533.7,
+"Highclere-White Horse Hill": 33090.6,
+"Inkpin Hill-White Horse Hill": 25800.6
+},
+"page": "p. 598"
+},
+{
+"no": "1800 33",
+"vertices": [
+"White Horse Hill",
+"Nuffield",
+"Brill"
+],
+"angles_printed": [
+"38 48 13.25",
+"86 4 16.25",
+"55 7 33.5"
+],
+"sum_minus_180_printed": 3.0,
+"spherical_excess_printed": 2.6,
+"closing_error_printed": 0.4,
+"sides_m": {
+"White Horse Hill-Nuffield": 36746.1,
+"White Horse Hill-Brill": 44684.7,
+"Nuffield-Brill": 28067.6
+},
+"page": "p. 599"
+},
+{
+"no": "1800 34",
+"vertices": [
+"Brill",
+"White Horse Hill",
+"Stow on the Wold"
+],
+"angles_printed": [
+"50 14 44.5",
+"64 45 43.75",
+"64 59 32"
+],
+"sum_minus_180_printed": 0.25,
+"spherical_excess_printed": 3.88,
+"closing_error_printed": -3.63,
+"sides_m": {
+"Brill-White Horse Hill": 44684.2,
+"Brill-Stow on the Wold": 44600.2,
+"White Horse Hill-Stow on the Wold": 37906.7
+},
+"page": "p. 599"
+},
+{
+"no": "1800 35",
+"vertices": [
+"Brill",
+"Stow on the Wold",
+"Epwell"
+],
+"angles_printed": [
+"32 34 43",
+"60 56 6.25",
+"86 29 13.5"
+],
+"sum_minus_180_printed": 2.75,
+"spherical_excess_printed": 2.37,
+"closing_error_printed": 0.38,
+"sides_m": {
+"Brill-Stow on the Wold": 44600.3,
+"Brill-Epwell": 39057.1,
+"Stow on the Wold-Epwell": 24060.4
+},
+"page": "p. 599"
+},
+{
+"no": "1800 36",
+"vertices": [
+"Epwell",
+"Stow on the Wold",
+"Broadway Beacon"
+],
+"angles_printed": [
+"38 10 44",
+"72 38 49.5",
+"69 10 31.75"
+],
+"sum_minus_180_printed": 5.25,
+"spherical_excess_printed": 0.92,
+"closing_error_printed": 4.33,
+"sides_m": {
+"Epwell-Stow on the Wold": 24060.4,
+"Epwell-Broadway Beacon": 24570.4,
+"Stow on the Wold-Broadway Beacon": 15911.5
+},
+"page": "p. 599"
+},
+{
+"no": "1800 37",
+"vertices": [
+"Broadway Beacon",
+"Epwell",
+"Corley"
+],
+"angles_printed": [
+"56 32 45",
+"95 34 25.25",
+"27 52 49.75"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 1.58,
+"closing_error_printed": -1.58,
+"sides_m": {
+"Broadway Beacon-Epwell": 24570.3,
+"Broadway Beacon-Corley": 52293.9,
+"Epwell-Corley": 43837.5
+},
+"page": "p. 600"
+},
+{
+"no": "1800 38",
+"vertices": [
+"Brill",
+"Epwell",
+"Arbury Hill"
+],
+"angles_printed": [
+"34 23 58.5",
+"85 0 18.5",
+"60 35 45.5"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 2.46,
+"closing_error_printed": -0.04,
+"sides_m": {
+"Brill-Epwell": 39057.0,
+"Brill-Arbury Hill": 44662.2,
+"Epwell-Arbury Hill": 25328.5
+},
+"page": "p. 600"
+},
+{
+"no": "1800 39",
+"vertices": [
+"Arbury Hill",
+"Epwell",
+"Corley"
+],
+"angles_printed": [
+"89 57 4.5",
+"54 45 18.75",
+"35 17 36.75"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 2.29,
+"closing_error_printed": -2.29,
+"sides_m": {
+"Arbury Hill-Epwell": 25328.5,
+"Arbury Hill-Corley": 35802.8,
+"Epwell-Corley": 43838.6
+},
+"page": "p. 600"
+},
+{
+"no": "1800 40",
+"vertices": [
+"Bow Brickhill",
+"Arbury Hill",
+"Brill"
+],
+"angles_printed": [
+"68 22 56.75",
+"43 16 55.5",
+"68 20 7.75"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 3.43,
+"closing_error_printed": -3.43,
+"sides_m": {
+"Bow Brickhill-Arbury Hill": 44647.4,
+"Bow Brickhill-Brill": 32936.4,
+"Arbury Hill-Brill": 44661.9
+},
+"page": "p. 600"
+},
+{
+"no": "1800 41",
+"vertices": [
+"Nuffield",
+"White Horse Hill",
+"Shotover Hill"
+],
+"angles_printed": [
+"62 32 5.25",
+"35 34 23.25",
+"81 53 29.75"
+],
+"sum_minus_180_printed": -1.75,
+"spherical_excess_printed": 1.75,
+"closing_error_printed": -3.5,
+"sides_m": {
+"Nuffield-White Horse Hill": 36746.1,
+"Nuffield-Shotover Hill": 21592.7,
+"White Horse Hill-Shotover Hill": 32933.7
+},
+"page": "p. 601"
+},
+{
+"no": "1800 42",
+"vertices": [
+"Shotover Hill",
+"White Horse Hill",
+"Scutchamfly Barrow"
+],
+"angles_printed": [
+"26 8 8",
+"42 4 2",
+"111 47 50"
+],
+"sum_minus_180_printed": 0.0,
+"spherical_excess_printed": 0.86,
+"closing_error_printed": -0.86,
+"sides_m": {
+"Shotover Hill-White Horse Hill": 32934.1,
+"Shotover Hill-Scutchamfly Barrow": 23765.0,
+"White Horse Hill-Scutchamfly Barrow": 15624.4
+},
+"page": "p. 601"
+},
+{
+"no": "1800 43",
+"vertices": [
+"Shotover Hill",
+"Scutchamfly Barrow",
+"Wendover"
+],
+"angles_printed": [
+"117 30 56",
+"34 26 52",
+"28 2 12.75"
+],
+"sum_minus_180_printed": 0.75,
+"spherical_excess_printed": 1.52,
+"closing_error_printed": -0.77,
+"sides_m": {
+"Shotover Hill-Scutchamfly Barrow": 23764.7,
+"Shotover Hill-Wendover": 28598.9,
+"Scutchamfly Barrow-Wendover": 44840.2
+},
+"page": "p. 601"
+},
+{
+"no": "1800 44",
+"vertices": [
+"Wendover",
+"Shotover Hill",
+"Brill"
+],
+"angles_printed": [
+"23 23 57.5",
+"48 30 39.75",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": 1.21,
+"closing_error_printed": null,
+"sides_m": {
+"Wendover-Shotover Hill": 28599.0,
+"Wendover-Brill": 22537.0,
+"Shotover Hill-Brill": 11948.2
+},
+"page": "p. 602"
+},
+{
+"no": "1800 45",
+"vertices": [
+"Wendover",
+"Brill",
+"Bow Brickhill"
+],
+"angles_printed": [
+"80 11 9.25",
+"57 25 1.5",
+"42 23 50.75"
+],
+"sum_minus_180_printed": 1.5,
+"spherical_excess_printed": 1.58,
+"closing_error_printed": -0.07,
+"sides_m": {
+"Wendover-Brill": 22536.9,
+"Wendover-Bow Brickhill": 28163.7,
+"Brill-Bow Brickhill": 32935.2
+},
+"page": "p. 602"
+},
+{
+"no": "1800 46",
+"vertices": [
+"Kinsworth",
+"Bow Brickhill",
+"Brill"
+],
+"angles_printed": [
+"62 55 38.75",
+"88 42 0",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Kinsworth-Bow Brickhill": 17577.2,
+"Kinsworth-Brill": 36979.2,
+"Bow Brickhill-Brill": 32935.9
+},
+"page": "p. 602"
+},
+{
+"no": "1800 47",
+"vertices": [
+"Wendover",
+"Quainton",
+"Brill"
+],
+"angles_printed": [
+"33 26 48",
+"94 58 37",
+"51 34 33"
+],
+"sum_minus_180_printed": -2.0,
+"spherical_excess_printed": 0.55,
+"closing_error_printed": -2.55,
+"sides_m": {
+"Wendover-Quainton": 17723.2,
+"Wendover-Brill": 22537.1,
+"Quainton-Brill": 12468.7
+},
+"page": "p. 602"
+},
+{
+"no": "1800 48",
+"vertices": [
+"Bow Brickhill",
+"Wendover",
+"Quainton"
+],
+"angles_printed": [
+"38 51 40.75",
+"46 44 29.5",
+"94 23 50.25"
+],
+"sum_minus_180_printed": 0.5,
+"spherical_excess_printed": 0.83,
+"closing_error_printed": 0.42,
+"sides_m": {
+"Bow Brickhill-Wendover": 28163.8,
+"Bow Brickhill-Quainton": 20571.4,
+"Wendover-Quainton": 17723.2
+},
+"page": "p. 603"
+},
+{
+"no": "1800 49",
+"vertices": [
+"Bow Brickhill",
+"Kinsworth",
+"Quainton"
+],
+"angles_printed": [
+"85 9 52.75",
+"52 17 56.75",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Bow Brickhill-Kinsworth": 17577.1,
+"Bow Brickhill-Quainton": 20571.2,
+"Kinsworth-Quainton": 25907.0
+},
+"page": "p. 603"
+},
+{
+"no": "1800 50",
+"vertices": [
+"Bow Brickhill",
+"Kinsworth",
+"Lillyhoe"
+],
+"angles_printed": [
+"42 10 36.75",
+"82 50 30.5",
+"54 58 53"
+],
+"sum_minus_180_printed": 0.25,
+"spherical_excess_printed": 1.26,
+"closing_error_printed": -1.5,
+"sides_m": {
+"Bow Brickhill-Kinsworth": 17577.3,
+"Bow Brickhill-Lillyhoe": 21295.5,
+"Kinsworth-Lillyhoe": 14410.5
+},
+"page": "p. 603"
+},
+{
+"no": "1800 51",
+"vertices": [
+"Kinsworth",
+"Bow Brickhill",
+"Lidlington"
+],
+"angles_printed": [
+"31 4 5",
+"80 39 37.25",
+"68 16 22.25"
+],
+"sum_minus_180_printed": 4.5,
+"spherical_excess_printed": 0.42,
+"closing_error_printed": 4.92,
+"sides_m": {
+"Kinsworth-Bow Brickhill": 17577.2,
+"Kinsworth-Lidlington": 18670.6,
+"Bow Brickhill-Lidlington": 9764.4
+},
+"page": "p. 604"
+},
+{
+"no": "1800 52",
+"vertices": [
+"Lillyhoe",
+"Kinsworth",
+"Lidlington"
+],
+"angles_printed": [
+"78 58 26",
+"51 46 22",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Lillyhoe-Kinsworth": 14411.0,
+"Lillyhoe-Lidlington": 14942.8,
+"Kinsworth-Lidlington": 18670.6
+},
+"page": "p. 604"
+},
+{
+"no": "1800 53",
+"vertices": [
+"Bow Brickhill",
+"Lillyhoe",
+"Lidlington"
+],
+"angles_printed": [
+"38 28 56",
+"23 59 31",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Bow Brickhill-Lillyhoe": 21296.1,
+"Bow Brickhill-Lidlington": 9764.5,
+"Lillyhoe-Lidlington": 14943.5
+},
+"page": "p. 604"
+},
+{
+"no": "1800 54",
+"vertices": [
+"Lillyhoe",
+"Bow Brickhill",
+"Trusler Hill"
+],
+"angles_printed": [
+"5 52 11.5",
+"14 54 42.75",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Lillyhoe-Bow Brickhill": 21295.9,
+"Lillyhoe-Trusler Hill": 15445.3,
+"Bow Brickhill-Trusler Hill": 6138.3
+},
+"page": "p. 604"
+},
+{
+"no": "1800 54 b",
+"vertices": [
+"Crouch Hill",
+"Epwell",
+"Brill"
+],
+"angles_printed": [
+"145 23 26.25",
+"27 3 10",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Crouch Hill-Epwell": 9043.0,
+"Crouch Hill-Brill": 31275.1,
+"Epwell-Brill": 39057.1
+},
+"page": "p. 605"
+},
+{
+"no": "1800 55",
+"vertices": [
+"Shotover Hill",
+"White Horse Hill",
+"Whiteham Hill"
+],
+"angles_printed": [
+"48 5 32.75",
+"16 59 53.75",
+"114 54 34.75"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Shotover Hill-White Horse Hill": 32933.9,
+"Shotover Hill-Whiteham Hill": 10615.4,
+"White Horse Hill-Whiteham Hill": 27024.1
+},
+"page": "p. 605"
+},
+{
+"no": "1800 56",
+"vertices": [
+"Whiteham Hill",
+"Shotover Hill",
+"Cumner Hill"
+],
+"angles_printed": [
+"55 52 35",
+"24 37 36",
+"99 29 48.5"
+],
+"sum_minus_180_printed": -0.5,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Whiteham Hill-Shotover Hill": 10615.3,
+"Whiteham Hill-Cumner Hill": 4484.9,
+"Shotover Hill-Cumner Hill": 8909.8
+},
+"page": "p. 605"
+},
+{
+"no": "1800 57",
+"vertices": [
+"Shotover Hill",
+"Cumner Hill",
+"Oxford Observatory"
+],
+"angles_printed": [
+"23 11 5",
+"29 23 33",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Shotover Hill-Cumner Hill": 8910.2,
+"Shotover Hill-Oxford Observatory": 5506.4,
+"Cumner Hill-Oxford Observatory": 4417.1
+},
+"page": "p. 606"
+},
+{
+"no": "1800 58",
+"vertices": [
+"Whiteham Hill",
+"White Horse Hill",
+"Blenheim Observatory"
+],
+"angles_printed": [
+"131 25 36.5",
+"10 30 43.5",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Whiteham Hill-White Horse Hill": 27023.9,
+"Whiteham Hill-Blenheim Observatory": 7997.3,
+"White Horse Hill-Blenheim Observatory": 32867.0
+},
+"page": "p. 606"
+},
+{
+"no": "1800 59",
+"vertices": [
+"St. Ann's Hill",
+"Bagshot Heath",
+"Pen Church Tower"
+],
+"angles_printed": [
+"80 43 48",
+"70 30 37",
+"not observed .."
+],
+"sum_minus_180_printed": null,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"St. Ann's Hill-Bagshot Heath": 14312.0,
+"St. Ann's Hill-Pen Church Tower": 28041.8,
+"Bagshot Heath-Pen Church Tower": 29357.7
+},
+"page": "p. 607"
+},
+{
+"no": "1803 XII",
+"vertices": [
+"Beacon Hill (Clifton)",
+"Base north end",
+"Base south end"
+],
+"angles_printed": [
+"20 47 19.75",
+"60 17 16.5",
+"98 55 27.5"
+],
+"sum_minus_180_printed": 3.75,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Beacon Hill (Clifton)-Base north end": 22348.6,
+"Beacon Hill (Clifton)-Base south end": 19648.1,
+"Base north end-Base south end": 8029.1
+},
+"page": "p. 431"
+},
+{
+"no": "1803 XIII",
+"vertices": [
+"Beacon Hill (Clifton)",
+"Base north end",
+"Gringley"
+],
+"angles_printed": [
+"34 44 42.25",
+"74 46 56.5",
+"70 28 22.25"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Beacon Hill (Clifton)-Base north end": 22348.4,
+"Beacon Hill (Clifton)-Gringley": 22880.8,
+"Base north end-Gringley": 13514.2
+},
+"page": "p. 431"
+},
+{
+"no": "1803 XIV",
+"vertices": [
+"Beacon Hill (Clifton)",
+"Gringley",
+"Base south end"
+],
+"angles_printed": [
+"13 57 24",
+"51 11 6.5",
+"114 51 32.5"
+],
+"sum_minus_180_printed": 3.0,
+"spherical_excess_printed": null,
+"closing_error_printed": null,
+"sides_m": {
+"Beacon Hill (Clifton)-Gringley": 22880.8,
+"Beacon Hill (Clifton)-Base south end": 19648.6,
+"Gringley-Base south end": 6082.0
+},
+"page": "p. 432"
+},
+{
+"no": "1803 XV",
+"vertices": [
+"Heathersedge",
+"Beacon Hill (Clifton)",
+"Gringley"
+],
+"angles_printed": [
+"18 40 38.5",
+"138 9 16",
+"23 10 6"
+],
+"sum_minus_180_printed": 0.5,
+"spherical_excess_printed": 1.08,
+"closing_error_printed": -0.58,
+"sides_m": {
+"Heathersedge-Beacon Hill (Clifton)": 28110.8,
+"Heathersedge-Gringley": 47666.2,
+"Beacon Hill (Clifton)-Gringley": 22881.0
+},
+"page": "p. 432"
+},
+{
+"no": "1803 XVI",
+"vertices": [
+"Sutton Ashfield",
+"Heathersedge",
+"Gringley"
+],
+"angles_printed": [
+"78 47 2",
+"54 52 37.5",
+"46 20 24"
+],
+"sum_minus_180_printed": 3.5,
+"spherical_excess_printed": 2.45,
+"closing_error_printed": 1.1,
+"sides_m": {
+"Sutton Ashfield-Heathersedge": 35155.4,
+"Sutton Ashfield-Gringley": 39746.1,
+"Heathersedge-Gringley": 47666.2
+},
+"page": "p. 432"
+},
+{
+"no": "1803 XVII",
+"vertices": [
+"Orpit",
+"Heathersedge",
+"Sutton Ashfield"
+],
+"angles_printed": [
+"80 28 57.25",
+"39 8 38.5",
+"60 22 25.5"
+],
+"sum_minus_180_printed": 1.25,
+"spherical_excess_printed": 2.03,
+"closing_error_printed": -0.78,
+"sides_m": {
+"Orpit-Heathersedge": 30986.0,
+"Orpit-Sutton Ashfield": 22502.4,
+"Heathersedge-Sutton Ashfield": 35155.5
+},
+"page": "p. 432"
+},
+{
+"no": "1803 XVIII",
+"vertices": [
+"Hollan Hill",
+"Sutton Ashfield",
+"Orpit"
+],
+"angles_printed": [
+"44 43 32",
+"113 49 9",
+"21 27 20.5"
+],
+"sum_minus_180_printed": 1.5,
+"spherical_excess_printed": 0.73,
+"closing_error_printed": 0.77,
+"sides_m": {
+"Hollan Hill-Sutton Ashfield": 11696.6,
+"Hollan Hill-Orpit": 29253.6,
+"Sutton Ashfield-Orpit": 22502.7
+},
+"page": "p. 433"
+},
+{
+"no": "1803 XIX",
+"vertices": [
+"Bardon Hill",
+"Hollan Hill",
+"Orpit"
+],
+"angles_printed": [
+"42 58 59.5",
+"74 52 38",
+"62 8 25"
+],
+"sum_minus_180_printed": 2.5,
+"spherical_excess_printed": 2.75,
+"closing_error_printed": -0.2,
+"sides_m": {
+"Bardon Hill-Hollan Hill": 37933.7,
+"Bardon Hill-Orpit": 41421.0,
+"Hollan Hill-Orpit": 29253.1
+},
+"page": "p. 433"
+},
+{
+"no": "1803 XX",
+"vertices": [
+"Castle Ring",
+"Bardon Hill",
+"Orpit"
+],
+"angles_printed": [
+"55 32 44",
+"68 24 4.75",
+"56 3 14.75"
+],
+"sum_minus_180_printed": 3.5,
+"spherical_excess_printed": 2.85,
+"closing_error_printed": 0.65,
+"sides_m": {
+"Castle Ring-Bardon Hill": 41671.6,
+"Castle Ring-Orpit": 46706.0,
+"Bardon Hill-Orpit": 41421.0
+},
+"page": "p. 433"
+},
+{
+"no": "1803 XXI",
+"vertices": [
+"Corley",
+"Castle Ring",
+"Bardon Hill"
+],
+"angles_printed": [
+"72 32 46.5",
+"47 54 42.25",
+"59 32 32.25"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": 2.93,
+"closing_error_printed": -1.93,
+"sides_m": {
+"Corley-Castle Ring": 37654.9,
+"Corley-Bardon Hill": 32417.7,
+"Castle Ring-Bardon Hill": 41671.8
+},
+"page": "p. 433"
+},
+{
+"no": "1803 XXII",
+"vertices": [
+"Arbury Hill",
+"Corley",
+"Bardon Hill"
+],
+"angles_printed": [
+"34 14 33.5",
+"107 20 14.25",
+"38 25 13.25"
+],
+"sum_minus_180_printed": 1.0,
+"spherical_excess_printed": 3.37,
+"closing_error_printed": -2.37,
+"sides_m": {
+"Arbury Hill-Corley": 35801.0,
+"Arbury Hill-Bardon Hill": 54993.7,
+"Corley-Bardon Hill": 32417.6
+},
+"page": "p. 433"
+}
+]
+},
+"bases": []
+}

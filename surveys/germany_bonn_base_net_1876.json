@@ -1,0 +1,1290 @@
+{
+"id": "germany_bonn_base_net_1876",
+"title": "Germany, Bonn base net",
+"years": "1847",
+"region": "Germany, Bonn, 50.5 to 50.8 N",
+"summary": "The Bonn base was measured in 1847 and joined by a net of small triangles to the main side Siegburg to Michelsberg. For each triangle the book prints the three observed angles, their sum, and 180° plus the spherical excess.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle.",
+"refs": [
+"Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Bergheim",
+"Bonn base, north end A",
+"Bonn base, middle pillar B"
+],
+"ang": [
+"21 15 1.625",
+"69 7 32.940",
+"89 37 25.635"
+],
+"raw": 0.2,
+"obs": 0.2,
+"se": 0.007,
+"area": 1368521.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 51",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p51.webp",
+"box": [
+[
+0.02,
+0.4336,
+0.98,
+0.576
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"21 15 1.625",
+"69 7 32.940",
+"89 37 25.635"
+]
+},
+{
+"id": "II",
+"v": [
+"Bergheim",
+"Bonn base, middle pillar B",
+"Bonn base, south end C"
+],
+"ang": [
+"22 35 37.439",
+"89 45 44.196",
+"67 38 35.719"
+],
+"raw": -2.646,
+"obs": -2.646,
+"se": 0.007,
+"area": 1465655.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 51",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p51.webp",
+"box": [
+[
+0.02,
+0.6256,
+0.98,
+0.7696
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"22 35 37.439",
+"89 45 44.196",
+"67 38 35.719"
+]
+},
+{
+"id": "III",
+"v": [
+"Bergheim",
+"Bonn base, north end A",
+"Bonn base, south end C"
+],
+"ang": [
+"43 50 39.064",
+"68 48 29.402",
+"67 20 48.043"
+],
+"raw": -3.491,
+"obs": -3.491,
+"se": 0.014,
+"area": 2828086.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 51",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p51.webp",
+"box": [
+[
+0.02,
+0.816,
+0.98,
+0.9584
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"43 50 39.064",
+"68 48 29.402",
+"67 20 48.043"
+]
+},
+{
+"id": "V",
+"v": [
+"Dransdorf",
+"Bonn base, middle pillar B",
+"Bonn base, north end A"
+],
+"ang": [
+"17 51 4.418",
+"92 26 56.433",
+"69 42 0.584"
+],
+"raw": 1.435,
+"obs": 1.435,
+"se": 0.008,
+"area": 1622703.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 52",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p52.webp",
+"box": [
+[
+0.02,
+0.4432,
+0.98,
+0.5824
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The page prints B next to 69° 42′ 0.584″ and A next to 92° 26′ 56.433″. The two letters are exchanged: p. 53 of the same book gives 69° 42′ 0.584″ as the angle at A.",
+"printed": [
+"17 51 4.418",
+"92 26 56.433",
+"69 42 0.584"
+]
+},
+{
+"id": "VI",
+"v": [
+"Dransdorf",
+"Bonn base, middle pillar B",
+"Bonn base, south end C"
+],
+"ang": [
+"19 29 7.411",
+"88 9 53.736",
+"72 20 59.089"
+],
+"raw": 0.236,
+"obs": 0.236,
+"se": 0.009,
+"area": 1738552.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 52",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p52.webp",
+"box": [
+[
+0.02,
+0.6368,
+0.98,
+0.7792
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"19 29 7.411",
+"88 9 53.736",
+"72 20 59.089"
+]
+},
+{
+"id": "VII",
+"v": [
+"Bergheim",
+"Bonn base, south end C",
+"Dransdorf"
+],
+"ang": [
+"21 28 9.724",
+"139 59 34.808",
+"18 32 15.455"
+],
+"raw": -0.013,
+"obs": -0.013,
+"se": 0.015,
+"area": 3052785.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 52",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p52.webp",
+"box": [
+[
+0.02,
+0.8288,
+0.98,
+0.9696
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"21 28 9.724",
+"139 59 34.808",
+"18 32 15.455"
+]
+},
+{
+"id": "X",
+"v": [
+"Dransdorf",
+"Bonn base, south end C",
+"Finkenberg"
+],
+"ang": [
+"31 58 59.883",
+"126 24 25.590",
+"21 36 35.014"
+],
+"raw": 0.487,
+"obs": 0.487,
+"se": 0.032,
+"area": 6327851.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 54",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p54.webp",
+"box": [
+[
+0.02,
+0.0864,
+0.98,
+0.2432
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"31 58 59.883",
+"126 24 25.590",
+"21 36 35.014"
+]
+},
+{
+"id": "XI",
+"v": [
+"Bergheim",
+"Bonn base, south end C",
+"Finkenberg"
+],
+"ang": [
+"56 15 15.797",
+"93 35 59.602",
+"30 8 44.202"
+],
+"raw": -0.399,
+"obs": -0.399,
+"se": 0.035,
+"area": 6816120.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 54",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p54.webp",
+"box": [
+[
+0.02,
+0.352,
+0.98,
+0.5104
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"56 15 15.797",
+"93 35 59.602",
+"30 8 44.202"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Gielsdorf",
+"Dransdorf",
+"Bergheim"
+],
+"ang": [
+"2 43 6.974",
+"176 19 31.584",
+"0 57 19.897"
+],
+"raw": -1.545,
+"obs": -1.545,
+"se": 0.002,
+"area": 379987.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 55",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p55.webp",
+"box": [
+[
+0.02,
+0.5456,
+0.98,
+0.7056
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"2 43 6.974",
+"176 19 31.584",
+"0 57 19.897"
+]
+},
+{
+"id": "XV",
+"v": [
+"Gielsdorf",
+"Dransdorf",
+"Finkenberg"
+],
+"ang": [
+"37 2 38.590",
+"133 9 13.078",
+"9 48 10.270"
+],
+"raw": 1.938,
+"obs": 1.938,
+"se": 0.027,
+"area": 5382885.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 55",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p55.webp",
+"box": [
+[
+0.02,
+0.8112,
+0.98,
+0.9712
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"37 2 38.590",
+"133 9 13.078",
+"9 48 10.270"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Bergheim",
+"Siegburg",
+"Gielsdorf"
+],
+"ang": [
+"148 23 4.655",
+"14 56 31.822",
+"16 40 24.445"
+],
+"raw": 0.922,
+"obs": 0.922,
+"se": 0.091,
+"area": 17959655.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 56",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p56.webp",
+"box": [
+[
+0.02,
+0.5456,
+0.98,
+0.7056
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"148 23 4.655",
+"14 56 31.822",
+"16 40 24.445"
+]
+},
+{
+"id": "XVIII",
+"v": [
+"Gielsdorf",
+"Siegburg",
+"Finkenberg"
+],
+"ang": [
+"23 5 21.119",
+"23 28 5.660",
+"133 26 34.013"
+],
+"raw": 0.792,
+"obs": 0.792,
+"se": 0.139,
+"area": 27373836.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 56",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p56.webp",
+"box": [
+[
+0.02,
+0.8112,
+0.98,
+0.9712
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"23 5 21.119",
+"23 28 5.660",
+"133 26 34.013"
+]
+},
+{
+"id": "XX",
+"v": [
+"Gielsdorf",
+"Löwenburg",
+"Finkenberg"
+],
+"ang": [
+"29 1 51.487",
+"22 43 24.940",
+"128 14 43.329"
+],
+"raw": -0.244,
+"obs": -0.244,
+"se": 0.19,
+"area": 37774504.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 57",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p57.webp",
+"box": [
+[
+0.02,
+0.544,
+0.98,
+0.704
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"29 1 51.487",
+"22 43 24.940",
+"128 14 43.329"
+]
+},
+{
+"id": "XXI",
+"v": [
+"Siegburg",
+"Finkenberg",
+"Löwenburg"
+],
+"ang": [
+"46 49 26.322",
+"98 18 42.658",
+"34 51 51.213"
+],
+"raw": 0.193,
+"obs": 0.193,
+"se": 0.237,
+"area": 46866422.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 57",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p57.webp",
+"box": [
+[
+0.02,
+0.8,
+0.98,
+0.9568
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"46 49 26.322",
+"98 18 42.658",
+"34 51 51.213"
+]
+},
+{
+"id": "XXIII",
+"v": [
+"Finkenberg",
+"Meridianmarke",
+"Löwenburg"
+],
+"ang": [
+"97 59 2.550",
+"64 25 35.689",
+"17 35 22.712"
+],
+"raw": 0.951,
+"obs": 0.951,
+"se": 0.101,
+"area": 20047132.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 58",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p58.webp",
+"box": [
+[
+0.02,
+0.5504,
+0.98,
+0.7104
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"97 59 2.550",
+"64 25 35.689",
+"17 35 22.712"
+]
+},
+{
+"id": "XXIV",
+"v": [
+"Finkenberg",
+"Meridianmarke",
+"Bergheim"
+],
+"ang": [
+"91 49 10.265",
+"55 53 22.661",
+"32 17 27.886"
+],
+"raw": 0.812,
+"obs": 0.812,
+"se": 0.053,
+"area": 10505699.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 58",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p58.webp",
+"box": [
+[
+0.02,
+0.8128,
+0.98,
+0.9696
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"91 49 10.265",
+"55 53 22.661",
+"32 17 27.886"
+]
+},
+{
+"id": "XXVI",
+"v": [
+"Michelsberg",
+"Gielsdorf",
+"Löwenburg"
+],
+"ang": [
+"30 35 27.107",
+"98 44 58.674",
+"50 39 35.222"
+],
+"raw": 1.003,
+"obs": 1.003,
+"se": 1.204,
+"area": 237711155.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 59",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p59.webp",
+"box": [
+[
+0.02,
+0.5584,
+0.98,
+0.7168
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"30 35 27.107",
+"98 44 58.674",
+"50 39 35.222"
+]
+},
+{
+"id": "XXVII",
+"v": [
+"Michelsberg",
+"Siegburg",
+"Löwenburg"
+],
+"ang": [
+"19 51 30.272",
+"51 53 39.937",
+"108 14 51.375"
+],
+"raw": 1.584,
+"obs": 1.584,
+"se": 1.24,
+"area": 244736005.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 59",
+"apa": "Königlich Preussisches Geodätisches Institut (1876). Das Rheinische Dreiecksnetz, I. Heft: Die Bonner Basis. Berlin: P. Stankiewicz.",
+"img": "germany_bonn_base_net_1876/p59.webp",
+"box": [
+[
+0.02,
+0.8016,
+0.98,
+0.9584
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"19 51 30.272",
+"51 53 39.937",
+"108 14 51.375"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Bonn base, north end A",
+"lat": 50.764752,
+"lon": 7.055024
+},
+{
+"name": "Bonn base, middle pillar B",
+"lat": 50.758402,
+"lon": 7.065658
+},
+{
+"name": "Bonn base, south end C",
+"lat": 50.751678,
+"lon": 7.077157
+},
+{
+"name": "Dransdorf",
+"lat": 50.736952,
+"lon": 7.036457
+},
+{
+"name": "Bergheim",
+"lat": 50.775892,
+"lon": 7.091298
+},
+{
+"name": "Finkenberg",
+"lat": 50.734328,
+"lon": 7.138743
+},
+{
+"name": "Gielsdorf",
+"lat": 50.724065,
+"lon": 7.015852
+},
+{
+"name": "Meridianmarke",
+"lat": 50.714068,
+"lon": 7.097485
+},
+{
+"name": "Siegburg",
+"lat": 50.796985,
+"lon": 7.210582
+},
+{
+"name": "Löwenburg",
+"lat": 50.665241,
+"lon": 7.250025
+},
+{
+"name": "Michelsberg",
+"lat": 50.513899,
+"lon": 6.823868
+}
+],
+"triangles": [
+{
+"no": "I",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Bonn base, north end A",
+"Bonn base, middle pillar B"
+],
+"angles_printed": [
+"21 15 1.625",
+"69 7 32.940",
+"89 37 25.635"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.007",
+"sides_m": {
+"Bergheim-Bonn base, north end A": 2842.884,
+"Bergheim-Bonn base, middle pillar B": 2656.351,
+"Bonn base, north end A-Bonn base, middle pillar B": 1030.4
+},
+"page": "p. 51"
+},
+{
+"no": "II",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Bonn base, middle pillar B",
+"Bonn base, south end C"
+],
+"angles_printed": [
+"22 35 37.439",
+"89 45 44.196",
+"67 38 35.719"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.007",
+"sides_m": {
+"Bergheim-Bonn base, middle pillar B": 2656.351,
+"Bergheim-Bonn base, south end C": 2872.221,
+"Bonn base, middle pillar B-Bonn base, south end C": 1103.522
+},
+"page": "p. 51"
+},
+{
+"no": "III",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Bonn base, north end A",
+"Bonn base, south end C"
+],
+"angles_printed": [
+"43 50 39.064",
+"68 48 29.402",
+"67 20 48.043"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.014",
+"sides_m": {
+"Bergheim-Bonn base, north end A": 2842.884,
+"Bergheim-Bonn base, south end C": 2872.221,
+"Bonn base, north end A-Bonn base, south end C": 2133.891
+},
+"page": "p. 51"
+},
+{
+"no": "V",
+"section": "Bonn base net",
+"vertices": [
+"Dransdorf",
+"Bonn base, middle pillar B",
+"Bonn base, north end A"
+],
+"angles_printed": [
+"17 51 4.418",
+"92 26 56.433",
+"69 42 0.584"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.008",
+"sides_m": {
+"Dransdorf-Bonn base, middle pillar B": 3152.537,
+"Dransdorf-Bonn base, north end A": 3358.242,
+"Bonn base, middle pillar B-Bonn base, north end A": 1030.4
+},
+"page": "p. 52"
+},
+{
+"no": "VI",
+"section": "Bonn base net",
+"vertices": [
+"Dransdorf",
+"Bonn base, middle pillar B",
+"Bonn base, south end C"
+],
+"angles_printed": [
+"19 29 7.411",
+"88 9 53.736",
+"72 20 59.089"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.009",
+"sides_m": {
+"Dransdorf-Bonn base, middle pillar B": 3152.537,
+"Dransdorf-Bonn base, south end C": 3306.579,
+"Bonn base, middle pillar B-Bonn base, south end C": 1103.522
+},
+"page": "p. 52"
+},
+{
+"no": "VII",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Bonn base, south end C",
+"Dransdorf"
+],
+"angles_printed": [
+"21 28 9.724",
+"139 59 34.808",
+"18 32 15.455"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.015",
+"sides_m": {
+"Bergheim-Bonn base, south end C": 2872.221,
+"Bergheim-Dransdorf": 5807.945,
+"Bonn base, south end C-Dransdorf": 3306.579
+},
+"page": "p. 52"
+},
+{
+"no": "X",
+"section": "Bonn base net",
+"vertices": [
+"Dransdorf",
+"Bonn base, south end C",
+"Finkenberg"
+],
+"angles_printed": [
+"31 58 59.883",
+"126 24 25.590",
+"21 36 35.014"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.032",
+"sides_m": {
+"Dransdorf-Bonn base, south end C": 3306.579,
+"Dransdorf-Finkenberg": 7226.021,
+"Bonn base, south end C-Finkenberg": 4755.631
+},
+"page": "p. 54"
+},
+{
+"no": "XI",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Bonn base, south end C",
+"Finkenberg"
+],
+"angles_printed": [
+"56 15 15.797",
+"93 35 59.602",
+"30 8 44.202"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.035",
+"sides_m": {
+"Bergheim-Bonn base, south end C": 2872.221,
+"Bergheim-Finkenberg": 5707.977,
+"Bonn base, south end C-Finkenberg": 4755.631
+},
+"page": "p. 54"
+},
+{
+"no": "XIV",
+"section": "Bonn base net",
+"vertices": [
+"Gielsdorf",
+"Dransdorf",
+"Bergheim"
+],
+"angles_printed": [
+"2 43 6.974",
+"176 19 31.584",
+"0 57 19.897"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.002",
+"sides_m": {
+"Gielsdorf-Dransdorf": 2042.237,
+"Gielsdorf-Bergheim": 7847.021,
+"Dransdorf-Bergheim": 5807.945
+},
+"page": "p. 55"
+},
+{
+"no": "XV",
+"section": "Bonn base net",
+"vertices": [
+"Gielsdorf",
+"Dransdorf",
+"Finkenberg"
+],
+"angles_printed": [
+"37 2 38.590",
+"133 9 13.078",
+"9 48 10.270"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.027",
+"sides_m": {
+"Gielsdorf-Dransdorf": 2042.237,
+"Gielsdorf-Finkenberg": 8750.538,
+"Dransdorf-Finkenberg": 7226.021
+},
+"page": "p. 55"
+},
+{
+"no": "XVII",
+"section": "Bonn base net",
+"vertices": [
+"Bergheim",
+"Siegburg",
+"Gielsdorf"
+],
+"angles_printed": [
+"148 23 4.655",
+"14 56 31.822",
+"16 40 24.445"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.091",
+"sides_m": {
+"Bergheim-Siegburg": 8731.965,
+"Bergheim-Gielsdorf": 7847.021,
+"Siegburg-Gielsdorf": 15953.813
+},
+"page": "p. 56"
+},
+{
+"no": "XVIII",
+"section": "Bonn base net",
+"vertices": [
+"Gielsdorf",
+"Siegburg",
+"Finkenberg"
+],
+"angles_printed": [
+"23 5 21.119",
+"23 28 5.660",
+"133 26 34.013"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.139",
+"sides_m": {
+"Gielsdorf-Siegburg": 15953.813,
+"Gielsdorf-Finkenberg": 8750.538,
+"Siegburg-Finkenberg": 8617.021
+},
+"page": "p. 56"
+},
+{
+"no": "XX",
+"section": "Bonn base net",
+"vertices": [
+"Gielsdorf",
+"Löwenburg",
+"Finkenberg"
+],
+"angles_printed": [
+"29 1 51.487",
+"22 43 24.940",
+"128 14 43.329"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.19",
+"sides_m": {
+"Gielsdorf-Löwenburg": 17790.909,
+"Gielsdorf-Finkenberg": 8750.538,
+"Löwenburg-Finkenberg": 10993.111
+},
+"page": "p. 57"
+},
+{
+"no": "XXI",
+"section": "Bonn base net",
+"vertices": [
+"Siegburg",
+"Finkenberg",
+"Löwenburg"
+],
+"angles_printed": [
+"46 49 26.322",
+"98 18 42.658",
+"34 51 51.213"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.237",
+"sides_m": {
+"Siegburg-Finkenberg": 8617.021,
+"Siegburg-Löwenburg": 14916.086,
+"Finkenberg-Löwenburg": 10993.111
+},
+"page": "p. 57"
+},
+{
+"no": "XXIII",
+"section": "Bonn base net",
+"vertices": [
+"Finkenberg",
+"Meridianmarke",
+"Löwenburg"
+],
+"angles_printed": [
+"97 59 2.550",
+"64 25 35.689",
+"17 35 22.712"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.101",
+"sides_m": {
+"Finkenberg-Meridianmarke": 3682.917,
+"Finkenberg-Löwenburg": 10993.111,
+"Meridianmarke-Löwenburg": 12068.932
+},
+"page": "p. 58"
+},
+{
+"no": "XXIV",
+"section": "Bonn base net",
+"vertices": [
+"Finkenberg",
+"Meridianmarke",
+"Bergheim"
+],
+"angles_printed": [
+"91 49 10.265",
+"55 53 22.661",
+"32 17 27.886"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.053",
+"sides_m": {
+"Finkenberg-Meridianmarke": 3682.917,
+"Finkenberg-Bergheim": 5707.977,
+"Meridianmarke-Bergheim": 6890.563
+},
+"page": "p. 58"
+},
+{
+"no": "XXVI",
+"section": "Bonn base net",
+"vertices": [
+"Michelsberg",
+"Gielsdorf",
+"Löwenburg"
+],
+"angles_printed": [
+"30 35 27.107",
+"98 44 58.674",
+"50 39 35.222"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.204",
+"sides_m": {
+"Michelsberg-Gielsdorf": 27037.347,
+"Michelsberg-Löwenburg": 34552.486,
+"Gielsdorf-Löwenburg": 17790.909
+},
+"page": "p. 59"
+},
+{
+"no": "XXVII",
+"section": "Bonn base net",
+"vertices": [
+"Michelsberg",
+"Siegburg",
+"Löwenburg"
+],
+"angles_printed": [
+"19 51 30.272",
+"51 53 39.937",
+"108 14 51.375"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "1.24",
+"sides_m": {
+"Michelsberg-Siegburg": 41702.78,
+"Michelsberg-Löwenburg": 34552.486,
+"Siegburg-Löwenburg": 14916.086
+},
+"page": "p. 59"
+}
+]
+},
+"bases": [
+{
+"id": "bonn_base",
+"type": "base",
+"survey": "germany_bonn_base_net_1876",
+"name": "Bonn base",
+"country": "Germany",
+"ends": [
+{
+"name": "Bonn base, north end A",
+"lat": 50.764752,
+"lon": 7.055024
+},
+{
+"name": "Bonn base, south end C",
+"lat": 50.751678,
+"lon": 7.077157
+}
+],
+"length_printed": "1094.844025 toises",
+"length_m": 2133.8908,
+"apparatus": "Bessel base apparatus",
+"dates": "17 to 30 June 1847",
+"reductions": "",
+"pages": "p. 73"
+}
+]
+}

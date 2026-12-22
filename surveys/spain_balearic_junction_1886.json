@@ -1,0 +1,1536 @@
+{
+"id": "spain_balearic_junction_1886",
+"title": "Spain, junction of the Balearic Islands with the mainland",
+"years": "1867 to 1884 (published 1886)",
+"region": "Spain, from the east coast across the sea to Ibiza, Formentera, Mallorca, Cabrera and Menorca, 38.6 to 40.7 N",
+"summary": "Ten stations joined by 21 lines, each sighted from both ends. The longest line, Desierto to Torrellas, is 238 km over the sea. Electric lamps and sunlight mirrors were the targets. The page prints the three angles, their sum and the spherical excess of the 12 triangles chosen for the network adjustment.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Desierto",
+"Montsiá",
+"Columbretes"
+],
+"ang": [
+"74 19 21.468",
+"45 34 14.752",
+"60 06 34.476"
+],
+"raw": 10.696,
+"obs": 10.696,
+"se": 10.548,
+"area": 2079764493.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p48.webp",
+"box": [
+0.1,
+0.106,
+0.92,
+0.218
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Montsiá 0 00 00.000, Columbretes 74 19 21.468",
+"Desierto 0 00 00.000, Columbretes 45 34 14.752",
+"Desierto 0 00 00.000, Montsiá 60 06 34.476"
+],
+"more": [
+[
+"Desierto, p. 24",
+"spain_balearic_junction_1886/p24.webp",
+[
+[
+0.1,
+0.5685,
+0.88,
+0.5886
+],
+[
+0.1,
+0.6109,
+0.88,
+0.631
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Montsiá, p. 27",
+"spain_balearic_junction_1886/p27.webp",
+[
+[
+0.1,
+0.1623,
+0.88,
+0.1821
+],
+[
+0.1,
+0.2041,
+0.88,
+0.2239
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 27."
+],
+[
+"Columbretes, p. 29",
+"spain_balearic_junction_1886/p29.webp",
+[
+[
+0.1,
+0.7229,
+0.88,
+0.74
+],
+[
+0.1,
+0.7409,
+0.88,
+0.758
+]
+],
+"Marked: the measured directions from Columbretes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 29."
+]
+]
+},
+{
+"id": "II",
+"v": [
+"Mongó",
+"Desierto",
+"Columbretes"
+],
+"ang": [
+"24 42 21.714",
+"66 31 07.571",
+"88 46 49.783"
+],
+"raw": 19.068,
+"obs": 19.068,
+"se": 19.802,
+"area": 3902839589.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p48.webp",
+"box": [
+0.1,
+0.236,
+0.92,
+0.348
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Desierto 0 00 00.000, Columbretes 24 42 21.714",
+"Mongó 140 50 29.039, Columbretes 74 19 21.468",
+"Mongó 271 13 10.217, Desierto 0 00 00.000"
+],
+"more": [
+[
+"Mongó, p. 21",
+"spain_balearic_junction_1886/p21.webp",
+[
+[
+0.1,
+0.1984,
+0.88,
+0.218
+],
+[
+0.1,
+0.2398,
+0.88,
+0.2595
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Desierto, p. 24",
+"spain_balearic_junction_1886/p24.webp",
+[
+[
+0.1,
+0.6109,
+0.88,
+0.631
+],
+[
+0.1,
+0.6533,
+0.88,
+0.6734
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Columbretes, p. 29",
+"spain_balearic_junction_1886/p29.webp",
+[
+[
+0.1,
+0.7229,
+0.88,
+0.74
+],
+[
+0.1,
+0.7589,
+0.88,
+0.776
+]
+],
+"Marked: the measured directions from Columbretes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 29."
+]
+]
+},
+{
+"id": "III",
+"v": [
+"Mongó",
+"Desierto",
+"Montsiá"
+],
+"ang": [
+"12 57 11.607",
+"140 50 29.039",
+"26 12 38.074"
+],
+"raw": 18.72,
+"obs": 18.72,
+"se": 16.553,
+"area": 3259049784.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p48.webp",
+"box": [
+0.1,
+0.366,
+0.92,
+0.478
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Desierto 0 00 00.000, Montsiá 12 57 11.607",
+"Mongó 140 50 29.039, Montsiá 0 00 00.000",
+"Mongó 26 12 38.074, Desierto 0 00 00.000"
+],
+"more": [
+[
+"Mongó, p. 21",
+"spain_balearic_junction_1886/p21.webp",
+[
+[
+0.1,
+0.1984,
+0.88,
+0.218
+],
+[
+0.1,
+0.2191,
+0.88,
+0.2387
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Desierto, p. 24",
+"spain_balearic_junction_1886/p24.webp",
+[
+[
+0.1,
+0.5685,
+0.88,
+0.5886
+],
+[
+0.1,
+0.6533,
+0.88,
+0.6734
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Montsiá, p. 27",
+"spain_balearic_junction_1886/p27.webp",
+[
+[
+0.1,
+0.1623,
+0.88,
+0.1821
+],
+[
+0.1,
+0.1832,
+0.88,
+0.203
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 27."
+]
+]
+},
+{
+"id": "V",
+"v": [
+"Mongó",
+"Desierto",
+"Furnás"
+],
+"ang": [
+"80 00 30.403",
+"45 03 35.557",
+"54 56 38.868"
+],
+"raw": 44.828,
+"obs": 44.828,
+"se": 43.974,
+"area": 8649730850.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p48.webp",
+"box": [
+0.1,
+0.8,
+0.92,
+0.916
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Desierto 0 00 00.000, Furnás 80 00 30.403",
+"Mongó 140 50 29.039, Furnás 95 46 53.482",
+"Mongó 79 51 42.942, Desierto 134 48 21.810"
+],
+"more": [
+[
+"Mongó, p. 21",
+"spain_balearic_junction_1886/p21.webp",
+[
+[
+0.1,
+0.1984,
+0.88,
+0.218
+],
+[
+0.1,
+0.2605,
+0.88,
+0.2802
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Desierto, p. 24",
+"spain_balearic_junction_1886/p24.webp",
+[
+[
+0.1,
+0.6321,
+0.88,
+0.6522
+],
+[
+0.1,
+0.6533,
+0.88,
+0.6734
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5434,
+0.88,
+0.5601
+],
+[
+0.1,
+0.561,
+0.88,
+0.5777
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+]
+]
+},
+{
+"id": "VI",
+"v": [
+"Mongó",
+"Montsiá",
+"Furnás"
+],
+"ang": [
+"67 03 18.796",
+"36 04 59.681",
+"76 52 38.616"
+],
+"raw": 57.093,
+"obs": 57.093,
+"se": 58.799,
+"area": 11569316544.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p49.webp",
+"box": [
+0.1,
+0.094,
+0.92,
+0.206
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Montsiá 12 57 11.607, Furnás 80 00 30.403",
+"Mongó 26 12 38.074, Furnás 62 17 37.755",
+"Mongó 79 51 42.942, Montsiá 156 44 21.558"
+],
+"more": [
+[
+"Mongó, p. 21",
+"spain_balearic_junction_1886/p21.webp",
+[
+[
+0.1,
+0.2191,
+0.88,
+0.2387
+],
+[
+0.1,
+0.2605,
+0.88,
+0.2802
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Montsiá, p. 27",
+"spain_balearic_junction_1886/p27.webp",
+[
+[
+0.1,
+0.1832,
+0.88,
+0.203
+],
+[
+0.1,
+0.225,
+0.88,
+0.2448
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 27."
+],
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5434,
+0.88,
+0.5601
+],
+[
+0.1,
+0.5786,
+0.88,
+0.5953
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+]
+]
+},
+{
+"id": "VIII",
+"v": [
+"Montsiá",
+"Furnás",
+"Torrellas"
+],
+"ang": [
+"39 34 18.823",
+"77 54 00.716",
+"62 32 46.532"
+],
+"raw": 66.071,
+"obs": 66.071,
+"se": 66.258,
+"area": 13047385658.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p49.webp",
+"box": [
+0.1,
+0.538,
+0.92,
+0.648
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Furnás 62 17 37.755, Torrellas 101 51 56.578",
+"Montsiá 156 44 21.558, Torrellas 234 38 22.274",
+"Montsiá 156 28 23.197, Furnás 93 55 36.665"
+],
+"more": [
+[
+"Montsiá, p. 27",
+"spain_balearic_junction_1886/p27.webp",
+[
+[
+0.1,
+0.225,
+0.88,
+0.2448
+],
+[
+0.1,
+0.2459,
+0.88,
+0.2657
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 27."
+],
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5786,
+0.88,
+0.5953
+],
+[
+0.1,
+0.5962,
+0.88,
+0.6129
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+],
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1964,
+0.88,
+0.2165
+],
+[
+0.1,
+0.2386,
+0.88,
+0.2586
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+]
+]
+},
+{
+"id": "IX",
+"v": [
+"Desierto",
+"Furnás",
+"Torrellas"
+],
+"ang": [
+"34 56 44.311",
+"99 50 00.464",
+"45 14 15.492"
+],
+"raw": 60.267,
+"obs": 60.267,
+"se": 59.424,
+"area": 11700006738.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p49.webp",
+"box": [
+0.1,
+0.67,
+0.92,
+0.776
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Furnás 95 46 53.482, Torrellas 60 50 09.171",
+"Desierto 134 48 21.810, Torrellas 234 38 22.274",
+"Desierto 139 09 52.157, Furnás 93 55 36.665"
+],
+"more": [
+[
+"Desierto, p. 24",
+"spain_balearic_junction_1886/p24.webp",
+[
+[
+0.1,
+0.5897,
+0.88,
+0.6098
+],
+[
+0.1,
+0.6321,
+0.88,
+0.6522
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 24."
+],
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.561,
+0.88,
+0.5777
+],
+[
+0.1,
+0.5962,
+0.88,
+0.6129
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+],
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1964,
+0.88,
+0.2165
+],
+[
+0.1,
+0.2175,
+0.88,
+0.2376
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+]
+]
+},
+{
+"id": "XI",
+"v": [
+"Furnás",
+"Torrellas",
+"Cabrera"
+],
+"ang": [
+"32 28 00.698",
+"61 26 14.022",
+"86 06 07.865"
+],
+"raw": 22.585,
+"obs": 22.585,
+"se": 22.987,
+"area": 4524289638.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 50",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p50.webp",
+"box": [
+0.1,
+0.283,
+0.92,
+0.398
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrellas 234 38 22.274, Cabrera 267 06 22.972",
+"Furnás 93 55 36.665, Cabrera 32 29 22.643",
+"Furnás 127 53 26.256, Torrellas 41 47 18.391"
+],
+"more": [
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5962,
+0.88,
+0.6129
+],
+[
+0.1,
+0.6314,
+0.88,
+0.6481
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+],
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1753,
+0.88,
+0.1954
+],
+[
+0.1,
+0.1964,
+0.88,
+0.2165
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"Cabrera, p. 44",
+"spain_balearic_junction_1886/p44.webp",
+[
+[
+0.1,
+0.1923,
+0.88,
+0.2157
+],
+[
+0.1,
+0.217,
+0.88,
+0.2404
+]
+],
+"Marked: the measured directions from Cabrera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "XII",
+"v": [
+"Torrellas",
+"San Salvador",
+"Cabrera"
+],
+"ang": [
+"32 29 22.643",
+"105 43 24.659",
+"41 47 18.391"
+],
+"raw": 5.693,
+"obs": 5.693,
+"se": 5.236,
+"area": 1030741923.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 50",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p50.webp",
+"box": [
+0.1,
+0.394,
+0.92,
+0.508
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"San Salvador 0 00 00.000, Cabrera 32 29 22.643",
+"Torrellas 105 43 24.659, Cabrera 0 00 00.000",
+"Torrellas 41 47 18.391, San Salvador 0 00 00.000"
+],
+"more": [
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1542,
+0.88,
+0.1743
+],
+[
+0.1,
+0.1753,
+0.88,
+0.1954
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"San Salvador, p. 42",
+"spain_balearic_junction_1886/p42.webp",
+[
+[
+0.1,
+0.1704,
+0.88,
+0.19
+],
+[
+0.1,
+0.2116,
+0.88,
+0.2312
+]
+],
+"Marked: the measured directions from San Salvador to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 42."
+],
+[
+"Cabrera, p. 44",
+"spain_balearic_junction_1886/p44.webp",
+[
+[
+0.1,
+0.1676,
+0.88,
+0.191
+],
+[
+0.1,
+0.1923,
+0.88,
+0.2157
+]
+],
+"Marked: the measured directions from Cabrera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 44."
+]
+]
+},
+{
+"id": "XIII",
+"v": [
+"Furnás",
+"Torrellas",
+"San Salvador"
+],
+"ang": [
+"19 55 12.806",
+"93 55 36.665",
+"66 09 31.334"
+],
+"raw": 20.805,
+"obs": 20.805,
+"se": 18.077,
+"area": 3558455730.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 50",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p50.webp",
+"box": [
+0.1,
+0.51,
+0.92,
+0.626
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrellas 234 38 22.274, San Salvador 254 33 35.080",
+"Furnás 93 55 36.665, San Salvador 0 00 00.000",
+"Furnás 39 33 53.325, Torrellas 105 43 24.659"
+],
+"more": [
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5962,
+0.88,
+0.6129
+],
+[
+0.1,
+0.6138,
+0.88,
+0.6305
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+],
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1542,
+0.88,
+0.1743
+],
+[
+0.1,
+0.1964,
+0.88,
+0.2165
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"San Salvador, p. 42",
+"spain_balearic_junction_1886/p42.webp",
+[
+[
+0.1,
+0.191,
+0.88,
+0.2106
+],
+[
+0.1,
+0.2116,
+0.88,
+0.2312
+]
+],
+"Marked: the measured directions from San Salvador to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 42."
+]
+]
+},
+{
+"id": "XV",
+"v": [
+"Mongó",
+"Furnás",
+"Mola"
+],
+"ang": [
+"20 02 50.557",
+"79 51 42.942",
+"80 05 39.493"
+],
+"raw": 12.992,
+"obs": 12.992,
+"se": 13.226,
+"area": 2601237604.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p51.webp",
+"box": [
+0.1,
+0.1,
+0.92,
+0.216
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"Furnás 80 00 30.403, Mola 100 03 20.960",
+"Mongó 79 51 42.942, Mola 0 00 00.000",
+"Mongó 80 05 39.493, Furnás 0 00 00.000"
+],
+"more": [
+[
+"Mongó, p. 21",
+"spain_balearic_junction_1886/p21.webp",
+[
+[
+0.1,
+0.2605,
+0.88,
+0.2802
+],
+[
+0.1,
+0.2812,
+0.88,
+0.3009
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 21."
+],
+[
+"Furnás, p. 33",
+"spain_balearic_junction_1886/p33.webp",
+[
+[
+0.1,
+0.5258,
+0.88,
+0.5425
+],
+[
+0.1,
+0.5434,
+0.88,
+0.5601
+]
+],
+"Marked: the measured directions from Furnás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 33."
+],
+[
+"Mola, p. 34",
+"spain_balearic_junction_1886/p34.webp",
+[
+[
+0.1,
+0.6055,
+0.88,
+0.631
+],
+[
+0.1,
+0.6324,
+0.88,
+0.658
+]
+],
+"Marked: the measured directions from Mola to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+]
+]
+},
+{
+"id": "XVI",
+"v": [
+"Torrellas",
+"San Salvador",
+"Toro"
+],
+"ang": [
+"59 29 41.941",
+"93 49 34.128",
+"26 40 57.709"
+],
+"raw": 13.778,
+"obs": 13.778,
+"se": 12.919,
+"area": 2543316613.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 51",
+"apa": "Instituto Geográfico y Estadístico. (1886). Memorias del Instituto Geográfico y Estadístico (Vol. 6). Madrid.",
+"img": "spain_balearic_junction_1886/p51.webp",
+"box": [
+0.1,
+0.234,
+0.92,
+0.348
+],
+"src": "D",
+"how": "The page prints the three angles, their sum and 180° + the spherical excess. Each angle is the difference of two measured directions, before the network adjustment. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"San Salvador 0 00 00.000, Toro 300 30 18.059",
+"Torrellas 105 43 24.659, Toro 199 32 58.787",
+"Torrellas 26 40 57.709, San Salvador 0 00 00.000"
+],
+"more": [
+[
+"Torrellas, p. 39",
+"spain_balearic_junction_1886/p39.webp",
+[
+[
+0.1,
+0.1542,
+0.88,
+0.1743
+],
+[
+0.1,
+0.2597,
+0.88,
+0.2797
+]
+],
+"Marked: the measured directions from Torrellas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 39."
+],
+[
+"San Salvador, p. 42",
+"spain_balearic_junction_1886/p42.webp",
+[
+[
+0.1,
+0.2116,
+0.88,
+0.2312
+],
+[
+0.1,
+0.2322,
+0.88,
+0.2518
+]
+],
+"Marked: the measured directions from San Salvador to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 42."
+],
+[
+"Toro, p. 46",
+"spain_balearic_junction_1886/p46.webp",
+[
+[
+0.1,
+0.1634,
+0.88,
+0.1851
+],
+[
+0.1,
+0.1863,
+0.88,
+0.208
+]
+],
+"Marked: the measured directions from Toro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 46."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Mongó",
+"lat": 38.80333,
+"lon": 0.13917
+},
+{
+"name": "Desierto",
+"lat": 40.08528,
+"lon": 0.04056
+},
+{
+"name": "Montsiá",
+"lat": 40.61361,
+"lon": 0.54
+},
+{
+"name": "Columbretes",
+"lat": 39.89944,
+"lon": 0.69639
+},
+{
+"name": "Furnás",
+"lat": 39.05083,
+"lon": 1.52417
+},
+{
+"name": "Mola",
+"lat": 38.66472,
+"lon": 1.54444
+},
+{
+"name": "Torrellas",
+"lat": 39.80667,
+"lon": 2.8025
+},
+{
+"name": "San Salvador",
+"lat": 39.45472,
+"lon": 3.19417
+},
+{
+"name": "Cabrera",
+"lat": 39.14306,
+"lon": 2.9275
+},
+{
+"name": "Toro",
+"lat": 39.98417,
+"lon": 4.12194
+}
+],
+"triangles": [
+{
+"no": "I",
+"vertices": [
+"Desierto",
+"Montsiá",
+"Columbretes"
+],
+"angles_printed": [
+"74 19 21.468",
+"45 34 14.752",
+"60 06 34.476"
+],
+"sum_minus_180_printed": 10.696,
+"spherical_excess_printed": "10.548",
+"corrections_printed": null,
+"sides_m": {
+"Desierto-Montsiá": 72395,
+"Montsiá-Columbretes": 80400,
+"Desierto-Columbretes": 59683
+},
+"page": 48
+},
+{
+"no": "II",
+"vertices": [
+"Mongó",
+"Desierto",
+"Columbretes"
+],
+"angles_printed": [
+"24 42 21.714",
+"66 31 07.571",
+"88 46 49.783"
+],
+"sum_minus_180_printed": 19.068,
+"spherical_excess_printed": "19.802",
+"corrections_printed": null,
+"sides_m": {
+"Mongó-Desierto": 142564,
+"Desierto-Columbretes": 59683,
+"Mongó-Columbretes": 130813
+},
+"page": 48
+},
+{
+"no": "III",
+"vertices": [
+"Mongó",
+"Desierto",
+"Montsiá"
+],
+"angles_printed": [
+"12 57 11.607",
+"140 50 29.039",
+"26 12 38.074"
+],
+"sum_minus_180_printed": 18.72,
+"spherical_excess_printed": "16.553",
+"corrections_printed": null,
+"sides_m": {
+"Mongó-Desierto": 142564,
+"Desierto-Montsiá": 72395,
+"Mongó-Montsiá": 203889
+},
+"page": 48
+},
+{
+"no": "V",
+"vertices": [
+"Mongó",
+"Desierto",
+"Furnás"
+],
+"angles_printed": [
+"80 00 30.403",
+"45 03 35.557",
+"54 56 38.868"
+],
+"sum_minus_180_printed": 44.828,
+"spherical_excess_printed": "43.974",
+"corrections_printed": null,
+"sides_m": {
+"Mongó-Desierto": 142564,
+"Desierto-Furnás": 171566,
+"Mongó-Furnás": 123187
+},
+"page": 48
+},
+{
+"no": "VI",
+"vertices": [
+"Mongó",
+"Montsiá",
+"Furnás"
+],
+"angles_printed": [
+"67 03 18.796",
+"36 04 59.681",
+"76 52 38.616"
+],
+"sum_minus_180_printed": 57.093,
+"spherical_excess_printed": "58.799",
+"corrections_printed": null,
+"sides_m": {
+"Mongó-Montsiá": 203889,
+"Montsiá-Furnás": 192863,
+"Mongó-Furnás": 123187
+},
+"page": 49
+},
+{
+"no": "VIII",
+"vertices": [
+"Montsiá",
+"Furnás",
+"Torrellas"
+],
+"angles_printed": [
+"39 34 18.823",
+"77 54 00.716",
+"62 32 46.532"
+],
+"sum_minus_180_printed": 66.071,
+"spherical_excess_printed": "66.258",
+"corrections_printed": null,
+"sides_m": {
+"Montsiá-Furnás": 192863,
+"Furnás-Torrellas": 138388,
+"Montsiá-Torrellas": 212397
+},
+"page": 49
+},
+{
+"no": "IX",
+"vertices": [
+"Desierto",
+"Furnás",
+"Torrellas"
+],
+"angles_printed": [
+"34 56 44.311",
+"99 50 00.464",
+"45 14 15.492"
+],
+"sum_minus_180_printed": 60.267,
+"spherical_excess_printed": "59.424",
+"corrections_printed": null,
+"sides_m": {
+"Desierto-Furnás": 171566,
+"Furnás-Torrellas": 138388,
+"Desierto-Torrellas": 238019
+},
+"page": 49
+},
+{
+"no": "XI",
+"vertices": [
+"Furnás",
+"Torrellas",
+"Cabrera"
+],
+"angles_printed": [
+"32 28 00.698",
+"61 26 14.022",
+"86 06 07.865"
+],
+"sum_minus_180_printed": 22.585,
+"spherical_excess_printed": "22.987",
+"corrections_printed": null,
+"sides_m": {
+"Furnás-Torrellas": 138388,
+"Torrellas-Cabrera": 74450,
+"Furnás-Cabrera": 121815
+},
+"page": 50
+},
+{
+"no": "XII",
+"vertices": [
+"Torrellas",
+"San Salvador",
+"Cabrera"
+],
+"angles_printed": [
+"32 29 22.643",
+"105 43 24.659",
+"41 47 18.391"
+],
+"sum_minus_180_printed": 5.693,
+"spherical_excess_printed": "5.236",
+"corrections_printed": null,
+"sides_m": {
+"Torrellas-San Salvador": 51546,
+"San Salvador-Cabrera": 41545,
+"Torrellas-Cabrera": 74450
+},
+"page": 50
+},
+{
+"no": "XIII",
+"vertices": [
+"Furnás",
+"Torrellas",
+"San Salvador"
+],
+"angles_printed": [
+"19 55 12.806",
+"93 55 36.665",
+"66 09 31.334"
+],
+"sum_minus_180_printed": 20.805,
+"spherical_excess_printed": "18.077",
+"corrections_printed": null,
+"sides_m": {
+"Furnás-Torrellas": 138388,
+"Torrellas-San Salvador": 51546,
+"Furnás-San Salvador": 150942
+},
+"page": 50
+},
+{
+"no": "XV",
+"vertices": [
+"Mongó",
+"Furnás",
+"Mola"
+],
+"angles_printed": [
+"20 02 50.557",
+"79 51 42.942",
+"80 05 39.493"
+],
+"sum_minus_180_printed": 12.992,
+"spherical_excess_printed": "13.226",
+"corrections_printed": null,
+"sides_m": {
+"Mongó-Furnás": 123187,
+"Furnás-Mola": 42895,
+"Mongó-Mola": 123138
+},
+"page": 51
+},
+{
+"no": "XVI",
+"vertices": [
+"Torrellas",
+"San Salvador",
+"Toro"
+],
+"angles_printed": [
+"59 29 41.941",
+"93 49 34.128",
+"26 40 57.709"
+],
+"sum_minus_180_printed": 13.778,
+"spherical_excess_printed": "12.919",
+"corrections_printed": null,
+"sides_m": {
+"Torrellas-San Salvador": 51546,
+"San Salvador-Toro": 98900,
+"Torrellas-Toro": 114537
+},
+"page": 51
+}
+]
+},
+"bases": []
+}

@@ -1,0 +1,5217 @@
+{
+"id": "spain_north_coast_1878",
+"title": "Spain, chain of the north coast",
+"years": "1862 to 1872 (published 1878)",
+"region": "Spain, from Galicia to the French border, 42.7 to 43.7 N",
+"summary": "The first-order chain along the north coast. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Llatias",
+"Valnera",
+"Ibio"
+],
+"ang": [
+"66 18 46.437",
+"52 16 44.240",
+"61 24 29.634"
+],
+"raw": 0.311,
+"obs": 0.311,
+"se": 3.219,
+"area": 633254987.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 173 (Llatias)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p173.webp",
+"box": [
+[
+0.12,
+0.3405,
+0.6194,
+0.3562
+],
+[
+0.12,
+0.3562,
+0.6194,
+0.3719
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valnera 61 7 41.890, Ibio 127 26 28.327",
+"Llatias 0 0 0.000, Ibio 307 43 15.760",
+"Llatias 0 0 0.000, Valnera 61 24 29.634"
+],
+"more": [
+[
+"Valnera, pp. 188-189",
+"spain_north_coast_1878/v1p188_189.webp",
+[
+[
+0.0401,
+0.1402,
+0.645,
+0.1559
+],
+[
+0.0401,
+0.2998,
+0.645,
+0.3154
+]
+],
+"Marked: the measured directions from Valnera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 188-189."
+],
+[
+"Ibio, p. 333",
+"spain_north_coast_1878/v2p333.webp",
+[
+[
+0.1984,
+0.3887,
+0.7643,
+0.4089
+],
+[
+0.1984,
+0.4071,
+0.7643,
+0.4273
+]
+],
+"Marked: the measured directions from Ibio to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 333."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Cerredo",
+"Valnera",
+"Solluve"
+],
+"ang": [
+"138 9 34.332",
+"20 44 19.388",
+"21 6 8.434"
+],
+"raw": 2.154,
+"obs": 2.154,
+"se": 3.005,
+"area": 591132676.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 176 (Cerredo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p176.webp",
+"box": [
+[
+0.12,
+0.7711,
+0.6856,
+0.7867
+],
+[
+0.12,
+0.8183,
+0.6856,
+0.8339
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valnera 138 9 34.332, Solluve 0 0 0.000",
+"Cerredo 64 54 17.176, Solluve 85 38 36.564",
+"Cerredo 177 59 30.107, Valnera 156 53 21.673"
+],
+"more": [
+[
+"Valnera, pp. 188-189",
+"spain_north_coast_1878/v1p188_189.webp",
+[
+[
+0.0401,
+0.1562,
+0.645,
+0.1718
+],
+[
+0.0401,
+0.1722,
+0.645,
+0.1878
+]
+],
+"Marked: the measured directions from Valnera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 188-189."
+],
+[
+"Solluve, p. 336",
+"spain_north_coast_1878/v2p336.webp",
+[
+[
+0.2825,
+0.245,
+0.9563,
+0.2651
+],
+[
+0.2825,
+0.2632,
+0.9563,
+0.2833
+]
+],
+"Marked: the measured directions from Solluve to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 336."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Cerredo",
+"Aro",
+"Solluve"
+],
+"ang": [
+"69 14 57.782",
+"56 20 11.781",
+"54 24 54.603"
+],
+"raw": 4.166,
+"obs": 4.166,
+"se": 4.048,
+"area": 796276279.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 176 (Cerredo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p176.webp",
+"box": [
+[
+0.12,
+0.7711,
+0.6856,
+0.7867
+],
+[
+0.12,
+0.8026,
+0.6856,
+0.8182
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aro 69 14 57.782, Solluve 0 0 0.000",
+"Cerredo 121 55 40.928, Solluve 178 15 52.709",
+"Cerredo 177 59 30.107, Aro 123 34 35.504"
+],
+"more": [
+[
+"Aro, p. 193",
+"spain_north_coast_1878/v1p193.webp",
+[
+[
+0.12,
+0.5558,
+0.6868,
+0.5713
+],
+[
+0.12,
+0.5718,
+0.6868,
+0.5874
+]
+],
+"Marked: the measured directions from Aro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 193."
+],
+[
+"Solluve, p. 336",
+"spain_north_coast_1878/v2p336.webp",
+[
+[
+0.2825,
+0.2268,
+0.9563,
+0.2469
+],
+[
+0.2825,
+0.2632,
+0.9563,
+0.2833
+]
+],
+"Marked: the measured directions from Solluve to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 336."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Cerredo",
+"Solluve",
+"Aitlluitz"
+],
+"ang": [
+"27 28 9.834",
+"114 19 7.306",
+"38 12 46.362"
+],
+"raw": 3.502,
+"obs": 3.502,
+"se": 3.009,
+"area": 591972458.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 176 (Cerredo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p176.webp",
+"box": [
+[
+0.12,
+0.7711,
+0.6856,
+0.7867
+],
+[
+0.12,
+0.7869,
+0.6856,
+0.8025
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Solluve 0 0 0.000, Aitlluitz 27 28 9.834",
+"Cerredo 177 59 30.107, Aitlluitz 63 40 22.801",
+"Cerredo 41 10 2.762, Solluve 79 22 49.124"
+],
+"more": [
+[
+"Solluve, p. 336",
+"spain_north_coast_1878/v2p336.webp",
+[
+[
+0.2825,
+0.2086,
+0.9563,
+0.2287
+],
+[
+0.2825,
+0.2632,
+0.9563,
+0.2833
+]
+],
+"Marked: the measured directions from Solluve to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 336."
+],
+[
+"Aitlluitz, p. 338",
+"spain_north_coast_1878/v2p338.webp",
+[
+[
+0.2787,
+0.8016,
+0.8376,
+0.8217
+],
+[
+0.2787,
+0.8199,
+0.8376,
+0.84
+]
+],
+"Marked: the measured directions from Aitlluitz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 338."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Valnera",
+"Amaya",
+"Valdecebollas"
+],
+"ang": [
+"35 19 19.881",
+"62 55 19.814",
+"81 45 22.483"
+],
+"raw": 2.178,
+"obs": 2.178,
+"se": 5.709,
+"area": 1123034497.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 188-189 (Valnera)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p188_189.webp",
+"box": [
+[
+0.0401,
+0.2519,
+0.645,
+0.2676
+],
+[
+0.0401,
+0.2679,
+0.645,
+0.2835
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Amaya 229 44 55.523, Valdecebollas 265 4 15.404",
+"Valnera 0 0 0.000, Valdecebollas 297 4 40.186",
+"Valnera 163 57 40.968, Amaya 245 43 3.451"
+],
+"more": [
+[
+"Amaya, pp. 208-209",
+"spain_north_coast_1878/v1p208_209.webp",
+[
+[
+0.04,
+0.1503,
+0.6435,
+0.1659
+],
+[
+0.04,
+0.3229,
+0.6435,
+0.3385
+]
+],
+"Marked: the measured directions from Amaya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 208-209."
+],
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.218,
+0.9087,
+0.2382
+],
+[
+0.1937,
+0.2364,
+0.9087,
+0.2566
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Valnera",
+"Contés",
+"Ibio"
+],
+"ang": [
+"20 1 1.708",
+"16 14 27.407",
+"143 44 32.980"
+],
+"raw": 2.095,
+"obs": 2.095,
+"se": 3.073,
+"area": 604512328.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 188-189 (Valnera)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p188_189.webp",
+"box": [
+[
+0.0401,
+0.2838,
+0.645,
+0.2995
+],
+[
+0.0401,
+0.2998,
+0.645,
+0.3154
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Contés 287 42 14.052, Ibio 307 43 15.760",
+"Valnera 16 14 27.407, Ibio 0 0 0.000",
+"Valnera 61 24 29.634, Contés 205 9 2.614"
+],
+"more": [
+[
+"Contés, p. 325",
+"spain_north_coast_1878/v2p325.webp",
+[
+[
+0.1827,
+0.4803,
+0.8947,
+0.5005
+],
+[
+0.1827,
+0.4986,
+0.8947,
+0.5188
+]
+],
+"Marked: the measured directions from Contés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 325."
+],
+[
+"Ibio, p. 333",
+"spain_north_coast_1878/v2p333.webp",
+[
+[
+0.1984,
+0.4071,
+0.7643,
+0.4273
+],
+[
+0.1984,
+0.4438,
+0.7643,
+0.464
+]
+],
+"Marked: the measured directions from Ibio to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 333."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Valnera",
+"Valdecebollas",
+"Ibio"
+],
+"ang": [
+"42 39 0.356",
+"43 36 50.567",
+"93 44 11.397"
+],
+"raw": 2.32,
+"obs": 2.32,
+"se": 4.162,
+"area": 818669192.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 188-189 (Valnera)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p188_189.webp",
+"box": [
+[
+0.0401,
+0.2679,
+0.645,
+0.2835
+],
+[
+0.0401,
+0.2998,
+0.645,
+0.3154
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdecebollas 265 4 15.404, Ibio 307 43 15.760",
+"Valnera 163 57 40.968, Ibio 120 20 50.401",
+"Valnera 61 24 29.634, Valdecebollas 155 8 41.031"
+],
+"more": [
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.1997,
+0.9087,
+0.2199
+],
+[
+0.1937,
+0.218,
+0.9087,
+0.2382
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+],
+[
+"Ibio, p. 333",
+"spain_north_coast_1878/v2p333.webp",
+[
+[
+0.1984,
+0.4071,
+0.7643,
+0.4273
+],
+[
+0.1984,
+0.4254,
+0.7643,
+0.4456
+]
+],
+"Marked: the measured directions from Ibio to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 333."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Aro",
+"Solluve",
+"Aitlluitz"
+],
+"ang": [
+"40 43 0.188",
+"59 54 12.703",
+"79 22 49.124"
+],
+"raw": 2.015,
+"obs": 2.015,
+"se": 3.209,
+"area": 631288307.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 193 (Aro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p193.webp",
+"box": [
+[
+0.12,
+0.5718,
+0.6868,
+0.5874
+],
+[
+0.12,
+0.5878,
+0.6868,
+0.6034
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Solluve 178 15 52.709, Aitlluitz 218 58 52.897",
+"Aro 123 34 35.504, Aitlluitz 63 40 22.801",
+"Aro 0 0 0.000, Solluve 79 22 49.124"
+],
+"more": [
+[
+"Solluve, p. 336",
+"spain_north_coast_1878/v2p336.webp",
+[
+[
+0.2825,
+0.2086,
+0.9563,
+0.2287
+],
+[
+0.2825,
+0.2268,
+0.9563,
+0.2469
+]
+],
+"Marked: the measured directions from Solluve to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 336."
+],
+[
+"Aitlluitz, p. 338",
+"spain_north_coast_1878/v2p338.webp",
+[
+[
+0.2787,
+0.7833,
+0.8376,
+0.8034
+],
+[
+0.2787,
+0.8199,
+0.8376,
+0.84
+]
+],
+"Marked: the measured directions from Aitlluitz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 338."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Amaya",
+"Contés",
+"Valdecebollas"
+],
+"ang": [
+"11 54 41.628",
+"11 40 42.190",
+"156 24 39.484"
+],
+"raw": 3.302,
+"obs": 3.302,
+"se": 1.528,
+"area": 300600795.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 208-209 (Amaya)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p208_209.webp",
+"box": [
+[
+0.04,
+0.3072,
+0.6435,
+0.3228
+],
+[
+0.04,
+0.3229,
+0.6435,
+0.3385
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Contés 285 9 58.558, Valdecebollas 297 4 40.186",
+"Amaya 63 27 17.368, Valdecebollas 51 46 35.178",
+"Amaya 245 43 3.451, Contés 42 7 42.935"
+],
+"more": [
+[
+"Contés, p. 325",
+"spain_north_coast_1878/v2p325.webp",
+[
+[
+0.1827,
+0.5169,
+0.8947,
+0.5371
+],
+[
+0.1827,
+0.5352,
+0.8947,
+0.5554
+]
+],
+"Marked: the measured directions from Contés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 325."
+],
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.1813,
+0.9087,
+0.2015
+],
+[
+0.1937,
+0.2364,
+0.9087,
+0.2566
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Amaya",
+"Espigüete",
+"Valdecebollas"
+],
+"ang": [
+"31 16 21.441",
+"34 26 48.086",
+"114 16 56.549"
+],
+"raw": 6.076,
+"obs": 6.076,
+"se": 3.135,
+"area": 616662605.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 208-209 (Amaya)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p208_209.webp",
+"box": [
+[
+0.04,
+0.2915,
+0.6435,
+0.3071
+],
+[
+0.04,
+0.3229,
+0.6435,
+0.3385
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espigüete 265 48 18.745, Valdecebollas 297 4 40.186",
+"Amaya 193 30 56.385, Valdecebollas 159 4 8.299",
+"Amaya 245 43 3.451, Espigüete 0 0 0.000"
+],
+"more": [
+[
+"Espigüete, p. 327",
+"spain_north_coast_1878/v2p327.webp",
+[
+[
+0.1595,
+0.7292,
+0.7253,
+0.7491
+],
+[
+0.1595,
+0.7473,
+0.7253,
+0.7672
+]
+],
+"Marked: the measured directions from Espigüete to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 327."
+],
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.1629,
+0.9087,
+0.1831
+],
+[
+0.1937,
+0.2364,
+0.9087,
+0.2566
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Peñas",
+"Gamonal",
+"Rabo"
+],
+"ang": [
+"26 30 10.966",
+"120 51 36.195",
+"32 38 13.716"
+],
+"raw": 0.877,
+"obs": 0.877,
+"se": 4.154,
+"area": 817125477.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Peñas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p10.webp",
+"box": [
+[
+0.032,
+0.5695,
+0.9572,
+0.5869
+],
+[
+0.032,
+0.5854,
+0.9572,
+0.6028
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gamonal 81 10 54.402, Rabo 107 41 5.368",
+"Peñas 120 51 36.195, Rabo 0 0 0.000",
+"Peñas 30 28 2.813, Gamonal 63 6 16.529"
+],
+"more": [
+[
+"Gamonal, p. 16",
+"spain_north_coast_1878/v1p16.webp",
+[
+[
+0.084,
+0.5549,
+0.853,
+0.5723
+],
+[
+0.084,
+0.5866,
+0.853,
+0.6041
+]
+],
+"Marked: the measured directions from Gamonal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 16."
+],
+[
+"Rabo, p. 311",
+"spain_north_coast_1878/v2p311.webp",
+[
+[
+0.1961,
+0.6546,
+0.9156,
+0.6748
+],
+[
+0.1961,
+0.673,
+0.9156,
+0.6932
+]
+],
+"Marked: the measured directions from Rabo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 311."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Peñas",
+"Gamonal",
+"Palancas"
+],
+"ang": [
+"60 24 23.748",
+"54 21 57.293",
+"65 13 40.393"
+],
+"raw": 1.434,
+"obs": 1.434,
+"se": 4.552,
+"area": 895513680.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Peñas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p10.webp",
+"box": [
+[
+0.032,
+0.5695,
+0.9572,
+0.5869
+],
+[
+0.032,
+0.6013,
+0.9572,
+0.6187
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gamonal 81 10 54.402, Palancas 141 35 18.150",
+"Peñas 120 51 36.195, Palancas 66 29 38.902",
+"Peñas 0 0 0.000, Gamonal 65 13 40.393"
+],
+"more": [
+[
+"Gamonal, p. 16",
+"spain_north_coast_1878/v1p16.webp",
+[
+[
+0.084,
+0.5707,
+0.853,
+0.5882
+],
+[
+0.084,
+0.5866,
+0.853,
+0.6041
+]
+],
+"Marked: the measured directions from Gamonal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 16."
+],
+[
+"Palancas, p. 315",
+"spain_north_coast_1878/v2p315.webp",
+[
+[
+0.2338,
+0.1661,
+0.7158,
+0.1862
+],
+[
+0.2338,
+0.1843,
+0.7158,
+0.2044
+]
+],
+"Marked: the measured directions from Palancas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 315."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Peñas",
+"Trigueiro",
+"Tazones"
+],
+"ang": [
+"37 29 59.111",
+"48 6 5.654",
+"94 23 57.007"
+],
+"raw": 1.772,
+"obs": 1.772,
+"se": 2.965,
+"area": 583200979.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Peñas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p10.webp",
+"box": [
+[
+0.032,
+0.5218,
+0.9572,
+0.5393
+],
+[
+0.032,
+0.5536,
+0.9572,
+0.571
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Trigueiro 37 29 59.111, Tazones 0 0 0.000",
+"Peñas 188 48 44.928, Tazones 236 54 50.582",
+"Peñas 171 7 44.170, Trigueiro 76 43 47.163"
+],
+"more": [
+[
+"Trigueiro, p. 19",
+"spain_north_coast_1878/v1p19.webp",
+[
+[
+0.1983,
+0.5811,
+0.9709,
+0.5985
+],
+[
+0.1983,
+0.597,
+0.9709,
+0.6144
+]
+],
+"Marked: the measured directions from Trigueiro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+],
+[
+"Tazones, p. 317",
+"spain_north_coast_1878/v2p317.webp",
+[
+[
+0.1817,
+0.8311,
+0.7397,
+0.8508
+],
+[
+0.1817,
+0.849,
+0.7397,
+0.8687
+]
+],
+"Marked: the measured directions from Tazones to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 317."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Peñas",
+"Tazones",
+"Mofrecho"
+],
+"ang": [
+"4 9 21.709",
+"171 7 44.170",
+"4 42 54.196"
+],
+"raw": 0.075,
+"obs": 0.075,
+"se": 0.495,
+"area": 97391149.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 10 (Peñas)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p10.webp",
+"box": [
+[
+0.032,
+0.5218,
+0.9572,
+0.5393
+],
+[
+0.032,
+0.5377,
+0.9572,
+0.5552
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tazones 0 0 0.000, Mofrecho 4 9 21.709",
+"Peñas 171 7 44.170, Mofrecho 0 0 0.000",
+"Peñas 157 24 59.733, Tazones 162 7 53.929"
+],
+"more": [
+[
+"Tazones, p. 317",
+"spain_north_coast_1878/v2p317.webp",
+[
+[
+0.1817,
+0.8131,
+0.7397,
+0.8329
+],
+[
+0.1817,
+0.849,
+0.7397,
+0.8687
+]
+],
+"Marked: the measured directions from Tazones to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 317."
+],
+[
+"Mofrecho, p. 321",
+"spain_north_coast_1878/v2p321.webp",
+[
+[
+0.1032,
+0.2595,
+0.8514,
+0.2794
+],
+[
+0.1032,
+0.2776,
+0.8514,
+0.2976
+]
+],
+"Marked: the measured directions from Mofrecho to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 321."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Gamonal",
+"Trigueiro",
+"Mofrecho"
+],
+"ang": [
+"6 54 35.373",
+"166 43 43.554",
+"6 21 40.838"
+],
+"raw": -0.235,
+"obs": -0.235,
+"se": 0.858,
+"area": 168783758.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Gamonal)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p16.webp",
+"box": [
+[
+0.084,
+0.6025,
+0.853,
+0.62
+],
+[
+0.084,
+0.6184,
+0.853,
+0.6359
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Trigueiro 192 54 6.777, Mofrecho 185 59 31.404",
+"Gamonal 124 32 7.902, Mofrecho 291 15 51.456",
+"Gamonal 119 34 19.850, Trigueiro 113 12 39.012"
+],
+"more": [
+[
+"Trigueiro, p. 19",
+"spain_north_coast_1878/v1p19.webp",
+[
+[
+0.1983,
+0.5653,
+0.9709,
+0.5827
+],
+[
+0.1983,
+0.6128,
+0.9709,
+0.6302
+]
+],
+"Marked: the measured directions from Trigueiro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 19."
+],
+[
+"Mofrecho, p. 321",
+"spain_north_coast_1878/v2p321.webp",
+[
+[
+0.1032,
+0.2233,
+0.8514,
+0.2432
+],
+[
+0.1032,
+0.2414,
+0.8514,
+0.2613
+]
+],
+"Marked: the measured directions from Mofrecho to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 321."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Gamonal",
+"Rabo",
+"Palancas"
+],
+"ang": [
+"66 29 38.902",
+"63 6 16.529",
+"50 24 6.819"
+],
+"raw": 2.25,
+"obs": 2.25,
+"se": 4.249,
+"area": 835807840.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 16 (Gamonal)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p16.webp",
+"box": [
+[
+0.084,
+0.5549,
+0.853,
+0.5723
+],
+[
+0.084,
+0.5707,
+0.853,
+0.5882
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rabo 0 0 0.000, Palancas 66 29 38.902",
+"Gamonal 63 6 16.529, Palancas 0 0 0.000",
+"Gamonal 65 13 40.393, Rabo 115 37 47.212"
+],
+"more": [
+[
+"Rabo, p. 311",
+"spain_north_coast_1878/v2p311.webp",
+[
+[
+0.1961,
+0.6363,
+0.9156,
+0.6565
+],
+[
+0.1961,
+0.673,
+0.9156,
+0.6932
+]
+],
+"Marked: the measured directions from Rabo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 311."
+],
+[
+"Palancas, p. 315",
+"spain_north_coast_1878/v2p315.webp",
+[
+[
+0.2338,
+0.1843,
+0.7158,
+0.2044
+],
+[
+0.2338,
+0.2026,
+0.7158,
+0.2227
+]
+],
+"Marked: the measured directions from Palancas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 315."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Trigueiro",
+"Mampodre",
+"Mofrecho"
+],
+"ang": [
+"68 44 8.544",
+"58 43 23.798",
+"52 32 29.118"
+],
+"raw": 1.46,
+"obs": 1.46,
+"se": 3.509,
+"area": 690226417.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19 (Trigueiro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p19.webp",
+"box": [
+[
+0.1983,
+0.5337,
+0.9709,
+0.5511
+],
+[
+0.1983,
+0.6128,
+0.9709,
+0.6302
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mampodre 0 0 0.000, Mofrecho 291 15 51.456",
+"Trigueiro 125 59 40.680, Mofrecho 184 43 4.478",
+"Trigueiro 113 12 39.012, Mampodre 60 40 9.894"
+],
+"more": [
+[
+"Mampodre, p. 34",
+"spain_north_coast_1878/v1p34.webp",
+[
+[
+0.0917,
+0.6415,
+0.9272,
+0.6592
+],
+[
+0.0917,
+0.6576,
+0.9272,
+0.6753
+]
+],
+"Marked: the measured directions from Mampodre to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 34."
+],
+[
+"Mofrecho, p. 321",
+"spain_north_coast_1878/v2p321.webp",
+[
+[
+0.1032,
+0.2052,
+0.8514,
+0.2251
+],
+[
+0.1032,
+0.2233,
+0.8514,
+0.2432
+]
+],
+"Marked: the measured directions from Mofrecho to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 321."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Trigueiro",
+"Tazones",
+"Mofrecho"
+],
+"ang": [
+"54 21 0.874",
+"76 43 47.163",
+"48 55 14.917"
+],
+"raw": 2.954,
+"obs": 2.954,
+"se": 2.551,
+"area": 501927678.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 19 (Trigueiro)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p19.webp",
+"box": [
+[
+0.1983,
+0.597,
+0.9709,
+0.6144
+],
+[
+0.1983,
+0.6128,
+0.9709,
+0.6302
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tazones 236 54 50.582, Mofrecho 291 15 51.456",
+"Trigueiro 76 43 47.163, Mofrecho 0 0 0.000",
+"Trigueiro 113 12 39.012, Tazones 162 7 53.929"
+],
+"more": [
+[
+"Tazones, p. 317",
+"spain_north_coast_1878/v2p317.webp",
+[
+[
+0.1817,
+0.8131,
+0.7397,
+0.8329
+],
+[
+0.1817,
+0.8311,
+0.7397,
+0.8508
+]
+],
+"Marked: the measured directions from Tazones to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 317."
+],
+[
+"Mofrecho, p. 321",
+"spain_north_coast_1878/v2p321.webp",
+[
+[
+0.1032,
+0.2233,
+0.8514,
+0.2432
+],
+[
+0.1032,
+0.2776,
+0.8514,
+0.2976
+]
+],
+"Marked: the measured directions from Mofrecho to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 321."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Mampodre",
+"Mofrecho",
+"Contés"
+],
+"ang": [
+"48 37 37.983",
+"60 40 9.894",
+"70 42 16.817"
+],
+"raw": 4.694,
+"obs": 4.694,
+"se": 3.34,
+"area": 657072467.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 34 (Mampodre)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p34.webp",
+"box": [
+[
+0.0917,
+0.6576,
+0.9272,
+0.6753
+],
+[
+0.0917,
+0.6737,
+0.9272,
+0.6914
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mofrecho 184 43 4.478, Contés 233 20 42.461",
+"Mampodre 60 40 9.894, Contés 0 0 0.000",
+"Mampodre 168 53 42.503, Mofrecho 239 35 59.320"
+],
+"more": [
+[
+"Mofrecho, p. 321",
+"spain_north_coast_1878/v2p321.webp",
+[
+[
+0.1032,
+0.1871,
+0.8514,
+0.207
+],
+[
+0.1032,
+0.2052,
+0.8514,
+0.2251
+]
+],
+"Marked: the measured directions from Mofrecho to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 321."
+],
+[
+"Contés, p. 325",
+"spain_north_coast_1878/v2p325.webp",
+[
+[
+0.1827,
+0.5718,
+0.8947,
+0.592
+],
+[
+0.1827,
+0.5901,
+0.8947,
+0.6103
+]
+],
+"Marked: the measured directions from Contés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 325."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Mampodre",
+"Contés",
+"Espigüete"
+],
+"ang": [
+"41 41 6.025",
+"55 57 37.738",
+"82 21 18.597"
+],
+"raw": 2.36,
+"obs": 2.36,
+"se": 2.287,
+"area": 449901740.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 34 (Mampodre)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_north_coast_1878/v1p34.webp",
+"box": [
+[
+0.0917,
+0.6737,
+0.9272,
+0.6914
+],
+[
+0.0917,
+0.6898,
+0.9272,
+0.7076
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Contés 233 20 42.461, Espigüete 275 1 48.486",
+"Mampodre 168 53 42.503, Espigüete 112 56 4.765",
+"Mampodre 0 0 0.000, Contés 82 21 18.597"
+],
+"more": [
+[
+"Contés, p. 325",
+"spain_north_coast_1878/v2p325.webp",
+[
+[
+0.1827,
+0.5535,
+0.8947,
+0.5737
+],
+[
+0.1827,
+0.5718,
+0.8947,
+0.592
+]
+],
+"Marked: the measured directions from Contés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 325."
+],
+[
+"Espigüete, p. 327",
+"spain_north_coast_1878/v2p327.webp",
+[
+[
+0.1595,
+0.693,
+0.7253,
+0.7129
+],
+[
+0.1595,
+0.7111,
+0.7253,
+0.731
+]
+],
+"Marked: the measured directions from Espigüete to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 327."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"San Sebastian",
+"Tremuzo",
+"Cedeira"
+],
+"ang": [
+"58 30 56.224",
+"63 13 17.880",
+"58 15 51.804"
+],
+"raw": 5.908,
+"obs": 5.908,
+"se": 6.03,
+"area": 1186292310.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 276 (San Sebastian)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p276.webp",
+"box": [
+[
+0.1623,
+0.8208,
+0.8962,
+0.8409
+],
+[
+0.1623,
+0.8391,
+0.8962,
+0.8592
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tremuzo 56 4 10.435, Cedeira 114 35 6.659",
+"San Sebastian 0 0 0.000, Cedeira 296 46 42.120",
+"San Sebastian 64 11 1.025, Tremuzo 122 26 52.829"
+],
+"more": [
+[
+"Tremuzo, p. 280",
+"spain_north_coast_1878/v2p280.webp",
+[
+[
+0.166,
+0.5278,
+0.8493,
+0.5477
+],
+[
+0.166,
+0.5639,
+0.8493,
+0.5837
+]
+],
+"Marked: the measured directions from Tremuzo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 280."
+],
+[
+"Cedeira, p. 284",
+"spain_north_coast_1878/v2p284.webp",
+[
+[
+0.0311,
+0.5572,
+0.8279,
+0.5774
+],
+[
+0.0311,
+0.5756,
+0.8279,
+0.5958
+]
+],
+"Marked: the measured directions from Cedeira to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 284."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"San Sebastian",
+"Cedeira",
+"Coba"
+],
+"ang": [
+"55 3 15.182",
+"64 11 1.025",
+"60 45 49.977"
+],
+"raw": 6.184,
+"obs": 6.184,
+"se": 6.275,
+"area": 1234495202.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 276 (San Sebastian)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p276.webp",
+"box": [
+[
+0.1623,
+0.8391,
+0.8962,
+0.8592
+],
+[
+0.1623,
+0.8574,
+0.8962,
+0.8775
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cedeira 114 35 6.659, Coba 169 38 21.841",
+"San Sebastian 64 11 1.025, Coba 0 0 0.000",
+"San Sebastian 128 8 32.847, Cedeira 188 54 22.824"
+],
+"more": [
+[
+"Cedeira, p. 284",
+"spain_north_coast_1878/v2p284.webp",
+[
+[
+0.0311,
+0.5389,
+0.8279,
+0.5591
+],
+[
+0.0311,
+0.5572,
+0.8279,
+0.5774
+]
+],
+"Marked: the measured directions from Cedeira to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 284."
+],
+[
+"Coba, p. 288",
+"spain_north_coast_1878/v2p288.webp",
+[
+[
+0.1779,
+0.1792,
+0.7987,
+0.1989
+],
+[
+0.1779,
+0.1971,
+0.7987,
+0.2169
+]
+],
+"Marked: the measured directions from Coba to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 288."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"Cedeira",
+"Coba",
+"Lagoa"
+],
+"ang": [
+"71 45 22.152",
+"52 24 16.978",
+"55 50 28.826"
+],
+"raw": 7.956,
+"obs": 7.956,
+"se": 5.959,
+"area": 1172304209.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 284 (Cedeira)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p284.webp",
+"box": [
+[
+0.0311,
+0.5389,
+0.8279,
+0.5591
+],
+[
+0.0311,
+0.5939,
+0.8279,
+0.6141
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Coba 0 0 0.000, Lagoa 288 14 37.848",
+"Cedeira 188 54 22.824, Lagoa 241 18 39.802",
+"Cedeira 107 25 47.289, Coba 51 35 18.463"
+],
+"more": [
+[
+"Coba, p. 288",
+"spain_north_coast_1878/v2p288.webp",
+[
+[
+0.1779,
+0.1971,
+0.7987,
+0.2169
+],
+[
+0.1779,
+0.2151,
+0.7987,
+0.2348
+]
+],
+"Marked: the measured directions from Coba to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 288."
+],
+[
+"Lagoa, p. 291",
+"spain_north_coast_1878/v2p291.webp",
+[
+[
+0.1798,
+0.1992,
+0.7973,
+0.219
+],
+[
+0.1798,
+0.2172,
+0.7973,
+0.2369
+]
+],
+"Marked: the measured directions from Lagoa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 291."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"Coba",
+"Lagoa",
+"Gistral"
+],
+"ang": [
+"59 2 38.705",
+"51 35 18.463",
+"69 22 10.653"
+],
+"raw": 7.821,
+"obs": 7.821,
+"se": 6.198,
+"area": 1219216982.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 288 (Coba)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p288.webp",
+"box": [
+[
+0.1779,
+0.2151,
+0.7987,
+0.2348
+],
+[
+0.1779,
+0.233,
+0.7987,
+0.2528
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Lagoa 241 18 39.802, Gistral 300 21 18.507",
+"Coba 51 35 18.463, Gistral 0 0 0.000",
+"Coba 112 32 42.338, Lagoa 181 54 52.991"
+],
+"more": [
+[
+"Lagoa, p. 291",
+"spain_north_coast_1878/v2p291.webp",
+[
+[
+0.1798,
+0.1812,
+0.7973,
+0.201
+],
+[
+0.1798,
+0.1992,
+0.7973,
+0.219
+]
+],
+"Marked: the measured directions from Lagoa to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 291."
+],
+[
+"Gistral, p. 295",
+"spain_north_coast_1878/v2p295.webp",
+[
+[
+0.1685,
+0.4725,
+0.8705,
+0.4927
+],
+[
+0.1685,
+0.4909,
+0.8705,
+0.5111
+]
+],
+"Marked: the measured directions from Gistral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 295."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Coba",
+"Gistral",
+"Pradairo"
+],
+"ang": [
+"59 38 41.493",
+"61 57 15.586",
+"58 24 6.403"
+],
+"raw": 3.482,
+"obs": 3.482,
+"se": 5.41,
+"area": 1064307381.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 288 (Coba)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p288.webp",
+"box": [
+[
+0.1779,
+0.1612,
+0.7987,
+0.181
+],
+[
+0.1779,
+0.233,
+0.7987,
+0.2528
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Gistral 300 21 18.507, Pradairo 0 0 0.000",
+"Coba 112 32 42.338, Pradairo 50 35 26.752",
+"Coba 232 30 55.015, Gistral 290 55 1.418"
+],
+"more": [
+[
+"Gistral, p. 295",
+"spain_north_coast_1878/v2p295.webp",
+[
+[
+0.1685,
+0.4541,
+0.8705,
+0.4743
+],
+[
+0.1685,
+0.4725,
+0.8705,
+0.4927
+]
+],
+"Marked: the measured directions from Gistral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 295."
+],
+[
+"Pradairo, p. 299",
+"spain_north_coast_1878/v2p299.webp",
+[
+[
+0.2422,
+0.8539,
+0.7411,
+0.8738
+],
+[
+0.2422,
+0.872,
+0.7411,
+0.892
+]
+],
+"Marked: the measured directions from Pradairo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 299."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Gistral",
+"Pradairo",
+"Bobia"
+],
+"ang": [
+"50 35 26.752",
+"69 4 58.582",
+"60 19 39.835"
+],
+"raw": 5.169,
+"obs": 5.169,
+"se": 5.157,
+"area": 1014480273.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 295 (Gistral)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p295.webp",
+"box": [
+[
+0.1685,
+0.4173,
+0.8705,
+0.4375
+],
+[
+0.1685,
+0.4541,
+0.8705,
+0.4743
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pradairo 50 35 26.752, Bobia 0 0 0.000",
+"Gistral 290 55 1.418, Bobia 0 0 0.000",
+"Gistral 155 4 39.596, Pradairo 94 44 59.761"
+],
+"more": [
+[
+"Pradairo, p. 299",
+"spain_north_coast_1878/v2p299.webp",
+[
+[
+0.2422,
+0.7993,
+0.7411,
+0.8193
+],
+[
+0.2422,
+0.872,
+0.7411,
+0.892
+]
+],
+"Marked: the measured directions from Pradairo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 299."
+],
+[
+"Bobia, p. 304",
+"spain_north_coast_1878/v2p304.webp",
+[
+[
+0.2892,
+0.4861,
+0.8341,
+0.506
+],
+[
+0.2892,
+0.5042,
+0.8341,
+0.5241
+]
+],
+"Marked: the measured directions from Bobia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 304."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Gistral",
+"Pradairo",
+"Miravalles"
+],
+"ang": [
+"16 19 33.832",
+"146 31 1.390",
+"17 9 31.105"
+],
+"raw": 6.327,
+"obs": 6.327,
+"se": 3.264,
+"area": 642192227.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 295 (Gistral)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p295.webp",
+"box": [
+[
+0.1685,
+0.4357,
+0.8705,
+0.4559
+],
+[
+0.1685,
+0.4541,
+0.8705,
+0.4743
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pradairo 50 35 26.752, Miravalles 34 15 52.920",
+"Gistral 290 55 1.418, Miravalles 77 26 2.808",
+"Gistral 262 48 55.270, Pradairo 245 39 24.165"
+],
+"more": [
+[
+"Pradairo, p. 299",
+"spain_north_coast_1878/v2p299.webp",
+[
+[
+0.2422,
+0.8357,
+0.7411,
+0.8557
+],
+[
+0.2422,
+0.872,
+0.7411,
+0.892
+]
+],
+"Marked: the measured directions from Pradairo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 299."
+],
+[
+"Miravalles, p. 307",
+"spain_north_coast_1878/v2p307.webp",
+[
+[
+0.1934,
+0.4343,
+0.8628,
+0.4542
+],
+[
+0.1934,
+0.4524,
+0.8628,
+0.4722
+]
+],
+"Marked: the measured directions from Miravalles to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Pradairo",
+"Bobia",
+"Miravalles"
+],
+"ang": [
+"77 26 2.808",
+"53 44 59.920",
+"48 49 2.767"
+],
+"raw": 5.495,
+"obs": 5.495,
+"se": 5.135,
+"area": 1010094476.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 299 (Pradairo)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p299.webp",
+"box": [
+[
+0.2422,
+0.7993,
+0.7411,
+0.8193
+],
+[
+0.2422,
+0.8357,
+0.7411,
+0.8557
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bobia 0 0 0.000, Miravalles 77 26 2.808",
+"Pradairo 94 44 59.761, Miravalles 40 59 59.841",
+"Pradairo 245 39 24.165, Bobia 294 28 26.932"
+],
+"more": [
+[
+"Bobia, p. 304",
+"spain_north_coast_1878/v2p304.webp",
+[
+[
+0.2892,
+0.468,
+0.8341,
+0.4879
+],
+[
+0.2892,
+0.4861,
+0.8341,
+0.506
+]
+],
+"Marked: the measured directions from Bobia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 304."
+],
+[
+"Miravalles, p. 307",
+"spain_north_coast_1878/v2p307.webp",
+[
+[
+0.1934,
+0.4343,
+0.8628,
+0.4542
+],
+[
+0.1934,
+0.4704,
+0.8628,
+0.4902
+]
+],
+"Marked: the measured directions from Miravalles to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Bobia",
+"Miravalles",
+"Rabo"
+],
+"ang": [
+"40 59 59.841",
+"65 31 33.068",
+"73 28 35.169"
+],
+"raw": 8.078,
+"obs": 8.078,
+"se": 5.146,
+"area": 1012302148.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 304 (Bobia)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p304.webp",
+"box": [
+[
+0.2892,
+0.4499,
+0.8341,
+0.4698
+],
+[
+0.2892,
+0.468,
+0.8341,
+0.4879
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Miravalles 40 59 59.841, Rabo 0 0 0.000",
+"Bobia 294 28 26.932, Rabo 0 0 0.000",
+"Bobia 300 11 54.409, Miravalles 226 43 19.240"
+],
+"more": [
+[
+"Miravalles, p. 307",
+"spain_north_coast_1878/v2p307.webp",
+[
+[
+0.1934,
+0.4163,
+0.8628,
+0.4361
+],
+[
+0.1934,
+0.4704,
+0.8628,
+0.4902
+]
+],
+"Marked: the measured directions from Miravalles to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 307."
+],
+[
+"Rabo, p. 311",
+"spain_north_coast_1878/v2p311.webp",
+[
+[
+0.1961,
+0.6914,
+0.9156,
+0.7116
+],
+[
+0.1961,
+0.7097,
+0.9156,
+0.7299
+]
+],
+"Marked: the measured directions from Rabo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 311."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Bobia",
+"Rabo",
+"Palancas"
+],
+"ang": [
+"53 21 43.367",
+"59 48 5.591",
+"66 50 13.773"
+],
+"raw": 2.731,
+"obs": 2.731,
+"se": 5.614,
+"area": 1104312554.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 304 (Bobia)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p304.webp",
+"box": [
+[
+0.2892,
+0.4499,
+0.8341,
+0.4698
+],
+[
+0.2892,
+0.5223,
+0.8341,
+0.5422
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rabo 0 0 0.000, Palancas 306 38 16.633",
+"Bobia 300 11 54.409, Palancas 0 0 0.000",
+"Bobia 182 28 0.985, Rabo 115 37 47.212"
+],
+"more": [
+[
+"Rabo, p. 311",
+"spain_north_coast_1878/v2p311.webp",
+[
+[
+0.1961,
+0.6363,
+0.9156,
+0.6565
+],
+[
+0.1961,
+0.7097,
+0.9156,
+0.7299
+]
+],
+"Marked: the measured directions from Rabo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 311."
+],
+[
+"Palancas, p. 315",
+"spain_north_coast_1878/v2p315.webp",
+[
+[
+0.2338,
+0.2026,
+0.7158,
+0.2227
+],
+[
+0.2338,
+0.2391,
+0.7158,
+0.2592
+]
+],
+"Marked: the measured directions from Palancas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 315."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Miravalles",
+"Rabo",
+"Palancas"
+],
+"ang": [
+"25 43 10.472",
+"133 16 40.760",
+"21 0 11.668"
+],
+"raw": 2.9,
+"obs": 2.9,
+"se": 3.41,
+"area": 670805725.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 307 (Miravalles)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p307.webp",
+"box": [
+[
+0.1934,
+0.4163,
+0.8628,
+0.4361
+],
+[
+0.1934,
+0.4884,
+0.8628,
+0.5082
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rabo 0 0 0.000, Palancas 334 16 49.528",
+"Miravalles 226 43 19.240, Palancas 0 0 0.000",
+"Miravalles 136 37 58.880, Rabo 115 37 47.212"
+],
+"more": [
+[
+"Rabo, p. 311",
+"spain_north_coast_1878/v2p311.webp",
+[
+[
+0.1961,
+0.6363,
+0.9156,
+0.6565
+],
+[
+0.1961,
+0.6914,
+0.9156,
+0.7116
+]
+],
+"Marked: the measured directions from Rabo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 311."
+],
+[
+"Palancas, p. 315",
+"spain_north_coast_1878/v2p315.webp",
+[
+[
+0.2338,
+0.2026,
+0.7158,
+0.2227
+],
+[
+0.2338,
+0.2209,
+0.7158,
+0.2409
+]
+],
+"Marked: the measured directions from Palancas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 315."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Contés",
+"Espigüete",
+"Valdecebollas"
+],
+"ang": [
+"61 9 29.587",
+"76 42 49.702",
+"42 7 42.935"
+],
+"raw": 2.224,
+"obs": 2.224,
+"se": 2.354,
+"area": 463015233.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 325 (Contés)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p325.webp",
+"box": [
+[
+0.1827,
+0.5169,
+0.8947,
+0.5371
+],
+[
+0.1827,
+0.5535,
+0.8947,
+0.5737
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espigüete 112 56 4.765, Valdecebollas 51 46 35.178",
+"Contés 82 21 18.597, Valdecebollas 159 4 8.299",
+"Contés 42 7 42.935, Espigüete 0 0 0.000"
+],
+"more": [
+[
+"Espigüete, p. 327",
+"spain_north_coast_1878/v2p327.webp",
+[
+[
+0.1595,
+0.7111,
+0.7253,
+0.731
+],
+[
+0.1595,
+0.7292,
+0.7253,
+0.7491
+]
+],
+"Marked: the measured directions from Espigüete to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 327."
+],
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.1629,
+0.9087,
+0.1831
+],
+[
+0.1937,
+0.1813,
+0.9087,
+0.2015
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Contés",
+"Valdecebollas",
+"Ibio"
+],
+"ang": [
+"51 46 35.178",
+"78 13 7.466",
+"50 0 21.583"
+],
+"raw": 4.227,
+"obs": 4.227,
+"se": 3.911,
+"area": 769342669.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 325 (Contés)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p325.webp",
+"box": [
+[
+0.1827,
+0.4803,
+0.8947,
+0.5005
+],
+[
+0.1827,
+0.5169,
+0.8947,
+0.5371
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Valdecebollas 51 46 35.178, Ibio 0 0 0.000",
+"Contés 42 7 42.935, Ibio 120 20 50.401",
+"Contés 205 9 2.614, Valdecebollas 155 8 41.031"
+],
+"more": [
+[
+"Valdecebollas, p. 330",
+"spain_north_coast_1878/v2p330.webp",
+[
+[
+0.1937,
+0.1813,
+0.9087,
+0.2015
+],
+[
+0.1937,
+0.1997,
+0.9087,
+0.2199
+]
+],
+"Marked: the measured directions from Valdecebollas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 330."
+],
+[
+"Ibio, p. 333",
+"spain_north_coast_1878/v2p333.webp",
+[
+[
+0.1984,
+0.4254,
+0.7643,
+0.4456
+],
+[
+0.1984,
+0.4438,
+0.7643,
+0.464
+]
+],
+"Marked: the measured directions from Ibio to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 333."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Solluve",
+"Aitlluitz",
+"Anduz"
+],
+"ang": [
+"50 45 20.225",
+"76 6 50.269",
+"53 7 53.463"
+],
+"raw": 3.957,
+"obs": 3.957,
+"se": 2.313,
+"area": 454959480.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 336 (Solluve)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p336.webp",
+"box": [
+[
+0.2825,
+0.1904,
+0.9563,
+0.2105
+],
+[
+0.2825,
+0.2086,
+0.9563,
+0.2287
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aitlluitz 63 40 22.801, Anduz 12 55 2.576",
+"Solluve 79 22 49.124, Anduz 155 29 39.393",
+"Solluve 211 52 22.570, Aitlluitz 158 44 29.107"
+],
+"more": [
+[
+"Aitlluitz, p. 338",
+"spain_north_coast_1878/v2p338.webp",
+[
+[
+0.2787,
+0.8199,
+0.8376,
+0.84
+],
+[
+0.2787,
+0.8381,
+0.8376,
+0.8583
+]
+],
+"Marked: the measured directions from Aitlluitz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 338."
+],
+[
+"Anduz, p. 342",
+"spain_north_coast_1878/v2p342.webp",
+[
+[
+0.1229,
+0.5423,
+0.8478,
+0.5625
+],
+[
+0.1229,
+0.5607,
+0.8478,
+0.5809
+]
+],
+"Marked: the measured directions from Anduz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 342."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Solluve",
+"Anduz",
+"Faro"
+],
+"ang": [
+"12 55 2.576",
+"148 7 37.430",
+"18 57 20.684"
+],
+"raw": 0.69,
+"obs": 0.69,
+"se": 1.317,
+"area": 259115860.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 336 (Solluve)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p336.webp",
+"box": [
+[
+0.2825,
+0.1722,
+0.9563,
+0.1922
+],
+[
+0.2825,
+0.1904,
+0.9563,
+0.2105
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Anduz 12 55 2.576, Faro 0 0 0.000",
+"Solluve 211 52 22.570, Faro 0 0 0.000",
+"Solluve 210 21 16.863, Anduz 191 23 56.179"
+],
+"more": [
+[
+"Anduz, p. 342",
+"spain_north_coast_1878/v2p342.webp",
+[
+[
+0.1229,
+0.4872,
+0.8478,
+0.5074
+],
+[
+0.1229,
+0.5607,
+0.8478,
+0.5809
+]
+],
+"Marked: the measured directions from Anduz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 342."
+],
+[
+"Faro, p. 352",
+"spain_north_coast_1878/v2p352.webp",
+[
+[
+0.1559,
+0.2642,
+0.8392,
+0.2844
+],
+[
+0.1559,
+0.2825,
+0.8392,
+0.3027
+]
+],
+"Marked: the measured directions from Faro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 352."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Aitlluitz",
+"Anduz",
+"Aitzgorri"
+],
+"ang": [
+"70 13 33.454",
+"53 50 7.611",
+"55 56 21.126"
+],
+"raw": 2.191,
+"obs": 2.191,
+"se": 2.115,
+"area": 416121885.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 338 (Aitlluitz)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p338.webp",
+"box": [
+[
+0.2787,
+0.8381,
+0.8376,
+0.8583
+],
+[
+0.2787,
+0.8564,
+0.8376,
+0.8765
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Anduz 155 29 39.393, Aitzgorri 225 43 12.847",
+"Aitlluitz 158 44 29.107, Aitzgorri 104 54 21.496",
+"Aitlluitz 0 0 0.000, Anduz 55 56 21.126"
+],
+"more": [
+[
+"Anduz, p. 342",
+"spain_north_coast_1878/v2p342.webp",
+[
+[
+0.1229,
+0.5239,
+0.8478,
+0.5441
+],
+[
+0.1229,
+0.5423,
+0.8478,
+0.5625
+]
+],
+"Marked: the measured directions from Anduz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 342."
+],
+[
+"Aitzgorri, p. 344",
+"spain_north_coast_1878/v2p344.webp",
+[
+[
+0.2689,
+0.7927,
+0.8326,
+0.8128
+],
+[
+0.2689,
+0.811,
+0.8326,
+0.8311
+]
+],
+"Marked: the measured directions from Aitzgorri to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 344."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"Anduz",
+"Aitzgorri",
+"Irumugarrieta"
+],
+"ang": [
+"40 19 4.334",
+"78 5 18.213",
+"61 35 41.785"
+],
+"raw": 4.332,
+"obs": 4.332,
+"se": 2.143,
+"area": 421554485.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 342 (Anduz)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p342.webp",
+"box": [
+[
+0.1229,
+0.5056,
+0.8478,
+0.5258
+],
+[
+0.1229,
+0.5239,
+0.8478,
+0.5441
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aitzgorri 104 54 21.496, Irumugarrieta 64 35 17.162",
+"Anduz 55 56 21.126, Irumugarrieta 134 1 39.339",
+"Anduz 61 35 41.785, Aitzgorri 0 0 0.000"
+],
+"more": [
+[
+"Aitzgorri, p. 344",
+"spain_north_coast_1878/v2p344.webp",
+[
+[
+0.2689,
+0.811,
+0.8326,
+0.8311
+],
+[
+0.2689,
+0.8475,
+0.8326,
+0.8677
+]
+],
+"Marked: the measured directions from Aitzgorri to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 344."
+],
+[
+"Irumugarrieta, p. 347",
+"spain_north_coast_1878/v2p347.webp",
+[
+[
+0.0295,
+0.7787,
+0.7574,
+0.7983
+],
+[
+0.0295,
+0.7965,
+0.7574,
+0.8162
+]
+],
+"Marked: the measured directions from Irumugarrieta to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 347."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Anduz",
+"Irumugarrieta",
+"Faro"
+],
+"ang": [
+"64 35 17.162",
+"41 5 33.886",
+"74 19 12.481"
+],
+"raw": 3.529,
+"obs": 3.529,
+"se": 2.273,
+"area": 447153852.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 342 (Anduz)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p342.webp",
+"box": [
+[
+0.1229,
+0.4872,
+0.8478,
+0.5074
+],
+[
+0.1229,
+0.5056,
+0.8478,
+0.5258
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Irumugarrieta 64 35 17.162, Faro 0 0 0.000",
+"Anduz 61 35 41.785, Faro 102 41 15.671",
+"Anduz 191 23 56.179, Irumugarrieta 117 4 43.698"
+],
+"more": [
+[
+"Irumugarrieta, p. 347",
+"spain_north_coast_1878/v2p347.webp",
+[
+[
+0.0295,
+0.7965,
+0.7574,
+0.8162
+],
+[
+0.0295,
+0.8144,
+0.7574,
+0.834
+]
+],
+"Marked: the measured directions from Irumugarrieta to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 347."
+],
+[
+"Faro, p. 352",
+"spain_north_coast_1878/v2p352.webp",
+[
+[
+0.1559,
+0.2459,
+0.8392,
+0.2661
+],
+[
+0.1559,
+0.2642,
+0.8392,
+0.2844
+]
+],
+"Marked: the measured directions from Faro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 352."
+]
+]
+},
+{
+"id": "39",
+"v": [
+"Aitzgorri",
+"Irumugarrieta",
+"Ecaitza"
+],
+"ang": [
+"14 32 59.960",
+"152 27 10.475",
+"12 59 49.546"
+],
+"raw": -0.019,
+"obs": -0.019,
+"se": 0.834,
+"area": 163995865.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344 (Aitzgorri)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p344.webp",
+"box": [
+[
+0.2689,
+0.8293,
+0.8326,
+0.8494
+],
+[
+0.2689,
+0.8475,
+0.8326,
+0.8677
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Irumugarrieta 134 1 39.339, Ecaitza 119 28 39.379",
+"Aitzgorri 0 0 0.000, Ecaitza 152 27 10.475",
+"Aitzgorri 12 59 49.546, Irumugarrieta 0 0 0.000"
+],
+"more": [
+[
+"Irumugarrieta, p. 347",
+"spain_north_coast_1878/v2p347.webp",
+[
+[
+0.0295,
+0.7787,
+0.7574,
+0.7983
+],
+[
+0.0295,
+0.8501,
+0.7574,
+0.8697
+]
+],
+"Marked: the measured directions from Irumugarrieta to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 347."
+],
+[
+"Ecaitza, pp. 362-363",
+"spain_north_coast_1878/v2p362_363.webp",
+[
+[
+0.1753,
+0.1794,
+0.9496,
+0.1993
+],
+[
+0.1753,
+0.1975,
+0.9496,
+0.2175
+]
+],
+"Marked: the measured directions from Ecaitza to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 362-363."
+]
+]
+},
+{
+"id": "40",
+"v": [
+"Irumugarrieta",
+"Faro",
+"Ecaitza"
+],
+"ang": [
+"49 45 54.804",
+"50 43 45.953",
+"79 30 19.882"
+],
+"raw": 0.639,
+"obs": 0.639,
+"se": 1.948,
+"area": 383229643.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347 (Irumugarrieta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p347.webp",
+"box": [
+[
+0.0295,
+0.8144,
+0.7574,
+0.834
+],
+[
+0.0295,
+0.8501,
+0.7574,
+0.8697
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Faro 102 41 15.671, Ecaitza 152 27 10.475",
+"Irumugarrieta 117 4 43.698, Ecaitza 66 20 57.745",
+"Irumugarrieta 0 0 0.000, Faro 79 30 19.882"
+],
+"more": [
+[
+"Faro, p. 352",
+"spain_north_coast_1878/v2p352.webp",
+[
+[
+0.1559,
+0.2276,
+0.8392,
+0.2477
+],
+[
+0.1559,
+0.2459,
+0.8392,
+0.2661
+]
+],
+"Marked: the measured directions from Faro to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 352."
+],
+[
+"Ecaitza, pp. 362-363",
+"spain_north_coast_1878/v2p362_363.webp",
+[
+[
+0.1753,
+0.1794,
+0.9496,
+0.1993
+],
+[
+0.1753,
+0.2156,
+0.9496,
+0.2356
+]
+],
+"Marked: the measured directions from Ecaitza to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 362-363."
+]
+]
+},
+{
+"id": "41",
+"v": [
+"Irumugarrieta",
+"Ecaitza",
+"La Rhune"
+],
+"ang": [
+"9 15 3.324",
+"157 21 38.053",
+"13 23 20.727"
+],
+"raw": 2.104,
+"obs": 2.104,
+"se": 0.535,
+"area": 105159713.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347 (Irumugarrieta)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p347.webp",
+"box": [
+[
+0.0295,
+0.8322,
+0.7574,
+0.8518
+],
+[
+0.0295,
+0.8501,
+0.7574,
+0.8697
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Ecaitza 152 27 10.475, La Rhune 143 12 7.151",
+"Irumugarrieta 0 0 0.000, La Rhune 157 21 38.053",
+"Irumugarrieta 13 23 20.727, Ecaitza 0 0 0.000"
+],
+"more": [
+[
+"Ecaitza, pp. 362-363",
+"spain_north_coast_1878/v2p362_363.webp",
+[
+[
+0.1753,
+0.1794,
+0.9496,
+0.1993
+],
+[
+0.1753,
+0.2519,
+0.9496,
+0.2719
+]
+],
+"Marked: the measured directions from Ecaitza to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 362-363."
+],
+[
+"La Rhune, p. 365",
+"spain_north_coast_1878/v2p365.webp",
+[
+[
+0.1832,
+0.6113,
+0.7016,
+0.6316
+],
+[
+0.1832,
+0.6298,
+0.7016,
+0.6501
+]
+],
+"Marked: the measured directions from La Rhune to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 365."
+]
+]
+},
+{
+"id": "42",
+"v": [
+"Faro",
+"Ecaitza",
+"La Rhune"
+],
+"ang": [
+"38 56 10.644",
+"77 51 18.171",
+"63 12 32.427"
+],
+"raw": 1.242,
+"obs": 1.242,
+"se": 1.343,
+"area": 264225314.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 352 (Faro)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p352.webp",
+"box": [
+[
+0.1559,
+0.2093,
+0.8392,
+0.2294
+],
+[
+0.1559,
+0.2276,
+0.8392,
+0.2477
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Ecaitza 66 20 57.745, La Rhune 27 24 47.101",
+"Faro 79 30 19.882, La Rhune 157 21 38.053",
+"Faro 63 12 32.427, Ecaitza 0 0 0.000"
+],
+"more": [
+[
+"Ecaitza, pp. 362-363",
+"spain_north_coast_1878/v2p362_363.webp",
+[
+[
+0.1753,
+0.2156,
+0.9496,
+0.2356
+],
+[
+0.1753,
+0.2519,
+0.9496,
+0.2719
+]
+],
+"Marked: the measured directions from Ecaitza to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 362-363."
+],
+[
+"La Rhune, p. 365",
+"spain_north_coast_1878/v2p365.webp",
+[
+[
+0.1832,
+0.6113,
+0.7016,
+0.6316
+],
+[
+0.1832,
+0.6482,
+0.7016,
+0.6685
+]
+],
+"Marked: the measured directions from La Rhune to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 365."
+]
+]
+},
+{
+"id": "43",
+"v": [
+"Faro",
+"La Rhune",
+"Biarritz"
+],
+"ang": [
+"27 24 47.101",
+"106 39 20.312",
+"45 55 55.383"
+],
+"raw": 2.796,
+"obs": 2.796,
+"se": 1.439,
+"area": 283126070.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 352 (Faro)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p352.webp",
+"box": [
+[
+0.1559,
+0.1909,
+0.8392,
+0.2111
+],
+[
+0.1559,
+0.2093,
+0.8392,
+0.2294
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"La Rhune 27 24 47.101, Biarritz 0 0 0.000",
+"Faro 63 12 32.427, Biarritz 169 51 52.739",
+"Faro 111 39 55.901, La Rhune 65 44 0.518"
+],
+"more": [
+[
+"La Rhune, p. 365",
+"spain_north_coast_1878/v2p365.webp",
+[
+[
+0.1832,
+0.6482,
+0.7016,
+0.6685
+],
+[
+0.1832,
+0.6667,
+0.7016,
+0.687
+]
+],
+"Marked: the measured directions from La Rhune to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 365."
+],
+[
+"Biarritz, p. 369",
+"spain_north_coast_1878/v2p369.webp",
+[
+[
+0.0224,
+0.402,
+0.936,
+0.4217
+],
+[
+0.0224,
+0.4379,
+0.936,
+0.4577
+]
+],
+"Marked: the measured directions from Biarritz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 369."
+]
+]
+},
+{
+"id": "44",
+"v": [
+"Ecaitza",
+"La Rhune",
+"Biarritz"
+],
+"ang": [
+"5 3 34.724",
+"169 51 52.739",
+"5 4 33.798"
+],
+"raw": 1.261,
+"obs": 1.261,
+"se": 0.171,
+"area": 33652105.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 362-363 (Ecaitza)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p362_363.webp",
+"box": [
+[
+0.1753,
+0.2338,
+0.9496,
+0.2537
+],
+[
+0.1753,
+0.2519,
+0.9496,
+0.2719
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"La Rhune 157 21 38.053, Biarritz 152 18 3.329",
+"Ecaitza 0 0 0.000, Biarritz 169 51 52.739",
+"Ecaitza 70 48 34.316, La Rhune 65 44 0.518"
+],
+"more": [
+[
+"La Rhune, p. 365",
+"spain_north_coast_1878/v2p365.webp",
+[
+[
+0.1832,
+0.6113,
+0.7016,
+0.6316
+],
+[
+0.1832,
+0.6667,
+0.7016,
+0.687
+]
+],
+"Marked: the measured directions from La Rhune to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 365."
+],
+[
+"Biarritz, p. 369",
+"spain_north_coast_1878/v2p369.webp",
+[
+[
+0.0224,
+0.402,
+0.936,
+0.4217
+],
+[
+0.0224,
+0.4199,
+0.936,
+0.4397
+]
+],
+"Marked: the measured directions from Biarritz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 369."
+]
+]
+},
+{
+"id": "45",
+"v": [
+"Ecaitza",
+"La Rhune",
+"Baigoura"
+],
+"ang": [
+"38 40 8.418",
+"115 23 3.026",
+"25 56 47.224"
+],
+"raw": -1.332,
+"obs": -1.332,
+"se": 1.248,
+"area": 245459241.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 362-363 (Ecaitza)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p362_363.webp",
+"box": [
+[
+0.1753,
+0.2519,
+0.9496,
+0.2719
+],
+[
+0.1753,
+0.2701,
+0.9496,
+0.29
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"La Rhune 157 21 38.053, Baigoura 196 1 46.471",
+"Ecaitza 0 0 0.000, Baigoura 244 36 56.974",
+"Ecaitza 71 3 44.859, La Rhune 97 0 32.083"
+],
+"more": [
+[
+"La Rhune, p. 365",
+"spain_north_coast_1878/v2p365.webp",
+[
+[
+0.1832,
+0.6113,
+0.7016,
+0.6316
+],
+[
+0.1832,
+0.6851,
+0.7016,
+0.7054
+]
+],
+"Marked: the measured directions from La Rhune to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 365."
+],
+[
+"Baigoura, p. 372",
+"spain_north_coast_1878/v2p372.webp",
+[
+[
+0.1335,
+0.4565,
+0.8364,
+0.4763
+],
+[
+0.1335,
+0.4745,
+0.8364,
+0.4944
+]
+],
+"Marked: the measured directions from Baigoura to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 372."
+]
+]
+},
+{
+"id": "46",
+"v": [
+"La Rhune",
+"Biarritz",
+"Baigoura"
+],
+"ang": [
+"74 45 4.235",
+"65 44 0.518",
+"39 30 59.673"
+],
+"raw": 4.426,
+"obs": 4.426,
+"se": 1.331,
+"area": 261773507.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 365 (La Rhune)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_north_coast_1878/v2p365.webp",
+"box": [
+[
+0.1832,
+0.6667,
+0.7016,
+0.687
+],
+[
+0.1832,
+0.6851,
+0.7016,
+0.7054
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Biarritz 169 51 52.739, Baigoura 244 36 56.974",
+"La Rhune 65 44 0.518, Baigoura 0 0 0.000",
+"La Rhune 97 0 32.083, Biarritz 136 31 31.756"
+],
+"more": [
+[
+"Biarritz, p. 369",
+"spain_north_coast_1878/v2p369.webp",
+[
+[
+0.0224,
+0.384,
+0.936,
+0.4038
+],
+[
+0.0224,
+0.402,
+0.936,
+0.4217
+]
+],
+"Marked: the measured directions from Biarritz to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 369."
+],
+[
+"Baigoura, p. 372",
+"spain_north_coast_1878/v2p372.webp",
+[
+[
+0.1335,
+0.4745,
+0.8364,
+0.4944
+],
+[
+0.1335,
+0.4926,
+0.8364,
+0.5124
+]
+],
+"Marked: the measured directions from Baigoura to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 372."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Llatias",
+"lat": 43.48722,
+"lon": -3.79333
+},
+{
+"name": "Cerredo",
+"lat": 43.38861,
+"lon": -3.26861
+},
+{
+"name": "Valnera",
+"lat": 43.14583,
+"lon": -3.67222
+},
+{
+"name": "Aro",
+"lat": 43.03972,
+"lon": -3.11194
+},
+{
+"name": "Amaya",
+"lat": 42.66167,
+"lon": -4.13472
+},
+{
+"name": "Solluve",
+"lat": 43.37083,
+"lon": -2.75389
+},
+{
+"name": "Aitlluitz",
+"lat": 43.11,
+"lon": -2.61417
+},
+{
+"name": "Peñas",
+"lat": 43.65444,
+"lon": -5.84056
+},
+{
+"name": "Gamonal",
+"lat": 43.22861,
+"lon": -5.93806
+},
+{
+"name": "Trigueiro",
+"lat": 43.27667,
+"lon": -5.49028
+},
+{
+"name": "Mampodre",
+"lat": 43.03111,
+"lon": -5.18139
+},
+{
+"name": "San Sebastian",
+"lat": 42.70111,
+"lon": -8.33722
+},
+{
+"name": "Tremuzo",
+"lat": 42.82639,
+"lon": -8.94306
+},
+{
+"name": "Cedeira",
+"lat": 43.16944,
+"lon": -8.51611
+},
+{
+"name": "Coba",
+"lat": 43.08778,
+"lon": -7.90222
+},
+{
+"name": "Lagoa",
+"lat": 43.55444,
+"lon": -8.23056
+},
+{
+"name": "Gistral",
+"lat": 43.46,
+"lon": -7.58306
+},
+{
+"name": "Pradairo",
+"lat": 43.07333,
+"lon": -7.28167
+},
+{
+"name": "Bobia",
+"lat": 43.37806,
+"lon": -6.93667
+},
+{
+"name": "Miravalles",
+"lat": 42.88,
+"lon": -6.76778
+},
+{
+"name": "Rabo",
+"lat": 43.0975,
+"lon": -6.39194
+},
+{
+"name": "Palancas",
+"lat": 43.52083,
+"lon": -6.33944
+},
+{
+"name": "Tazones",
+"lat": 43.54667,
+"lon": -5.39639
+},
+{
+"name": "Mofrecho",
+"lat": 43.4075,
+"lon": -5.03139
+},
+{
+"name": "Contés",
+"lat": 43.18444,
+"lon": -4.73361
+},
+{
+"name": "Espigüete",
+"lat": 42.94444,
+"lon": -4.78639
+},
+{
+"name": "Valdecebollas",
+"lat": 42.96667,
+"lon": -4.35556
+},
+{
+"name": "Ibio",
+"lat": 43.29,
+"lon": -4.135
+},
+{
+"name": "Anduz",
+"lat": 43.26611,
+"lon": -2.31111
+},
+{
+"name": "Aitzgorri",
+"lat": 42.95806,
+"lon": -2.31944
+},
+{
+"name": "Irumugarrieta",
+"lat": 43.0,
+"lon": -2.01611
+},
+{
+"name": "Faro",
+"lat": 43.32139,
+"lon": -1.99972
+},
+{
+"name": "Ecaitza",
+"lat": 43.15611,
+"lon": -1.74417
+},
+{
+"name": "La Rhune",
+"lat": 43.30889,
+"lon": -1.62583
+},
+{
+"name": "Biarritz",
+"lat": 43.47417,
+"lon": -1.54611
+},
+{
+"name": "Baigoura",
+"lat": 43.29056,
+"lon": -1.28306
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Llatias",
+"Valnera",
+"Ibio"
+],
+"angles_printed": [
+"Valnera 61 7 41.890, Ibio 127 26 28.327",
+"Llatias 0 0 0.000, Ibio 307 43 15.760",
+"Llatias 0 0 0.000, Valnera 61 24 29.634"
+],
+"sum_minus_180_printed": 0.311,
+"corrections_printed": null,
+"sides_m": {
+"Llatias-Valnera": 39175,
+"Valnera-Ibio": 40866,
+"Llatias-Ibio": 35302
+},
+"page": "Llatias p. 173; Valnera pp. 188-189; Ibio p. 333"
+},
+{
+"no": "2",
+"vertices": [
+"Cerredo",
+"Valnera",
+"Solluve"
+],
+"angles_printed": [
+"Valnera 138 9 34.332, Solluve 0 0 0.000",
+"Cerredo 64 54 17.176, Solluve 85 38 36.564",
+"Cerredo 177 59 30.107, Valnera 156 53 21.673"
+],
+"sum_minus_180_printed": 2.154,
+"corrections_printed": null,
+"sides_m": {
+"Cerredo-Valnera": 42436,
+"Valnera-Solluve": 78636,
+"Cerredo-Solluve": 41753
+},
+"page": "Cerredo p. 176; Valnera pp. 188-189; Solluve p. 336"
+},
+{
+"no": "3",
+"vertices": [
+"Cerredo",
+"Aro",
+"Solluve"
+],
+"angles_printed": [
+"Aro 69 14 57.782, Solluve 0 0 0.000",
+"Cerredo 121 55 40.928, Solluve 178 15 52.709",
+"Cerredo 177 59 30.107, Aro 123 34 35.504"
+],
+"sum_minus_180_printed": 4.166,
+"corrections_printed": null,
+"sides_m": {
+"Cerredo-Aro": 40793,
+"Aro-Solluve": 46898,
+"Cerredo-Solluve": 41753
+},
+"page": "Cerredo p. 176; Aro p. 193; Solluve p. 336"
+},
+{
+"no": "4",
+"vertices": [
+"Cerredo",
+"Solluve",
+"Aitlluitz"
+],
+"angles_printed": [
+"Solluve 0 0 0.000, Aitlluitz 27 28 9.834",
+"Cerredo 177 59 30.107, Aitlluitz 63 40 22.801",
+"Cerredo 41 10 2.762, Solluve 79 22 49.124"
+],
+"sum_minus_180_printed": 3.502,
+"corrections_printed": null,
+"sides_m": {
+"Cerredo-Solluve": 41753,
+"Solluve-Aitlluitz": 31117,
+"Cerredo-Aitlluitz": 61497
+},
+"page": "Cerredo p. 176; Solluve p. 336; Aitlluitz p. 338"
+},
+{
+"no": "5",
+"vertices": [
+"Valnera",
+"Amaya",
+"Valdecebollas"
+],
+"angles_printed": [
+"Amaya 229 44 55.523, Valdecebollas 265 4 15.404",
+"Valnera 0 0 0.000, Valdecebollas 297 4 40.186",
+"Valnera 163 57 40.968, Amaya 245 43 3.451"
+],
+"sum_minus_180_printed": 2.178,
+"corrections_printed": null,
+"sides_m": {
+"Valnera-Amaya": 65717,
+"Amaya-Valdecebollas": 38391,
+"Valnera-Valdecebollas": 59113
+},
+"page": "Valnera pp. 188-189; Amaya pp. 208-209; Valdecebollas p. 330"
+},
+{
+"no": "6",
+"vertices": [
+"Valnera",
+"Contés",
+"Ibio"
+],
+"angles_printed": [
+"Contés 287 42 14.052, Ibio 307 43 15.760",
+"Valnera 16 14 27.407, Ibio 0 0 0.000",
+"Valnera 61 24 29.634, Contés 205 9 2.614"
+],
+"sum_minus_180_printed": 2.095,
+"corrections_printed": null,
+"sides_m": {
+"Valnera-Contés": 86410,
+"Contés-Ibio": 50011,
+"Valnera-Ibio": 40866
+},
+"page": "Valnera pp. 188-189; Contés p. 325; Ibio p. 333"
+},
+{
+"no": "7",
+"vertices": [
+"Valnera",
+"Valdecebollas",
+"Ibio"
+],
+"angles_printed": [
+"Valdecebollas 265 4 15.404, Ibio 307 43 15.760",
+"Valnera 163 57 40.968, Ibio 120 20 50.401",
+"Valnera 61 24 29.634, Valdecebollas 155 8 41.031"
+],
+"sum_minus_180_printed": 2.32,
+"corrections_printed": null,
+"sides_m": {
+"Valnera-Valdecebollas": 59113,
+"Valdecebollas-Ibio": 40150,
+"Valnera-Ibio": 40866
+},
+"page": "Valnera pp. 188-189; Valdecebollas p. 330; Ibio p. 333"
+},
+{
+"no": "8",
+"vertices": [
+"Aro",
+"Solluve",
+"Aitlluitz"
+],
+"angles_printed": [
+"Solluve 178 15 52.709, Aitlluitz 218 58 52.897",
+"Aro 123 34 35.504, Aitlluitz 63 40 22.801",
+"Aro 0 0 0.000, Solluve 79 22 49.124"
+],
+"sum_minus_180_printed": 2.015,
+"corrections_printed": null,
+"sides_m": {
+"Aro-Solluve": 46898,
+"Solluve-Aitlluitz": 31117,
+"Aro-Aitlluitz": 41280
+},
+"page": "Aro p. 193; Solluve p. 336; Aitlluitz p. 338"
+},
+{
+"no": "9",
+"vertices": [
+"Amaya",
+"Contés",
+"Valdecebollas"
+],
+"angles_printed": [
+"Contés 285 9 58.558, Valdecebollas 297 4 40.186",
+"Amaya 63 27 17.368, Valdecebollas 51 46 35.178",
+"Amaya 245 43 3.451, Contés 42 7 42.935"
+],
+"sum_minus_180_printed": 3.302,
+"corrections_printed": null,
+"sides_m": {
+"Amaya-Contés": 75909,
+"Contés-Valdecebollas": 39153,
+"Amaya-Valdecebollas": 38391
+},
+"page": "Amaya pp. 208-209; Contés p. 325; Valdecebollas p. 330"
+},
+{
+"no": "10",
+"vertices": [
+"Amaya",
+"Espigüete",
+"Valdecebollas"
+],
+"angles_printed": [
+"Espigüete 265 48 18.745, Valdecebollas 297 4 40.186",
+"Amaya 193 30 56.385, Valdecebollas 159 4 8.299",
+"Amaya 245 43 3.451, Espigüete 0 0 0.000"
+],
+"sum_minus_180_printed": 6.076,
+"corrections_printed": null,
+"sides_m": {
+"Amaya-Espigüete": 61867,
+"Espigüete-Valdecebollas": 35238,
+"Amaya-Valdecebollas": 38391
+},
+"page": "Amaya pp. 208-209; Espigüete p. 327; Valdecebollas p. 330"
+},
+{
+"no": "11",
+"vertices": [
+"Peñas",
+"Gamonal",
+"Rabo"
+],
+"angles_printed": [
+"Gamonal 81 10 54.402, Rabo 107 41 5.368",
+"Peñas 120 51 36.195, Rabo 0 0 0.000",
+"Peñas 30 28 2.813, Gamonal 63 6 16.529"
+],
+"sum_minus_180_printed": 0.877,
+"corrections_printed": null,
+"sides_m": {
+"Peñas-Gamonal": 47959,
+"Gamonal-Rabo": 39678,
+"Peñas-Rabo": 76316
+},
+"page": "Peñas p. 10; Gamonal p. 16; Rabo p. 311"
+},
+{
+"no": "12",
+"vertices": [
+"Peñas",
+"Gamonal",
+"Palancas"
+],
+"angles_printed": [
+"Gamonal 81 10 54.402, Palancas 141 35 18.150",
+"Peñas 120 51 36.195, Palancas 66 29 38.902",
+"Peñas 0 0 0.000, Gamonal 65 13 40.393"
+],
+"sum_minus_180_printed": 1.434,
+"corrections_printed": null,
+"sides_m": {
+"Peñas-Gamonal": 47959,
+"Gamonal-Palancas": 45954,
+"Peñas-Palancas": 42933
+},
+"page": "Peñas p. 10; Gamonal p. 16; Palancas p. 315"
+},
+{
+"no": "13",
+"vertices": [
+"Peñas",
+"Trigueiro",
+"Tazones"
+],
+"angles_printed": [
+"Trigueiro 37 29 59.111, Tazones 0 0 0.000",
+"Peñas 188 48 44.928, Tazones 236 54 50.582",
+"Peñas 171 7 44.170, Trigueiro 76 43 47.163"
+],
+"sum_minus_180_printed": 1.772,
+"corrections_printed": null,
+"sides_m": {
+"Peñas-Trigueiro": 50641,
+"Trigueiro-Tazones": 30943,
+"Peñas-Tazones": 37805
+},
+"page": "Peñas p. 10; Trigueiro p. 19; Tazones p. 317"
+},
+{
+"no": "14",
+"vertices": [
+"Peñas",
+"Tazones",
+"Mofrecho"
+],
+"angles_printed": [
+"Tazones 0 0 0.000, Mofrecho 4 9 21.709",
+"Peñas 171 7 44.170, Mofrecho 0 0 0.000",
+"Peñas 157 24 59.733, Tazones 162 7 53.929"
+],
+"sum_minus_180_printed": 0.075,
+"corrections_printed": null,
+"sides_m": {
+"Peñas-Tazones": 37805,
+"Tazones-Mofrecho": 33330,
+"Peñas-Mofrecho": 70922
+},
+"page": "Peñas p. 10; Tazones p. 317; Mofrecho p. 321"
+},
+{
+"no": "15",
+"vertices": [
+"Gamonal",
+"Trigueiro",
+"Mofrecho"
+],
+"angles_printed": [
+"Trigueiro 192 54 6.777, Mofrecho 185 59 31.404",
+"Gamonal 124 32 7.902, Mofrecho 291 15 51.456",
+"Gamonal 119 34 19.850, Trigueiro 113 12 39.012"
+],
+"sum_minus_180_printed": -0.235,
+"corrections_printed": null,
+"sides_m": {
+"Gamonal-Trigueiro": 36748,
+"Trigueiro-Mofrecho": 39943,
+"Gamonal-Mofrecho": 76176
+},
+"page": "Gamonal p. 16; Trigueiro p. 19; Mofrecho p. 321"
+},
+{
+"no": "16",
+"vertices": [
+"Gamonal",
+"Rabo",
+"Palancas"
+],
+"angles_printed": [
+"Rabo 0 0 0.000, Palancas 66 29 38.902",
+"Gamonal 63 6 16.529, Palancas 0 0 0.000",
+"Gamonal 65 13 40.393, Rabo 115 37 47.212"
+],
+"sum_minus_180_printed": 2.25,
+"corrections_printed": null,
+"sides_m": {
+"Gamonal-Rabo": 39678,
+"Rabo-Palancas": 47219,
+"Gamonal-Palancas": 45954
+},
+"page": "Gamonal p. 16; Rabo p. 311; Palancas p. 315"
+},
+{
+"no": "17",
+"vertices": [
+"Trigueiro",
+"Mampodre",
+"Mofrecho"
+],
+"angles_printed": [
+"Mampodre 0 0 0.000, Mofrecho 291 15 51.456",
+"Trigueiro 125 59 40.680, Mofrecho 184 43 4.478",
+"Trigueiro 113 12 39.012, Mampodre 60 40 9.894"
+],
+"sum_minus_180_printed": 1.46,
+"corrections_printed": null,
+"sides_m": {
+"Trigueiro-Mampodre": 37082,
+"Mampodre-Mofrecho": 43551,
+"Trigueiro-Mofrecho": 39943
+},
+"page": "Trigueiro p. 19; Mampodre p. 34; Mofrecho p. 321"
+},
+{
+"no": "18",
+"vertices": [
+"Trigueiro",
+"Tazones",
+"Mofrecho"
+],
+"angles_printed": [
+"Tazones 236 54 50.582, Mofrecho 291 15 51.456",
+"Trigueiro 76 43 47.163, Mofrecho 0 0 0.000",
+"Trigueiro 113 12 39.012, Tazones 162 7 53.929"
+],
+"sum_minus_180_printed": 2.954,
+"corrections_printed": null,
+"sides_m": {
+"Trigueiro-Tazones": 30943,
+"Tazones-Mofrecho": 33330,
+"Trigueiro-Mofrecho": 39943
+},
+"page": "Trigueiro p. 19; Tazones p. 317; Mofrecho p. 321"
+},
+{
+"no": "19",
+"vertices": [
+"Mampodre",
+"Mofrecho",
+"Contés"
+],
+"angles_printed": [
+"Mofrecho 184 43 4.478, Contés 233 20 42.461",
+"Mampodre 60 40 9.894, Contés 0 0 0.000",
+"Mampodre 168 53 42.503, Mofrecho 239 35 59.320"
+],
+"sum_minus_180_printed": 4.694,
+"corrections_printed": null,
+"sides_m": {
+"Mampodre-Mofrecho": 43551,
+"Mofrecho-Contés": 34608,
+"Mampodre-Contés": 40228
+},
+"page": "Mampodre p. 34; Mofrecho p. 321; Contés p. 325"
+},
+{
+"no": "20",
+"vertices": [
+"Mampodre",
+"Contés",
+"Espigüete"
+],
+"angles_printed": [
+"Contés 233 20 42.461, Espigüete 275 1 48.486",
+"Mampodre 168 53 42.503, Espigüete 112 56 4.765",
+"Mampodre 0 0 0.000, Contés 82 21 18.597"
+],
+"sum_minus_180_printed": 2.36,
+"corrections_printed": null,
+"sides_m": {
+"Mampodre-Contés": 40228,
+"Contés-Espigüete": 27004,
+"Mampodre-Espigüete": 33619
+},
+"page": "Mampodre p. 34; Contés p. 325; Espigüete p. 327"
+},
+{
+"no": "21",
+"vertices": [
+"San Sebastian",
+"Tremuzo",
+"Cedeira"
+],
+"angles_printed": [
+"Tremuzo 56 4 10.435, Cedeira 114 35 6.659",
+"San Sebastian 0 0 0.000, Cedeira 296 46 42.120",
+"San Sebastian 64 11 1.025, Tremuzo 122 26 52.829"
+],
+"sum_minus_180_printed": 5.908,
+"corrections_printed": null,
+"sides_m": {
+"San Sebastian-Tremuzo": 51499,
+"Tremuzo-Cedeira": 51613,
+"San Sebastian-Cedeira": 54032
+},
+"page": "San Sebastian p. 276; Tremuzo p. 280; Cedeira p. 284"
+},
+{
+"no": "22",
+"vertices": [
+"San Sebastian",
+"Cedeira",
+"Coba"
+],
+"angles_printed": [
+"Cedeira 114 35 6.659, Coba 169 38 21.841",
+"San Sebastian 64 11 1.025, Coba 0 0 0.000",
+"San Sebastian 128 8 32.847, Cedeira 188 54 22.824"
+],
+"sum_minus_180_printed": 6.184,
+"corrections_printed": null,
+"sides_m": {
+"San Sebastian-Cedeira": 54032,
+"Cedeira-Coba": 50764,
+"San Sebastian-Coba": 55739
+},
+"page": "San Sebastian p. 276; Cedeira p. 284; Coba p. 288"
+},
+{
+"no": "23",
+"vertices": [
+"Cedeira",
+"Coba",
+"Lagoa"
+],
+"angles_printed": [
+"Coba 0 0 0.000, Lagoa 288 14 37.848",
+"Cedeira 188 54 22.824, Lagoa 241 18 39.802",
+"Cedeira 107 25 47.289, Coba 51 35 18.463"
+],
+"sum_minus_180_printed": 7.956,
+"corrections_printed": null,
+"sides_m": {
+"Cedeira-Coba": 50764,
+"Coba-Lagoa": 58280,
+"Cedeira-Lagoa": 48629
+},
+"page": "Cedeira p. 284; Coba p. 288; Lagoa p. 291"
+},
+{
+"no": "24",
+"vertices": [
+"Coba",
+"Lagoa",
+"Gistral"
+],
+"angles_printed": [
+"Lagoa 241 18 39.802, Gistral 300 21 18.507",
+"Coba 51 35 18.463, Gistral 0 0 0.000",
+"Coba 112 32 42.338, Lagoa 181 54 52.991"
+],
+"sum_minus_180_printed": 7.821,
+"corrections_printed": null,
+"sides_m": {
+"Coba-Lagoa": 58280,
+"Lagoa-Gistral": 53396,
+"Coba-Gistral": 48794
+},
+"page": "Coba p. 288; Lagoa p. 291; Gistral p. 295"
+},
+{
+"no": "25",
+"vertices": [
+"Coba",
+"Gistral",
+"Pradairo"
+],
+"angles_printed": [
+"Gistral 300 21 18.507, Pradairo 0 0 0.000",
+"Coba 112 32 42.338, Pradairo 50 35 26.752",
+"Coba 232 30 55.015, Gistral 290 55 1.418"
+],
+"sum_minus_180_printed": 3.482,
+"corrections_printed": null,
+"sides_m": {
+"Coba-Gistral": 48794,
+"Gistral-Pradairo": 49432,
+"Coba-Pradairo": 50554
+},
+"page": "Coba p. 288; Gistral p. 295; Pradairo p. 299"
+},
+{
+"no": "26",
+"vertices": [
+"Gistral",
+"Pradairo",
+"Bobia"
+],
+"angles_printed": [
+"Pradairo 50 35 26.752, Bobia 0 0 0.000",
+"Gistral 290 55 1.418, Bobia 0 0 0.000",
+"Gistral 155 4 39.596, Pradairo 94 44 59.761"
+],
+"sum_minus_180_printed": 5.169,
+"corrections_printed": null,
+"sides_m": {
+"Gistral-Pradairo": 49432,
+"Pradairo-Bobia": 43946,
+"Gistral-Bobia": 53127
+},
+"page": "Gistral p. 295; Pradairo p. 299; Bobia p. 304"
+},
+{
+"no": "27",
+"vertices": [
+"Gistral",
+"Pradairo",
+"Miravalles"
+],
+"angles_printed": [
+"Pradairo 50 35 26.752, Miravalles 34 15 52.920",
+"Gistral 290 55 1.418, Miravalles 77 26 2.808",
+"Gistral 262 48 55.270, Pradairo 245 39 24.165"
+],
+"sum_minus_180_printed": 6.327,
+"corrections_printed": null,
+"sides_m": {
+"Gistral-Pradairo": 49432,
+"Pradairo-Miravalles": 47095,
+"Gistral-Miravalles": 92438
+},
+"page": "Gistral p. 295; Pradairo p. 299; Miravalles p. 307"
+},
+{
+"no": "28",
+"vertices": [
+"Pradairo",
+"Bobia",
+"Miravalles"
+],
+"angles_printed": [
+"Bobia 0 0 0.000, Miravalles 77 26 2.808",
+"Pradairo 94 44 59.761, Miravalles 40 59 59.841",
+"Pradairo 245 39 24.165, Bobia 294 28 26.932"
+],
+"sum_minus_180_printed": 5.495,
+"corrections_printed": null,
+"sides_m": {
+"Pradairo-Bobia": 43946,
+"Bobia-Miravalles": 57006,
+"Pradairo-Miravalles": 47095
+},
+"page": "Pradairo p. 299; Bobia p. 304; Miravalles p. 307"
+},
+{
+"no": "29",
+"vertices": [
+"Bobia",
+"Miravalles",
+"Rabo"
+],
+"angles_printed": [
+"Miravalles 40 59 59.841, Rabo 0 0 0.000",
+"Bobia 294 28 26.932, Rabo 0 0 0.000",
+"Bobia 300 11 54.409, Miravalles 226 43 19.240"
+],
+"sum_minus_180_printed": 8.078,
+"corrections_printed": null,
+"sides_m": {
+"Bobia-Miravalles": 57006,
+"Miravalles-Rabo": 39025,
+"Bobia-Rabo": 54115
+},
+"page": "Bobia p. 304; Miravalles p. 307; Rabo p. 311"
+},
+{
+"no": "30",
+"vertices": [
+"Bobia",
+"Rabo",
+"Palancas"
+],
+"angles_printed": [
+"Rabo 0 0 0.000, Palancas 306 38 16.633",
+"Bobia 300 11 54.409, Palancas 0 0 0.000",
+"Bobia 182 28 0.985, Rabo 115 37 47.212"
+],
+"sum_minus_180_printed": 2.731,
+"corrections_printed": null,
+"sides_m": {
+"Bobia-Rabo": 54115,
+"Rabo-Palancas": 47219,
+"Bobia-Palancas": 50871
+},
+"page": "Bobia p. 304; Rabo p. 311; Palancas p. 315"
+},
+{
+"no": "31",
+"vertices": [
+"Miravalles",
+"Rabo",
+"Palancas"
+],
+"angles_printed": [
+"Rabo 0 0 0.000, Palancas 334 16 49.528",
+"Miravalles 226 43 19.240, Palancas 0 0 0.000",
+"Miravalles 136 37 58.880, Rabo 115 37 47.212"
+],
+"sum_minus_180_printed": 2.9,
+"corrections_printed": null,
+"sides_m": {
+"Miravalles-Rabo": 39025,
+"Rabo-Palancas": 47219,
+"Miravalles-Palancas": 79241
+},
+"page": "Miravalles p. 307; Rabo p. 311; Palancas p. 315"
+},
+{
+"no": "32",
+"vertices": [
+"Contés",
+"Espigüete",
+"Valdecebollas"
+],
+"angles_printed": [
+"Espigüete 112 56 4.765, Valdecebollas 51 46 35.178",
+"Contés 82 21 18.597, Valdecebollas 159 4 8.299",
+"Contés 42 7 42.935, Espigüete 0 0 0.000"
+],
+"sum_minus_180_printed": 2.224,
+"corrections_printed": null,
+"sides_m": {
+"Contés-Espigüete": 27004,
+"Espigüete-Valdecebollas": 35238,
+"Contés-Valdecebollas": 39153
+},
+"page": "Contés p. 325; Espigüete p. 327; Valdecebollas p. 330"
+},
+{
+"no": "33",
+"vertices": [
+"Contés",
+"Valdecebollas",
+"Ibio"
+],
+"angles_printed": [
+"Valdecebollas 51 46 35.178, Ibio 0 0 0.000",
+"Contés 42 7 42.935, Ibio 120 20 50.401",
+"Contés 205 9 2.614, Valdecebollas 155 8 41.031"
+],
+"sum_minus_180_printed": 4.227,
+"corrections_printed": null,
+"sides_m": {
+"Contés-Valdecebollas": 39153,
+"Valdecebollas-Ibio": 40150,
+"Contés-Ibio": 50011
+},
+"page": "Contés p. 325; Valdecebollas p. 330; Ibio p. 333"
+},
+{
+"no": "34",
+"vertices": [
+"Solluve",
+"Aitlluitz",
+"Anduz"
+],
+"angles_printed": [
+"Aitlluitz 63 40 22.801, Anduz 12 55 2.576",
+"Solluve 79 22 49.124, Anduz 155 29 39.393",
+"Solluve 211 52 22.570, Aitlluitz 158 44 29.107"
+],
+"sum_minus_180_printed": 3.957,
+"corrections_printed": null,
+"sides_m": {
+"Solluve-Aitlluitz": 31117,
+"Aitlluitz-Anduz": 30125,
+"Solluve-Anduz": 37750
+},
+"page": "Solluve p. 336; Aitlluitz p. 338; Anduz p. 342"
+},
+{
+"no": "35",
+"vertices": [
+"Solluve",
+"Anduz",
+"Faro"
+],
+"angles_printed": [
+"Anduz 12 55 2.576, Faro 0 0 0.000",
+"Solluve 211 52 22.570, Faro 0 0 0.000",
+"Solluve 210 21 16.863, Anduz 191 23 56.179"
+],
+"sum_minus_180_printed": 0.69,
+"corrections_printed": null,
+"sides_m": {
+"Solluve-Anduz": 37750,
+"Anduz-Faro": 26002,
+"Solluve-Faro": 61388
+},
+"page": "Solluve p. 336; Anduz p. 342; Faro p. 352"
+},
+{
+"no": "36",
+"vertices": [
+"Aitlluitz",
+"Anduz",
+"Aitzgorri"
+],
+"angles_printed": [
+"Anduz 155 29 39.393, Aitzgorri 225 43 12.847",
+"Aitlluitz 158 44 29.107, Aitzgorri 104 54 21.496",
+"Aitlluitz 0 0 0.000, Anduz 55 56 21.126"
+],
+"sum_minus_180_printed": 2.191,
+"corrections_printed": null,
+"sides_m": {
+"Aitlluitz-Anduz": 30125,
+"Anduz-Aitzgorri": 34226,
+"Aitlluitz-Aitzgorri": 29354
+},
+"page": "Aitlluitz p. 338; Anduz p. 342; Aitzgorri p. 344"
+},
+{
+"no": "37",
+"vertices": [
+"Anduz",
+"Aitzgorri",
+"Irumugarrieta"
+],
+"angles_printed": [
+"Aitzgorri 104 54 21.496, Irumugarrieta 64 35 17.162",
+"Anduz 55 56 21.126, Irumugarrieta 134 1 39.339",
+"Anduz 61 35 41.785, Aitzgorri 0 0 0.000"
+],
+"sum_minus_180_printed": 4.332,
+"corrections_printed": null,
+"sides_m": {
+"Anduz-Aitzgorri": 34226,
+"Aitzgorri-Irumugarrieta": 25174,
+"Anduz-Irumugarrieta": 38076
+},
+"page": "Anduz p. 342; Aitzgorri p. 344; Irumugarrieta p. 347"
+},
+{
+"no": "38",
+"vertices": [
+"Anduz",
+"Irumugarrieta",
+"Faro"
+],
+"angles_printed": [
+"Irumugarrieta 64 35 17.162, Faro 0 0 0.000",
+"Anduz 61 35 41.785, Faro 102 41 15.671",
+"Anduz 191 23 56.179, Irumugarrieta 117 4 43.698"
+],
+"sum_minus_180_printed": 3.529,
+"corrections_printed": null,
+"sides_m": {
+"Anduz-Irumugarrieta": 38076,
+"Irumugarrieta-Faro": 35726,
+"Anduz-Faro": 26002
+},
+"page": "Anduz p. 342; Irumugarrieta p. 347; Faro p. 352"
+},
+{
+"no": "39",
+"vertices": [
+"Aitzgorri",
+"Irumugarrieta",
+"Ecaitza"
+],
+"angles_printed": [
+"Irumugarrieta 134 1 39.339, Ecaitza 119 28 39.379",
+"Aitzgorri 0 0 0.000, Ecaitza 152 27 10.475",
+"Aitzgorri 12 59 49.546, Irumugarrieta 0 0 0.000"
+],
+"sum_minus_180_printed": -0.019,
+"corrections_printed": null,
+"sides_m": {
+"Aitzgorri-Irumugarrieta": 25174,
+"Irumugarrieta-Ecaitza": 28126,
+"Aitzgorri-Ecaitza": 51767
+},
+"page": "Aitzgorri p. 344; Irumugarrieta p. 347; Ecaitza pp. 362-363"
+},
+{
+"no": "40",
+"vertices": [
+"Irumugarrieta",
+"Faro",
+"Ecaitza"
+],
+"angles_printed": [
+"Faro 102 41 15.671, Ecaitza 152 27 10.475",
+"Irumugarrieta 117 4 43.698, Ecaitza 66 20 57.745",
+"Irumugarrieta 0 0 0.000, Faro 79 30 19.882"
+],
+"sum_minus_180_printed": 0.639,
+"corrections_printed": null,
+"sides_m": {
+"Irumugarrieta-Faro": 35726,
+"Faro-Ecaitza": 27710,
+"Irumugarrieta-Ecaitza": 28126
+},
+"page": "Irumugarrieta p. 347; Faro p. 352; Ecaitza pp. 362-363"
+},
+{
+"no": "41",
+"vertices": [
+"Irumugarrieta",
+"Ecaitza",
+"La Rhune"
+],
+"angles_printed": [
+"Ecaitza 152 27 10.475, La Rhune 143 12 7.151",
+"Irumugarrieta 0 0 0.000, La Rhune 157 21 38.053",
+"Irumugarrieta 13 23 20.727, Ecaitza 0 0 0.000"
+],
+"sum_minus_180_printed": 2.104,
+"corrections_printed": null,
+"sides_m": {
+"Irumugarrieta-Ecaitza": 28126,
+"Ecaitza-La Rhune": 19504,
+"Irumugarrieta-La Rhune": 46741
+},
+"page": "Irumugarrieta p. 347; Ecaitza pp. 362-363; La Rhune p. 365"
+},
+{
+"no": "42",
+"vertices": [
+"Faro",
+"Ecaitza",
+"La Rhune"
+],
+"angles_printed": [
+"Ecaitza 66 20 57.745, La Rhune 27 24 47.101",
+"Faro 79 30 19.882, La Rhune 157 21 38.053",
+"Faro 63 12 32.427, Ecaitza 0 0 0.000"
+],
+"sum_minus_180_printed": 1.242,
+"corrections_printed": null,
+"sides_m": {
+"Faro-Ecaitza": 27710,
+"Ecaitza-La Rhune": 19504,
+"Faro-La Rhune": 30359
+},
+"page": "Faro p. 352; Ecaitza pp. 362-363; La Rhune p. 365"
+},
+{
+"no": "43",
+"vertices": [
+"Faro",
+"La Rhune",
+"Biarritz"
+],
+"angles_printed": [
+"La Rhune 27 24 47.101, Biarritz 0 0 0.000",
+"Faro 63 12 32.427, Biarritz 169 51 52.739",
+"Faro 111 39 55.901, La Rhune 65 44 0.518"
+],
+"sum_minus_180_printed": 2.796,
+"corrections_printed": null,
+"sides_m": {
+"Faro-La Rhune": 30359,
+"La Rhune-Biarritz": 19463,
+"Faro-Biarritz": 40474
+},
+"page": "Faro p. 352; La Rhune p. 365; Biarritz p. 369"
+},
+{
+"no": "44",
+"vertices": [
+"Ecaitza",
+"La Rhune",
+"Biarritz"
+],
+"angles_printed": [
+"La Rhune 157 21 38.053, Biarritz 152 18 3.329",
+"Ecaitza 0 0 0.000, Biarritz 169 51 52.739",
+"Ecaitza 70 48 34.316, La Rhune 65 44 0.518"
+],
+"sum_minus_180_printed": 1.261,
+"corrections_printed": null,
+"sides_m": {
+"Ecaitza-La Rhune": 19504,
+"La Rhune-Biarritz": 19463,
+"Ecaitza-Biarritz": 38813
+},
+"page": "Ecaitza pp. 362-363; La Rhune p. 365; Biarritz p. 369"
+},
+{
+"no": "45",
+"vertices": [
+"Ecaitza",
+"La Rhune",
+"Baigoura"
+],
+"angles_printed": [
+"La Rhune 157 21 38.053, Baigoura 196 1 46.471",
+"Ecaitza 0 0 0.000, Baigoura 244 36 56.974",
+"Ecaitza 71 3 44.859, La Rhune 97 0 32.083"
+],
+"sum_minus_180_printed": -1.332,
+"corrections_printed": null,
+"sides_m": {
+"Ecaitza-La Rhune": 19504,
+"La Rhune-Baigoura": 27885,
+"Ecaitza-Baigoura": 40326
+},
+"page": "Ecaitza pp. 362-363; La Rhune p. 365; Baigoura p. 372"
+},
+{
+"no": "46",
+"vertices": [
+"La Rhune",
+"Biarritz",
+"Baigoura"
+],
+"angles_printed": [
+"Biarritz 169 51 52.739, Baigoura 244 36 56.974",
+"La Rhune 65 44 0.518, Baigoura 0 0 0.000",
+"La Rhune 97 0 32.083, Biarritz 136 31 31.756"
+],
+"sum_minus_180_printed": 4.426,
+"corrections_printed": null,
+"sides_m": {
+"La Rhune-Biarritz": 19463,
+"Biarritz-Baigoura": 29501,
+"La Rhune-Baigoura": 27885
+},
+"page": "La Rhune p. 365; Biarritz p. 369; Baigoura p. 372"
+}
+]
+},
+"bases": []
+}

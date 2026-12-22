@@ -1,0 +1,4520 @@
+{
+"id": "france_rodez_parallel_1832",
+"title": "France, parallel of Rodez (Puissant)",
+"years": "published 1832",
+"region": "France, Biarritz to the Alps, 43.3 to 44.8 N",
+"summary": "A chain across southern France from Biarritz to the Alps. Durand measured the eastern part and Foulard the western part. For each triangle the book prints the spherical angles, the error of closure, the mean angles and the sides. The error put back into the angles gives the observed sum.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "E1",
+"v": [
+"Puech-de-Monseigné",
+"Rodez",
+"La Gaste"
+],
+"ang": [
+"49 50 20.087",
+"50 02 57.728",
+"80 06 41.504"
+],
+"raw": -0.68,
+"obs": -0.68,
+"se": 1.555,
+"area": 305744170.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.1492,
+0.995,
+0.2169
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.236,
+"note": "",
+"printed": [
+"55. 3768. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 6106. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 0130. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E2",
+"v": [
+"Cougouille",
+"Puech-de-Monseigné",
+"La Gaste"
+],
+"ang": [
+"34 53 02.000",
+"97 44 44.466",
+"47 22 12.788"
+],
+"raw": -0.745,
+"obs": -0.745,
+"se": 2.009,
+"area": 396840921.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.215,
+0.995,
+0.2827
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.754,
+"note": "",
+"printed": [
+"38. 7601. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"108. 6066. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 6338. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E3",
+"v": [
+"L'Hort-de-Dieu",
+"Puech-de-Monseigné",
+"Cougouille"
+],
+"ang": [
+"37 03 36.817",
+"49 24 25.762",
+"93 32 00.143"
+],
+"raw": 2.722,
+"obs": 2.722,
+"se": 3.305,
+"area": 647960098.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.2808,
+0.995,
+0.3485
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.583,
+"note": "",
+"printed": [
+"41. 1780. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 8969. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"103. 9260. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E4",
+"v": [
+"Puech-d'Aluech",
+"Puech-de-Monseigné",
+"L'Hort-de-Dieu"
+],
+"ang": [
+"99 54 31.784",
+"30 04 37.009",
+"50 00 52.762"
+],
+"raw": 1.555,
+"obs": 1.555,
+"se": 2.819,
+"area": 550909623.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.3467,
+0.995,
+0.4144
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.264,
+"note": "",
+"printed": [
+"111. 0099. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 4189. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 5719. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E5",
+"v": [
+"Puech-d'Aluech",
+"Puech-de-Monseigné",
+"Cougouille"
+],
+"ang": [
+"41 38 38.861",
+"79 29 02.296",
+"58 52 18.811"
+],
+"raw": -0.032,
+"obs": -0.032,
+"se": 3.337,
+"area": 652572619.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.4125,
+0.995,
+0.4802
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.37,
+"note": "",
+"printed": [
+"46. 2716. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"88. 3158. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 4135. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E6",
+"v": [
+"L'Hort-de-Dieu",
+"Puech-d'Aluech",
+"Cougouille"
+],
+"ang": [
+"87 04 28.704",
+"58 15 51.606",
+"34 39 39.366"
+],
+"raw": -0.324,
+"obs": -0.324,
+"se": 2.786,
+"area": 546297102.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.4784,
+0.995,
+0.546
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.11,
+"note": "",
+"printed": [
+"96. 7499. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 7384. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 5124. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E7",
+"v": [
+"Roc de Malpertus",
+"Puech-d'Aluech",
+"L'Hort-de-Dieu"
+],
+"ang": [
+"43 43 35.940",
+"73 40 31.411",
+"62 35 51.709"
+],
+"raw": -0.94,
+"obs": -0.94,
+"se": 2.3,
+"area": 450874788.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.5437,
+0.995,
+0.6114
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.24,
+"note": "",
+"printed": [
+"48. 5855. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 8618. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 5533. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E8",
+"v": [
+"Le Guidon-de-Bouquet",
+"Roc de Malpertus",
+"L'Hort-de-Dieu"
+],
+"ang": [
+"41 29 08.329",
+"84 11 00.312",
+"54 19 54.988"
+],
+"raw": 3.629,
+"obs": 3.629,
+"se": 4.374,
+"area": 860293569.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.6096,
+0.995,
+0.6773
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.745,
+"note": "",
+"printed": [
+"46. 0952. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 5372. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 3689. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E9",
+"v": [
+"Dent-de-Rez",
+"Roc de Malpertus",
+"Le Guidon-de-Bouquet"
+],
+"ang": [
+"59 00 41.314",
+"43 49 32.696",
+"77 09 46.800"
+],
+"raw": 0.81,
+"obs": 0.81,
+"se": 4.244,
+"area": 835234264.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.6754,
+0.995,
+0.7431
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.434,
+"note": "",
+"printed": [
+"65. 5686. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 6956. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 7370. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E10",
+"v": [
+"Montmou",
+"Dent-de-Rez",
+"Le Guidon-de-Bouquet"
+],
+"ang": [
+"66 25 05.218",
+"66 57 11.786",
+"46 37 46.981"
+],
+"raw": 3.985,
+"obs": 3.985,
+"se": 2.56,
+"area": 505036315.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.7408,
+0.995,
+0.8085
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.426,
+"note": "",
+"printed": [
+"73. 7977. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"74. 3923. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 8106. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E11",
+"v": [
+"Le Grand-Montagné",
+"Montmou",
+"Le Guidon-de-Bouquet"
+],
+"ang": [
+"60 23 48.127",
+"79 40 22.026",
+"39 55 50.365"
+],
+"raw": 0.518,
+"obs": 0.518,
+"se": 2.592,
+"area": 506602728.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 314",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p314.webp",
+"box": [
+[
+0.005,
+0.8052,
+0.995,
+0.8729
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.074,
+"note": "",
+"printed": [
+"67. 1076. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"88. 5255. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 3676. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E12",
+"v": [
+"Mont-Ventoux",
+"Montmou",
+"Le Grand-Montagné"
+],
+"ang": [
+"35 23 34.534",
+"77 55 26.792",
+"66 41 02.983"
+],
+"raw": 4.309,
+"obs": 4.309,
+"se": 3.013,
+"area": 589411179.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.1561,
+0.995,
+0.2233
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.296,
+"note": "",
+"printed": [
+"39. 3253. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"86. 5822. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"74. 0933. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E13",
+"v": [
+"Les Houpies",
+"Mont-Ventoux",
+"Le Grand-Montagné"
+],
+"ang": [
+"55 21 18.900",
+"37 02 07.922",
+"87 36 39.982"
+],
+"raw": 6.804,
+"obs": 6.804,
+"se": 4.05,
+"area": 792653563.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.221,
+0.995,
+0.2882
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.754,
+"note": "",
+"printed": [
+"61. 5055. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 1503. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"97. 3453. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E14",
+"v": [
+"Le Leberon",
+"Mont-Ventoux",
+"Les Houpies"
+],
+"ang": [
+"85 28 24.053",
+"45 49 23.812",
+"48 42 19.814"
+],
+"raw": 7.679,
+"obs": 7.679,
+"se": 4.406,
+"area": 863912676.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.2864,
+0.995,
+0.3536
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.272,
+"note": "",
+"printed": [
+"94. 9700. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 9144. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 1168. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E15",
+"v": [
+"Lure (Cime de Clapoué)",
+"Mont-Ventoux",
+"Le Leberon"
+],
+"ang": [
+"59 32 13.560",
+"61 36 08.809",
+"58 51 37.534"
+],
+"raw": -0.097,
+"obs": -0.097,
+"se": 4.05,
+"area": 793021502.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.3522,
+0.995,
+0.4194
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.147,
+"note": "",
+"printed": [
+"66. 1527. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 4475. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 4009. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E16",
+"v": [
+"Saint-Julien",
+"Lure (Cime de Clapoué)",
+"Le Leberon"
+],
+"ang": [
+"58 31 39.241",
+"48 23 47.112",
+"73 04 40.224"
+],
+"raw": 6.577,
+"obs": 6.577,
+"se": 4.05,
+"area": 793108011.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.418,
+0.995,
+0.4853
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.527,
+"note": "",
+"printed": [
+"65. 0303. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"53. 7735. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 1973. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E17",
+"v": [
+"Sainte-Victoire",
+"Le Leberon",
+"Les Houpies"
+],
+"ang": [
+"50 07 25.741",
+"90 59 19.270",
+"38 53 15.702"
+],
+"raw": 0.713,
+"obs": 0.713,
+"se": 3.434,
+"area": 676655871.8,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.4848,
+0.995,
+0.552
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.722,
+"note": "The position of Sainte-Victoire is calculated here from the printed sides.",
+"printed": [
+"55. 6934. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"101. 0988. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 2088. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E18",
+"v": [
+"Saint-Julien",
+"Le Leberon",
+"Sainte-Victoire"
+],
+"ang": [
+"56 11 58.484",
+"51 35 58.942",
+"72 12 03.902"
+],
+"raw": 1.328,
+"obs": 1.328,
+"se": 2.527,
+"area": 497128629.0,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.5497,
+0.995,
+0.6169
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.199,
+"note": "The position of Sainte-Victoire is calculated here from the printed sides.",
+"printed": [
+"62. 4441. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 3331. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 2235. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E19",
+"v": [
+"Mourré-de-Chenier",
+"Lure (Cime de Clapoué)",
+"Saint-Julien"
+],
+"ang": [
+"60 38 17.095",
+"44 44 01.306",
+"74 37 44.321"
+],
+"raw": 2.722,
+"obs": 2.722,
+"se": 4.698,
+"area": 926414804.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.6146,
+0.995,
+0.6819
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.976,
+"note": "",
+"printed": [
+"67. 3758. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 7043. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 9212. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E20",
+"v": [
+"Les Monges",
+"Lure (Cime de Clapoué)",
+"Mourré-de-Chenier"
+],
+"ang": [
+"78 50 18.892",
+"61 43 00.062",
+"39 26 42.860"
+],
+"raw": 1.814,
+"obs": 1.814,
+"se": 4.212,
+"area": 830507470.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.68,
+0.995,
+0.7472
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.398,
+"note": "",
+"printed": [
+"87. 5986. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 5743. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 8282. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E21",
+"v": [
+"Le Grand-Coyer",
+"Les Monges",
+"Mourré-de-Chenier"
+],
+"ang": [
+"71 08 48.350",
+"50 35 15.734",
+"58 15 57.049"
+],
+"raw": 1.134,
+"obs": 1.134,
+"se": 4.147,
+"area": 814688907.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.7463,
+0.995,
+0.8135
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.013,
+"note": "",
+"printed": [
+"79. 0522. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 2088. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 7401. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E22",
+"v": [
+"Le Grand-Berard",
+"Les Monges",
+"Le Grand-Coyer"
+],
+"ang": [
+"64 31 15.492",
+"53 39 09.835",
+"61 49 39.889"
+],
+"raw": 5.216,
+"obs": 5.216,
+"se": 3.791,
+"area": 745365323.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 315",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p315.webp",
+"box": [
+[
+0.005,
+0.8117,
+0.995,
+0.8789
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.426,
+"note": "",
+"printed": [
+"71. 6898. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"59. 6140. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 6973. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E23",
+"v": [
+"La Chains",
+"Le Grand-Coyer",
+"Mourré-de-Chenier"
+],
+"ang": [
+"70 28 33.319",
+"40 13 50.754",
+"69 17 34.501"
+],
+"raw": -1.426,
+"obs": -1.426,
+"se": 2.56,
+"area": 501267134.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.1518,
+0.995,
+0.2192
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.985,
+"note": "",
+"printed": [
+"78. 3069. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 7012. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"76. 9925. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E24",
+"v": [
+"Alpe-de-Cheiron",
+"Le Grand-Coyer",
+"La Chains"
+],
+"ang": [
+"71 28 38.111",
+"38 41 41.078",
+"69 49 40.616"
+],
+"raw": -0.194,
+"obs": -0.194,
+"se": 2.43,
+"area": 476701951.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.2165,
+0.995,
+0.284
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.624,
+"note": "",
+"printed": [
+"79. 4194. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"42. 9944. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 5868. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E25",
+"v": [
+"Alpe-de-Cheiron",
+"Le Grand-Coyer",
+"Mourré-de-Chenier"
+],
+"ang": [
+"51 09 08.921",
+"78 55 31.530",
+"49 55 22.368"
+],
+"raw": 2.819,
+"obs": 2.819,
+"se": 3.823,
+"area": 754016978.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.2812,
+0.995,
+0.3487
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.004,
+"note": "",
+"printed": [
+"56. 8361. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"87. 6950. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 4699. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E26",
+"v": [
+"Le Grand-Coyer",
+"Lure (Cime de Clapoué)",
+"Mourré-de-Chenier"
+],
+"ang": [
+"48 49 06.866",
+"33 28 17.803",
+"97 42 39.931"
+],
+"raw": 4.601,
+"obs": 4.601,
+"se": 5.378,
+"area": 1057523188.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.3473,
+0.995,
+0.4148
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.778,
+"note": "The angle at Mourré-de-Chenier is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"54. 2429. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 1907. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"108. 5679. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E27",
+"v": [
+"Le Grand-Coyer",
+"Les Monges",
+"Lure (Cime de Clapoué)"
+],
+"ang": [
+"22 19 41.462",
+"129 25 34.626",
+"28 14 42.259"
+],
+"raw": -1.652,
+"obs": -1.652,
+"se": 2.981,
+"area": 587673188.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.4134,
+0.995,
+0.4809
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.633,
+"note": "The angle at Le Grand-Coyer and Les Monges and Lure (Cime de Clapoué) is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"24. 8095. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"143. 8074. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"31. 3838. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E28",
+"v": [
+"Le Grand-Berard",
+"Lure (Cime de Clapoué)",
+"Le Grand-Coyer"
+],
+"ang": [
+"65 54 36.864",
+"29 56 09.301",
+"84 09 23.749"
+],
+"raw": 9.914,
+"obs": 9.914,
+"se": 6.998,
+"area": 1372929280.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.479,
+0.995,
+0.5465
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.916,
+"note": "",
+"printed": [
+"73. 2333. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 2618. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 5070. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E29",
+"v": [
+"Roucoules",
+"Dent-de-Rez",
+"Montmou"
+],
+"ang": [
+"72 31 33.856",
+"61 45 11.606",
+"45 43 14.084"
+],
+"raw": -0.454,
+"obs": -0.454,
+"se": 1.458,
+"area": 287833003.2,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.5451,
+0.995,
+0.6126
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.912,
+"note": "The position of Roucoules is calculated here from the printed sides.",
+"printed": [
+"80. 5847. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 6148. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 8008. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E30",
+"v": [
+"La Combe-de-l'Espirou",
+"Dent-de-Rez",
+"Roucoules"
+],
+"ang": [
+"31 50 38.198",
+"61 12 40.565",
+"86 56 42.824"
+],
+"raw": 1.588,
+"obs": 1.588,
+"se": 2.074,
+"area": 406804971.6,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.6103,
+0.995,
+0.6778
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.486,
+"note": "The positions of La Combe-de-l'Espirou and Roucoules are calculated here from the printed sides.",
+"printed": [
+"35. 3822. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 0125. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 6058. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E31",
+"v": [
+"Mont-Ventoux",
+"Roucoules",
+"Montmou"
+],
+"ang": [
+"31 51 41.756",
+"57 52 30.587",
+"90 15 54.850"
+],
+"raw": 7.193,
+"obs": 7.193,
+"se": 3.046,
+"area": 595688770.2,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.6759,
+0.995,
+0.7434
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.147,
+"note": "The position of Roucoules is calculated here from the printed sides.",
+"printed": [
+"35. 4013. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 3053. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"100. 2942. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E32",
+"v": [
+"Roche-Courbe",
+"Roucoules",
+"Mont-Ventoux"
+],
+"ang": [
+"67 50 41.341",
+"68 14 18.874",
+"43 55 02.280"
+],
+"raw": 2.495,
+"obs": 2.495,
+"se": 4.73,
+"area": 926816251.3,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.742,
+0.995,
+0.8095
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.236,
+"note": "The positions of Roche-Courbe and Roucoules are calculated here from the printed sides.",
+"printed": [
+"75. 3833. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 8208. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 7972. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E33",
+"v": [
+"Roche-Courbe",
+"La Combe-de-l'Espirou",
+"Roucoules"
+],
+"ang": [
+"50 55 12.623",
+"54 39 54.554",
+"74 24 54.184"
+],
+"raw": 1.361,
+"obs": 1.361,
+"se": 3.499,
+"area": 685011819.8,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 316",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p316.webp",
+"box": [
+[
+0.005,
+0.8063,
+0.995,
+0.8737
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.138,
+"note": "The positions of Roche-Courbe and La Combe-de-l'Espirou and Roucoules are calculated here from the printed sides.",
+"printed": [
+"56. 5781. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 7392. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 6836. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E34",
+"v": [
+"Roche-Courbe",
+"Mont-Ventoux",
+"Lure (Cime de Clapoué)"
+],
+"ang": [
+"33 21 28.753 ..",
+"104 21 56.653",
+"42 16 34.594"
+],
+"raw": null,
+"obs": null,
+"se": 5.386,
+"area": 1060976046.1,
+"ab": "positions and sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 317",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p317.webp",
+"box": [
+[
+0.005,
+0.157,
+0.995,
+0.2275
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "The position of Roche-Courbe is calculated here from the printed sides.",
+"printed": [
+"37. 0644. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"115. 9619. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 9736. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "E35",
+"v": [
+"Moulin Bajet (ou de Brogal)",
+"Le Grand-Montagné",
+"Le Guidon-de-Bouquet"
+],
+"ang": [
+"59 44 18.596",
+"69 31 06.737",
+"50 44 43.739"
+],
+"raw": 9.072,
+"obs": 9.072,
+"se": 3.823,
+"area": 750024252.9,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 317",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p317.webp",
+"box": [
+[
+0.005,
+0.2256,
+0.995,
+0.2961
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -5.249,
+"note": "The position of Moulin Bajet (ou de Brogal) is calculated here from the printed sides.",
+"printed": [
+"66. 3755. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 2422. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 3833. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W1",
+"v": [
+"Rieupeyroux",
+"La Gaste",
+"Rodez"
+],
+"ang": [
+"40 01 11.903",
+"45 37 38.431",
+"94 21 13.781"
+],
+"raw": 4.115,
+"obs": 4.115,
+"se": 1.717,
+"area": 342929685.9,
+"ab": "printed positions",
+"use": 0,
+"why": "the same triangle is counted in the survey of France (Delambre and Méchain)",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.3637,
+0.995,
+0.4315
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.398,
+"note": "",
+"printed": [
+"44. 4663. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 6968. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"104. 8373. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W2",
+"v": [
+"Puy-Saint-Georges",
+"La Gaste",
+"Rieupeyroux"
+],
+"ang": [
+"71 06 40.630",
+"56 48 58.252",
+"52 04 17.652"
+],
+"raw": -3.467,
+"obs": -3.467,
+"se": 2.657,
+"area": 519040860.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.4286,
+0.995,
+0.4964
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 6.124,
+"note": "",
+"printed": [
+"79. 0131. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"63. 1297. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 8579. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W3",
+"v": [
+"Vaour",
+"Puy-Saint-Georges",
+"Rieupeyroux"
+],
+"ang": [
+"50 00 51.239",
+"72 19 54.782",
+"57 39 13.493"
+],
+"raw": -0.486,
+"obs": -0.486,
+"se": 3.11,
+"area": 611517985.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.4941,
+0.995,
+0.5619
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.596,
+"note": "",
+"printed": [
+"55. 5717. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 3691. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 0600. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W4",
+"v": [
+"Puy-la-Garde",
+"Vaour",
+"Rieupeyroux"
+],
+"ang": [
+"98 42 02.905",
+"47 11 13.438",
+"34 06 48.809"
+],
+"raw": 5.152,
+"obs": 5.152,
+"se": 1.912,
+"area": 374639640.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.56,
+0.995,
+0.6278
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.24,
+"note": "",
+"printed": [
+"109. 6672. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 4297. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 9036. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W5",
+"v": [
+"Montalzat",
+"Vaour",
+"Puy-la-Garde"
+],
+"ang": [
+"49 24 57.222",
+"64 35 29.584",
+"65 59 34.976"
+],
+"raw": 1.782,
+"obs": 1.782,
+"se": 1.588,
+"area": 314813020.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.6259,
+0.995,
+0.6937
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.194,
+"note": "",
+"printed": [
+"54. 9065. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"71. 7683. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 3255. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W6",
+"v": [
+"Le Fau",
+"Vaour",
+"Montalzat"
+],
+"ang": [
+"49 53 51.443",
+"49 02 23.755",
+"81 03 45.936"
+],
+"raw": 1.134,
+"obs": 1.134,
+"se": 2.074,
+"area": 408861056.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.6894,
+0.995,
+0.7572
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.94,
+"note": "",
+"printed": [
+"55. 4419. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 4889. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"90. 0698. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W7",
+"v": [
+"Moulin Pignère",
+"Le Fau",
+"Montalzat"
+],
+"ang": [
+"59 19 01.121",
+"35 45 46.530",
+"84 55 15.136"
+],
+"raw": 2.786,
+"obs": 2.786,
+"se": 1.393,
+"area": 276600088.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.7553,
+0.995,
+0.8231
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.393,
+"note": "",
+"printed": [
+"65. 9076. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"39. 7364. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"94. 3563. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W8",
+"v": [
+"Flamarens",
+"Le Fau",
+"Moulin Pignère"
+],
+"ang": [
+"41 32 29.900",
+"67 44 55.720",
+"70 42 37.037"
+],
+"raw": 2.657,
+"obs": 2.657,
+"se": 3.661,
+"area": 722090284.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 321",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p321.webp",
+"box": [
+[
+0.005,
+0.8217,
+0.995,
+0.8895
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.004,
+"note": "",
+"printed": [
+"46. 1574. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 2765. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 5670. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W9",
+"v": [
+"Moulin de Ferrussac",
+"Flamarens",
+"Moulin Pignère"
+],
+"ang": [
+"97 33 11.192",
+"30 54 12.668",
+"51 32 35.848"
+],
+"raw": -0.292,
+"obs": -0.292,
+"se": 2.203,
+"area": 433174417.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.1598,
+0.995,
+0.227
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.495,
+"note": "",
+"printed": [
+"108. 3926. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"34. 3375. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 2705. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W10",
+"v": [
+"La Plume",
+"Flamarens",
+"Moulin de Ferrussac"
+],
+"ang": [
+"59 11 23.741",
+"87 30 01.472",
+"33 18 36.083"
+],
+"raw": 1.296,
+"obs": 1.296,
+"se": 2.106,
+"area": 425596347.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.2251,
+0.995,
+0.2924
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.81,
+"note": "",
+"printed": [
+"65. 7666. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"97. 2227. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 0112. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W11",
+"v": [
+"Monclar",
+"La Plume",
+"Moulin de Ferrussac"
+],
+"ang": [
+"67 42 37.080",
+"57 48 56.066",
+"54 28 34.176"
+],
+"raw": 7.322,
+"obs": 7.322,
+"se": 3.272,
+"area": 671096268.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.2901,
+0.995,
+0.3573
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.05,
+"note": "",
+"printed": [
+"75. 2332. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 2391. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 5286. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W12",
+"v": [
+"Xaintrailles",
+"La Plume",
+"Monclar"
+],
+"ang": [
+"77 06 17.431",
+"63 11 01.111",
+"39 42 44.082"
+],
+"raw": 2.624,
+"obs": 2.624,
+"se": 1.976,
+"area": 408002104.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.3559,
+0.995,
+0.4231
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.648,
+"note": "",
+"printed": [
+"85. 6719. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"70. 2039. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 1246. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W13",
+"v": [
+"Gondrin",
+"La Plume",
+"Xaintrailles"
+],
+"ang": [
+"40 57 37.141",
+"72 42 58.889",
+"66 19 22.058"
+],
+"raw": -1.912,
+"obs": -1.912,
+"se": 1.944,
+"area": 399721025.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.4213,
+0.995,
+0.4885
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.856,
+"note": "",
+"printed": [
+"45. 5118. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 7963. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 6923. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W14",
+"v": [
+"Tour du Lac",
+"La Plume",
+"Gondrin"
+],
+"ang": [
+"75 35 48.574",
+"41 46 56.849",
+"62 37 18.368"
+],
+"raw": 3.791,
+"obs": 3.791,
+"se": 1.814,
+"area": 357249495.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.4862,
+0.995,
+0.5534
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.976,
+"note": "",
+"printed": [
+"83. 9962. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 4247. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 5795. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W15",
+"v": [
+"Tour du Lac",
+"Flamarens",
+"La Plume"
+],
+"ang": [
+"44 27 54.500",
+"70 13 18.829 ..",
+"65 18 46.670"
+],
+"raw": null,
+"obs": null,
+"se": 1.688,
+"area": 332464503.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.5511,
+0.995,
+0.6183
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"49. 4057. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 0243. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"72. 5699. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W16",
+"v": [
+"Lupiac",
+"Tour du Lac",
+"Gondrin"
+],
+"ang": [
+"47 34 10.826",
+"46 46 53.040",
+"85 38 58.240"
+],
+"raw": 2.106,
+"obs": 2.106,
+"se": 1.393,
+"area": 272472650.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.616,
+0.995,
+0.6832
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.713,
+"note": "",
+"printed": [
+"52. 8551. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 9792. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"95. 1660. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W17",
+"v": [
+"Moulin de Salles",
+"Lupiac",
+"Gondrin"
+],
+"ang": [
+"60 02 07.872",
+"57 59 03.977",
+"61 58 52.201"
+],
+"raw": 4.05,
+"obs": 4.05,
+"se": 1.199,
+"area": 233107928.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.6814,
+0.995,
+0.7486
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.851,
+"note": "",
+"printed": [
+"66. 7058. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 4268. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 8676. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W18",
+"v": [
+"Viella",
+"Lupiac",
+"Moulin de Salles"
+],
+"ang": [
+"51 41 34.336",
+"63 10 59.999",
+"65 07 29.586"
+],
+"raw": 3.92,
+"obs": 3.92,
+"se": 1.458,
+"area": 289055353.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.7472,
+0.995,
+0.8145
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.462,
+"note": "",
+"printed": [
+"57. 4362. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"70. 2034. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"72. 3607. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W19",
+"v": [
+"Puy-de-Mont-Souhait",
+"Viella",
+"Moulin de Salles"
+],
+"ang": [
+"40 59 00.150",
+"84 23 14.820",
+"54 37 50.765"
+],
+"raw": 5.735,
+"obs": 5.735,
+"se": 2.3,
+"area": 448391983.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 322",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p322.webp",
+"box": [
+[
+0.005,
+0.8122,
+0.995,
+0.8794
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.434,
+"note": "",
+"printed": [
+"45. 5367. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 7634. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 7005. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W20",
+"v": [
+"Arzacq",
+"Viella",
+"Puy-de-Mont-Souhait"
+],
+"ang": [
+"94 46 11.212",
+"41 54 17.888",
+"43 19 34.723"
+],
+"raw": 3.823,
+"obs": 3.823,
+"se": 1.328,
+"area": 257615141.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.157,
+0.995,
+0.2247
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.495,
+"note": "",
+"printed": [
+"105. 2995. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 5608. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 1400. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W21",
+"v": [
+"Tilh",
+"Arzacq",
+"Puy-de-Mont-Souhait"
+],
+"ang": [
+"39 43 38.600",
+"59 34 10.880",
+"80 42 14.893"
+],
+"raw": 4.374,
+"obs": 4.374,
+"se": 1.717,
+"area": 335017346.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.2219,
+0.995,
+0.2896
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.657,
+"note": "",
+"printed": [
+"44. 1412. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 1882. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 6709. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W22",
+"v": [
+"Laurède",
+"Tilh",
+"Puy-de-Mont-Souhait"
+],
+"ang": [
+"90 12 11.894",
+"47 19 27.440",
+"42 28 25.752"
+],
+"raw": 5.087,
+"obs": 5.087,
+"se": 1.166,
+"area": 227364733.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.2868,
+0.995,
+0.3545
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.92,
+"note": "",
+"printed": [
+"100. 2254. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 5821. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 1927. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W23",
+"v": [
+"Moulin Est de Benesse",
+"Tilh",
+"Laurède"
+],
+"ang": [
+"55 21 51.235",
+"75 59 31.355",
+"48 38 40.618"
+],
+"raw": 3.208,
+"obs": 3.208,
+"se": 0.94,
+"area": 184845195.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.3541,
+0.995,
+0.4217
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.268,
+"note": "",
+"printed": [
+"61. 5155. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 4353. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 0493. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W24",
+"v": [
+"Espermont",
+"Tilh",
+"Moulin Est de Benesse"
+],
+"ang": [
+"50 11 39.109",
+"58 22 39.392",
+"71 25 42.438"
+],
+"raw": 0.94,
+"obs": 0.94,
+"se": 0.94,
+"area": 182615124.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.4199,
+0.995,
+0.4876
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.0,
+"note": "",
+"printed": [
+"55. 7713. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 8640. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"79. 3649. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W25",
+"v": [
+"Hauran",
+"Espermont",
+"Moulin Est de Benesse"
+],
+"ang": [
+"56 00 56.002",
+"53 55 32.948",
+"70 03 34.258"
+],
+"raw": 3.208,
+"obs": 3.208,
+"se": 1.004,
+"area": 195667820.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.4866,
+0.995,
+0.5543
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.203,
+"note": "",
+"printed": [
+"62. 2392. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"59. 9173. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 8436. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W26",
+"v": [
+"Mouguerre",
+"Espermont",
+"Hauran"
+],
+"ang": [
+"56 25 37.718",
+"39 38 41.374",
+"83 55 44.666"
+],
+"raw": 3.758,
+"obs": 3.758,
+"se": 1.069,
+"area": 208990154.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.5525,
+0.995,
+0.6202
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.689,
+"note": "",
+"printed": [
+"62. 6965. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 0495. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 2542. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W27",
+"v": [
+"Biarrits (Clocher)",
+"Mouguerre",
+"Hauran"
+],
+"ang": [
+"36 38 28.025",
+"121 11 02.188",
+"22 10 33.092"
+],
+"raw": 3.305,
+"obs": 3.305,
+"se": 0.454,
+"area": 87079555.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.6183,
+0.995,
+0.686
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.851,
+"note": "The page prints the side Mouguerre to Hauran as 19741.29 m. Triangle 26 prints 17941.29 m, and that value fits the angles.",
+"printed": [
+"40. 7120. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"134. 6485. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"24. 6395. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W28",
+"v": [
+"Tour du Boucaud",
+"Biarrits (Clocher)",
+"Mouguerre"
+],
+"ang": [
+"80 21 06.498",
+"63 46 23.624",
+"35 52 20.158"
+],
+"raw": -9.72,
+"obs": -9.72,
+"se": 0.162,
+"area": 34326753.4,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.6837,
+0.995,
+0.7514
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 9.882,
+"note": "The position of Tour du Boucaud is calculated here from the printed sides.",
+"printed": [
+"89. 2808. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"70. 8601. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"39. 8590. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "W29",
+"v": [
+"Phare de Biarrits",
+"Biarrits (Clocher)",
+"Tour du Boucaud"
+],
+"ang": [
+"94 25 59.916 ..",
+"73 49 51.553",
+"11 44 08.531"
+],
+"raw": null,
+"obs": null,
+"se": 0.023,
+"area": 4456646.1,
+"ab": "positions and sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 323",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_rodez_parallel_1832/p323.webp",
+"box": [
+[
+0.005,
+0.7495,
+0.995,
+0.8172
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "The positions of Phare de Biarrits and Tour du Boucaud are calculated here from the printed sides.",
+"printed": [
+"104. 9259. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 0344. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"13. 0396. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Rodez",
+"lat": 44.35134,
+"lon": 2.574743
+},
+{
+"name": "Puech-de-Monseigné",
+"lat": 44.215969,
+"lon": 2.929615
+},
+{
+"name": "La Gaste",
+"lat": 44.132406,
+"lon": 2.639924
+},
+{
+"name": "Cougouille",
+"lat": 43.964302,
+"lon": 3.126552
+},
+{
+"name": "Puech-d'Aluech",
+"lat": 44.335935,
+"lon": 3.420077
+},
+{
+"name": "L'Hort-de-Dieu",
+"lat": 44.121956,
+"lon": 3.581555
+},
+{
+"name": "Roc de Malpertus",
+"lat": 44.401298,
+"lon": 3.846387
+},
+{
+"name": "Le Guidon-de-Bouquet",
+"lat": 44.133049,
+"lon": 4.286219
+},
+{
+"name": "Dent-de-Rez",
+"lat": 44.429457,
+"lon": 4.503037
+},
+{
+"name": "Montmou",
+"lat": 44.223296,
+"lon": 4.736276
+},
+{
+"name": "Le Grand-Montagné",
+"lat": 43.976092,
+"lon": 4.76675
+},
+{
+"name": "Mont-Ventoux",
+"lat": 44.174129,
+"lon": 5.279045
+},
+{
+"name": "Les Houpies",
+"lat": 43.712301,
+"lon": 4.983165
+},
+{
+"name": "Le Leberon",
+"lat": 43.815637,
+"lon": 5.467891
+},
+{
+"name": "Lure (Cime de Clapoué)",
+"lat": 44.123138,
+"lon": 5.803284
+},
+{
+"name": "Saint-Julien",
+"lat": 43.690766,
+"lon": 5.908945
+},
+{
+"name": "Sainte-Victoire",
+"lat": 43.529465,
+"lon": 5.589741
+},
+{
+"name": "Mourré-de-Chenier",
+"lat": 43.841738,
+"lon": 6.351718
+},
+{
+"name": "Les Monges",
+"lat": 44.262868,
+"lon": 6.195052
+},
+{
+"name": "Le Grand-Coyer",
+"lat": 44.100291,
+"lon": 6.690553
+},
+{
+"name": "Le Grand-Berard",
+"lat": 44.44925,
+"lon": 6.660874
+},
+{
+"name": "La Chains",
+"lat": 43.747591,
+"lon": 6.66243
+},
+{
+"name": "Alpe-de-Cheiron",
+"lat": 43.814824,
+"lon": 6.970288
+},
+{
+"name": "Roucoules",
+"lat": 44.466866,
+"lon": 4.776389
+},
+{
+"name": "La Combe-de-l'Espirou",
+"lat": 44.788385,
+"lon": 4.665665
+},
+{
+"name": "Roche-Courbe",
+"lat": 44.636692,
+"lon": 5.20117
+},
+{
+"name": "Moulin Bajet (ou de Brogal)",
+"lat": 43.734526,
+"lon": 4.434015
+},
+{
+"name": "Rieupeyroux",
+"lat": 44.317274,
+"lon": 2.231213
+},
+{
+"name": "Puy-Saint-Georges",
+"lat": 44.011798,
+"lon": 2.274935
+},
+{
+"name": "Vaour",
+"lat": 44.080129,
+"lon": 1.815068
+},
+{
+"name": "Puy-la-Garde",
+"lat": 44.296193,
+"lon": 1.837589
+},
+{
+"name": "Montalzat",
+"lat": 44.208781,
+"lon": 1.50026
+},
+{
+"name": "Le Fau",
+"lat": 43.967751,
+"lon": 1.375286
+},
+{
+"name": "Moulin Pignère",
+"lat": 44.255137,
+"lon": 1.265736
+},
+{
+"name": "Flamarens",
+"lat": 44.017474,
+"lon": 0.791711
+},
+{
+"name": "Moulin de Ferrussac",
+"lat": 44.317277,
+"lon": 0.97847
+},
+{
+"name": "La Plume",
+"lat": 44.111189,
+"lon": 0.53092
+},
+{
+"name": "Monclar",
+"lat": 44.447332,
+"lon": 0.525972
+},
+{
+"name": "Xaintrailles",
+"lat": 44.20819,
+"lon": 0.256057
+},
+{
+"name": "Gondrin",
+"lat": 43.88751,
+"lon": 0.237904
+},
+{
+"name": "Tour du Lac",
+"lat": 43.829096,
+"lon": 0.51926
+},
+{
+"name": "Lupiac",
+"lat": 43.682648,
+"lon": 0.180144
+},
+{
+"name": "Moulin de Salles",
+"lat": 43.82922,
+"lon": -0.033232
+},
+{
+"name": "Viella",
+"lat": 43.599392,
+"lon": -0.139138
+},
+{
+"name": "Puy-de-Mont-Souhait",
+"lat": 43.721582,
+"lon": -0.518545
+},
+{
+"name": "Arzacq",
+"lat": 43.535485,
+"lon": -0.410611
+},
+{
+"name": "Tilh",
+"lat": 43.57607,
+"lon": -0.835761
+},
+{
+"name": "Laurède",
+"lat": 43.757064,
+"lon": -0.790457
+},
+{
+"name": "Moulin Est de Benesse",
+"lat": 43.644911,
+"lon": -1.046435
+},
+{
+"name": "Espermont",
+"lat": 43.459763,
+"lon": -1.071238
+},
+{
+"name": "Hauran",
+"lat": 43.59966,
+"lon": -1.288174
+},
+{
+"name": "Mouguerre",
+"lat": 43.467962,
+"lon": -1.41667
+},
+{
+"name": "Biarrits (Clocher)",
+"lat": 43.475244,
+"lon": -1.556581
+},
+{
+"name": "Tour du Boucaud",
+"lat": 43.527675,
+"lon": -1.51452
+},
+{
+"name": "Phare de Biarrits",
+"lat": 43.484219,
+"lon": -1.568305
+}
+],
+"triangles": [
+{
+"no": "E1",
+"section": "Eastern part",
+"vertices": [
+"Puech-de-Monseigné",
+"Rodez",
+"La Gaste"
+],
+"angles_printed": [
+"55.37680 gr",
+"55.61064 gr",
+"89.01304 gr"
+],
+"corrections_printed": [
+"+0.745″",
+"+0.745″",
+"+0.745″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Rodez-La Gaste": 24876.07,
+"Puech-de-Monseigné-La Gaste": 24953.0,
+"Puech-de-Monseigné-Rodez": 32066.71
+},
+"page": "p. 314"
+},
+{
+"no": "E2",
+"section": "Eastern part",
+"vertices": [
+"Cougouille",
+"Puech-de-Monseigné",
+"La Gaste"
+],
+"angles_printed": [
+"38.76016 gr",
+"108.60660 gr",
+"52.63386 gr"
+],
+"corrections_printed": [
+"+0.918″",
+"+0.918″",
+"+0.918″"
+],
+"spherical_excess_printed": "6.2 centesimal seconds",
+"sides_m": {
+"Puech-de-Monseigné-La Gaste": 24953.0,
+"Cougouille-La Gaste": 43232.43,
+"Cougouille-Puech-de-Monseigné": 32100.97
+},
+"page": "p. 314"
+},
+{
+"no": "E3",
+"section": "Eastern part",
+"vertices": [
+"L'Hort-de-Dieu",
+"Puech-de-Monseigné",
+"Cougouille"
+],
+"angles_printed": [
+"41.17809 gr",
+"54.89690 gr",
+"103.92603 gr"
+],
+"corrections_printed": [
+"+0.194″",
+"+0.194″",
+"+0.194″"
+],
+"spherical_excess_printed": "10.2 centesimal seconds",
+"sides_m": {
+"Puech-de-Monseigné-Cougouille": 32100.97,
+"L'Hort-de-Dieu-Cougouille": 40447.75,
+"L'Hort-de-Dieu-Puech-de-Monseigné": 53165.07
+},
+"page": "p. 314"
+},
+{
+"no": "E4",
+"section": "Eastern part",
+"vertices": [
+"Puech-d'Aluech",
+"Puech-de-Monseigné",
+"L'Hort-de-Dieu"
+],
+"angles_printed": [
+"111.00994 gr",
+"33.41896 gr",
+"55.57197 gr"
+],
+"corrections_printed": [
+"+0.421″",
+"+0.421″",
+"+0.421″"
+],
+"spherical_excess_printed": "8.7 centesimal seconds",
+"sides_m": {
+"Puech-de-Monseigné-L'Hort-de-Dieu": 53165.07,
+"Puech-d'Aluech-L'Hort-de-Dieu": 27047.69,
+"Puech-d'Aluech-Puech-de-Monseigné": 41352.3
+},
+"page": "p. 314"
+},
+{
+"no": "E5",
+"section": "Eastern part",
+"vertices": [
+"Puech-d'Aluech",
+"Puech-de-Monseigné",
+"Cougouille"
+],
+"angles_printed": [
+"46.27160 gr",
+"88.31587 gr",
+"65.41356 gr"
+],
+"corrections_printed": [
+"+1.123″",
+"+1.123″",
+"+1.123″"
+],
+"spherical_excess_printed": "10.3 centesimal seconds",
+"sides_m": {
+"Puech-de-Monseigné-Cougouille": 32100.97,
+"Puech-d'Aluech-Cougouille": 47496.92,
+"Puech-d'Aluech-Puech-de-Monseigné": 41352.58
+},
+"page": "p. 314"
+},
+{
+"no": "E6",
+"section": "Eastern part",
+"vertices": [
+"L'Hort-de-Dieu",
+"Puech-d'Aluech",
+"Cougouille"
+],
+"angles_printed": [
+"96.74992 gr",
+"64.73847 gr",
+"38.51247 gr"
+],
+"corrections_printed": [
+"+1.037″",
+"+1.037″",
+"+1.037″"
+],
+"spherical_excess_printed": "8.6 centesimal seconds",
+"sides_m": {
+"Puech-d'Aluech-Cougouille": 47496.92,
+"L'Hort-de-Dieu-Cougouille": 40448.08,
+"L'Hort-de-Dieu-Puech-d'Aluech": 27047.66
+},
+"page": "p. 314"
+},
+{
+"no": "E7",
+"section": "Eastern part",
+"vertices": [
+"Roc de Malpertus",
+"Puech-d'Aluech",
+"L'Hort-de-Dieu"
+],
+"angles_printed": [
+"48.58550 gr",
+"81.86188 gr",
+"69.55333 gr"
+],
+"corrections_printed": [
+"+1.080″",
+"+1.080″",
+"+1.080″"
+],
+"spherical_excess_printed": "7.1 centesimal seconds",
+"sides_m": {
+"Puech-d'Aluech-L'Hort-de-Dieu": 27047.68,
+"Roc de Malpertus-L'Hort-de-Dieu": 37552.83,
+"Roc de Malpertus-Puech-d'Aluech": 34739.83
+},
+"page": "p. 314"
+},
+{
+"no": "E8",
+"section": "Eastern part",
+"vertices": [
+"Le Guidon-de-Bouquet",
+"Roc de Malpertus",
+"L'Hort-de-Dieu"
+],
+"angles_printed": [
+"46.09524 gr",
+"93.53721 gr",
+"60.36890 gr"
+],
+"corrections_printed": [
+"+0.248″",
+"+0.248″",
+"+0.248″"
+],
+"spherical_excess_printed": "13.5 centesimal seconds",
+"sides_m": {
+"Roc de Malpertus-L'Hort-de-Dieu": 37552.83,
+"Le Guidon-de-Bouquet-L'Hort-de-Dieu": 56397.77,
+"Le Guidon-de-Bouquet-Roc de Malpertus": 46054.97
+},
+"page": "p. 314"
+},
+{
+"no": "E9",
+"section": "Eastern part",
+"vertices": [
+"Dent-de-Rez",
+"Roc de Malpertus",
+"Le Guidon-de-Bouquet"
+],
+"angles_printed": [
+"65.56866 gr",
+"48.69563 gr",
+"85.73702 gr"
+],
+"corrections_printed": [
+"+1.145″",
+"+1.145″",
+"+1.145″"
+],
+"spherical_excess_printed": "13.1 centesimal seconds",
+"sides_m": {
+"Roc de Malpertus-Le Guidon-de-Bouquet": 46054.97,
+"Dent-de-Rez-Le Guidon-de-Bouquet": 37201.29,
+"Dent-de-Rez-Roc de Malpertus": 52380.1
+},
+"page": "p. 314"
+},
+{
+"no": "E10",
+"section": "Eastern part",
+"vertices": [
+"Montmou",
+"Dent-de-Rez",
+"Le Guidon-de-Bouquet"
+],
+"angles_printed": [
+"73.79776 gr",
+"74.39238 gr",
+"51.81065 gr"
+],
+"corrections_printed": [
+"-0.475″",
+"-0.475″",
+"-0.475″"
+],
+"spherical_excess_printed": "7.9 centesimal seconds",
+"sides_m": {
+"Dent-de-Rez-Le Guidon-de-Bouquet": 37201.29,
+"Montmou-Le Guidon-de-Bouquet": 37351.33,
+"Montmou-Dent-de-Rez": 29506.81
+},
+"page": "p. 314"
+},
+{
+"no": "E11",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Montagné",
+"Montmou",
+"Le Guidon-de-Bouquet"
+],
+"angles_printed": [
+"67.10766 gr",
+"88.52553 gr",
+"44.36761 gr"
+],
+"corrections_printed": [
+"+0.691″",
+"+0.691″",
+"+0.691″"
+],
+"spherical_excess_printed": "8.0 centesimal seconds",
+"sides_m": {
+"Montmou-Le Guidon-de-Bouquet": 37351.33,
+"Le Grand-Montagné-Le Guidon-de-Bouquet": 42262.97,
+"Le Grand-Montagné-Montmou": 27573.58
+},
+"page": "p. 314"
+},
+{
+"no": "E12",
+"section": "Eastern part",
+"vertices": [
+"Mont-Ventoux",
+"Montmou",
+"Le Grand-Montagné"
+],
+"angles_printed": [
+"39.32534 gr",
+"86.58221 gr",
+"74.09338 gr"
+],
+"corrections_printed": [
+"-0.432″",
+"-0.432″",
+"-0.432″"
+],
+"spherical_excess_printed": "9.3 centesimal seconds",
+"sides_m": {
+"Montmou-Le Grand-Montagné": 27573.58,
+"Mont-Ventoux-Le Grand-Montagné": 46554.81,
+"Mont-Ventoux-Montmou": 43720.41
+},
+"page": "p. 315"
+},
+{
+"no": "E13",
+"section": "Eastern part",
+"vertices": [
+"Les Houpies",
+"Mont-Ventoux",
+"Le Grand-Montagné"
+],
+"angles_printed": [
+"61.50555 gr",
+"41.15031 gr",
+"97.34539 gr"
+],
+"corrections_printed": [
+"-0.918″",
+"-0.918″",
+"-0.918″"
+],
+"spherical_excess_printed": "12.5 centesimal seconds",
+"sides_m": {
+"Mont-Ventoux-Le Grand-Montagné": 46554.81,
+"Les Houpies-Le Grand-Montagné": 34083.5,
+"Les Houpies-Mont-Ventoux": 56539.57
+},
+"page": "p. 315"
+},
+{
+"no": "E14",
+"section": "Eastern part",
+"vertices": [
+"Le Leberon",
+"Mont-Ventoux",
+"Les Houpies"
+],
+"angles_printed": [
+"94.97005 gr",
+"50.91442 gr",
+"54.11689 gr"
+],
+"corrections_printed": [
+"-1.091″",
+"-1.091″",
+"-1.091″"
+],
+"spherical_excess_printed": "13.6 centesimal seconds",
+"sides_m": {
+"Mont-Ventoux-Les Houpies": 56539.57,
+"Le Leberon-Les Houpies": 40676.27,
+"Le Leberon-Mont-Ventoux": 42612.23
+},
+"page": "p. 315"
+},
+{
+"no": "E15",
+"section": "Eastern part",
+"vertices": [
+"Lure (Cime de Clapoué)",
+"Mont-Ventoux",
+"Le Leberon"
+],
+"angles_printed": [
+"66.15276 gr",
+"68.44759 gr",
+"65.40090 gr"
+],
+"corrections_printed": [
+"+1.382″",
+"+1.382″",
+"+1.382″"
+],
+"spherical_excess_printed": "12.5 centesimal seconds",
+"sides_m": {
+"Mont-Ventoux-Le Leberon": 42612.23,
+"Lure (Cime de Clapoué)-Le Leberon": 43487.8,
+"Lure (Cime de Clapoué)-Mont-Ventoux": 42313.25
+},
+"page": "p. 315"
+},
+{
+"no": "E16",
+"section": "Eastern part",
+"vertices": [
+"Saint-Julien",
+"Lure (Cime de Clapoué)",
+"Le Leberon"
+],
+"angles_printed": [
+"65.03037 gr",
+"53.77354 gr",
+"81.19734 gr"
+],
+"corrections_printed": [
+"-0.842″",
+"-0.842″",
+"-0.842″"
+],
+"spherical_excess_printed": "12.5 centesimal seconds",
+"sides_m": {
+"Lure (Cime de Clapoué)-Le Leberon": 43487.8,
+"Saint-Julien-Le Leberon": 38127.01,
+"Saint-Julien-Lure (Cime de Clapoué)": 48781.07
+},
+"page": "p. 315"
+},
+{
+"no": "E17",
+"section": "Eastern part",
+"vertices": [
+"Sainte-Victoire",
+"Le Leberon",
+"Les Houpies"
+],
+"angles_printed": [
+"55.69341 gr",
+"101.09882 gr",
+"43.20883 gr"
+],
+"corrections_printed": [
+"+0.907″",
+"+0.907″",
+"+0.907″"
+],
+"spherical_excess_printed": "10.6 centesimal seconds",
+"sides_m": {
+"Le Leberon-Les Houpies": 40676.27,
+"Sainte-Victoire-Les Houpies": 52995.29,
+"Sainte-Victoire-Le Leberon": 33275.12
+},
+"page": "p. 315"
+},
+{
+"no": "E18",
+"section": "Eastern part",
+"vertices": [
+"Saint-Julien",
+"Le Leberon",
+"Sainte-Victoire"
+],
+"angles_printed": [
+"62.44410 gr",
+"57.33313 gr",
+"80.22355 gr"
+],
+"corrections_printed": [
+"+0.400″",
+"+0.400″",
+"+0.400″"
+],
+"spherical_excess_printed": "7.8 centesimal seconds",
+"sides_m": {
+"Le Leberon-Sainte-Victoire": 33275.12,
+"Saint-Julien-Sainte-Victoire": 31381.47,
+"Saint-Julien-Le Leberon": 38126.59
+},
+"page": "p. 315"
+},
+{
+"no": "E19",
+"section": "Eastern part",
+"vertices": [
+"Mourré-de-Chenier",
+"Lure (Cime de Clapoué)",
+"Saint-Julien"
+],
+"angles_printed": [
+"67.37585 gr",
+"49.70431 gr",
+"82.92129 gr"
+],
+"corrections_printed": [
+"+0.659″",
+"+0.659″",
+"+0.659″"
+],
+"spherical_excess_printed": "14.5 centesimal seconds",
+"sides_m": {
+"Lure (Cime de Clapoué)-Saint-Julien": 48781.07,
+"Mourré-de-Chenier-Saint-Julien": 39393.1,
+"Mourré-de-Chenier-Lure (Cime de Clapoué)": 53969.07
+},
+"page": "p. 315"
+},
+{
+"no": "E20",
+"section": "Eastern part",
+"vertices": [
+"Les Monges",
+"Lure (Cime de Clapoué)",
+"Mourré-de-Chenier"
+],
+"angles_printed": [
+"87.59867 gr",
+"68.57434 gr",
+"43.82829 gr"
+],
+"corrections_printed": [
+"+0.799″",
+"+0.799″",
+"+0.799″"
+],
+"spherical_excess_printed": "13.0 centesimal seconds",
+"sides_m": {
+"Lure (Cime de Clapoué)-Mourré-de-Chenier": 53969.07,
+"Les Monges-Mourré-de-Chenier": 48442.19,
+"Les Monges-Lure (Cime de Clapoué)": 34949.67
+},
+"page": "p. 315"
+},
+{
+"no": "E21",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Coyer",
+"Les Monges",
+"Mourré-de-Chenier"
+],
+"angles_printed": [
+"79.05227 gr",
+"56.20887 gr",
+"64.74014 gr"
+],
+"corrections_printed": [
+"+1.004″",
+"+1.004″",
+"+1.004″"
+],
+"spherical_excess_printed": "12.8 centesimal seconds",
+"sides_m": {
+"Les Monges-Mourré-de-Chenier": 48442.19,
+"Le Grand-Coyer-Mourré-de-Chenier": 39548.06,
+"Le Grand-Coyer-Les Monges": 43535.67
+},
+"page": "p. 315"
+},
+{
+"no": "E22",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Berard",
+"Les Monges",
+"Le Grand-Coyer"
+],
+"angles_printed": [
+"71.68982 gr",
+"59.61400 gr",
+"68.69735 gr"
+],
+"corrections_printed": [
+"-0.475″",
+"-0.475″",
+"-0.475″"
+],
+"spherical_excess_printed": "11.7 centesimal seconds",
+"sides_m": {
+"Les Monges-Le Grand-Coyer": 43535.67,
+"Le Grand-Berard-Le Grand-Coyer": 38843.04,
+"Le Grand-Berard-Les Monges": 42512.75
+},
+"page": "p. 315"
+},
+{
+"no": "E23",
+"section": "Eastern part",
+"vertices": [
+"La Chains",
+"Le Grand-Coyer",
+"Mourré-de-Chenier"
+],
+"angles_printed": [
+"78.30699 gr",
+"44.70126 gr",
+"76.99254 gr"
+],
+"corrections_printed": [
+"+1.328″",
+"+1.328″",
+"+1.328″"
+],
+"spherical_excess_printed": "7.9 centesimal seconds",
+"sides_m": {
+"Le Grand-Coyer-Mourré-de-Chenier": 39548.06,
+"La Chains-Mourré-de-Chenier": 27101.15,
+"La Chains-Le Grand-Coyer": 39250.1
+},
+"page": "p. 316"
+},
+{
+"no": "E24",
+"section": "Eastern part",
+"vertices": [
+"Alpe-de-Cheiron",
+"Le Grand-Coyer",
+"La Chains"
+],
+"angles_printed": [
+"79.41944 gr",
+"42.99443 gr",
+"77.58688 gr"
+],
+"corrections_printed": [
+"+0.875″",
+"+0.875″",
+"+0.875″"
+],
+"spherical_excess_printed": "7.5 centesimal seconds",
+"sides_m": {
+"Le Grand-Coyer-La Chains": 39250.1,
+"Alpe-de-Cheiron-La Chains": 25878.61,
+"Alpe-de-Cheiron-Le Grand-Coyer": 38855.35
+},
+"page": "p. 316"
+},
+{
+"no": "E25",
+"section": "Eastern part",
+"vertices": [
+"Alpe-de-Cheiron",
+"Le Grand-Coyer",
+"Mourré-de-Chenier"
+],
+"angles_printed": [
+"56.83619 gr",
+"87.69502 gr",
+"55.46997 gr"
+],
+"corrections_printed": [
+"+0.335″",
+"+0.335″",
+"+0.335″"
+],
+"spherical_excess_printed": "11.8 centesimal seconds",
+"sides_m": {
+"Le Grand-Coyer-Mourré-de-Chenier": 39548.06,
+"Alpe-de-Cheiron-Mourré-de-Chenier": 49834.08,
+"Alpe-de-Cheiron-Le Grand-Coyer": 38855.43
+},
+"page": "p. 316"
+},
+{
+"no": "E26",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Coyer",
+"Lure (Cime de Clapoué)",
+"Mourré-de-Chenier"
+],
+"angles_printed": [
+"54.24294 gr",
+"37.19076 gr",
+"108.56796 gr"
+],
+"corrections_printed": [
+"+0.259″",
+"+0.259″",
+"+0.259″"
+],
+"spherical_excess_printed": "16.6 centesimal seconds",
+"sides_m": {
+"Lure (Cime de Clapoué)-Mourré-de-Chenier": 53969.07,
+"Le Grand-Coyer-Mourré-de-Chenier": 39548.2,
+"Le Grand-Coyer-Lure (Cime de Clapoué)": 71059.57
+},
+"page": "p. 316"
+},
+{
+"no": "E27",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Coyer",
+"Les Monges",
+"Lure (Cime de Clapoué)"
+],
+"angles_printed": [
+"24.80957 gr",
+"143.80746 gr",
+"31.38389 gr"
+],
+"corrections_printed": [
+"+1.544″",
+"+1.544″",
+"+1.544″"
+],
+"spherical_excess_printed": "9.2 centesimal seconds",
+"sides_m": {
+"Les Monges-Lure (Cime de Clapoué)": 34949.67,
+"Le Grand-Coyer-Lure (Cime de Clapoué)": 71059.65,
+"Le Grand-Coyer-Les Monges": 43535.67
+},
+"page": "p. 316"
+},
+{
+"no": "E28",
+"section": "Eastern part",
+"vertices": [
+"Le Grand-Berard",
+"Lure (Cime de Clapoué)",
+"Le Grand-Coyer"
+],
+"angles_printed": [
+"73.23330 gr",
+"33.26183 gr",
+"93.50703 gr"
+],
+"corrections_printed": [
+"-0.972″",
+"-0.972″",
+"-0.972″"
+],
+"spherical_excess_printed": "21.6 centesimal seconds",
+"sides_m": {
+"Lure (Cime de Clapoué)-Le Grand-Coyer": 71059.57,
+"Le Grand-Berard-Le Grand-Coyer": 38843.16,
+"Le Grand-Berard-Lure (Cime de Clapoué)": 77434.75
+},
+"page": "p. 316"
+},
+{
+"no": "E29",
+"section": "Eastern part",
+"vertices": [
+"Roucoules",
+"Dent-de-Rez",
+"Montmou"
+],
+"angles_printed": [
+"80.58472 gr",
+"68.61489 gr",
+"50.80084 gr"
+],
+"corrections_printed": [
+"+0.637″",
+"+0.637″",
+"+0.637″"
+],
+"spherical_excess_printed": "4.5 centesimal seconds",
+"sides_m": {
+"Dent-de-Rez-Montmou": 29506.81,
+"Roucoules-Montmou": 27250.58,
+"Roucoules-Dent-de-Rez": 22147.24
+},
+"page": "p. 316"
+},
+{
+"no": "E30",
+"section": "Eastern part",
+"vertices": [
+"La Combe-de-l'Espirou",
+"Dent-de-Rez",
+"Roucoules"
+],
+"angles_printed": [
+"35.38221 gr",
+"68.01257 gr",
+"96.60586 gr"
+],
+"corrections_printed": [
+"+0.162″",
+"+0.162″",
+"+0.162″"
+],
+"spherical_excess_printed": "6.4 centesimal seconds",
+"sides_m": {
+"Dent-de-Rez-Roucoules": 22147.24,
+"La Combe-de-l'Espirou-Roucoules": 36788.55,
+"La Combe-de-l'Espirou-Dent-de-Rez": 41917.23
+},
+"page": "p. 316"
+},
+{
+"no": "E31",
+"section": "Eastern part",
+"vertices": [
+"Mont-Ventoux",
+"Roucoules",
+"Montmou"
+],
+"angles_printed": [
+"35.40135 gr",
+"64.30531 gr",
+"100.29428 gr"
+],
+"corrections_printed": [
+"-1.382″",
+"-1.382″",
+"-1.382″"
+],
+"spherical_excess_printed": "9.4 centesimal seconds",
+"sides_m": {
+"Roucoules-Montmou": 27250.58,
+"Mont-Ventoux-Montmou": 43720.21,
+"Mont-Ventoux-Roucoules": 51624.17
+},
+"page": "p. 316"
+},
+{
+"no": "E32",
+"section": "Eastern part",
+"vertices": [
+"Roche-Courbe",
+"Roucoules",
+"Mont-Ventoux"
+],
+"angles_printed": [
+"75.38336 gr",
+"75.82087 gr",
+"48.79723 gr"
+],
+"corrections_printed": [
+"+0.745″",
+"+0.745″",
+"+0.745″"
+],
+"spherical_excess_printed": "14.6 centesimal seconds",
+"sides_m": {
+"Roucoules-Mont-Ventoux": 51624.17,
+"Roche-Courbe-Mont-Ventoux": 51767.4,
+"Roche-Courbe-Roucoules": 38662.01
+},
+"page": "p. 316"
+},
+{
+"no": "E33",
+"section": "Eastern part",
+"vertices": [
+"Roche-Courbe",
+"La Combe-de-l'Espirou",
+"Roucoules"
+],
+"angles_printed": [
+"56.57819 gr",
+"60.73928 gr",
+"82.68361 gr"
+],
+"corrections_printed": [
+"+0.713″",
+"+0.713″",
+"+0.713″"
+],
+"spherical_excess_printed": "10.8 centesimal seconds",
+"sides_m": {
+"La Combe-de-l'Espirou-Roucoules": 36788.55,
+"Roche-Courbe-Roucoules": 38661.34,
+"Roche-Courbe-La Combe-de-l'Espirou": 45649.14
+},
+"page": "p. 316"
+},
+{
+"no": "E34",
+"section": "Eastern part",
+"vertices": [
+"Roche-Courbe",
+"Mont-Ventoux",
+"Lure (Cime de Clapoué)"
+],
+"angles_printed": [
+"37.06443 gr",
+"115.96193 gr",
+"46.97364 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Ventoux-Lure (Cime de Clapoué)": 42313.25,
+"Roche-Courbe-Lure (Cime de Clapoué)": 74545.45,
+"Roche-Courbe-Mont-Ventoux": 51765.8
+},
+"page": "p. 317"
+},
+{
+"no": "E35",
+"section": "Eastern part",
+"vertices": [
+"Moulin Bajet (ou de Brogal)",
+"Le Grand-Montagné",
+"Le Guidon-de-Bouquet"
+],
+"angles_printed": [
+"66.37557 gr",
+"77.24228 gr",
+"56.38333 gr"
+],
+"corrections_printed": [
+"-1.750″",
+"-1.750″",
+"-1.750″"
+],
+"spherical_excess_printed": "11.8 centesimal seconds",
+"sides_m": {
+"Le Grand-Montagné-Le Guidon-de-Bouquet": 42262.97,
+"Moulin Bajet (ou de Brogal)-Le Guidon-de-Bouquet": 45837.54,
+"Moulin Bajet (ou de Brogal)-Le Grand-Montagné": 37888.86
+},
+"page": "p. 317"
+},
+{
+"no": "W1",
+"section": "Western part",
+"vertices": [
+"Rieupeyroux",
+"La Gaste",
+"Rodez"
+],
+"angles_printed": [
+"44.46639 gr",
+"50.69680 gr",
+"104.83734 gr"
+],
+"corrections_printed": [
+"-0.799″",
+"-0.799″",
+"-0.799″"
+],
+"spherical_excess_printed": "5.3 centesimal seconds",
+"sides_m": {
+"La Gaste-Rodez": 24876.07,
+"Rieupeyroux-Rodez": 27651.77,
+"Rieupeyroux-La Gaste": 38572.92
+},
+"page": "p. 321"
+},
+{
+"no": "W2",
+"section": "Western part",
+"vertices": [
+"Puy-Saint-Georges",
+"La Gaste",
+"Rieupeyroux"
+],
+"angles_printed": [
+"79.01317 gr",
+"63.12972 gr",
+"57.85793 gr"
+],
+"corrections_printed": [
+"+2.041″",
+"+2.041″",
+"+2.041″"
+],
+"spherical_excess_printed": "8.2 centesimal seconds",
+"sides_m": {
+"La Gaste-Rieupeyroux": 38572.92,
+"Puy-Saint-Georges-Rieupeyroux": 34119.85,
+"Puy-Saint-Georges-La Gaste": 32157.27
+},
+"page": "p. 321"
+},
+{
+"no": "W3",
+"section": "Western part",
+"vertices": [
+"Vaour",
+"Puy-Saint-Georges",
+"Rieupeyroux"
+],
+"angles_printed": [
+"55.57174 gr",
+"80.36913 gr",
+"64.06009 gr"
+],
+"corrections_printed": [
+"+1.199″",
+"+1.199″",
+"+1.199″"
+],
+"spherical_excess_printed": "9.6 centesimal seconds",
+"sides_m": {
+"Puy-Saint-Georges-Rieupeyroux": 34119.85,
+"Vaour-Rieupeyroux": 42430.51,
+"Vaour-Puy-Saint-Georges": 37621.13
+},
+"page": "p. 321"
+},
+{
+"no": "W4",
+"section": "Western part",
+"vertices": [
+"Puy-la-Garde",
+"Vaour",
+"Rieupeyroux"
+],
+"angles_printed": [
+"109.66723 gr",
+"52.42974 gr",
+"37.90362 gr"
+],
+"corrections_printed": [
+"-1.080″",
+"-1.080″",
+"-1.080″"
+],
+"spherical_excess_printed": "5.9 centesimal seconds",
+"sides_m": {
+"Vaour-Rieupeyroux": 42430.51,
+"Puy-la-Garde-Rieupeyroux": 31488.11,
+"Puy-la-Garde-Vaour": 24073.23
+},
+"page": "p. 321"
+},
+{
+"no": "W5",
+"section": "Western part",
+"vertices": [
+"Montalzat",
+"Vaour",
+"Puy-la-Garde"
+],
+"angles_printed": [
+"54.90653 gr",
+"71.76837 gr",
+"73.32559 gr"
+],
+"corrections_printed": [
+"-0.065″",
+"-0.065″",
+"-0.065″"
+],
+"spherical_excess_printed": "4.9 centesimal seconds",
+"sides_m": {
+"Vaour-Puy-la-Garde": 24073.23,
+"Montalzat-Puy-la-Garde": 28632.09,
+"Montalzat-Vaour": 28956.17
+},
+"page": "p. 321"
+},
+{
+"no": "W6",
+"section": "Western part",
+"vertices": [
+"Le Fau",
+"Vaour",
+"Montalzat"
+],
+"angles_printed": [
+"55.44190 gr",
+"54.48891 gr",
+"90.06983 gr"
+],
+"corrections_printed": [
+"+0.313″",
+"+0.313″",
+"+0.313″"
+],
+"spherical_excess_printed": "6.4 centesimal seconds",
+"sides_m": {
+"Vaour-Montalzat": 28956.17,
+"Le Fau-Montalzat": 28587.9,
+"Le Fau-Vaour": 37396.85
+},
+"page": "p. 321"
+},
+{
+"no": "W7",
+"section": "Western part",
+"vertices": [
+"Moulin Pignère",
+"Le Fau",
+"Montalzat"
+],
+"angles_printed": [
+"65.90761 gr",
+"39.73644 gr",
+"94.35638 gr"
+],
+"corrections_printed": [
+"-0.464″",
+"-0.464″",
+"-0.464″"
+],
+"spherical_excess_printed": "4.3 centesimal seconds",
+"sides_m": {
+"Le Fau-Montalzat": 28587.9,
+"Moulin Pignère-Montalzat": 19427.41,
+"Moulin Pignère-Le Fau": 33111.16
+},
+"page": "p. 321"
+},
+{
+"no": "W8",
+"section": "Western part",
+"vertices": [
+"Flamarens",
+"Le Fau",
+"Moulin Pignère"
+],
+"angles_printed": [
+"46.15748 gr",
+"75.27656 gr",
+"78.56709 gr"
+],
+"corrections_printed": [
+"+0.335″",
+"+0.335″",
+"+0.335″"
+],
+"spherical_excess_printed": "11.3 centesimal seconds",
+"sides_m": {
+"Le Fau-Moulin Pignère": 33111.16,
+"Flamarens-Moulin Pignère": 46211.11,
+"Flamarens-Le Fau": 47126.29
+},
+"page": "p. 321"
+},
+{
+"no": "W9",
+"section": "Western part",
+"vertices": [
+"Moulin de Ferrussac",
+"Flamarens",
+"Moulin Pignère"
+],
+"angles_printed": [
+"108.39260 gr",
+"34.33750 gr",
+"57.27058 gr"
+],
+"corrections_printed": [
+"+0.832″",
+"+0.832″",
+"+0.832″"
+],
+"spherical_excess_printed": "6.8 centesimal seconds",
+"sides_m": {
+"Flamarens-Moulin Pignère": 46211.11,
+"Moulin de Ferrussac-Moulin Pignère": 23941.49,
+"Moulin de Ferrussac-Flamarens": 36503.65
+},
+"page": "p. 322"
+},
+{
+"no": "W10",
+"section": "Western part",
+"vertices": [
+"La Plume",
+"Flamarens",
+"Moulin de Ferrussac"
+],
+"angles_printed": [
+"65.76667 gr",
+"97.22276 gr",
+"37.01122 gr"
+],
+"corrections_printed": [
+"+0.270″",
+"+0.270″",
+"+0.270″"
+],
+"spherical_excess_printed": "6.5 centesimal seconds",
+"sides_m": {
+"Flamarens-Moulin de Ferrussac": 36503.65,
+"La Plume-Moulin de Ferrussac": 42461.58,
+"La Plume-Flamarens": 23340.63
+},
+"page": "p. 322"
+},
+{
+"no": "W11",
+"section": "Western part",
+"vertices": [
+"Monclar",
+"La Plume",
+"Moulin de Ferrussac"
+],
+"angles_printed": [
+"75.23325 gr",
+"64.23911 gr",
+"60.52865 gr"
+],
+"corrections_printed": [
+"-1.350″",
+"-1.350″",
+"-1.350″"
+],
+"spherical_excess_printed": "10.1 centesimal seconds",
+"sides_m": {
+"La Plume-Moulin de Ferrussac": 42461.58,
+"Monclar-Moulin de Ferrussac": 38838.8,
+"Monclar-La Plume": 37349.05
+},
+"page": "p. 322"
+},
+{
+"no": "W12",
+"section": "Western part",
+"vertices": [
+"Xaintrailles",
+"La Plume",
+"Monclar"
+],
+"angles_printed": [
+"85.67198 gr",
+"70.20398 gr",
+"44.12465 gr"
+],
+"corrections_printed": [
+"-0.216″",
+"-0.216″",
+"-0.216″"
+],
+"spherical_excess_printed": "6.1 centesimal seconds",
+"sides_m": {
+"La Plume-Monclar": 37349.05,
+"Xaintrailles-Monclar": 34194.79,
+"Xaintrailles-La Plume": 24480.83
+},
+"page": "p. 322"
+},
+{
+"no": "W13",
+"section": "Western part",
+"vertices": [
+"Gondrin",
+"La Plume",
+"Xaintrailles"
+],
+"angles_printed": [
+"45.51186 gr",
+"80.79635 gr",
+"73.69239 gr"
+],
+"corrections_printed": [
+"+1.285″",
+"+1.285″",
+"+1.285″"
+],
+"spherical_excess_printed": "6.0 centesimal seconds",
+"sides_m": {
+"La Plume-Xaintrailles": 24480.83,
+"Gondrin-Xaintrailles": 35658.23,
+"Gondrin-La Plume": 34200.95
+},
+"page": "p. 322"
+},
+{
+"no": "W14",
+"section": "Western part",
+"vertices": [
+"Tour du Lac",
+"La Plume",
+"Gondrin"
+],
+"angles_printed": [
+"83.99627 gr",
+"46.42475 gr",
+"69.57954 gr"
+],
+"corrections_printed": [
+"-0.659″",
+"-0.659″",
+"-0.659″"
+],
+"spherical_excess_printed": "5.6 centesimal seconds",
+"sides_m": {
+"La Plume-Gondrin": 34200.95,
+"Tour du Lac-Gondrin": 23527.59,
+"Tour du Lac-La Plume": 31355.57
+},
+"page": "p. 322"
+},
+{
+"no": "W15",
+"section": "Western part",
+"vertices": [
+"Tour du Lac",
+"Flamarens",
+"La Plume"
+],
+"angles_printed": [
+"49.40571 gr",
+"78.02433 gr",
+"72.56996 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Flamarens-La Plume": 23340.63,
+"Tour du Lac-La Plume": 31355.53,
+"Tour du Lac-Flamarens": 30275.7
+},
+"page": "p. 322"
+},
+{
+"no": "W16",
+"section": "Western part",
+"vertices": [
+"Lupiac",
+"Tour du Lac",
+"Gondrin"
+],
+"angles_printed": [
+"52.85512 gr",
+"51.97926 gr",
+"95.16605 gr"
+],
+"corrections_printed": [
+"-0.238″",
+"-0.238″",
+"-0.238″"
+],
+"spherical_excess_printed": "4.3 centesimal seconds",
+"sides_m": {
+"Tour du Lac-Gondrin": 23527.59,
+"Lupiac-Gondrin": 23229.49,
+"Lupiac-Tour du Lac": 31784.22
+},
+"page": "p. 322"
+},
+{
+"no": "W17",
+"section": "Western part",
+"vertices": [
+"Moulin de Salles",
+"Lupiac",
+"Gondrin"
+],
+"angles_printed": [
+"66.70584 gr",
+"64.42686 gr",
+"68.86767 gr"
+],
+"corrections_printed": [
+"-0.950″",
+"-0.950″",
+"-0.950″"
+],
+"spherical_excess_printed": "3.7 centesimal seconds",
+"sides_m": {
+"Lupiac-Gondrin": 23229.5,
+"Moulin de Salles-Gondrin": 22735.3,
+"Moulin de Salles-Lupiac": 23670.8
+},
+"page": "p. 322"
+},
+{
+"no": "W18",
+"section": "Western part",
+"vertices": [
+"Viella",
+"Lupiac",
+"Moulin de Salles"
+],
+"angles_printed": [
+"57.43627 gr",
+"70.20345 gr",
+"72.36073 gr"
+],
+"corrections_printed": [
+"-0.821″",
+"-0.821″",
+"-0.821″"
+],
+"spherical_excess_printed": "4.5 centesimal seconds",
+"sides_m": {
+"Lupiac-Moulin de Salles": 23670.8,
+"Viella-Moulin de Salles": 26921.34,
+"Viella-Lupiac": 27366.96
+},
+"page": "p. 322"
+},
+{
+"no": "W19",
+"section": "Western part",
+"vertices": [
+"Puy-de-Mont-Souhait",
+"Viella",
+"Moulin de Salles"
+],
+"angles_printed": [
+"45.53673 gr",
+"93.76348 gr",
+"60.70050 gr"
+],
+"corrections_printed": [
+"-1.145″",
+"-1.145″",
+"-1.145″"
+],
+"spherical_excess_printed": "7.1 centesimal seconds",
+"sides_m": {
+"Viella-Moulin de Salles": 26921.34,
+"Puy-de-Mont-Souhait-Moulin de Salles": 40852.27,
+"Puy-de-Mont-Souhait-Viella": 33472.8
+},
+"page": "p. 322"
+},
+{
+"no": "W20",
+"section": "Western part",
+"vertices": [
+"Arzacq",
+"Viella",
+"Puy-de-Mont-Souhait"
+],
+"angles_printed": [
+"105.29950 gr",
+"46.56082 gr",
+"48.14009 gr"
+],
+"corrections_printed": [
+"-0.832″",
+"-0.832″",
+"-0.832″"
+],
+"spherical_excess_printed": "4.1 centesimal seconds",
+"sides_m": {
+"Viella-Puy-de-Mont-Souhait": 33472.8,
+"Arzacq-Puy-de-Mont-Souhait": 22433.9,
+"Arzacq-Viella": 23047.09
+},
+"page": "p. 323"
+},
+{
+"no": "W21",
+"section": "Western part",
+"vertices": [
+"Tilh",
+"Arzacq",
+"Puy-de-Mont-Souhait"
+],
+"angles_printed": [
+"44.14127 gr",
+"66.18827 gr",
+"89.67099 gr"
+],
+"corrections_printed": [
+"-0.886″",
+"-0.886″",
+"-0.886″"
+],
+"spherical_excess_printed": "5.3 centesimal seconds",
+"sides_m": {
+"Arzacq-Puy-de-Mont-Souhait": 22433.9,
+"Tilh-Puy-de-Mont-Souhait": 30265.3,
+"Tilh-Arzacq": 34639.7
+},
+"page": "p. 323"
+},
+{
+"no": "W22",
+"section": "Western part",
+"vertices": [
+"Laurède",
+"Tilh",
+"Puy-de-Mont-Souhait"
+],
+"angles_printed": [
+"100.22549 gr",
+"52.58214 gr",
+"47.19273 gr"
+],
+"corrections_printed": [
+"-1.307″",
+"-1.307″",
+"-1.307″"
+],
+"spherical_excess_printed": "3.6 centesimal seconds",
+"sides_m": {
+"Tilh-Puy-de-Mont-Souhait": 30265.3,
+"Laurède-Puy-de-Mont-Souhait": 22251.09,
+"Laurède-Tilh": 20436.68
+},
+"page": "p. 323"
+},
+{
+"no": "W23",
+"section": "Western part",
+"vertices": [
+"Moulin Est de Benesse",
+"Tilh",
+"Laurède"
+],
+"angles_printed": [
+"61.51558 gr",
+"84.43537 gr",
+"54.04934 gr"
+],
+"corrections_printed": [
+"-0.756″",
+"-0.756″",
+"-0.756″"
+],
+"spherical_excess_printed": "2.9 centesimal seconds",
+"sides_m": {
+"Tilh-Laurède": 20436.68,
+"Moulin Est de Benesse-Laurède": 24099.93,
+"Moulin Est de Benesse-Tilh": 18644.42
+},
+"page": "p. 323"
+},
+{
+"no": "W24",
+"section": "Western part",
+"vertices": [
+"Espermont",
+"Tilh",
+"Moulin Est de Benesse"
+],
+"angles_printed": [
+"55.77133 gr",
+"64.86401 gr",
+"79.36495 gr"
+],
+"corrections_printed": [
+"-0.000″",
+"-0.000″",
+"-0.000″"
+],
+"spherical_excess_printed": "2.9 centesimal seconds",
+"sides_m": {
+"Tilh-Moulin Est de Benesse": 18644.42,
+"Espermont-Moulin Est de Benesse": 20666.18,
+"Espermont-Tilh": 23005.9
+},
+"page": "p. 323"
+},
+{
+"no": "W25",
+"section": "Western part",
+"vertices": [
+"Hauran",
+"Espermont",
+"Moulin Est de Benesse"
+],
+"angles_printed": [
+"62.23928 gr",
+"59.91735 gr",
+"77.84368 gr"
+],
+"corrections_printed": [
+"-0.734″",
+"-0.734″",
+"-0.734″"
+],
+"spherical_excess_printed": "3.1 centesimal seconds",
+"sides_m": {
+"Espermont-Moulin Est de Benesse": 20666.18,
+"Hauran-Moulin Est de Benesse": 20144.43,
+"Hauran-Espermont": 23429.16
+},
+"page": "p. 323"
+},
+{
+"no": "W26",
+"section": "Western part",
+"vertices": [
+"Mouguerre",
+"Espermont",
+"Hauran"
+],
+"angles_printed": [
+"62.69655 gr",
+"44.04953 gr",
+"93.25425 gr"
+],
+"corrections_printed": [
+"-0.896″",
+"-0.896″",
+"-0.896″"
+],
+"spherical_excess_printed": "3.3 centesimal seconds",
+"sides_m": {
+"Espermont-Hauran": 23429.16,
+"Mouguerre-Hauran": 17941.29,
+"Mouguerre-Espermont": 27962.45
+},
+"page": "p. 323"
+},
+{
+"no": "W27",
+"section": "Western part",
+"vertices": [
+"Biarrits (Clocher)",
+"Mouguerre",
+"Hauran"
+],
+"angles_printed": [
+"40.71206 gr",
+"134.64853 gr",
+"24.63955 gr"
+],
+"corrections_printed": [
+"-0.950″",
+"-0.950″",
+"-0.950″"
+],
+"spherical_excess_printed": "1.4 centesimal seconds",
+"sides_m": {
+"Mouguerre-Hauran": 17941.29,
+"Biarrits (Clocher)-Hauran": 25718.97,
+"Biarrits (Clocher)-Mouguerre": 11347.02
+},
+"page": "p. 323"
+},
+{
+"no": "W28",
+"section": "Western part",
+"vertices": [
+"Tour du Boucaud",
+"Biarrits (Clocher)",
+"Mouguerre"
+],
+"angles_printed": [
+"89.28080 gr",
+"70.86016 gr",
+"39.85909 gr"
+],
+"corrections_printed": [
+"+3.294″",
+"+3.294″",
+"+3.294″"
+],
+"spherical_excess_printed": "0.5 centesimal seconds",
+"sides_m": {
+"Biarrits (Clocher)-Mouguerre": 11347.02,
+"Tour du Boucaud-Mouguerre": 10324.96,
+"Tour du Boucaud-Biarrits (Clocher)": 6744.66
+},
+"page": "p. 323"
+},
+{
+"no": "W29",
+"section": "Western part",
+"vertices": [
+"Phare de Biarrits",
+"Biarrits (Clocher)",
+"Tour du Boucaud"
+],
+"angles_printed": [
+"104.92590 gr",
+"82.03443 gr",
+"13.03967 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Biarrits (Clocher)-Tour du Boucaud": 6744.66,
+"Phare de Biarrits-Tour du Boucaud": 6497.31,
+"Phare de Biarrits-Biarrits (Clocher)": 1375.96
+},
+"page": "p. 323"
+}
+]
+},
+"bases": []
+}

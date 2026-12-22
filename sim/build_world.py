@@ -5,6 +5,7 @@ import json, math, re, subprocess, sys, pathlib, shutil
 from concurrent.futures import ThreadPoolExecutor
 R = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / "sim")); sys.path.insert(0, str(R / "build"))
+import place as PL
 ARCS = pathlib.Path.home() / "claude/gauss_egregium/project_sources/arcs_parallel"
 RAWD = pathlib.Path.home() / "claude/theorema-egregium/raw_excess"
 IMG = R / "sim/img"; IMG.mkdir(parents=True, exist_ok=True)
@@ -13,6 +14,12 @@ DATA = {d["id"]: d for d in json.loads(subprocess.run(
     ["node", "-e", f"global.window={{}};eval(require('fs').readFileSync('{RAWD}/data.js','utf8'));process.stdout.write(JSON.stringify(window.DATA))"],
     capture_output=True, text=True, check=True).stdout)}
 BASES = json.load(open(ARCS / "bases/bases.json"))["records"]
+EXTRA = {d["id"]: d for d in (json.loads(f.read_text()) for f in sorted((R / "surveys").glob("*.json")))}   # transcribed in this repository
+DATA.update(EXTRA)
+for k in ("struve_arc", "france_meridian_delambre"):   # replaced by a fuller transcription in surveys/
+    DATA.pop(k)
+for d in EXTRA.values():
+    BASES += d["bases"]
 JOBS = []   # (src, dst) image conversions
 
 def asset(src, sid):
@@ -65,9 +72,14 @@ def angle_of(t, r, k, v):
         return str(x or "")
     return ""
 
+def datafile(sid):
+    """transcription of one survey (Delambre's stations and triangles are in review.json)"""
+    f = ARCS / sid
+    return f / "data.json" if (f / "data.json").exists() else f / "review.json"
+
 def survey(sid):
     d = DATA[sid]; f = ARCS / sid
-    data = json.load(open(f / "data.json"))
+    data = EXTRA[sid]["data"] if sid in EXTRA else json.load(open(datafile(sid)))
     obs = json.load(open(f / "observations.json")) if (f / "observations.json").exists() else {"stations": [], "lines": []}
     pos, CALCPOS = {}, set()
     for s in data["stations"]:
@@ -76,7 +88,8 @@ def survey(sid):
             la, lo = s["lat_calc_for_map"], s["lon_calc_for_map"]; CALCPOS.add(s["name"])
         if la is not None and lo is not None:
             pos.setdefault(s["name"], (la, lo))
-    where = resolver(pos)
+    alias, placed = PL.place(data["triangles"], pos, resolver(pos))
+    pos.update(placed); CALCPOS |= set(placed)
     ST = {}
     for s in obs.get("stations", []):
         ST.setdefault(s["name"], s)
@@ -92,10 +105,10 @@ def survey(sid):
     measured = {frozenset(b["name"] for b in []): None}
     endpair = {frozenset(e["name"] for e in b["ends"]): b for b in bases}
     tris, skipped = [], []
-    for i, t in enumerate(data["triangles"]):
+    for i, (t, al) in enumerate(zip(data["triangles"], alias)):
         cand = byset.get(frozenset(t["vertices"])) or []
         r = cand.pop(0) if cand else (rows[i] if i < len(rows) else {})
-        ll = [where(v) for v in t["vertices"]]
+        ll = [pos.get(al[v]) for v in t["vertices"]]
         if any(p_ is None or None in p_ for p_ in ll):
             skipped.append(" / ".join(t["vertices"])); continue
         corners = []
@@ -103,7 +116,8 @@ def survey(sid):
             a, b = [w for w in t["vertices"] if w != v]
             st = ST.get(v)
             ang = angle_of(t, r, k, v)
-            meas = bool(ang) and ".." not in str(ang)
+            meas = bool(ang) and ".." not in str(ang) and "register p. *" not in str(ang)   # * marks a computed angle in Delambre's table
+            ang = re.sub(r" \(observed, register.*", "", str(ang))
             fa, fb = LINE.get((v, a)), LINE.get((v, b))
             cite = None
             if st:
@@ -123,22 +137,8 @@ def survey(sid):
                                 measured=meas, occupied=bool(st and st.get("occupied")), when=(st or {}).get("occupied"),
                                 unseen=[x for x, fl in ((a, fa), (b, fb)) if fl is False], cite=cite))
         sides = []
-        sm = t.get("sides_m") or {}
         V = t["vertices"]
-        if isinstance(sm, dict):
-            pairs = []
-            for key, m in sm.items():
-                p_ = next((v for v in V if key.startswith(v + "-") or key.startswith(v + " - ")), None)
-                q_ = key[len(p_):].lstrip(" -").replace(" (base mesuree)", "") if p_ else None
-                q_ = next((v for v in V if q_ and q_.startswith(v)), None)
-                if p_ and q_:
-                    pairs.append((p_, q_, m))
-        elif sm and isinstance(sm[0], dict):
-            pairs = [(x["between"][0], x["between"][1], x.get("metres_CALC") or x.get("m")) for x in sm if x.get("between")]
-        elif len(sm) == 3:      # printed on the row of the opposite vertex
-            pairs = [(V[(k + 1) % 3], V[(k + 2) % 3], sm[k]) for k in range(3)]
-        else:
-            pairs = []
+        pairs = [(*sorted(k, key=V.index), m) for k, m in PL.sides(t).items()]
         for p_, q_, m in pairs:
             if m is None:
                 continue
@@ -149,12 +149,12 @@ def survey(sid):
             sides.append(dict(a=p_, b=q_, m=m, base=bool(bs), how=how, fa=LINE.get((p_, q_)), fb=LINE.get((q_, p_))))
         hav = lambda a, b: 2 * 6371000 * math.asin(math.sqrt(math.sin(math.radians(b[0] - a[0]) / 2) ** 2 +
                        math.cos(math.radians(a[0])) * math.cos(math.radians(b[0])) * math.sin(math.radians(b[1] - a[1]) / 2) ** 2))
-        bad = [x for x in sides if x["m"] and abs(hav(ll[V.index(x["a"])], ll[V.index(x["b"])]) / float(x["m"]) - 1) > 0.03]
+        bad = [x for x in sides if x["m"] and abs(hav(ll[V.index(x["a"])], ll[V.index(x["b"])]) / float(x["m"]) - 1) > 0.03 and abs(hav(ll[V.index(x["a"])], ll[V.index(x["b"])]) - float(x["m"])) > 500]
         if bad:
             skipped.append(" / ".join(V) + " (placed positions disagree with the printed sides)"); continue
         img = r.get("img")
-        pg = dict(page=r.get("page", t.get("page", "")), scan="", img=asset(RAWD / img, sid) if img and (RAWD / img).exists() else "",
-                  boxes=[r["box"]] if r.get("box") else [])
+        pg = dict(page=r.get("page", t.get("page", "")), scan="", img=f"sim/img/{img}" if img and (IMG / img).exists() else asset(RAWD / img, sid) if img and (RAWD / img).exists() else "",
+                  boxes=(r["box"] if isinstance(r["box"][0], list) else [r["box"]]) if r.get("box") else [])
         raw = r.get("raw"); se = r.get("se")
         tris.append(dict(id=r.get("id") or str(i + 1), series=t.get("section") or d.get("title"), no=t.get("no") or r.get("id") or i + 1, ll=ll,
                          corners=corners, sides=sides, sum=t.get("angle_sum_printed"), se=t.get("spherical_excess_printed"),
@@ -200,7 +200,7 @@ def us39n():
 if __name__ == "__main__":
     out = []
     for sid in DATA:
-        if not (ARCS / sid / "data.json").exists():
+        if sid not in EXTRA and not datafile(sid).exists():
             print("skip (no positions):", sid); continue
         s = us39n() if sid == "us39n" else survey(sid)
         out.append(s)

@@ -1,0 +1,4190 @@
+{
+"id": "us_lake_survey_side_chains_1882",
+"title": "U.S. Lake Survey, side chains",
+"years": "1851 to 1871 (printed 1882)",
+"region": "Green Bay to Lake Huron, eastern Lake Superior and Saginaw Bay, near 43.8 to 48.8 N",
+"summary": "Three smaller nets of the Lake Survey that are not part of the main chains (pp. 588-593): Green Bay to Spectacle Reef in Lake Huron, Vulcan to Mamainse on Lake Superior, and Saginaw Bay. For each angle the page prints the measured seconds beside the final angle. Seven angles are marked “Not measured”; they have no measured value and their triangles are not used here.",
+"angle_status": "The measured seconds are printed beside the final angle. Each triangle was then adjusted on its own to 180° plus the spherical excess (p. 588).",
+"excess_formula": "Pages 589-592 print spherical angles, which add to 180° plus the excess. Page 593 prints plane angles; the excess there is computed here from the area.",
+"refs": [
+"Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Boyer's Bluff",
+"Cedar River",
+"Door Bluff"
+],
+"ang": [
+"55 57 00.60",
+"33 58 08.24",
+"90 04 55.72"
+],
+"raw": 4.56,
+"obs": 4.56,
+"se": 1.1,
+"area": 215801742.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.1426,
+0.8199,
+0.1883
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -3.46,
+"note": "",
+"printed": [
+"55 57 01.14",
+"33 58 06.56",
+"90 04 53.40"
+]
+},
+{
+"id": "2",
+"v": [
+"Bark River",
+"Boyer's Bluff",
+"Cedar River"
+],
+"ang": [
+"76 48 05.28",
+"33 49 58.73",
+"69 21 54.99"
+],
+"raw": -1.0,
+"obs": -1.0,
+"se": 1.26,
+"area": 249483906.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.1968,
+0.8199,
+0.2426
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.26,
+"note": "",
+"printed": [
+"76 48 06.08",
+"33 50 00.63",
+"69 21 54.55"
+]
+},
+{
+"id": "3",
+"v": [
+"Burnt Bluff",
+"Bark River",
+"Boyer's Bluff"
+],
+"ang": [
+"42 42 23.65",
+"52 37 49.33",
+"84 39 50.89"
+],
+"raw": 3.87,
+"obs": 3.87,
+"se": 2.55,
+"area": 502504372.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.2515,
+0.8199,
+0.2973
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.32,
+"note": "The final angle at Burnt Bluff is printed 42° 42′ 33.60″. The measured seconds (23.65) and the printed sides need 23.60″.",
+"printed": [
+"42 42 23.60",
+"52 37 49.15",
+"84 39 49.80"
+]
+},
+{
+"id": "4",
+"v": [
+"Rock Island",
+"Burnt Bluff",
+"Bark River"
+],
+"ang": [
+"76 48 59.47",
+"58 14 38.05",
+"44 56 26.50"
+],
+"raw": 4.02,
+"obs": 4.02,
+"se": 2.91,
+"area": 572599764.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.3062,
+0.8199,
+0.352
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.11,
+"note": "",
+"printed": [
+"76 48 58.43",
+"58 14 37.01",
+"44 56 27.47"
+]
+},
+{
+"id": "5",
+"v": [
+"South Fox",
+"Rock Island",
+"Burnt Bluff"
+],
+"ang": [
+"24 22 58.00",
+"74 17 00.28",
+"81 20 04.90"
+],
+"raw": 3.18,
+"obs": 3.18,
+"se": 5.7,
+"area": 1126161292.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.361,
+0.8199,
+0.4068
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.52,
+"note": "The minutes at Rock Island are printed one too low: the three printed angles then add to 59″ under 180°. The printed sides need one minute more.",
+"printed": [
+"24 22 59.18",
+"74 16 00.44",
+"81 20 06.08"
+]
+},
+{
+"id": "6",
+"v": [
+"Northwest Manitou",
+"South Fox",
+"Rock Island"
+],
+"ang": [
+"91 02 57.75",
+"63 21 31.19",
+"25 35 34.00"
+],
+"raw": 2.94,
+"obs": 2.94,
+"se": 5.49,
+"area": 1081865349.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.4155,
+0.8199,
+0.4613
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.55,
+"note": "",
+"printed": [
+"91 02 58.39",
+"63 21 32.42",
+"25 35 34.68"
+]
+},
+{
+"id": "7",
+"v": [
+"Cat Head",
+"South Fox",
+"Northwest Manitou"
+],
+"ang": [
+"58 41 40.44 ..",
+"63 10 32.32",
+"58 07 48.50"
+],
+"raw": null,
+"obs": null,
+"se": 2.34,
+"area": 463839828.0,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Cat Head is computed (marked “Not measured” on the page)",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.4699,
+0.8199,
+0.5157
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"58 41 40.44",
+"63 10 33.40",
+"58 07 48.50"
+]
+},
+{
+"id": "8",
+"v": [
+"North Manitou",
+"Cat Head",
+"South Fox"
+],
+"ang": [
+"50 48 19.27",
+"77 38 38.50",
+"51 33 09.53"
+],
+"raw": 7.3,
+"obs": 7.3,
+"se": 2.58,
+"area": 509985645.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.5246,
+0.8199,
+0.5833
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -4.72,
+"note": "",
+"printed": [
+"50 48 19.24",
+"77 38 33.59",
+"51 33 09.75"
+]
+},
+{
+"id": "9",
+"v": [
+"Pyramid Point",
+"North Manitou",
+"Cat Head"
+],
+"ang": [
+"72 46 25.54",
+"86 23 37.71",
+"20 49 55.79"
+],
+"raw": -0.96,
+"obs": -0.96,
+"se": 0.99,
+"area": 196051600.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.5923,
+0.8199,
+0.638
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 1.95,
+"note": "",
+"printed": [
+"72 46 26.24",
+"86 23 38.19",
+"20 49 56.56"
+]
+},
+{
+"id": "10",
+"v": [
+"South Manitou",
+"Pyramid Point",
+"North Manitou"
+],
+"ang": [
+"41 01 27.10",
+"47 40 23.71",
+"91 17 59.16"
+],
+"raw": -10.03,
+"obs": -10.03,
+"se": 0.44,
+"area": 82361434.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.6469,
+0.8199,
+0.6927
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 10.47,
+"note": "",
+"printed": [
+"41 01 32.01",
+"47 40 26.40",
+"91 18 02.03"
+]
+},
+{
+"id": "11",
+"v": [
+"Sleeping Bear",
+"South Manitou",
+"Pyramid Point"
+],
+"ang": [
+"70 06 02.49",
+"52 27 23.55",
+"57 26 26.99"
+],
+"raw": -6.97,
+"obs": -6.97,
+"se": 0.6,
+"area": 120591575.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.7021,
+0.8199,
+0.7478
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 7.57,
+"note": "",
+"printed": [
+"70 06 02.13",
+"52 27 28.11",
+"57 26 30.36"
+]
+},
+{
+"id": "12",
+"v": [
+"Becs Sciés",
+"Sleeping Bear",
+"South Manitou"
+],
+"ang": [
+"23 26 02.55",
+"120 49 39.00",
+"35 44 23.87"
+],
+"raw": 5.42,
+"obs": 5.42,
+"se": 0.87,
+"area": 171938807.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.7575,
+0.8199,
+0.8032
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -4.55,
+"note": "",
+"printed": [
+"23 26 01.55",
+"120 49 38.00",
+"35 44 21.32"
+]
+},
+{
+"id": "13",
+"v": [
+"Beaver Island",
+"Cat Head",
+"South Fox"
+],
+"ang": [
+"41 55 42.90",
+"47 28 36.57",
+"90 35 38.20"
+],
+"raw": -2.33,
+"obs": -2.33,
+"se": 2.89,
+"area": 569780057.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.8129,
+0.8199,
+0.8586
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 5.22,
+"note": "",
+"printed": [
+"41 55 47.04",
+"47 28 35.92",
+"90 35 39.93"
+]
+},
+{
+"id": "14",
+"v": [
+"Pine River (Lake Michigan)",
+"Beaver Island",
+"Cat Head"
+],
+"ang": [
+"87 04 03.50",
+"44 05 22.50",
+"48 50 37.00"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 3.09,
+"area": 606856756.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 589",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p589.webp",
+"box": [
+0.1588,
+0.8687,
+0.8199,
+0.9144
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.09,
+"note": "",
+"printed": [
+"87 04 03.42",
+"44 05 23.51",
+"48 50 36.16"
+]
+},
+{
+"id": "15",
+"v": [
+"Middle Village",
+"Beaver Island",
+"Pine River (Lake Michigan)"
+],
+"ang": [
+"73 42 07.20",
+"51 32 56.24",
+"54 44 56.40"
+],
+"raw": -0.16,
+"obs": -0.16,
+"se": 2.22,
+"area": 438129781.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.1363,
+0.817,
+0.1809
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.38,
+"note": "",
+"printed": [
+"73 42 08.08",
+"51 32 56.80",
+"54 44 57.34"
+]
+},
+{
+"id": "16",
+"v": [
+"Hat Island",
+"Middle Village",
+"Beaver Island"
+],
+"ang": [
+"63 23 53.25",
+"54 09 25.45",
+"62 26 42.00"
+],
+"raw": 0.7,
+"obs": 0.7,
+"se": 1.94,
+"area": 382588804.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.1909,
+0.817,
+0.2355
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 1.24,
+"note": "",
+"printed": [
+"63 23 51.98",
+"54 09 25.58",
+"62 26 44.38"
+]
+},
+{
+"id": "17",
+"v": [
+"Pointe aux Chênes",
+"Hat Island",
+"Middle Village"
+],
+"ang": [
+"46 53 28.98",
+"82 31 32.25",
+"50 34 52.50"
+],
+"raw": -6.27,
+"obs": -6.27,
+"se": 2.49,
+"area": 490993466.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.2453,
+0.817,
+0.29
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 8.76,
+"note": "",
+"printed": [
+"46 53 31.07",
+"82 31 34.83",
+"50 34 56.59"
+]
+},
+{
+"id": "18",
+"v": [
+"d",
+"Hat Island",
+"Pointe aux Chênes"
+],
+"ang": [
+"82 45 17.90",
+"35 10 16.15",
+"62 04 25.12"
+],
+"raw": -0.83,
+"obs": -0.83,
+"se": 1.36,
+"area": 268837808.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.2996,
+0.817,
+0.3443
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.19,
+"note": "",
+"printed": [
+"82 45 18.89",
+"35 10 16.76",
+"62 04 25.71"
+]
+},
+{
+"id": "19",
+"v": [
+"Manitou Payment",
+"Hat Island",
+"d"
+],
+"ang": [
+"56 03 07.50",
+"68 02 39.90",
+"55 54 14.28"
+],
+"raw": 1.68,
+"obs": 1.68,
+"se": 1.95,
+"area": 384864643.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.3538,
+0.817,
+0.3984
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.27,
+"note": "",
+"printed": [
+"56 03 07.38",
+"68 02 40.29",
+"55 54 14.28"
+]
+},
+{
+"id": "20",
+"v": [
+"Biddle Point",
+"Hat Island",
+"Manitou Payment"
+],
+"ang": [
+"65 20 13.20",
+"46 40 51.25",
+"67 58 57.11 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.56,
+"area": 307440882.4,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Manitou Payment is computed (marked “Not measured” on the page)",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.4077,
+0.817,
+0.4523
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"65 20 13.20",
+"46 40 51.25",
+"67 58 57.11"
+]
+},
+{
+"id": "21",
+"v": [
+"Point Patterson",
+"Hat Island",
+"Biddle Point"
+],
+"ang": [
+"60 30 26.25",
+"46 35 02.85",
+"72 54 30.30"
+],
+"raw": -0.6,
+"obs": -0.6,
+"se": 1.74,
+"area": 343858470.3,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.4617,
+0.817,
+0.5063
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.34,
+"note": "",
+"printed": [
+"60 30 27.29",
+"46 35 03.49",
+"72 54 30.96"
+]
+},
+{
+"id": "22",
+"v": [
+"Garden Island",
+"Point Patterson",
+"Hat Island"
+],
+"ang": [
+"124 19 09.30",
+"26 09 05.40",
+"29 31 47.40"
+],
+"raw": 2.1,
+"obs": 2.1,
+"se": 0.69,
+"area": 136727133.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.5158,
+0.817,
+0.5605
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.41,
+"note": "",
+"printed": [
+"124 19 09.31",
+"26 09 04.06",
+"29 31 47.32"
+]
+},
+{
+"id": "23",
+"v": [
+"High Island",
+"Garden Island",
+"Point Patterson"
+],
+"ang": [
+"46 37 35.85",
+"95 40 49.03",
+"37 41 30.90"
+],
+"raw": -4.22,
+"obs": -4.22,
+"se": 0.79,
+"area": 154955108.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.5693,
+0.817,
+0.6139
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 5.01,
+"note": "",
+"printed": [
+"46 37 37.43",
+"95 40 50.87",
+"37 41 32.49"
+]
+},
+{
+"id": "24",
+"v": [
+"Scott's Point",
+"High Island",
+"Garden Island"
+],
+"ang": [
+"39 36 42.88 ..",
+"53 42 17.23",
+"86 41 00.83"
+],
+"raw": null,
+"obs": null,
+"se": 0.84,
+"area": 165298148.4,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Scott's Point is computed (marked “Not measured” on the page)",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.6231,
+0.817,
+0.6677
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"39 36 42.88",
+"53 42 17.18",
+"86 41 00.78"
+]
+},
+{
+"id": "25",
+"v": [
+"Seul Choix",
+"High Island",
+"Garden Island"
+],
+"ang": [
+"30 06 04.38 ..",
+"91 36 47.03",
+"58 17 10.00"
+],
+"raw": null,
+"obs": null,
+"se": 1.13,
+"area": 222080775.1,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Seul Choix is computed (marked “Not measured” on the page)",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.6768,
+0.817,
+0.7215
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"30 06 04.38",
+"91 36 46.77",
+"58 17 09.98"
+]
+},
+{
+"id": "26",
+"v": [
+"Gull Island",
+"Seul Choix",
+"High Island"
+],
+"ang": [
+"88 21 35.27",
+"26 07 58.56 ..",
+"65 30 27.02"
+],
+"raw": null,
+"obs": null,
+"se": 0.76,
+"area": 151106478.9,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Seul Choix is computed (marked “Not measured” on the page)",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.7308,
+0.817,
+0.7754
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"88 21 35.25",
+"26 07 58.56",
+"65 30 26.95"
+]
+},
+{
+"id": "27",
+"v": [
+"Gros Cap",
+"d",
+"Hat Island"
+],
+"ang": [
+"48 32 26.59",
+"107 08 10.23",
+"24 19 20.95"
+],
+"raw": -2.23,
+"obs": -2.23,
+"se": 1.11,
+"area": 218309901.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.7847,
+0.817,
+0.8294
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 3.34,
+"note": "",
+"printed": [
+"48 32 28.02",
+"107 08 11.91",
+"24 19 21.18"
+]
+},
+{
+"id": "28",
+"v": [
+"West Base (Mackinac)",
+"Gros Cap",
+"d"
+],
+"ang": [
+"78 56 26.11",
+"54 44 59.20",
+"46 18 34.45"
+],
+"raw": -0.24,
+"obs": -0.24,
+"se": 0.39,
+"area": 75541433.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 590",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p590.webp",
+"box": [
+0.1559,
+0.8388,
+0.817,
+0.8834
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.63,
+"note": "",
+"printed": [
+"78 56 26.32",
+"54 44 59.45",
+"46 18 34.62"
+]
+},
+{
+"id": "29",
+"v": [
+"Mackinac Island",
+"West Base (Mackinac)",
+"Gros Cap"
+],
+"ang": [
+"42 04 06.06",
+"81 35 13.75",
+"56 20 40.30"
+],
+"raw": 0.11,
+"obs": 0.11,
+"se": 0.42,
+"area": 83757551.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.142,
+0.8199,
+0.1877
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.31,
+"note": "",
+"printed": [
+"42 04 06.18",
+"81 35 13.84",
+"56 20 40.40"
+]
+},
+{
+"id": "30",
+"v": [
+"B",
+"West Base (Mackinac)",
+"Mackinac Island"
+],
+"ang": [
+"76 01 13.75",
+"64 29 29.80",
+"39 29 15.62"
+],
+"raw": -0.83,
+"obs": -0.83,
+"se": 0.32,
+"area": 62212303.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.197,
+0.8199,
+0.2426
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 1.15,
+"note": "",
+"printed": [
+"76 01 13.18",
+"64 29 30.82",
+"39 29 16.32"
+]
+},
+{
+"id": "31",
+"v": [
+"St. Ignace",
+"B",
+"Mackinac Island"
+],
+"ang": [
+"80 06 28.95",
+"32 18 23.15",
+"67 35 08.06"
+],
+"raw": 0.16,
+"obs": 0.16,
+"se": 0.24,
+"area": 45634157.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.252,
+0.8199,
+0.2976
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"80 06 28.27",
+"32 18 24.04",
+"67 35 07.93"
+]
+},
+{
+"id": "32",
+"v": [
+"East Base (Mackinac)",
+"St. Ignace",
+"Mackinac Island"
+],
+"ang": [
+"33 58 26.90",
+"90 57 30.30",
+"55 04 03.15"
+],
+"raw": 0.35,
+"obs": 0.35,
+"se": 0.21,
+"area": 39283507.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.3069,
+0.8199,
+0.3525
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -0.14,
+"note": "",
+"printed": [
+"33 58 27.14",
+"90 57 29.56",
+"55 04 03.51"
+]
+},
+{
+"id": "33",
+"v": [
+"West Base (Mackinac)",
+"East Base (Mackinac)",
+"St. Ignace"
+],
+"ang": [
+"87 40 32.84",
+"54 33 42.80",
+"37 45 38.18"
+],
+"raw": -6.18,
+"obs": -6.18,
+"se": 0.15,
+"area": 28781788.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.3618,
+0.8199,
+0.4074
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 6.33,
+"note": "",
+"printed": [
+"87 40 35.18",
+"54 33 44.75",
+"37 45 40.22"
+]
+},
+{
+"id": "34",
+"v": [
+"Rabbit's Back",
+"Mackinac Island",
+"St. Ignace"
+],
+"ang": [
+"42 25 56.62",
+"45 29 06.32",
+"92 04 58.98"
+],
+"raw": 1.92,
+"obs": 1.92,
+"se": 0.14,
+"area": 28283935.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.4162,
+0.8199,
+0.4618
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.78,
+"note": "",
+"printed": [
+"42 25 56.05",
+"45 29 05.65",
+"92 04 58.44"
+]
+},
+{
+"id": "35",
+"v": [
+"H",
+"Mackinac Island",
+"Rabbit's Back"
+],
+"ang": [
+"31 14 42.71",
+"45 20 53.88",
+"103 24 23.75"
+],
+"raw": 0.34,
+"obs": 0.34,
+"se": 0.4,
+"area": 78377998.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.4712,
+0.8199,
+0.5168
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.06,
+"note": "",
+"printed": [
+"31 14 42.73",
+"45 20 54.03",
+"103 24 23.64"
+]
+},
+{
+"id": "36",
+"v": [
+"Point St. Martin",
+"Mackinac Island",
+"H"
+],
+"ang": [
+"107 13 58.00",
+"31 36 27.04",
+"41 09 36.74"
+],
+"raw": 1.78,
+"obs": 1.78,
+"se": 0.38,
+"area": 74620971.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.5254,
+0.8199,
+0.571
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.4,
+"note": "",
+"printed": [
+"107 13 57.22",
+"31 36 26.83",
+"41 09 36.33"
+]
+},
+{
+"id": "37",
+"v": [
+"Pointe Fuyard",
+"Mackinac Island",
+"Point St. Martin"
+],
+"ang": [
+"43 30 49.55",
+"37 45 27.67",
+"98 43 44.48"
+],
+"raw": 1.7,
+"obs": 1.7,
+"se": 0.44,
+"area": 86244345.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.5801,
+0.8199,
+0.6257
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -1.26,
+"note": "",
+"printed": [
+"43 30 49.55",
+"37 45 27.75",
+"98 43 43.14"
+]
+},
+{
+"id": "38",
+"v": [
+"Bois Blanc Island",
+"Pointe Fuyard",
+"Mackinac Island"
+],
+"ang": [
+"58 35 55.00",
+"71 40 50.00",
+"49 43 13.69"
+],
+"raw": -1.31,
+"obs": -1.31,
+"se": 0.87,
+"area": 171563847.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.6351,
+0.8199,
+0.6807
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 2.18,
+"note": "",
+"printed": [
+"58 35 55.49",
+"71 40 51.39",
+"49 43 13.99"
+]
+},
+{
+"id": "39",
+"v": [
+"Beaver Tail Point",
+"Bois Blanc Island",
+"Pointe Fuyard"
+],
+"ang": [
+"43 34 41.80",
+"39 39 01.03",
+"96 46 17.49"
+],
+"raw": 0.32,
+"obs": 0.32,
+"se": 0.75,
+"area": 148480241.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.6902,
+0.8199,
+0.7358
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 0.43,
+"note": "",
+"printed": [
+"43 34 41.95",
+"39 39 01.05",
+"96 46 17.75"
+]
+},
+{
+"id": "40",
+"v": [
+"Spectacle Reef",
+"Bois Blanc Island",
+"Beaver Tail Point"
+],
+"ang": [
+"81 30 20.81 ..",
+"57 44 12.08",
+"40 45 28.06"
+],
+"raw": null,
+"obs": null,
+"se": 0.95,
+"area": 187103522.2,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Spectacle Reef is computed (marked “Not measured” on the page)",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.7453,
+0.8199,
+0.791
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"81 30 20.81",
+"57 44 12.12",
+"40 45 28.02"
+]
+},
+{
+"id": "41",
+"v": [
+"Mast",
+"Bois Blanc Island",
+"Spectacle Reef"
+],
+"ang": [
+"38 12 59.63",
+"51 07 17.50",
+"90 39 43.81 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.93,
+"area": 183784491.8,
+"ab": "printed sides",
+"use": 0,
+"why": "the angle at Spectacle Reef is computed (marked “Not measured” on the page)",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.8009,
+0.8199,
+0.8465
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"38 12 59.61",
+"51 07 17.51",
+"90 39 43.81"
+]
+},
+{
+"id": "42",
+"v": [
+"Astronomical Station on Round Island",
+"Mackinac Island",
+"St. Ignace"
+],
+"ang": [
+"69 11 34.63",
+"91 49 48.43",
+"18 58 28.85"
+],
+"raw": -8.09,
+"obs": -8.09,
+"se": 0.05,
+"area": 9310549.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 591",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p591.webp",
+"box": [
+0.1588,
+0.8567,
+0.8199,
+0.9155
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 8.14,
+"note": "",
+"printed": [
+"69 11 38.90",
+"91 49 51.10",
+"18 58 30.05"
+]
+},
+{
+"id": "43",
+"v": [
+"Tip Top",
+"Vulcan",
+"St. Ignace (Lake Superior)"
+],
+"ang": [
+"57 15 15.68",
+"56 30 24.66",
+"66 15 11.20"
+],
+"raw": 51.54,
+"obs": 51.54,
+"se": 51.26,
+"area": 10117036236.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p592.webp",
+"box": [
+0.1528,
+0.3504,
+0.8139,
+0.3953
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": -0.28,
+"note": "",
+"printed": [
+"57 15 15.59",
+"56 30 24.57",
+"66 15 11.10"
+]
+},
+{
+"id": "44",
+"v": [
+"Michipicoten",
+"Tip Top",
+"Vulcan"
+],
+"ang": [
+"93 55 39.71",
+"65 07 31.40",
+"20 57 05.91"
+],
+"raw": 17.02,
+"obs": 17.02,
+"se": 21.75,
+"area": 4292990474.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p592.webp",
+"box": [
+0.1528,
+0.4176,
+0.8139,
+0.4624
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 4.73,
+"note": "",
+"printed": [
+"93 55 41.29",
+"65 07 32.97",
+"20 57 07.49"
+]
+},
+{
+"id": "45",
+"v": [
+"Paugon",
+"Michipicoten",
+"Tip Top"
+],
+"ang": [
+"92 07 15.49",
+"54 31 21.11",
+"33 21 22.19"
+],
+"raw": -1.21,
+"obs": -1.21,
+"se": 3.85,
+"area": 759897896.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p592.webp",
+"box": [
+0.1528,
+0.4716,
+0.8139,
+0.5164
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 5.06,
+"note": "",
+"printed": [
+"92 07 17.19",
+"54 31 22.79",
+"33 21 23.87"
+]
+},
+{
+"id": "46",
+"v": [
+"Gargantua",
+"Michipicoten",
+"Paugon"
+],
+"ang": [
+"27 00 17.44",
+"60 14 24.49",
+"92 45 08.27"
+],
+"raw": -9.8,
+"obs": -9.8,
+"se": 4.97,
+"area": 980460312.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p592.webp",
+"box": [
+0.1528,
+0.5255,
+0.8139,
+0.5703
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 14.77,
+"note": "",
+"printed": [
+"27 00 22.37",
+"60 14 29.42",
+"92 45 13.18"
+]
+},
+{
+"id": "47",
+"v": [
+"Mamainse",
+"Michipicoten",
+"Gargantua"
+],
+"ang": [
+"24 48 32.35",
+"23 42 29.26",
+"131 29 02.82"
+],
+"raw": 4.43,
+"obs": 4.43,
+"se": 9.04,
+"area": 1783450114.1,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 592",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p592.webp",
+"box": [
+0.1528,
+0.5795,
+0.8139,
+0.6243
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": 4.61,
+"note": "",
+"printed": [
+"24 48 33.88",
+"23 42 30.80",
+"131 29 04.36"
+]
+},
+{
+"id": "48",
+"v": [
+"Sebouin",
+"East Base (Saginaw Bay)",
+"West Base (Saginaw Bay)"
+],
+"ang": [
+"23 54 13.08",
+"26 29 05.34",
+"129 36 44.75"
+],
+"raw": 3.17,
+"obs": 3.17,
+"se": 0.09,
+"area": 17362426.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.1528,
+0.7673,
+0.1981
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"23 54 11.50",
+"26 29 05.34",
+"129 36 43.16"
+]
+},
+{
+"id": "49",
+"v": [
+"Wild Fowl",
+"East Base (Saginaw Bay)",
+"West Base (Saginaw Bay)"
+],
+"ang": [
+"54 04 11.75",
+"60 11 56.75",
+"65 43 48.09"
+],
+"raw": -3.41,
+"obs": -3.41,
+"se": 0.1,
+"area": 20005036.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.2076,
+0.7673,
+0.2529
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"54 04 13.45",
+"60 11 58.46",
+"65 43 48.09"
+]
+},
+{
+"id": "50",
+"v": [
+"C",
+"Wild Fowl",
+"West Base (Saginaw Bay)"
+],
+"ang": [
+"74 53 58.37",
+"32 54 25.23",
+"72 11 38.23"
+],
+"raw": 1.83,
+"obs": 1.83,
+"se": 0.06,
+"area": 12599207.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.2624,
+0.7673,
+0.3077
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"74 53 57.76",
+"32 54 24.62",
+"72 11 37.62"
+]
+},
+{
+"id": "51",
+"v": [
+"Observatory",
+"C",
+"Wild Fowl"
+],
+"ang": [
+"72 31 35.69",
+"62 43 19.88",
+"44 45 03.13"
+],
+"raw": -1.3,
+"obs": -1.3,
+"se": 0.08,
+"area": 15002887.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.3171,
+0.7673,
+0.3624
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"72 31 35.69",
+"62 43 20.53",
+"44 45 03.78"
+]
+},
+{
+"id": "52",
+"v": [
+"Little Charity",
+"Sebouin",
+"East Base (Saginaw Bay)"
+],
+"ang": [
+"45 40 10.63",
+"64 03 56.12",
+"70 15 56.25"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 0.44,
+"area": 87594496.2,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.3718,
+0.7673,
+0.4171
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"45 40 09.63",
+"64 03 55.12",
+"70 15 55.25"
+]
+},
+{
+"id": "53",
+"v": [
+"Oak Point",
+"Little Charity",
+"East Base (Saginaw Bay)"
+],
+"ang": [
+"65 05 35.00",
+"28 43 48.25",
+"86 10 38.75"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 0.31,
+"area": 61867610.0,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.426,
+0.7673,
+0.4713
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"65 05 31.62",
+"28 43 47.96",
+"86 10 40.42"
+]
+},
+{
+"id": "54",
+"v": [
+"West Base (Saginaw Bay)",
+"Little Charity",
+"Oak Point"
+],
+"ang": [
+"85 31 41.33",
+"51 15 20.69",
+"43 12 59.50"
+],
+"raw": 1.52,
+"obs": 1.52,
+"se": 0.38,
+"area": 75851130.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.4807,
+0.7673,
+0.526
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"85 31 41.91",
+"51 15 18.59",
+"43 12 59.50"
+]
+},
+{
+"id": "55",
+"v": [
+"Point aux Gres",
+"Sebouin",
+"Little Charity"
+],
+"ang": [
+"42 59 26.45",
+"46 01 05.14",
+"90 59 26.90"
+],
+"raw": -1.51,
+"obs": -1.51,
+"se": 0.69,
+"area": 135229697.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.535,
+0.7673,
+0.5803
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"42 59 26.29",
+"46 01 04.05",
+"90 59 29.66"
+]
+},
+{
+"id": "56",
+"v": [
+"Gravelly Point",
+"Point aux Gres",
+"Little Charity"
+],
+"ang": [
+"110 11 10.25",
+"35 08 46.04",
+"34 39 58.94"
+],
+"raw": -4.77,
+"obs": -4.77,
+"se": 0.25,
+"area": 49792379.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.5895,
+0.7673,
+0.6348
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"110 11 11.17",
+"35 08 49.83",
+"34 39 59.00"
+]
+},
+{
+"id": "57",
+"v": [
+"Big Charity",
+"Gravelly Point",
+"Little Charity"
+],
+"ang": [
+"68 38 22.62",
+"23 50 03.75",
+"87 31 36.37"
+],
+"raw": 2.74,
+"obs": 2.74,
+"se": 0.12,
+"area": 23275390.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.6442,
+0.7673,
+0.7029
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"68 38 21.70",
+"23 50 02.85",
+"87 31 35.45"
+]
+},
+{
+"id": "58",
+"v": [
+"Fish Point",
+"Sebouin",
+"Point aux Gres"
+],
+"ang": [
+"42 35 11.13",
+"107 26 31.25",
+"29 58 17.16"
+],
+"raw": -0.46,
+"obs": -0.46,
+"se": 0.98,
+"area": 194085367.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.7125,
+0.7673,
+0.7578
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"42 35 11.28",
+"107 26 31.40",
+"29 58 17.32"
+]
+},
+{
+"id": "59",
+"v": [
+"Nyaquonk",
+"Fish Point",
+"Point aux Gres"
+],
+"ang": [
+"63 01 14.66",
+"53 42 19.62",
+"63 16 39.71"
+],
+"raw": 13.99,
+"obs": 13.99,
+"se": 2.24,
+"area": 442444182.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.7676,
+0.7673,
+0.813
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"63 01 12.04",
+"53 42 17.00",
+"63 16 30.96"
+]
+},
+{
+"id": "60",
+"v": [
+"Pine River (Saginaw Bay)",
+"Nyaquonk",
+"Point aux Gres"
+],
+"ang": [
+"111 10 21.38",
+"26 16 33.87",
+"42 32 58.62"
+],
+"raw": -6.13,
+"obs": -6.13,
+"se": 0.73,
+"area": 143830851.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.8233,
+0.7673,
+0.8687
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"111 10 21.38",
+"26 16 33.87",
+"42 33 04.75"
+]
+},
+{
+"id": "61",
+"v": [
+"Quannakissee",
+"Fish Point",
+"Nyaquonk"
+],
+"ang": [
+"96 04 48.00",
+"47 17 10.68",
+"36 38 03.62"
+],
+"raw": 2.3,
+"obs": 2.3,
+"se": 1.23,
+"area": 242584347.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 593",
+"apa": "Comstock, C. B. (1882). Report upon the primary triangulation of the United States Lake Survey. Professional Papers of the Corps of Engineers, U.S. Army, No. 24. Government Printing Office.",
+"img": "us_lake_survey_side_chains_1882/p593.webp",
+"box": [
+0.1062,
+0.8789,
+0.7673,
+0.9242
+],
+"src": "P",
+"how": "The page prints the seconds of the measured angle beside the final angle.",
+"pc": null,
+"note": "",
+"printed": [
+"96 04 47.24",
+"47 17 09.91",
+"36 38 02.85"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Astronomical Station on Round Island",
+"lat": 45.835225,
+"lon": -84.6123889
+},
+{
+"name": "B",
+"lat": 45.7423444,
+"lon": -84.6688333
+},
+{
+"name": "Bark River",
+"lat": 45.5752202,
+"lon": -87.2405484
+},
+{
+"name": "Beaver Island",
+"lat": 45.6070981,
+"lon": -85.4970156
+},
+{
+"name": "Beaver Tail Point",
+"lat": 45.9657556,
+"lon": -84.1709
+},
+{
+"name": "Becs Sciés",
+"lat": 44.6968282,
+"lon": -86.2498473
+},
+{
+"name": "Biddle Point",
+"lat": 46.0755583,
+"lon": -85.3781111
+},
+{
+"name": "Big Charity",
+"lat": 44.0381833,
+"lon": -83.4411028
+},
+{
+"name": "Bois Blanc Island",
+"lat": 45.7719778,
+"lon": -84.3559639
+},
+{
+"name": "Boyer's Bluff",
+"lat": 45.4202252,
+"lon": -86.9365306
+},
+{
+"name": "Burnt Bluff",
+"lat": 45.6860395,
+"lon": -86.7110705
+},
+{
+"name": "C",
+"lat": 43.8855972,
+"lon": -83.4320333
+},
+{
+"name": "Cat Head",
+"lat": 45.1827965,
+"lon": -85.6182406
+},
+{
+"name": "Cedar River",
+"lat": 45.4301729,
+"lon": -87.3264134
+},
+{
+"name": "Door Bluff",
+"lat": 45.2963808,
+"lon": -87.0651758
+},
+{
+"name": "East Base (Mackinac)",
+"lat": 45.75615,
+"lon": -84.7008306
+},
+{
+"name": "East Base (Saginaw Bay)",
+"lat": 43.915475,
+"lon": -83.3196611
+},
+{
+"name": "Fish Point",
+"lat": 43.7136191,
+"lon": -83.527622
+},
+{
+"name": "Garden Island",
+"lat": 45.8220722,
+"lon": -85.5205056
+},
+{
+"name": "Gargantua",
+"lat": 47.5785333,
+"lon": -84.9819944
+},
+{
+"name": "Gravelly Point",
+"lat": 44.0496533,
+"lon": -83.578896
+},
+{
+"name": "Gros Cap",
+"lat": 45.882725,
+"lon": -84.8352722
+},
+{
+"name": "Gull Island",
+"lat": 45.7025667,
+"lon": -85.8334222
+},
+{
+"name": "H",
+"lat": 46.0404472,
+"lon": -84.6338778
+},
+{
+"name": "Hat Island",
+"lat": 45.8171861,
+"lon": -85.2992167
+},
+{
+"name": "High Island",
+"lat": 45.7317639,
+"lon": -85.68375
+},
+{
+"name": "Little Charity",
+"lat": 44.0024472,
+"lon": -83.4674222
+},
+{
+"name": "Mackinac Island",
+"lat": 45.8579806,
+"lon": -84.6161194
+},
+{
+"name": "Mamainse",
+"lat": 47.0268167,
+"lon": -84.607975
+},
+{
+"name": "Manitou Payment",
+"lat": 46.0299333,
+"lon": -85.0876694
+},
+{
+"name": "Mast",
+"lat": 45.5745667,
+"lon": -84.140525
+},
+{
+"name": "Michipicoten",
+"lat": 47.7560167,
+"lon": -85.8829889
+},
+{
+"name": "Middle Village",
+"lat": 45.5784327,
+"lon": -85.1037222
+},
+{
+"name": "North Manitou",
+"lat": 45.0643101,
+"lon": -85.9956576
+},
+{
+"name": "Northwest Manitou",
+"lat": 45.1563893,
+"lon": -86.0462658
+},
+{
+"name": "Nyaquonk",
+"lat": 43.7901997,
+"lon": -83.9257044
+},
+{
+"name": "Oak Point",
+"lat": 43.9749361,
+"lon": -83.2611194
+},
+{
+"name": "Observatory",
+"lat": 43.9110528,
+"lon": -83.3808333
+},
+{
+"name": "Paugon",
+"lat": 47.9569583,
+"lon": -85.576025
+},
+{
+"name": "Pine River (Lake Michigan)",
+"lat": 45.3321379,
+"lon": -85.2473409
+},
+{
+"name": "Pine River (Saginaw Bay)",
+"lat": 43.9785117,
+"lon": -83.8537311
+},
+{
+"name": "Point Patterson",
+"lat": 45.9678583,
+"lon": -85.6542167
+},
+{
+"name": "Point St. Martin",
+"lat": 45.9695028,
+"lon": -84.532025
+},
+{
+"name": "Point aux Gres",
+"lat": 43.9910661,
+"lon": -83.6774603
+},
+{
+"name": "Pointe Fuyard",
+"lat": 45.9327972,
+"lon": -84.3802139
+},
+{
+"name": "Pointe aux Chênes",
+"lat": 45.9277278,
+"lon": -84.9134694
+},
+{
+"name": "Pyramid Point",
+"lat": 44.967887,
+"lon": -85.9245038
+},
+{
+"name": "Quannakissee",
+"lat": 43.6177292,
+"lon": -83.7360942
+},
+{
+"name": "Rabbit's Back",
+"lat": 45.9216222,
+"lon": -84.7219361
+},
+{
+"name": "Rock Island",
+"lat": 45.4147564,
+"lon": -86.81668
+},
+{
+"name": "Scott's Point",
+"lat": 45.9596194,
+"lon": -85.6956833
+},
+{
+"name": "Sebouin",
+"lat": 43.8589333,
+"lon": -83.4493472
+},
+{
+"name": "Seul Choix",
+"lat": 45.9207472,
+"lon": -85.9112222
+},
+{
+"name": "Sleeping Bear",
+"lat": 44.8729666,
+"lon": -86.0689231
+},
+{
+"name": "South Fox",
+"lat": 45.4161246,
+"lon": -85.8604149
+},
+{
+"name": "South Manitou",
+"lat": 45.0097897,
+"lon": -86.1504995
+},
+{
+"name": "Spectacle Reef",
+"lat": 45.7680611,
+"lon": -84.1363139
+},
+{
+"name": "St. Ignace",
+"lat": 45.8525333,
+"lon": -84.710025,
+"note": "Longitude printed 84 43 36.09 (p. 786). The six printed sides at this station need 84 42 36.09, which is used for the map."
+},
+{
+"name": "St. Ignace (Lake Superior)",
+"lat": 48.7885833,
+"lon": -87.8520472
+},
+{
+"name": "Tip Top",
+"lat": 48.2735111,
+"lon": -86.0035639
+},
+{
+"name": "Vulcan",
+"lat": 47.4462917,
+"lon": -87.7939361
+},
+{
+"name": "West Base (Mackinac)",
+"lat": 45.7871667,
+"lon": -84.7728889
+},
+{
+"name": "West Base (Saginaw Bay)",
+"lat": 43.910875,
+"lon": -83.3990861
+},
+{
+"name": "Wild Fowl",
+"lat": 43.8568139,
+"lon": -83.3578861
+},
+{
+"name": "d",
+"lat": 45.7594583,
+"lon": -84.9377167
+}
+],
+"triangles": [
+{
+"no": "1",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Boyer's Bluff",
+"Cedar River",
+"Door Bluff"
+],
+"angles_printed": [
+"55 57 01.14",
+"33 58 06.56",
+"90 04 53.40"
+],
+"seconds_measured_printed": [
+"00.60",
+"08.24",
+"55.72"
+],
+"sides_m": {
+"Boyer's Bluff-Cedar River": 30533.7,
+"Cedar River-Door Bluff": 25298.8,
+"Door Bluff-Boyer's Bluff": 17060.3
+},
+"page": "p. 589"
+},
+{
+"no": "2",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Bark River",
+"Boyer's Bluff",
+"Cedar River"
+],
+"angles_printed": [
+"76 48 06.08",
+"33 50 00.63",
+"69 21 54.55"
+],
+"seconds_measured_printed": [
+"05.28",
+"58.73",
+"54.99"
+],
+"sides_m": {
+"Bark River-Boyer's Bluff": 29350.1,
+"Boyer's Bluff-Cedar River": 30533.7,
+"Cedar River-Bark River": 17461.8
+},
+"page": "p. 589"
+},
+{
+"no": "3",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Burnt Bluff",
+"Bark River",
+"Boyer's Bluff"
+],
+"angles_printed": [
+"42 42 23.60",
+"52 37 49.15",
+"84 39 49.80"
+],
+"seconds_measured_printed": [
+"23.65",
+"49.33",
+"50.89"
+],
+"sides_m": {
+"Burnt Bluff-Bark River": 43086.3,
+"Bark River-Boyer's Bluff": 29350.1,
+"Boyer's Bluff-Burnt Bluff": 34391.2
+},
+"page": "p. 589"
+},
+{
+"no": "4",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Rock Island",
+"Burnt Bluff",
+"Bark River"
+],
+"angles_printed": [
+"76 48 58.43",
+"58 14 37.01",
+"44 56 27.47"
+],
+"seconds_measured_printed": [
+"59.47",
+"38.05",
+"26.50"
+],
+"sides_m": {
+"Rock Island-Burnt Bluff": 31259.0,
+"Burnt Bluff-Bark River": 43086.3,
+"Bark River-Rock Island": 37627.7
+},
+"page": "p. 589"
+},
+{
+"no": "5",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"South Fox",
+"Rock Island",
+"Burnt Bluff"
+],
+"angles_printed": [
+"24 22 59.18",
+"74 16 00.44",
+"81 20 06.08"
+],
+"seconds_measured_printed": [
+"58.00",
+"00.28",
+"04.90"
+],
+"sides_m": {
+"South Fox-Rock Island": 74853.6,
+"Rock Island-Burnt Bluff": 31258.4,
+"Burnt Bluff-South Fox": 72886.9
+},
+"page": "p. 589"
+},
+{
+"no": "6",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Northwest Manitou",
+"South Fox",
+"Rock Island"
+],
+"angles_printed": [
+"91 02 58.39",
+"63 21 32.42",
+"25 35 34.68"
+],
+"seconds_measured_printed": [
+"57.75",
+"31.19",
+"34.00"
+],
+"sides_m": {
+"Northwest Manitou-South Fox": 32339.7,
+"South Fox-Rock Island": 74853.6,
+"Rock Island-Northwest Manitou": 66917.6
+},
+"page": "p. 589"
+},
+{
+"no": "7",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Cat Head",
+"South Fox",
+"Northwest Manitou"
+],
+"angles_printed": [
+"58 41 40.44",
+"63 10 33.40",
+"58 07 48.50"
+],
+"seconds_measured_printed": [
+"*",
+"32.32",
+"48.50"
+],
+"sides_m": {
+"Cat Head-South Fox": 32144.4,
+"South Fox-Northwest Manitou": 32339.7,
+"Northwest Manitou-Cat Head": 33777.5
+},
+"page": "p. 589"
+},
+{
+"no": "8",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"North Manitou",
+"Cat Head",
+"South Fox"
+],
+"angles_printed": [
+"50 48 19.24",
+"77 38 33.59",
+"51 33 09.75"
+],
+"seconds_measured_printed": [
+"19.27",
+"38.50",
+"09.53"
+],
+"sides_m": {
+"North Manitou-Cat Head": 32483.5,
+"Cat Head-South Fox": 32144.4,
+"South Fox-North Manitou": 40515.6
+},
+"page": "p. 589"
+},
+{
+"no": "9",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Pyramid Point",
+"North Manitou",
+"Cat Head"
+],
+"angles_printed": [
+"72 46 26.24",
+"86 23 38.19",
+"20 49 56.56"
+],
+"seconds_measured_printed": [
+"25.54",
+"37.71",
+"55.79"
+],
+"sides_m": {
+"Pyramid Point-North Manitou": 12094.8,
+"North Manitou-Cat Head": 32483.5,
+"Cat Head-Pyramid Point": 33941.7
+},
+"page": "p. 589"
+},
+{
+"no": "10",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"South Manitou",
+"Pyramid Point",
+"North Manitou"
+],
+"angles_printed": [
+"41 01 32.01",
+"47 40 26.40",
+"91 18 02.03"
+],
+"seconds_measured_printed": [
+"27.10",
+"23.71",
+"59.16"
+],
+"sides_m": {
+"South Manitou-Pyramid Point": 18421.3,
+"Pyramid Point-North Manitou": 12094.8,
+"North Manitou-South Manitou": 13622.8
+},
+"page": "p. 589"
+},
+{
+"no": "11",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Sleeping Bear",
+"South Manitou",
+"Pyramid Point"
+],
+"angles_printed": [
+"70 06 02.13",
+"52 27 28.11",
+"57 26 30.36"
+],
+"seconds_measured_printed": [
+"02.49",
+"23.55",
+"26.99"
+],
+"sides_m": {
+"Sleeping Bear-South Manitou": 16512.2,
+"South Manitou-Pyramid Point": 18421.3,
+"Pyramid Point-Sleeping Bear": 15533.8
+},
+"page": "p. 589"
+},
+{
+"no": "12",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Becs Sciés",
+"Sleeping Bear",
+"South Manitou"
+],
+"angles_printed": [
+"23 26 01.55",
+"120 49 38.00",
+"35 44 21.32"
+],
+"seconds_measured_printed": [
+"02.55",
+"39.00",
+"23.87"
+],
+"sides_m": {
+"Becs Sciés-Sleeping Bear": 24252.0,
+"Sleeping Bear-South Manitou": 16512.2,
+"South Manitou-Becs Sciés": 35654.5
+},
+"page": "p. 589"
+},
+{
+"no": "13",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Beaver Island",
+"Cat Head",
+"South Fox"
+],
+"angles_printed": [
+"41 55 47.04",
+"47 28 35.92",
+"90 35 39.93"
+],
+"seconds_measured_printed": [
+"42.90",
+"36.57",
+"38.20"
+],
+"sides_m": {
+"Beaver Island-Cat Head": 48102.2,
+"Cat Head-South Fox": 32144.4,
+"South Fox-Beaver Island": 35453.2
+},
+"page": "p. 589"
+},
+{
+"no": "14",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Pine River (Lake Michigan)",
+"Beaver Island",
+"Cat Head"
+],
+"angles_printed": [
+"87 04 03.42",
+"44 05 23.51",
+"48 50 36.16"
+],
+"seconds_measured_printed": [
+"03.50",
+"22.50",
+"37.00"
+],
+"sides_m": {
+"Pine River (Lake Michigan)-Beaver Island": 36264.2,
+"Beaver Island-Cat Head": 48102.2,
+"Cat Head-Pine River (Lake Michigan)": 33512.6
+},
+"page": "p. 589"
+},
+{
+"no": "15",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Middle Village",
+"Beaver Island",
+"Pine River (Lake Michigan)"
+],
+"angles_printed": [
+"73 42 08.08",
+"51 32 56.80",
+"54 44 57.34"
+],
+"seconds_measured_printed": [
+"07.20",
+"56.24",
+"56.40"
+],
+"sides_m": {
+"Middle Village-Beaver Island": 30854.3,
+"Beaver Island-Pine River (Lake Michigan)": 36264.2,
+"Pine River (Lake Michigan)-Middle Village": 29588.9
+},
+"page": "p. 590"
+},
+{
+"no": "16",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Hat Island",
+"Middle Village",
+"Beaver Island"
+],
+"angles_printed": [
+"63 23 51.98",
+"54 09 25.58",
+"62 26 44.38"
+],
+"seconds_measured_printed": [
+"53.25",
+"25.45",
+"42.00"
+],
+"sides_m": {
+"Hat Island-Middle Village": 30593.3,
+"Middle Village-Beaver Island": 30854.3,
+"Beaver Island-Hat Island": 27972.6
+},
+"page": "p. 590"
+},
+{
+"no": "17",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Pointe aux Chênes",
+"Hat Island",
+"Middle Village"
+],
+"angles_printed": [
+"46 53 31.07",
+"82 31 34.83",
+"50 34 56.59"
+],
+"seconds_measured_printed": [
+"28.98",
+"32.25",
+"52.50"
+],
+"sides_m": {
+"Pointe aux Chênes-Hat Island": 32373.1,
+"Hat Island-Middle Village": 30593.3,
+"Middle Village-Pointe aux Chênes": 41549.0
+},
+"page": "p. 590"
+},
+{
+"no": "18",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"d",
+"Hat Island",
+"Pointe aux Chênes"
+],
+"angles_printed": [
+"82 45 18.89",
+"35 10 16.76",
+"62 04 25.71"
+],
+"seconds_measured_printed": [
+"17.90",
+"16.15",
+"25.12"
+],
+"sides_m": {
+"d-Hat Island": 28833.5,
+"Hat Island-Pointe aux Chênes": 32373.1,
+"Pointe aux Chênes-d": 18797.7
+},
+"page": "p. 590"
+},
+{
+"no": "19",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Manitou Payment",
+"Hat Island",
+"d"
+],
+"angles_printed": [
+"56 03 07.38",
+"68 02 40.29",
+"55 54 14.28"
+],
+"seconds_measured_printed": [
+"07.50",
+"39.90",
+"14.28"
+],
+"sides_m": {
+"Manitou Payment-Hat Island": 28783.2,
+"Hat Island-d": 28833.5,
+"d-Manitou Payment": 32237.4
+},
+"page": "p. 590"
+},
+{
+"no": "20",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Biddle Point",
+"Hat Island",
+"Manitou Payment"
+],
+"angles_printed": [
+"65 20 13.20",
+"46 40 51.25",
+"67 58 57.11"
+],
+"seconds_measured_printed": [
+"13.20",
+"51.25",
+"*"
+],
+"sides_m": {
+"Biddle Point-Hat Island": 29362.6,
+"Hat Island-Manitou Payment": 28783.2,
+"Manitou Payment-Biddle Point": 23043.1
+},
+"page": "p. 590"
+},
+{
+"no": "21",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Point Patterson",
+"Hat Island",
+"Biddle Point"
+],
+"angles_printed": [
+"60 30 27.29",
+"46 35 03.49",
+"72 54 30.96"
+],
+"seconds_measured_printed": [
+"26.25",
+"02.85",
+"30.30"
+],
+"sides_m": {
+"Point Patterson-Hat Island": 32244.0,
+"Hat Island-Biddle Point": 29362.6,
+"Biddle Point-Point Patterson": 24503.7
+},
+"page": "p. 590"
+},
+{
+"no": "22",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Garden Island",
+"Point Patterson",
+"Hat Island"
+],
+"angles_printed": [
+"124 19 09.31",
+"26 09 04.06",
+"29 31 47.32"
+],
+"seconds_measured_printed": [
+"09.30",
+"05.40",
+"47.40"
+],
+"sides_m": {
+"Garden Island-Point Patterson": 19242.2,
+"Point Patterson-Hat Island": 32244.0,
+"Hat Island-Garden Island": 17206.7
+},
+"page": "p. 590"
+},
+{
+"no": "23",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"High Island",
+"Garden Island",
+"Point Patterson"
+],
+"angles_printed": [
+"46 37 37.43",
+"95 40 50.87",
+"37 41 32.49"
+],
+"seconds_measured_printed": [
+"35.85",
+"49.03",
+"30.90"
+],
+"sides_m": {
+"High Island-Garden Island": 16185.3,
+"Garden Island-Point Patterson": 19242.2,
+"Point Patterson-High Island": 26341.6
+},
+"page": "p. 590"
+},
+{
+"no": "24",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Scott's Point",
+"High Island",
+"Garden Island"
+],
+"angles_printed": [
+"39 36 42.88",
+"53 42 17.18",
+"86 41 00.78"
+],
+"seconds_measured_printed": [
+"*",
+"17.23",
+"00.83"
+],
+"sides_m": {
+"Scott's Point-High Island": 25342.8,
+"High Island-Garden Island": 16185.3,
+"Garden Island-Scott's Point": 20460.0
+},
+"page": "p. 590"
+},
+{
+"no": "25",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Seul Choix",
+"High Island",
+"Garden Island"
+],
+"angles_printed": [
+"30 06 04.38",
+"91 36 46.77",
+"58 17 09.98"
+],
+"seconds_measured_printed": [
+"*",
+"47.03",
+"10.00"
+],
+"sides_m": {
+"Seul Choix-High Island": 27453.2,
+"High Island-Garden Island": 16185.3,
+"Garden Island-Seul Choix": 32259.2
+},
+"page": "p. 590"
+},
+{
+"no": "26",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Gull Island",
+"Seul Choix",
+"High Island"
+],
+"angles_printed": [
+"88 21 35.25",
+"26 07 58.56",
+"65 30 26.95"
+],
+"seconds_measured_printed": [
+"35.27",
+"*",
+"27.02"
+],
+"sides_m": {
+"Gull Island-Seul Choix": 24993.1,
+"Seul Choix-High Island": 27453.2,
+"High Island-Gull Island": 12096.8
+},
+"page": "p. 590"
+},
+{
+"no": "27",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Gros Cap",
+"d",
+"Hat Island"
+],
+"angles_printed": [
+"48 32 28.02",
+"107 08 11.91",
+"24 19 21.18"
+],
+"seconds_measured_printed": [
+"26.59",
+"10.23",
+"20.95"
+],
+"sides_m": {
+"Gros Cap-d": 15846.3,
+"d-Hat Island": 28833.5,
+"Hat Island-Gros Cap": 36765.9
+},
+"page": "p. 590"
+},
+{
+"no": "28",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"West Base (Mackinac)",
+"Gros Cap",
+"d"
+],
+"angles_printed": [
+"78 56 26.32",
+"54 44 59.45",
+"46 18 34.62"
+],
+"seconds_measured_printed": [
+"26.11",
+"59.20",
+"34.45"
+],
+"sides_m": {
+"West Base (Mackinac)-Gros Cap": 11675.0,
+"Gros Cap-d": 15846.3,
+"d-West Base (Mackinac)": 13185.6
+},
+"page": "p. 590"
+},
+{
+"no": "29",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Mackinac Island",
+"West Base (Mackinac)",
+"Gros Cap"
+],
+"angles_printed": [
+"42 04 06.18",
+"81 35 13.84",
+"56 20 40.40"
+],
+"seconds_measured_printed": [
+"06.06",
+"13.75",
+"40.30"
+],
+"sides_m": {
+"Mackinac Island-West Base (Mackinac)": 14504.3,
+"West Base (Mackinac)-Gros Cap": 11675.0,
+"Gros Cap-Mackinac Island": 17237.4
+},
+"page": "p. 591"
+},
+{
+"no": "30",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"B",
+"West Base (Mackinac)",
+"Mackinac Island"
+],
+"angles_printed": [
+"76 01 13.18",
+"64 29 30.82",
+"39 29 16.32"
+],
+"seconds_measured_printed": [
+"13.75",
+"29.80",
+"15.62"
+],
+"sides_m": {
+"B-West Base (Mackinac)": 9505.0,
+"West Base (Mackinac)-Mackinac Island": 14504.3,
+"Mackinac Island-B": 13490.0
+},
+"page": "p. 591"
+},
+{
+"no": "31",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"St. Ignace",
+"B",
+"Mackinac Island"
+],
+"angles_printed": [
+"80 06 28.27",
+"32 18 24.04",
+"67 35 07.93"
+],
+"seconds_measured_printed": [
+"28.95",
+"23.15",
+"08.06"
+],
+"sides_m": {
+"St. Ignace-B": 12659.0,
+"B-Mackinac Island": 13490.0,
+"Mackinac Island-St. Ignace": 7318.5
+},
+"page": "p. 591"
+},
+{
+"no": "32",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"East Base (Mackinac)",
+"St. Ignace",
+"Mackinac Island"
+],
+"angles_printed": [
+"33 58 27.14",
+"90 57 29.56",
+"55 04 03.51"
+],
+"seconds_measured_printed": [
+"26.90",
+"30.30",
+"03.15"
+],
+"sides_m": {
+"East Base (Mackinac)-St. Ignace": 10736.8,
+"St. Ignace-Mackinac Island": 7318.5,
+"Mackinac Island-East Base (Mackinac)": 13094.6
+},
+"page": "p. 591"
+},
+{
+"no": "33",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"West Base (Mackinac)",
+"East Base (Mackinac)",
+"St. Ignace"
+],
+"angles_printed": [
+"87 40 35.18",
+"54 33 44.75",
+"37 45 40.22"
+],
+"seconds_measured_printed": [
+"32.84",
+"42.80",
+"38.18"
+],
+"sides_m": {
+"West Base (Mackinac)-East Base (Mackinac)": 6580.3,
+"East Base (Mackinac)-St. Ignace": 10736.8,
+"St. Ignace-West Base (Mackinac)": 8755.0
+},
+"page": "p. 591"
+},
+{
+"no": "34",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Rabbit's Back",
+"Mackinac Island",
+"St. Ignace"
+],
+"angles_printed": [
+"42 25 56.05",
+"45 29 05.65",
+"92 04 58.44"
+],
+"seconds_measured_printed": [
+"56.62",
+"06.32",
+"58.98"
+],
+"sides_m": {
+"Rabbit's Back-Mackinac Island": 10839.7,
+"Mackinac Island-St. Ignace": 7318.5,
+"St. Ignace-Rabbit's Back": 7734.5
+},
+"page": "p. 591"
+},
+{
+"no": "35",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"H",
+"Mackinac Island",
+"Rabbit's Back"
+],
+"angles_printed": [
+"31 14 42.73",
+"45 20 54.03",
+"103 24 23.64"
+],
+"seconds_measured_printed": [
+"42.71",
+"53.88",
+"23.75"
+],
+"sides_m": {
+"H-Mackinac Island": 20328.2,
+"Mackinac Island-Rabbit's Back": 10839.7,
+"Rabbit's Back-H": 14866.5
+},
+"page": "p. 591"
+},
+{
+"no": "36",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Point St. Martin",
+"Mackinac Island",
+"H"
+],
+"angles_printed": [
+"107 13 57.22",
+"31 36 26.83",
+"41 09 36.33"
+],
+"seconds_measured_printed": [
+"58.00",
+"27.04",
+"36.74"
+],
+"sides_m": {
+"Point St. Martin-Mackinac Island": 14008.1,
+"Mackinac Island-H": 20328.2,
+"H-Point St. Martin": 11154.7
+},
+"page": "p. 591"
+},
+{
+"no": "37",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Pointe Fuyard",
+"Mackinac Island",
+"Point St. Martin"
+],
+"angles_printed": [
+"43 30 49.55",
+"37 45 27.75",
+"98 43 43.14"
+],
+"seconds_measured_printed": [
+"49.55",
+"27.67",
+"44.48"
+],
+"sides_m": {
+"Pointe Fuyard-Mackinac Island": 20109.4,
+"Mackinac Island-Point St. Martin": 14008.1,
+"Point St. Martin-Pointe Fuyard": 12457.7
+},
+"page": "p. 591"
+},
+{
+"no": "38",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Bois Blanc Island",
+"Pointe Fuyard",
+"Mackinac Island"
+],
+"angles_printed": [
+"58 35 55.49",
+"71 40 51.39",
+"49 43 13.99"
+],
+"seconds_measured_printed": [
+"55.00",
+"50.00",
+"13.69"
+],
+"sides_m": {
+"Bois Blanc Island-Pointe Fuyard": 17973.9,
+"Pointe Fuyard-Mackinac Island": 20109.4,
+"Mackinac Island-Bois Blanc Island": 22366.0
+},
+"page": "p. 591"
+},
+{
+"no": "39",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Beaver Tail Point",
+"Bois Blanc Island",
+"Pointe Fuyard"
+],
+"angles_printed": [
+"43 34 41.95",
+"39 39 01.05",
+"96 46 17.75"
+],
+"seconds_measured_printed": [
+"41.80",
+"01.03",
+"17.49"
+],
+"sides_m": {
+"Beaver Tail Point-Bois Blanc Island": 25892.1,
+"Bois Blanc Island-Pointe Fuyard": 17973.9,
+"Pointe Fuyard-Beaver Tail Point": 16637.8
+},
+"page": "p. 591"
+},
+{
+"no": "40",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Spectacle Reef",
+"Bois Blanc Island",
+"Beaver Tail Point"
+],
+"angles_printed": [
+"81 30 20.81",
+"57 44 12.12",
+"40 45 28.02"
+],
+"seconds_measured_printed": [
+"*",
+"12.08",
+"28.06"
+],
+"sides_m": {
+"Spectacle Reef-Bois Blanc Island": 17091.4,
+"Bois Blanc Island-Beaver Tail Point": 25892.1,
+"Beaver Tail Point-Spectacle Reef": 22137.3
+},
+"page": "p. 591"
+},
+{
+"no": "41",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Mast",
+"Bois Blanc Island",
+"Spectacle Reef"
+],
+"angles_printed": [
+"38 12 59.61",
+"51 07 17.51",
+"90 39 43.81"
+],
+"seconds_measured_printed": [
+"59.63",
+"17.50",
+"*"
+],
+"sides_m": {
+"Mast-Bois Blanc Island": 27625.8,
+"Bois Blanc Island-Spectacle Reef": 17091.4,
+"Spectacle Reef-Mast": 21507.5
+},
+"page": "p. 591"
+},
+{
+"no": "42",
+"chain": "Green Bay to Lake Huron",
+"vertices": [
+"Astronomical Station on Round Island",
+"Mackinac Island",
+"St. Ignace"
+],
+"angles_printed": [
+"69 11 38.90",
+"91 49 51.10",
+"18 58 30.05"
+],
+"seconds_measured_printed": [
+"34.63",
+"48.43",
+"28.85"
+],
+"sides_m": {
+"Astronomical Station on Round Island-Mackinac Island": 2545.7,
+"Mackinac Island-St. Ignace": 7318.5,
+"St. Ignace-Astronomical Station on Round Island": 7825.1
+},
+"page": "p. 591"
+},
+{
+"no": "43",
+"chain": "Lake Superior, Vulcan to Mamainse",
+"vertices": [
+"Tip Top",
+"Vulcan",
+"St. Ignace (Lake Superior)"
+],
+"angles_printed": [
+"57 15 15.59",
+"56 30 24.57",
+"66 15 11.10"
+],
+"seconds_measured_printed": [
+"15.68",
+"24.66",
+"11.20"
+],
+"sides_m": {
+"Tip Top-Vulcan": 162501.6,
+"Vulcan-St. Ignace (Lake Superior)": 149316.7,
+"St. Ignace (Lake Superior)-Tip Top": 148051.0
+},
+"page": "p. 592"
+},
+{
+"no": "44",
+"chain": "Lake Superior, Vulcan to Mamainse",
+"vertices": [
+"Michipicoten",
+"Tip Top",
+"Vulcan"
+],
+"angles_printed": [
+"93 55 41.29",
+"65 07 32.97",
+"20 57 07.49"
+],
+"seconds_measured_printed": [
+"39.71",
+"31.40",
+"05.91"
+],
+"sides_m": {
+"Michipicoten-Tip Top": 58239.8,
+"Tip Top-Vulcan": 162501.6,
+"Vulcan-Michipicoten": 147771.4
+},
+"page": "p. 592"
+},
+{
+"no": "45",
+"chain": "Lake Superior, Vulcan to Mamainse",
+"vertices": [
+"Paugon",
+"Michipicoten",
+"Tip Top"
+],
+"angles_printed": [
+"92 07 17.19",
+"54 31 22.79",
+"33 21 23.87"
+],
+"seconds_measured_printed": [
+"15.49",
+"21.11",
+"22.19"
+],
+"sides_m": {
+"Paugon-Michipicoten": 32044.7,
+"Michipicoten-Tip Top": 58239.8,
+"Tip Top-Paugon": 47459.8
+},
+"page": "p. 592"
+},
+{
+"no": "46",
+"chain": "Lake Superior, Vulcan to Mamainse",
+"vertices": [
+"Gargantua",
+"Michipicoten",
+"Paugon"
+],
+"angles_printed": [
+"27 00 22.37",
+"60 14 29.42",
+"92 45 13.18"
+],
+"seconds_measured_printed": [
+"17.44",
+"24.49",
+"08.27"
+],
+"sides_m": {
+"Gargantua-Michipicoten": 70489.2,
+"Michipicoten-Paugon": 32044.7,
+"Paugon-Gargantua": 61263.9
+},
+"page": "p. 592"
+},
+{
+"no": "47",
+"chain": "Lake Superior, Vulcan to Mamainse",
+"vertices": [
+"Mamainse",
+"Michipicoten",
+"Gargantua"
+],
+"angles_printed": [
+"24 48 33.88",
+"23 42 30.80",
+"131 29 04.36"
+],
+"seconds_measured_printed": [
+"32.35",
+"29.26",
+"02.82"
+],
+"sides_m": {
+"Mamainse-Michipicoten": 125853.5,
+"Michipicoten-Gargantua": 70489.2,
+"Gargantua-Mamainse": 67546.5
+},
+"page": "p. 592"
+},
+{
+"no": "48",
+"chain": "Saginaw Bay",
+"vertices": [
+"Sebouin",
+"East Base (Saginaw Bay)",
+"West Base (Saginaw Bay)"
+],
+"angles_printed": [
+"23 54 11.50",
+"26 29 05.34",
+"129 36 43.16"
+],
+"seconds_measured_printed": [
+"13.08",
+"05.34",
+"44.75"
+],
+"sides_m": {
+"Sebouin-East Base (Saginaw Bay)": 12167.3,
+"East Base (Saginaw Bay)-West Base (Saginaw Bay)": 6399.6,
+"West Base (Saginaw Bay)-Sebouin": 7043.4
+},
+"page": "p. 593"
+},
+{
+"no": "49",
+"chain": "Saginaw Bay",
+"vertices": [
+"Wild Fowl",
+"East Base (Saginaw Bay)",
+"West Base (Saginaw Bay)"
+],
+"angles_printed": [
+"54 04 13.45",
+"60 11 58.46",
+"65 43 48.09"
+],
+"seconds_measured_printed": [
+"11.75",
+"56.75",
+"48.09"
+],
+"sides_m": {
+"Wild Fowl-East Base (Saginaw Bay)": 7204.7,
+"East Base (Saginaw Bay)-West Base (Saginaw Bay)": 6399.6,
+"West Base (Saginaw Bay)-Wild Fowl": 6858.1
+},
+"page": "p. 593"
+},
+{
+"no": "50",
+"chain": "Saginaw Bay",
+"vertices": [
+"C",
+"Wild Fowl",
+"West Base (Saginaw Bay)"
+],
+"angles_printed": [
+"74 53 57.76",
+"32 54 24.62",
+"72 11 37.62"
+],
+"seconds_measured_printed": [
+"58.37",
+"25.23",
+"38.23"
+],
+"sides_m": {
+"C-Wild Fowl": 6763.1,
+"Wild Fowl-West Base (Saginaw Bay)": 6858.1,
+"West Base (Saginaw Bay)-C": 3859.1
+},
+"page": "p. 593"
+},
+{
+"no": "51",
+"chain": "Saginaw Bay",
+"vertices": [
+"Observatory",
+"C",
+"Wild Fowl"
+],
+"angles_printed": [
+"72 31 35.69",
+"62 43 20.53",
+"44 45 03.78"
+],
+"seconds_measured_printed": [
+"35.69",
+"19.88",
+"03.13"
+],
+"sides_m": {
+"Observatory-C": 4991.8,
+"C-Wild Fowl": 6763.1,
+"Wild Fowl-Observatory": 6301.8
+},
+"page": "p. 593"
+},
+{
+"no": "52",
+"chain": "Saginaw Bay",
+"vertices": [
+"Little Charity",
+"Sebouin",
+"East Base (Saginaw Bay)"
+],
+"angles_printed": [
+"45 40 09.63",
+"64 03 55.12",
+"70 15 55.25"
+],
+"seconds_measured_printed": [
+"10.63",
+"56.12",
+"56.25"
+],
+"sides_m": {
+"Little Charity-Sebouin": 16010.7,
+"Sebouin-East Base (Saginaw Bay)": 12167.4,
+"East Base (Saginaw Bay)-Little Charity": 15296.7
+},
+"page": "p. 593"
+},
+{
+"no": "53",
+"chain": "Saginaw Bay",
+"vertices": [
+"Oak Point",
+"Little Charity",
+"East Base (Saginaw Bay)"
+],
+"angles_printed": [
+"65 05 31.62",
+"28 43 47.96",
+"86 10 40.42"
+],
+"seconds_measured_printed": [
+"35.00",
+"48.25",
+"38.75"
+],
+"sides_m": {
+"Oak Point-Little Charity": 16828.0,
+"Little Charity-East Base (Saginaw Bay)": 15296.8,
+"East Base (Saginaw Bay)-Oak Point": 8107.0
+},
+"page": "p. 593"
+},
+{
+"no": "54",
+"chain": "Saginaw Bay",
+"vertices": [
+"West Base (Saginaw Bay)",
+"Little Charity",
+"Oak Point"
+],
+"angles_printed": [
+"85 31 41.91",
+"51 15 18.59",
+"43 12 59.50"
+],
+"seconds_measured_printed": [
+"41.33",
+"20.69",
+"59.50"
+],
+"sides_m": {
+"West Base (Saginaw Bay)-Little Charity": 11558.3,
+"Little Charity-Oak Point": 16828.1,
+"Oak Point-West Base (Saginaw Bay)": 13165.0
+},
+"page": "p. 593"
+},
+{
+"no": "55",
+"chain": "Saginaw Bay",
+"vertices": [
+"Point aux Gres",
+"Sebouin",
+"Little Charity"
+],
+"angles_printed": [
+"42 59 26.29",
+"46 01 04.05",
+"90 59 29.66"
+],
+"seconds_measured_printed": [
+"26.45",
+"05.14",
+"26.90"
+],
+"sides_m": {
+"Point aux Gres-Sebouin": 23476.5,
+"Sebouin-Little Charity": 16010.5,
+"Little Charity-Point aux Gres": 16895.2
+},
+"page": "p. 593"
+},
+{
+"no": "56",
+"chain": "Saginaw Bay",
+"vertices": [
+"Gravelly Point",
+"Point aux Gres",
+"Little Charity"
+],
+"angles_printed": [
+"110 11 11.17",
+"35 08 49.83",
+"34 39 59.00"
+],
+"seconds_measured_printed": [
+"10.25",
+"46.04",
+"58.94"
+],
+"sides_m": {
+"Gravelly Point-Point aux Gres": 10238.8,
+"Point aux Gres-Little Charity": 16895.2,
+"Little Charity-Gravelly Point": 10362.7
+},
+"page": "p. 593"
+},
+{
+"no": "57",
+"chain": "Saginaw Bay",
+"vertices": [
+"Big Charity",
+"Gravelly Point",
+"Little Charity"
+],
+"angles_printed": [
+"68 38 21.70",
+"23 50 02.85",
+"87 31 35.45"
+],
+"seconds_measured_printed": [
+"22.62",
+"03.75",
+"36.37"
+],
+"sides_m": {
+"Big Charity-Gravelly Point": 11116.7,
+"Gravelly Point-Little Charity": 10362.7,
+"Little Charity-Big Charity": 4496.3
+},
+"page": "p. 593"
+},
+{
+"no": "58",
+"chain": "Saginaw Bay",
+"vertices": [
+"Fish Point",
+"Sebouin",
+"Point aux Gres"
+],
+"angles_printed": [
+"42 35 11.28",
+"107 26 31.40",
+"29 58 17.32"
+],
+"seconds_measured_printed": [
+"11.13",
+"31.25",
+"17.16"
+],
+"sides_m": {
+"Fish Point-Sebouin": 17331.3,
+"Sebouin-Point aux Gres": 23476.5,
+"Point aux Gres-Fish Point": 33097.4
+},
+"page": "p. 593"
+},
+{
+"no": "59",
+"chain": "Saginaw Bay",
+"vertices": [
+"Nyaquonk",
+"Fish Point",
+"Point aux Gres"
+],
+"angles_printed": [
+"63 01 12.04",
+"53 42 17.00",
+"63 16 30.96"
+],
+"seconds_measured_printed": [
+"14.66",
+"19.62",
+"39.71"
+],
+"sides_m": {
+"Nyaquonk-Fish Point": 33172.1,
+"Fish Point-Point aux Gres": 33097.3,
+"Point aux Gres-Nyaquonk": 29933.5
+},
+"page": "p. 593"
+},
+{
+"no": "60",
+"chain": "Saginaw Bay",
+"vertices": [
+"Pine River (Saginaw Bay)",
+"Nyaquonk",
+"Point aux Gres"
+],
+"angles_printed": [
+"111 10 21.38",
+"26 16 33.87",
+"42 33 04.75"
+],
+"seconds_measured_printed": [
+"21.38",
+"33.87",
+"58.62"
+],
+"sides_m": {
+"Pine River (Saginaw Bay)-Nyaquonk": 21707.9,
+"Nyaquonk-Point aux Gres": 29933.5,
+"Point aux Gres-Pine River (Saginaw Bay)": 14210.7
+},
+"page": "p. 593"
+},
+{
+"no": "61",
+"chain": "Saginaw Bay",
+"vertices": [
+"Quannakissee",
+"Fish Point",
+"Nyaquonk"
+],
+"angles_printed": [
+"96 04 47.24",
+"47 17 09.91",
+"36 38 02.85"
+],
+"seconds_measured_printed": [
+"48.00",
+"10.68",
+"03.62"
+],
+"sides_m": {
+"Quannakissee-Fish Point": 19905.8,
+"Fish Point-Nyaquonk": 33172.1,
+"Nyaquonk-Quannakissee": 24511.0
+},
+"page": "p. 593"
+}
+]
+},
+"bases": []
+}

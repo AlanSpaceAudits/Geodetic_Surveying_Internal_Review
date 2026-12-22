@@ -1,0 +1,9016 @@
+{
+"id": "us_california_washington",
+"title": "US California-Washington arc",
+"years": "1903 to 1906",
+"region": "Mount Helena and Marysville Butte, California, north through Oregon to Tacoma, Washington, near 122 30 W",
+"summary": "The U.S. Coast and Geodetic Survey arc runs 929 km north from the 39th-parallel triangulation in California to Puget Sound (p. 5). The angles were observed in four summer seasons from June 1903 to July 1906. The lengths come from the Yolo, Willamette and Tacoma bases. Each triangle in the table on pp. 20-27 prints the corrections to the angles, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle, which carries the sea-level reduction.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Snow Mountain west",
+"Marysville Butte",
+"Mount Helena"
+],
+"ang": [
+"69 11 10.85",
+"53 27 00.41",
+"57 22 03.77 .."
+],
+"raw": null,
+"obs": null,
+"se": 15.64,
+"area": 3080966363.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.1818,
+0.9,
+0.2147
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"69 11 10.14",
+"53 27 01.73",
+"57 22 03.77"
+]
+},
+{
+"id": "2",
+"v": [
+"Snow Mountain east",
+"Marysville Butte",
+"Mount Helena"
+],
+"ang": [
+"69 04 58.97",
+"54 01 43.40",
+"56 53 30.05"
+],
+"raw": 12.42,
+"obs": 12.42,
+"se": 15.69,
+"area": 3089380651.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.2219,
+0.9,
+0.2571
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.27,
+"note": "",
+"printed": [
+"69 04 59.62",
+"54 01 44.04",
+"56 53 32.03"
+]
+},
+{
+"id": "3",
+"v": [
+"Snow Mountain east",
+"Marysville Butte",
+"Snow Mountain west"
+],
+"ang": [
+"114 34 28.15",
+"0 34 41.67",
+"64 50 52.74"
+],
+"raw": 2.56,
+"obs": 2.56,
+"se": 0.18,
+"area": 34718018.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.2625,
+0.9,
+0.2973
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.38,
+"note": "",
+"printed": [
+"114 34 26.61",
+"0 34 42.31",
+"64 50 51.26"
+]
+},
+{
+"id": "4",
+"v": [
+"Snow Mountain east",
+"Mount Helena",
+"Snow Mountain west"
+],
+"ang": [
+"45 29 29.18",
+"0 28 33.72",
+"134 02 02.88"
+],
+"raw": 5.78,
+"obs": 5.78,
+"se": 0.13,
+"area": 26303730.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.3024,
+0.9,
+0.339
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -5.65,
+"note": "",
+"printed": [
+"45 29 26.99",
+"0 28 31.74",
+"134 02 01.40"
+]
+},
+{
+"id": "5",
+"v": [
+"Kent",
+"Marysville Butte",
+"Snow Mountain east"
+],
+"ang": [
+"44 22 25.64",
+"33 11 28.15",
+"102 26 19.51"
+],
+"raw": 13.3,
+"obs": 13.3,
+"se": 13.28,
+"area": 2616702013.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.3429,
+0.9,
+0.3765
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.02,
+"note": "",
+"printed": [
+"44 22 25.46",
+"33 11 28.18",
+"102 26 19.64"
+]
+},
+{
+"id": "6",
+"v": [
+"Lyons",
+"Marysville Butte",
+"Snow Mountain east"
+],
+"ang": [
+"36 05 35.06",
+"83 06 42.00",
+"60 48 07.75"
+],
+"raw": 24.81,
+"obs": 24.81,
+"se": 25.56,
+"area": 5036086101.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.3828,
+0.9,
+0.4173
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.75,
+"note": "",
+"printed": [
+"36 05 36.41",
+"83 06 42.00",
+"60 48 07.15"
+]
+},
+{
+"id": "7",
+"v": [
+"Lyons",
+"Marysville Butte",
+"Kent"
+],
+"ang": [
+"61 23 36.35",
+"49 55 13.85",
+"68 41 37.45"
+],
+"raw": 27.65,
+"obs": 27.65,
+"se": 27.51,
+"area": 5419779047.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.4229,
+0.9,
+0.4555
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.14,
+"note": "",
+"printed": [
+"61 23 36.78",
+"49 55 13.82",
+"68 41 36.91"
+]
+},
+{
+"id": "8",
+"v": [
+"Lyons",
+"Snow Mountain east",
+"Kent"
+],
+"ang": [
+"25 18 01.29",
+"41 38 11.76",
+"113 04 03.09"
+],
+"raw": 16.14,
+"obs": 16.14,
+"se": 15.23,
+"area": 3000394959.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.4628,
+0.9,
+0.4979
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.91,
+"note": "",
+"printed": [
+"25 18 00.37",
+"41 38 12.48",
+"113 04 02.38"
+]
+},
+{
+"id": "9",
+"v": [
+"Bally",
+"Lyons",
+"Kent"
+],
+"ang": [
+"75 01 09.01",
+"42 57 09.05",
+"62 01 55.19"
+],
+"raw": 13.25,
+"obs": 13.25,
+"se": 16.03,
+"area": 3158475132.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.5017,
+0.9,
+0.538
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.78,
+"note": "",
+"printed": [
+"75 01 09.98",
+"42 57 10.40",
+"62 01 55.65"
+]
+},
+{
+"id": "10",
+"v": [
+"Round",
+"Lyons",
+"Kent"
+],
+"ang": [
+"61 30 43.94",
+"85 39 57.60",
+"32 49 30.86"
+],
+"raw": 12.4,
+"obs": 12.4,
+"se": 15.83,
+"area": 3117972571.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.5431,
+0.9,
+0.5779
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.43,
+"note": "",
+"printed": [
+"61 30 44.87",
+"85 39 59.41",
+"32 49 31.55"
+]
+},
+{
+"id": "11",
+"v": [
+"Round",
+"Lyons",
+"Bally"
+],
+"ang": [
+"95 04 18.97",
+"42 42 48.55",
+"42 13 01.51"
+],
+"raw": 9.03,
+"obs": 9.03,
+"se": 9.85,
+"area": 1939216028.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.583,
+0.9,
+0.618
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.82,
+"note": "",
+"printed": [
+"95 04 20.16",
+"42 42 49.00",
+"42 13 00.69"
+]
+},
+{
+"id": "12",
+"v": [
+"Round",
+"Kent",
+"Bally"
+],
+"ang": [
+"33 33 35.03",
+"29 12 24.33",
+"117 14 10.52"
+],
+"raw": 9.88,
+"obs": 9.88,
+"se": 10.05,
+"area": 1979718589.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.6229,
+0.9,
+0.658
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.17,
+"note": "",
+"printed": [
+"33 33 35.29",
+"29 12 24.10",
+"117 14 10.66"
+]
+},
+{
+"id": "13",
+"v": [
+"Mears",
+"Round",
+"Bally"
+],
+"ang": [
+"65 58 00.35",
+"61 35 09.97",
+"52 26 55.59 .."
+],
+"raw": null,
+"obs": null,
+"se": 7.62,
+"area": 1500513699.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.6624,
+0.9,
+0.6982
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"65 58 01.37",
+"61 35 10.66",
+"52 26 55.59"
+]
+},
+{
+"id": "14",
+"v": [
+"Spur",
+"Round",
+"Bally"
+],
+"ang": [
+"41 13 31.98",
+"90 39 51.55",
+"48 06 47.27"
+],
+"raw": 10.8,
+"obs": 10.8,
+"se": 11.27,
+"area": 2220034814.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.7033,
+0.9,
+0.7382
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.47,
+"note": "",
+"printed": [
+"41 13 32.13",
+"90 39 51.73",
+"48 06 47.41"
+]
+},
+{
+"id": "15",
+"v": [
+"Spur",
+"Round",
+"Mears"
+],
+"ang": [
+"48 40 16.72",
+"29 04 41.58",
+"102 15 08.24"
+],
+"raw": 6.54,
+"obs": 6.54,
+"se": 4.75,
+"area": 936619656.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.742,
+0.9,
+0.776
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.79,
+"note": "",
+"printed": [
+"48 40 16.75",
+"29 04 41.07",
+"102 15 06.93"
+]
+},
+{
+"id": "16",
+"v": [
+"Spur",
+"Bally",
+"Mears"
+],
+"ang": [
+"7 26 44.74",
+"4 20 08.18 ..",
+"168 13 08.59"
+],
+"raw": null,
+"obs": null,
+"se": 1.1,
+"area": 217098540.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.7835,
+0.9,
+0.8212
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"7 26 44.62",
+"4 20 08.18",
+"168 13 08.30"
+]
+},
+{
+"id": "17",
+"v": [
+"Boliver",
+"Spur",
+"Mears"
+],
+"ang": [
+"48 10 40.06",
+"41 59 15.53",
+"89 50 06.58"
+],
+"raw": 2.17,
+"obs": 2.17,
+"se": 2.83,
+"area": 556828575.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 20",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p20.webp",
+"box": [
+0.06,
+0.8234,
+0.9,
+0.8569
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.66,
+"note": "",
+"printed": [
+"48 10 39.96",
+"41 59 15.92",
+"89 50 06.95"
+]
+},
+{
+"id": "18",
+"v": [
+"Boliver",
+"Spur",
+"Bally"
+],
+"ang": [
+"101 25 28.60",
+"49 26 00.27",
+"29 08 40.71"
+],
+"raw": 9.58,
+"obs": 9.58,
+"se": 8.67,
+"area": 1707767864.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.182,
+0.9,
+0.2164
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.91,
+"note": "",
+"printed": [
+"101 25 28.13",
+"49 26 00.54",
+"29 08 40.00"
+]
+},
+{
+"id": "19",
+"v": [
+"Boliver",
+"Mears",
+"Bally"
+],
+"ang": [
+"53 14 48.54",
+"101 56 44.83",
+"24 48 31.82 .."
+],
+"raw": null,
+"obs": null,
+"se": 4.74,
+"area": 933840747.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.2202,
+0.9,
+0.2564
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"53 14 48.17",
+"101 56 44.75",
+"24 48 31.82"
+]
+},
+{
+"id": "20",
+"v": [
+"Gazelle astronomic station",
+"Soda",
+"Spur"
+],
+"ang": [
+"117 46 06.02",
+"17 55 20.36",
+"44 18 39.50"
+],
+"raw": 5.88,
+"obs": 5.88,
+"se": 3.55,
+"area": 699291974.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.2713,
+0.9,
+0.3059
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.33,
+"note": "",
+"printed": [
+"117 46 04.99",
+"17 55 19.97",
+"44 18 38.59"
+]
+},
+{
+"id": "21",
+"v": [
+"Soda",
+"Spur",
+"Boliver"
+],
+"ang": [
+"30 26 54.42",
+"95 06 45.80",
+"54 26 28.83"
+],
+"raw": 9.05,
+"obs": 9.05,
+"se": 9.06,
+"area": 1785985632.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.3112,
+0.9,
+0.346
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.01,
+"note": "",
+"printed": [
+"30 26 54.44",
+"95 06 45.77",
+"54 26 28.85"
+]
+},
+{
+"id": "22",
+"v": [
+"Sterling",
+"Soda",
+"Spur"
+],
+"ang": [
+"60 51 45.00",
+"95 56 40.22",
+"23 11 41.22"
+],
+"raw": 6.44,
+"obs": 6.44,
+"se": 6.55,
+"area": 1291000562.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.3486,
+0.9,
+0.3859
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.11,
+"note": "",
+"printed": [
+"60 51 44.93",
+"95 56 40.59",
+"23 11 41.03"
+]
+},
+{
+"id": "23",
+"v": [
+"Sterling",
+"Soda",
+"Boliver"
+],
+"ang": [
+"92 55 29.38",
+"65 29 45.80",
+"21 34 52.65"
+],
+"raw": 7.83,
+"obs": 7.83,
+"se": 7.34,
+"area": 1446043563.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.3881,
+0.9,
+0.4258
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.49,
+"note": "",
+"printed": [
+"92 55 29.19",
+"65 29 46.14",
+"21 34 52.01"
+]
+},
+{
+"id": "24",
+"v": [
+"Sterling",
+"Spur",
+"Boliver"
+],
+"ang": [
+"32 03 44.38",
+"71 55 04.58",
+"76 01 21.48"
+],
+"raw": 10.44,
+"obs": 10.44,
+"se": 9.85,
+"area": 1941028633.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.4302,
+0.9,
+0.4659
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.59,
+"note": "",
+"printed": [
+"32 03 44.26",
+"71 55 04.74",
+"76 01 20.85"
+]
+},
+{
+"id": "25",
+"v": [
+"Rust",
+"Soda",
+"Sterling"
+],
+"ang": [
+"23 48 59.28",
+"108 37 07.28",
+"47 33 58.81"
+],
+"raw": 5.37,
+"obs": 5.37,
+"se": 5.14,
+"area": 1013754941.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.471,
+0.9,
+0.506
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.23,
+"note": "",
+"printed": [
+"23 48 59.22",
+"108 37 07.80",
+"47 33 58.12"
+]
+},
+{
+"id": "26",
+"v": [
+"Onion",
+"Rust",
+"Soda"
+],
+"ang": [
+"42 04 16.76",
+"86 39 45.53",
+"51 16 07.29"
+],
+"raw": 9.58,
+"obs": 9.58,
+"se": 11.53,
+"area": 2272483302.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.5114,
+0.9,
+0.5459
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.95,
+"note": "",
+"printed": [
+"42 04 16.83",
+"86 39 46.37",
+"51 16 08.33"
+]
+},
+{
+"id": "27",
+"v": [
+"Onion",
+"Rust",
+"Sterling"
+],
+"ang": [
+"63 09 25.85",
+"62 50 46.25",
+"53 59 59.21"
+],
+"raw": 11.31,
+"obs": 11.31,
+"se": 13.2,
+"area": 2600686466.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.5507,
+0.9,
+0.5857
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.89,
+"note": "",
+"printed": [
+"63 09 26.39",
+"62 50 47.15",
+"53 59 59.66"
+]
+},
+{
+"id": "28",
+"v": [
+"Onion",
+"Soda",
+"Sterling"
+],
+"ang": [
+"21 05 09.09",
+"57 20 59.99",
+"101 33 58.02"
+],
+"raw": 7.1,
+"obs": 7.1,
+"se": 6.81,
+"area": 1341958105.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.5888,
+0.9,
+0.6258
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.29,
+"note": "",
+"printed": [
+"21 05 09.56",
+"57 20 59.47",
+"101 33 57.78"
+]
+},
+{
+"id": "29",
+"v": [
+"Black",
+"Rust",
+"Onion"
+],
+"ang": [
+"59 31 56.35",
+"74 25 05.74",
+"46 03 05.60"
+],
+"raw": 7.69,
+"obs": 7.69,
+"se": 10.82,
+"area": 2132319283.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.6302,
+0.9,
+0.6655
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.13,
+"note": "",
+"printed": [
+"59 31 58.41",
+"74 25 06.69",
+"46 03 05.72"
+]
+},
+{
+"id": "30",
+"v": [
+"White",
+"Black",
+"Rust"
+],
+"ang": [
+"49 58 50.86",
+"93 48 34.84",
+"36 12 38.43"
+],
+"raw": 4.13,
+"obs": 4.13,
+"se": 7.22,
+"area": 1423213864.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.6699,
+0.9,
+0.7056
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.09,
+"note": "",
+"printed": [
+"49 58 51.35",
+"93 48 36.63",
+"36 12 39.24"
+]
+},
+{
+"id": "31",
+"v": [
+"White",
+"Black",
+"Onion"
+],
+"ang": [
+"113 55 02.30",
+"34 16 38.49",
+"31 48 25.91"
+],
+"raw": 6.7,
+"obs": 6.7,
+"se": 5.45,
+"area": 1074777892.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.7065,
+0.9,
+0.7452
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.25,
+"note": "",
+"printed": [
+"113 55 02.14",
+"34 16 38.21",
+"31 48 25.10"
+]
+},
+{
+"id": "32",
+"v": [
+"White",
+"Rust",
+"Onion"
+],
+"ang": [
+"63 56 11.44",
+"38 12 27.31",
+"77 51 31.51"
+],
+"raw": 10.26,
+"obs": 10.26,
+"se": 9.05,
+"area": 1783883311.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.7474,
+0.9,
+0.7851
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.21,
+"note": "",
+"printed": [
+"63 56 10.78",
+"38 12 27.45",
+"77 51 30.82"
+]
+},
+{
+"id": "33",
+"v": [
+"Scott",
+"Black",
+"White"
+],
+"ang": [
+"59 58 28.34",
+"31 13 13.08",
+"88 48 21.09"
+],
+"raw": 2.51,
+"obs": 2.51,
+"se": 3.34,
+"area": 658559188.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.7907,
+0.9,
+0.8252
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.83,
+"note": "",
+"printed": [
+"59 58 29.42",
+"31 13 13.63",
+"88 48 20.29"
+]
+},
+{
+"id": "34",
+"v": [
+"Fairview",
+"Black",
+"White"
+],
+"ang": [
+"49 15 04.38",
+"77 19 42.10",
+"53 25 22.17"
+],
+"raw": 8.65,
+"obs": 8.65,
+"se": 5.77,
+"area": 1137924561.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 21",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p21.webp",
+"box": [
+0.06,
+0.8263,
+0.9,
+0.8643
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.88,
+"note": "",
+"printed": [
+"49 15 03.08",
+"77 19 40.94",
+"53 25 21.75"
+]
+},
+{
+"id": "35",
+"v": [
+"Fairview",
+"Black",
+"Scott"
+],
+"ang": [
+"72 41 07.73",
+"46 06 29.02",
+"61 12 34.52"
+],
+"raw": 11.27,
+"obs": 11.27,
+"se": 4.92,
+"area": 970569864.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.1811,
+0.9,
+0.2151
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -6.35,
+"note": "",
+"printed": [
+"72 41 05.82",
+"46 06 27.31",
+"61 12 31.79"
+]
+},
+{
+"id": "36",
+"v": [
+"Fairview",
+"White",
+"Scott"
+],
+"ang": [
+"23 26 03.35",
+"35 22 58.92",
+"121 11 02.86"
+],
+"raw": 5.13,
+"obs": 5.13,
+"se": 2.49,
+"area": 491204491.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.2191,
+0.9,
+0.2551
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.64,
+"note": "",
+"printed": [
+"23 26 02.74",
+"35 22 58.54",
+"121 11 01.21"
+]
+},
+{
+"id": "37",
+"v": [
+"Yellow",
+"Fairview",
+"Scott"
+],
+"ang": [
+"39 29 38.33",
+"31 27 20.34",
+"109 03 02.62"
+],
+"raw": 1.29,
+"obs": 1.29,
+"se": 3.29,
+"area": 648358830.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.2602,
+0.9,
+0.295
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.0,
+"note": "",
+"printed": [
+"39 29 38.22",
+"31 27 21.13",
+"109 03 03.94"
+]
+},
+{
+"id": "38",
+"v": [
+"Yellow",
+"Fairview",
+"White"
+],
+"ang": [
+"62 13 50.26",
+"54 53 23.69",
+"62 52 54.01"
+],
+"raw": 7.96,
+"obs": 7.96,
+"se": 7.62,
+"area": 1501689237.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.3003,
+0.9,
+0.3349
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.34,
+"note": "",
+"printed": [
+"62 13 49.99",
+"54 53 23.86",
+"62 52 53.77"
+]
+},
+{
+"id": "39",
+"v": [
+"Yellow",
+"Scott",
+"White"
+],
+"ang": [
+"22 44 11.93",
+"129 45 54.52",
+"27 29 55.09"
+],
+"raw": 1.54,
+"obs": 1.54,
+"se": 1.84,
+"area": 362125915.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.3409,
+0.9,
+0.3749
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.3,
+"note": "",
+"printed": [
+"22 44 11.77",
+"129 45 54.85",
+"27 29 55.22"
+]
+},
+{
+"id": "40",
+"v": [
+"Spencer",
+"Fairview",
+"Yellow"
+],
+"ang": [
+"66 13 21.07",
+"55 07 22.27",
+"58 39 21.94"
+],
+"raw": 5.28,
+"obs": 5.28,
+"se": 7.17,
+"area": 1413805545.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.3758,
+0.9,
+0.4151
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.89,
+"note": "",
+"printed": [
+"66 13 22.15",
+"55 07 23.24",
+"58 39 21.78"
+]
+},
+{
+"id": "41",
+"v": [
+"Roman",
+"Spencer",
+"Fairview"
+],
+"ang": [
+"31 04 11.58",
+"120 34 33.26",
+"28 21 21.42"
+],
+"raw": 6.26,
+"obs": 6.26,
+"se": 6.46,
+"area": 1274375846.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.4195,
+0.9,
+0.4551
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.2,
+"note": "",
+"printed": [
+"31 04 11.61",
+"120 34 33.38",
+"28 21 21.47"
+]
+},
+{
+"id": "42",
+"v": [
+"Roman",
+"Spencer",
+"Yellow"
+],
+"ang": [
+"65 12 45.72",
+"54 21 12.19",
+"60 26 09.17"
+],
+"raw": 7.08,
+"obs": 7.08,
+"se": 5.86,
+"area": 1155378162.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.4607,
+0.9,
+0.4953
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.22,
+"note": "",
+"printed": [
+"65 12 45.33",
+"54 21 11.23",
+"60 26 09.30"
+]
+},
+{
+"id": "43",
+"v": [
+"Roman",
+"Fairview",
+"Yellow"
+],
+"ang": [
+"34 08 34.14",
+"26 46 00.85",
+"119 05 31.11"
+],
+"raw": 6.1,
+"obs": 6.1,
+"se": 6.57,
+"area": 1294807862.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.5009,
+0.9,
+0.5359
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.47,
+"note": "",
+"printed": [
+"34 08 33.72",
+"26 46 01.78",
+"119 05 31.07"
+]
+},
+{
+"id": "44",
+"v": [
+"Mary",
+"Spencer",
+"Roman"
+],
+"ang": [
+"45 09 17.07",
+"66 25 22.67",
+"68 25 25.96"
+],
+"raw": 5.7,
+"obs": 5.7,
+"se": 8.31,
+"area": 1637475922.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.5406,
+0.9,
+0.574
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.61,
+"note": "",
+"printed": [
+"45 09 18.42",
+"66 25 22.77",
+"68 25 27.12"
+]
+},
+{
+"id": "45",
+"v": [
+"Peterson",
+"Spencer",
+"Mary"
+],
+"ang": [
+"79 34 05.49",
+"41 47 58.84",
+"58 38 03.68"
+],
+"raw": 8.01,
+"obs": 8.01,
+"se": 6.88,
+"area": 1356025649.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.5809,
+0.9,
+0.6154
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.13,
+"note": "",
+"printed": [
+"79 34 05.08",
+"41 47 59.68",
+"58 38 02.12"
+]
+},
+{
+"id": "46",
+"v": [
+"Peterson",
+"Spencer",
+"Roman"
+],
+"ang": [
+"33 12 08.14",
+"108 13 21.51",
+"38 34 36.47"
+],
+"raw": 6.12,
+"obs": 6.12,
+"se": 7.48,
+"area": 1473374223.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.6212,
+0.9,
+0.6557
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.36,
+"note": "",
+"printed": [
+"33 12 08.61",
+"108 13 22.45",
+"38 34 36.42"
+]
+},
+{
+"id": "47",
+"v": [
+"Peterson",
+"Roman",
+"Mary"
+],
+"ang": [
+"46 21 57.35",
+"29 50 49.49",
+"103 47 20.75"
+],
+"raw": 7.59,
+"obs": 7.59,
+"se": 7.71,
+"area": 1520127349.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.6612,
+0.9,
+0.6959
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"46 21 56.47",
+"29 50 50.69",
+"103 47 20.55"
+]
+},
+{
+"id": "48",
+"v": [
+"Twin",
+"Spencer",
+"Roman"
+],
+"ang": [
+"41 19 56.11",
+"109 21 40.89",
+"29 18 26.58"
+],
+"raw": 3.58,
+"obs": 3.58,
+"se": 4.83,
+"area": 952520546.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.7017,
+0.9,
+0.7358
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.25,
+"note": "",
+"printed": [
+"41 19 56.23",
+"109 21 42.34",
+"29 18 26.26"
+]
+},
+{
+"id": "49",
+"v": [
+"Twin",
+"Spencer",
+"Mary"
+],
+"ang": [
+"103 46 25.82",
+"42 56 18.22",
+"33 17 18.17"
+],
+"raw": 2.21,
+"obs": 2.21,
+"se": 4.57,
+"area": 902059029.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.7416,
+0.9,
+0.7764
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.36,
+"note": "",
+"printed": [
+"103 46 26.41",
+"42 56 19.58",
+"33 17 18.58"
+]
+},
+{
+"id": "50",
+"v": [
+"Twin",
+"Spencer",
+"Peterson"
+],
+"ang": [
+"176 44 23.07",
+"1 08 19.38",
+"2 07 17.11"
+],
+"raw": -0.44,
+"obs": -0.44,
+"se": 0.11,
+"area": 22850118.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.78,
+0.9,
+0.8179
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.55,
+"note": "",
+"printed": [
+"176 44 23.40",
+"1 08 19.90",
+"2 07 16.81"
+]
+},
+{
+"id": "51",
+"v": [
+"Twin",
+"Roman",
+"Mary"
+],
+"ang": [
+"62 26 29.71",
+"39 06 59.38",
+"78 26 35.24"
+],
+"raw": 4.33,
+"obs": 4.33,
+"se": 8.05,
+"area": 1587014406.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 22",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p22.webp",
+"box": [
+0.06,
+0.8217,
+0.9,
+0.8558
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 3.72,
+"note": "",
+"printed": [
+"62 26 30.19",
+"39 07 00.86",
+"78 26 37.00"
+]
+},
+{
+"id": "52",
+"v": [
+"Twin",
+"Roman",
+"Peterson"
+],
+"ang": [
+"135 24 26.96",
+"9 16 09.89",
+"35 19 25.25"
+],
+"raw": 2.1,
+"obs": 2.1,
+"se": 2.76,
+"area": 543703794.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.1829,
+0.9,
+0.2188
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.66,
+"note": "",
+"printed": [
+"135 24 27.18",
+"9 16 10.16",
+"35 19 25.42"
+]
+},
+{
+"id": "53",
+"v": [
+"Twin",
+"Mary",
+"Peterson"
+],
+"ang": [
+"72 57 56.71",
+"25 20 41.59",
+"81 41 21.18"
+],
+"raw": -0.52,
+"obs": -0.52,
+"se": 2.42,
+"area": 476816738.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.2226,
+0.9,
+0.2586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.94,
+"note": "",
+"printed": [
+"72 57 56.98",
+"25 20 43.55",
+"81 41 21.89"
+]
+},
+{
+"id": "54",
+"v": [
+"Ridge",
+"Mary",
+"Peterson"
+],
+"ang": [
+"80 18 33.58",
+"57 24 47.22 ..",
+"42 16 43.14"
+],
+"raw": null,
+"obs": null,
+"se": 3.14,
+"area": 618911706.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.2618,
+0.9,
+0.2984
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"80 18 33.04",
+"57 24 47.22",
+"42 16 42.88"
+]
+},
+{
+"id": "55",
+"v": [
+"Ridge",
+"Mary",
+"Twin"
+],
+"ang": [
+"109 29 46.43",
+"32 04 03.68 ..",
+"38 26 11.68"
+],
+"raw": null,
+"obs": null,
+"se": 2.04,
+"area": 403595786.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.3018,
+0.9,
+0.3385
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"109 29 46.64",
+"32 04 03.68",
+"38 26 11.72"
+]
+},
+{
+"id": "56",
+"v": [
+"Ridge",
+"Peterson",
+"Twin"
+],
+"ang": [
+"29 11 12.85",
+"39 24 39.46",
+"111 24 08.93"
+],
+"raw": 1.24,
+"obs": 1.24,
+"se": 1.32,
+"area": 261500817.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.3418,
+0.9,
+0.3786
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"29 11 13.60",
+"39 24 39.01",
+"111 24 08.71"
+]
+},
+{
+"id": "57",
+"v": [
+"Ridge",
+"Peterson",
+"Spencer"
+],
+"ang": [
+"101 57 41.26",
+"37 17 22.35",
+"40 44 59.53"
+],
+"raw": 3.14,
+"obs": 3.14,
+"se": 3.62,
+"area": 714022007.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.3792,
+0.9,
+0.4184
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"101 57 42.40",
+"37 17 22.20",
+"40 44 59.02"
+]
+},
+{
+"id": "58",
+"v": [
+"Ridge",
+"Twin",
+"Spencer"
+],
+"ang": [
+"72 46 28.41",
+"65 20 14.14",
+"41 53 18.91"
+],
+"raw": 1.46,
+"obs": 1.46,
+"se": 2.41,
+"area": 475371308.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.4191,
+0.9,
+0.4595
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.95,
+"note": "",
+"printed": [
+"72 46 28.80",
+"65 20 14.69",
+"41 53 18.92"
+]
+},
+{
+"id": "59",
+"v": [
+"Ridge",
+"Spencer",
+"Mary"
+],
+"ang": [
+"177 43 45.16",
+"1 02 59.31",
+"1 13 14.90 .."
+],
+"raw": null,
+"obs": null,
+"se": 0.12,
+"area": 23091935.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.4605,
+0.9,
+0.4988
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"177 43 44.56",
+"1 03 00.66",
+"1 13 14.90"
+]
+},
+{
+"id": "60",
+"v": [
+"Rauch",
+"Ridge",
+"Peterson"
+],
+"ang": [
+"28 01 55.90",
+"132 30 02.47",
+"19 28 01.92"
+],
+"raw": 0.29,
+"obs": 0.29,
+"se": 2.08,
+"area": 411132152.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.5025,
+0.9,
+0.5386
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.79,
+"note": "",
+"printed": [
+"28 01 57.01",
+"132 30 03.11",
+"19 28 01.96"
+]
+},
+{
+"id": "61",
+"v": [
+"Rauch",
+"Ridge",
+"Twin"
+],
+"ang": [
+"37 27 23.27",
+"103 18 49.62",
+"39 13 48.85"
+],
+"raw": 1.74,
+"obs": 1.74,
+"se": 1.88,
+"area": 370034056.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.5429,
+0.9,
+0.5787
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.14,
+"note": "",
+"printed": [
+"37 27 23.69",
+"103 18 49.51",
+"39 13 48.68"
+]
+},
+{
+"id": "62",
+"v": [
+"Rauch",
+"Ridge",
+"Spencer"
+],
+"ang": [
+"100 50 07.03",
+"30 32 21.21",
+"48 37 33.56"
+],
+"raw": 1.8,
+"obs": 1.8,
+"se": 1.33,
+"area": 262985920.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.5823,
+0.9,
+0.6192
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.47,
+"note": "",
+"printed": [
+"100 50 07.24",
+"30 32 20.71",
+"48 37 33.38"
+]
+},
+{
+"id": "63",
+"v": [
+"Rauch",
+"Peterson",
+"Twin"
+],
+"ang": [
+"9 25 27.37",
+"19 56 37.54",
+"150 37 57.78"
+],
+"raw": 2.69,
+"obs": 2.69,
+"se": 1.12,
+"area": 220402721.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.6225,
+0.9,
+0.658
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.57,
+"note": "",
+"printed": [
+"9 25 26.69",
+"19 56 37.05",
+"150 37 57.38"
+]
+},
+{
+"id": "64",
+"v": [
+"Rauch",
+"Peterson",
+"Spencer"
+],
+"ang": [
+"72 48 11.13",
+"17 49 20.43",
+"89 22 33.09"
+],
+"raw": 4.65,
+"obs": 4.65,
+"se": 2.87,
+"area": 565875775.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.6626,
+0.9,
+0.698
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.78,
+"note": "",
+"printed": [
+"72 48 10.23",
+"17 49 20.24",
+"89 22 32.40"
+]
+},
+{
+"id": "65",
+"v": [
+"Rauch",
+"Twin",
+"Spencer"
+],
+"ang": [
+"63 22 43.76",
+"26 06 25.29",
+"90 30 52.47"
+],
+"raw": 1.52,
+"obs": 1.52,
+"se": 1.86,
+"area": 368323172.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.7026,
+0.9,
+0.7381
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"63 22 43.55",
+"26 06 26.02",
+"90 30 52.29"
+]
+},
+{
+"id": "66",
+"v": [
+"Willamette south base",
+"Mary",
+"Ridge"
+],
+"ang": [
+"3 16 30.82",
+"2 34 25.61 ..",
+"174 09 06.46"
+],
+"raw": null,
+"obs": null,
+"se": 0.2,
+"area": 40157884.0,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.7424,
+0.9,
+0.778
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"3 16 28.28",
+"2 34 25.61",
+"174 09 06.31"
+]
+},
+{
+"id": "67",
+"v": [
+"Willamette south base",
+"Mary",
+"Peterson"
+],
+"ang": [
+"50 21 57.62",
+"59 59 12.83 ..",
+"69 38 58.03"
+],
+"raw": null,
+"obs": null,
+"se": 5.75,
+"area": 1134637323.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.7825,
+0.9,
+0.818
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"50 21 55.35",
+"59 59 12.83",
+"69 38 57.57"
+]
+},
+{
+"id": "68",
+"v": [
+"Willamette south base",
+"Mary",
+"Twin"
+],
+"ang": [
+"58 06 46.44",
+"34 38 29.29 ..",
+"87 14 50.24"
+],
+"raw": null,
+"obs": null,
+"se": 3.9,
+"area": 770839667.1,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 23",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p23.webp",
+"box": [
+0.06,
+0.8326,
+0.9,
+0.8681
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"58 06 43.97",
+"34 38 29.29",
+"87 14 50.64"
+]
+},
+{
+"id": "69",
+"v": [
+"Willamette south base",
+"Mary",
+"Spencer"
+],
+"ang": [
+"172 18 01.67",
+"1 21 10.71 ..",
+"6 20 51.27"
+],
+"raw": null,
+"obs": null,
+"se": 0.23,
+"area": 45650988.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.1823,
+0.9,
+0.218
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "",
+"printed": [
+"172 17 59.38",
+"1 21 10.71",
+"6 20 50.14"
+]
+},
+{
+"id": "70",
+"v": [
+"Willamette south base",
+"Ridge",
+"Peterson"
+],
+"ang": [
+"47 05 26.80",
+"105 32 19.96",
+"27 22 14.89"
+],
+"raw": 1.65,
+"obs": 1.65,
+"se": 2.41,
+"area": 475567733.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.2239,
+0.9,
+0.2577
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.76,
+"note": "",
+"printed": [
+"47 05 27.07",
+"105 32 20.65",
+"27 22 14.69"
+]
+},
+{
+"id": "71",
+"v": [
+"Willamette south base",
+"Ridge",
+"Twin"
+],
+"ang": [
+"54 50 15.62",
+"76 21 07.11",
+"48 48 38.56"
+],
+"raw": 1.29,
+"obs": 1.29,
+"se": 1.66,
+"area": 327085997.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.264,
+0.9,
+0.2985
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.37,
+"note": "",
+"printed": [
+"54 50 15.69",
+"76 21 07.05",
+"48 48 38.92"
+]
+},
+{
+"id": "72",
+"v": [
+"Willamette south base",
+"Ridge",
+"Spencer"
+],
+"ang": [
+"169 01 30.85",
+"3 34 38.70",
+"7 23 50.58"
+],
+"raw": 0.13,
+"obs": 0.13,
+"se": 0.15,
+"area": 28585040.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.304,
+0.9,
+0.3387
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.02,
+"note": "",
+"printed": [
+"169 01 31.10",
+"3 34 38.25",
+"7 23 50.80"
+]
+},
+{
+"id": "73",
+"v": [
+"Willamette south base",
+"Peterson",
+"Twin"
+],
+"ang": [
+"7 44 48.82",
+"12 02 24.57",
+"160 12 47.49"
+],
+"raw": 0.88,
+"obs": 0.88,
+"se": 0.57,
+"area": 113019081.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.3443,
+0.9,
+0.3789
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.31,
+"note": "",
+"printed": [
+"7 44 48.62",
+"12 02 24.32",
+"160 12 47.63"
+]
+},
+{
+"id": "74",
+"v": [
+"Willamette south base",
+"Peterson",
+"Spencer"
+],
+"ang": [
+"121 56 04.05",
+"9 55 07.46",
+"48 08 50.11"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 1.36,
+"area": 267039314.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.3842,
+0.9,
+0.4189
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.26,
+"note": "",
+"printed": [
+"121 56 04.03",
+"9 55 07.52",
+"48 08 49.81"
+]
+},
+{
+"id": "75",
+"v": [
+"Willamette south base",
+"Twin",
+"Spencer"
+],
+"ang": [
+"114 11 15.23",
+"16 31 35.58",
+"49 17 09.49"
+],
+"raw": 0.3,
+"obs": 0.3,
+"se": 0.9,
+"area": 176870351.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.4248,
+0.9,
+0.4591
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.6,
+"note": "",
+"printed": [
+"114 11 15.42",
+"16 31 35.77",
+"49 17 09.71"
+]
+},
+{
+"id": "76",
+"v": [
+"Willamette south base",
+"Spencer",
+"Rauch"
+],
+"ang": [
+"100 11 57.80",
+"41 13 42.98",
+"38 34 20.22"
+],
+"raw": 1.0,
+"obs": 1.0,
+"se": 0.38,
+"area": 75700400.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.4647,
+0.9,
+0.5022
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.62,
+"note": "",
+"printed": [
+"100 11 57.65",
+"41 13 42.58",
+"38 34 20.15"
+]
+},
+{
+"id": "77",
+"v": [
+"Willamette south base",
+"Rauch",
+"Ridge"
+],
+"ang": [
+"90 46 31.35",
+"62 15 46.81",
+"26 57 42.51"
+],
+"raw": 0.67,
+"obs": 0.67,
+"se": 0.8,
+"area": 158700480.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.5047,
+0.9,
+0.5401
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.13,
+"note": "",
+"printed": [
+"90 46 31.25",
+"62 15 47.09",
+"26 57 42.46"
+]
+},
+{
+"id": "78",
+"v": [
+"Willamette south base",
+"Rauch",
+"Peterson"
+],
+"ang": [
+"137 51 58.15",
+"34 13 50.91",
+"7 54 12.97"
+],
+"raw": 2.03,
+"obs": 2.03,
+"se": 1.13,
+"area": 223136060.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.545,
+0.9,
+0.5795
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.9,
+"note": "",
+"printed": [
+"137 51 58.32",
+"34 13 50.09",
+"7 54 12.72"
+]
+},
+{
+"id": "79",
+"v": [
+"Willamette south base",
+"Rauch",
+"Twin"
+],
+"ang": [
+"145 36 46.97",
+"24 48 23.54",
+"9 34 49.71"
+],
+"raw": 0.22,
+"obs": 0.22,
+"se": 0.58,
+"area": 115752420.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.5851,
+0.9,
+0.6197
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.36,
+"note": "",
+"printed": [
+"145 36 46.94",
+"24 48 23.40",
+"9 34 50.24"
+]
+},
+{
+"id": "80",
+"v": [
+"Willamette north base",
+"Spencer",
+"Willamette south base"
+],
+"ang": [
+"14 13 27.74",
+"16 35 31.23",
+"149 11 01.45"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 0.23,
+"area": 43320126.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.6208,
+0.9,
+0.66
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.19,
+"note": "",
+"printed": [
+"14 13 27.56",
+"16 35 31.34",
+"149 11 01.33"
+]
+},
+{
+"id": "81",
+"v": [
+"Willamette north base",
+"Spencer",
+"Rauch"
+],
+"ang": [
+"47 02 17.99",
+"57 49 14.21",
+"75 08 29.42"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 1.03,
+"area": 202681240.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.6753,
+0.9,
+0.7107
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.59,
+"note": "",
+"printed": [
+"47 02 18.55",
+"57 49 13.93",
+"75 08 28.55"
+]
+},
+{
+"id": "82",
+"v": [
+"Willamette north base",
+"Spencer",
+"Ridge"
+],
+"ang": [
+"152 15 40.02",
+"9 11 40.65",
+"18 32 38.64"
+],
+"raw": -0.69,
+"obs": -0.69,
+"se": 0.38,
+"area": 73961599.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.7055,
+0.9,
+0.7406
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.07,
+"note": "",
+"printed": [
+"152 15 40.41",
+"9 11 40.55",
+"18 32 39.42"
+]
+},
+{
+"id": "83",
+"v": [
+"Willamette north base",
+"Willamette south base",
+"Rauch"
+],
+"ang": [
+"32 48 50.25",
+"110 37 00.75",
+"36 34 09.20"
+],
+"raw": 0.2,
+"obs": 0.2,
+"se": 0.42,
+"area": 83660713.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.7455,
+0.9,
+0.7807
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.22,
+"note": "",
+"printed": [
+"32 48 51.00",
+"110 37 01.02",
+"36 34 08.40"
+]
+},
+{
+"id": "84",
+"v": [
+"Willamette north base",
+"Willamette south base",
+"Ridge"
+],
+"ang": [
+"138 02 12.28",
+"19 50 29.40",
+"22 07 17.34"
+],
+"raw": -0.98,
+"obs": -0.98,
+"se": 0.3,
+"area": 59226512.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.7808,
+0.9,
+0.8217
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.28,
+"note": "",
+"printed": [
+"138 02 12.86",
+"19 50 29.77",
+"22 07 17.67"
+]
+},
+{
+"id": "85",
+"v": [
+"Willamette north base",
+"Rauch",
+"Ridge"
+],
+"ang": [
+"105 13 22.03",
+"25 41 37.61",
+"49 04 59.85"
+],
+"raw": -0.51,
+"obs": -0.51,
+"se": 0.68,
+"area": 134266279.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p24.webp",
+"box": [
+0.06,
+0.8264,
+0.9,
+0.8691
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.19,
+"note": "",
+"printed": [
+"105 13 21.86",
+"25 41 38.69",
+"49 05 00.13"
+]
+},
+{
+"id": "86",
+"v": [
+"Willamette north base",
+"Twin",
+"Spencer"
+],
+"ang": [
+"109 30 55.49",
+"37 47 28.18",
+"32 41 38.26"
+],
+"raw": 1.93,
+"obs": 1.93,
+"se": 1.33,
+"area": 262778925.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.185,
+0.9,
+0.2216
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.6,
+"note": "",
+"printed": [
+"109 30 54.81",
+"37 47 28.15",
+"32 41 38.37"
+]
+},
+{
+"id": "87",
+"v": [
+"Willamette north base",
+"Ridge",
+"Twin"
+],
+"ang": [
+"98 13 24.49",
+"54 13 49.77",
+"27 32 45.96"
+],
+"raw": 0.22,
+"obs": 0.22,
+"se": 0.7,
+"area": 138630783.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.2245,
+0.9,
+0.2614
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"98 13 24.78",
+"54 13 49.38",
+"27 32 46.54"
+]
+},
+{
+"id": "88",
+"v": [
+"Willamette north base",
+"Twin",
+"Rauch"
+],
+"ang": [
+"156 33 13.48",
+"11 41 02.89",
+"11 45 45.66"
+],
+"raw": 2.03,
+"obs": 2.03,
+"se": 0.5,
+"area": 97136993.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.2644,
+0.9,
+0.3015
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.53,
+"note": "",
+"printed": [
+"156 33 13.36",
+"11 41 02.14",
+"11 45 45.00"
+]
+},
+{
+"id": "89",
+"v": [
+"Willamette north base",
+"Twin",
+"Willamette south base"
+],
+"ang": [
+"123 44 23.23",
+"21 15 52.60",
+"34 59 46.22"
+],
+"raw": 2.05,
+"obs": 2.05,
+"se": 0.66,
+"area": 129228701.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.3041,
+0.9,
+0.3409
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.39,
+"note": "",
+"printed": [
+"123 44 22.36",
+"21 15 52.38",
+"34 59 45.92"
+]
+},
+{
+"id": "90",
+"v": [
+"Yam",
+"Peterson",
+"Mary"
+],
+"ang": [
+"40 28 18.32",
+"77 57 09.95",
+"61 34 37.27"
+],
+"raw": 5.54,
+"obs": 5.54,
+"se": 7.24,
+"area": 1426238877.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.3438,
+0.9,
+0.3807
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.7,
+"note": "",
+"printed": [
+"40 28 18.33",
+"77 57 10.58",
+"61 34 38.33"
+]
+},
+{
+"id": "91",
+"v": [
+"Hult",
+"Peterson",
+"Mary"
+],
+"ang": [
+"30 48 29.02",
+"112 25 13.49",
+"36 46 21.95"
+],
+"raw": 4.46,
+"obs": 4.46,
+"se": 5.9,
+"area": 1162962508.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.3791,
+0.9,
+0.4205
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.44,
+"note": "",
+"printed": [
+"30 48 29.22",
+"112 25 14.38",
+"36 46 22.30"
+]
+},
+{
+"id": "92",
+"v": [
+"Hult",
+"Peterson",
+"Yam"
+],
+"ang": [
+"86 08 19.33",
+"34 28 03.54",
+"59 23 41.58"
+],
+"raw": 4.45,
+"obs": 4.45,
+"se": 4.89,
+"area": 964695970.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.4235,
+0.9,
+0.4603
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.44,
+"note": "",
+"printed": [
+"86 08 19.71",
+"34 28 03.80",
+"59 23 41.38"
+]
+},
+{
+"id": "93",
+"v": [
+"Hult",
+"Mary",
+"Yam"
+],
+"ang": [
+"55 19 50.31",
+"24 48 15.32",
+"99 51 59.90"
+],
+"raw": 5.53,
+"obs": 5.53,
+"se": 6.23,
+"area": 1227972340.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.4632,
+0.9,
+0.4998
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.7,
+"note": "",
+"printed": [
+"55 19 50.49",
+"24 48 16.03",
+"99 51 59.71"
+]
+},
+{
+"id": "94",
+"v": [
+"Barnes",
+"Hult",
+"Yam"
+],
+"ang": [
+"33 40 49.94",
+"69 11 05.28",
+"77 08 09.41"
+],
+"raw": 4.63,
+"obs": 4.63,
+"se": 5.3,
+"area": 1044712727.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.4975,
+0.9,
+0.5396
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.67,
+"note": "",
+"printed": [
+"33 40 50.52",
+"69 11 05.47",
+"77 08 09.31"
+]
+},
+{
+"id": "95",
+"v": [
+"Larch",
+"Hult",
+"Yam"
+],
+"ang": [
+"20 04 37.19",
+"109 25 49.52",
+"50 29 38.98"
+],
+"raw": 5.69,
+"obs": 5.69,
+"se": 6.84,
+"area": 1347613618.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.5418,
+0.9,
+0.5794
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.15,
+"note": "",
+"printed": [
+"20 04 36.88",
+"109 25 50.31",
+"50 29 39.65"
+]
+},
+{
+"id": "96",
+"v": [
+"Larch",
+"Hult",
+"Barnes"
+],
+"ang": [
+"51 25 36.99",
+"40 14 44.24",
+"88 19 47.53"
+],
+"raw": 8.76,
+"obs": 8.76,
+"se": 8.23,
+"area": 1622988660.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.5813,
+0.9,
+0.6189
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.53,
+"note": "",
+"printed": [
+"51 25 37.01",
+"40 14 44.84",
+"88 19 46.38"
+]
+},
+{
+"id": "97",
+"v": [
+"Larch",
+"Yam",
+"Barnes"
+],
+"ang": [
+"31 20 59.80",
+"26 38 30.43",
+"122 00 37.47"
+],
+"raw": 7.7,
+"obs": 7.7,
+"se": 6.69,
+"area": 1320087768.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.6223,
+0.9,
+0.6586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.01,
+"note": "",
+"printed": [
+"31 21 00.13",
+"26 38 29.66",
+"122 00 36.90"
+]
+},
+{
+"id": "98",
+"v": [
+"Star",
+"Larch",
+"Barnes"
+],
+"ang": [
+"85 10 17.01",
+"64 13 06.42",
+"30 36 38.19"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 3.13,
+"area": 617397961.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.6612,
+0.9,
+0.6984
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.51,
+"note": "",
+"printed": [
+"85 10 17.26",
+"64 13 06.92",
+"30 36 38.95"
+]
+},
+{
+"id": "99",
+"v": [
+"Davis",
+"Star",
+"Barnes"
+],
+"ang": [
+"58 32 09.60",
+"76 04 01.19",
+"45 23 51.71"
+],
+"raw": 2.5,
+"obs": 2.5,
+"se": 4.5,
+"area": 887684744.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.6983,
+0.9,
+0.7379
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.0,
+"note": "",
+"printed": [
+"58 32 10.74",
+"76 04 01.99",
+"45 23 51.77"
+]
+},
+{
+"id": "100",
+"v": [
+"Red",
+"Larch",
+"Star"
+],
+"ang": [
+"32 14 51.33",
+"51 09 49.14",
+"96 35 24.38"
+],
+"raw": 4.85,
+"obs": 4.85,
+"se": 2.58,
+"area": 508117722.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.7412,
+0.9,
+0.778
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.27,
+"note": "",
+"printed": [
+"32 14 50.24",
+"51 09 49.05",
+"96 35 23.29"
+]
+},
+{
+"id": "101",
+"v": [
+"Red",
+"Star",
+"Davis"
+],
+"ang": [
+"39 10 13.92",
+"102 10 17.42",
+"38 39 32.25"
+],
+"raw": 3.59,
+"obs": 3.59,
+"se": 3.74,
+"area": 738056766.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.7811,
+0.9,
+0.8175
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.15,
+"note": "",
+"printed": [
+"39 10 14.91",
+"102 10 17.46",
+"38 39 31.37"
+]
+},
+{
+"id": "102",
+"v": [
+"Lam",
+"Red",
+"Davis"
+],
+"ang": [
+"100 18 34.68",
+"17 37 19.32",
+"62 04 08.55"
+],
+"raw": 2.55,
+"obs": 2.55,
+"se": 2.52,
+"area": 497096879.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p25.webp",
+"box": [
+0.06,
+0.8193,
+0.9,
+0.8554
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.03,
+"note": "",
+"printed": [
+"100 18 34.68",
+"17 37 19.78",
+"62 04 08.06"
+]
+},
+{
+"id": "103",
+"v": [
+"Len",
+"Red",
+"Davis"
+],
+"ang": [
+"75 30 57.08",
+"53 39 27.29",
+"50 49 39.87"
+],
+"raw": 4.24,
+"obs": 4.24,
+"se": 5.98,
+"area": 1179299019.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.1833,
+0.9,
+0.2185
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.74,
+"note": "",
+"printed": [
+"75 30 57.72",
+"53 39 27.53",
+"50 49 40.73"
+]
+},
+{
+"id": "104",
+"v": [
+"Len",
+"Red",
+"Lam"
+],
+"ang": [
+"81 58 16.36",
+"36 02 07.97",
+"61 59 39.51"
+],
+"raw": 3.84,
+"obs": 3.84,
+"se": 3.92,
+"area": 773445565.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.223,
+0.9,
+0.2586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"81 58 17.02",
+"36 02 07.75",
+"61 59 39.15"
+]
+},
+{
+"id": "105",
+"v": [
+"Len",
+"Davis",
+"Lam"
+],
+"ang": [
+"6 27 19.28",
+"11 14 28.68",
+"162 18 14.19"
+],
+"raw": 2.15,
+"obs": 2.15,
+"se": 0.46,
+"area": 91243425.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.2628,
+0.9,
+0.2964
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.69,
+"note": "",
+"printed": [
+"6 27 19.31",
+"11 14 27.32",
+"162 18 13.83"
+]
+},
+{
+"id": "106",
+"v": [
+"Toutle",
+"Len",
+"Lam"
+],
+"ang": [
+"73 22 12.41",
+"33 06 33.88",
+"73 31 15.23"
+],
+"raw": 1.52,
+"obs": 1.52,
+"se": 1.44,
+"area": 284511539.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.3128,
+0.9,
+0.3483
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.08,
+"note": "",
+"printed": [
+"73 22 12.76",
+"33 06 33.71",
+"73 31 14.97"
+]
+},
+{
+"id": "107",
+"v": [
+"Toutle",
+"Len",
+"Davis"
+],
+"ang": [
+"101 27 33.14",
+"39 33 53.16",
+"38 58 37.79"
+],
+"raw": 4.09,
+"obs": 4.09,
+"se": 2.62,
+"area": 517328008.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.3384,
+0.9,
+0.3782
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.47,
+"note": "",
+"printed": [
+"101 27 32.92",
+"39 33 53.02",
+"38 58 36.68"
+]
+},
+{
+"id": "108",
+"v": [
+"Toutle",
+"Lam",
+"Davis"
+],
+"ang": [
+"28 05 20.73",
+"124 10 30.58",
+"27 44 09.11"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 0.72,
+"area": 141573043.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.3828,
+0.9,
+0.418
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.3,
+"note": "",
+"printed": [
+"28 05 20.16",
+"124 10 31.20",
+"27 44 09.36"
+]
+},
+{
+"id": "109",
+"v": [
+"Huck",
+"Len",
+"Toutle"
+],
+"ang": [
+"38 16 41.50",
+"67 41 31.58",
+"74 01 52.41"
+],
+"raw": 5.49,
+"obs": 5.49,
+"se": 3.79,
+"area": 748451266.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.4226,
+0.9,
+0.4578
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.7,
+"note": "",
+"printed": [
+"38 16 40.54",
+"67 41 32.41",
+"74 01 50.84"
+]
+},
+{
+"id": "110",
+"v": [
+"Bel",
+"Len",
+"Toutle"
+],
+"ang": [
+"24 34 29.48",
+"110 47 21.62",
+"44 38 16.27"
+],
+"raw": 7.37,
+"obs": 7.37,
+"se": 4.17,
+"area": 823350066.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.4587,
+0.9,
+0.4979
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.2,
+"note": "",
+"printed": [
+"24 34 28.86",
+"110 47 19.98",
+"44 38 15.33"
+]
+},
+{
+"id": "111",
+"v": [
+"Bel",
+"Len",
+"Huck"
+],
+"ang": [
+"62 19 14.65",
+"43 05 50.04",
+"74 35 05.30"
+],
+"raw": 9.99,
+"obs": 9.99,
+"se": 4.73,
+"area": 933837758.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.5013,
+0.9,
+0.5361
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -5.26,
+"note": "",
+"printed": [
+"62 19 13.29",
+"43 05 47.57",
+"74 35 03.87"
+]
+},
+{
+"id": "112",
+"v": [
+"Bel",
+"Toutle",
+"Huck"
+],
+"ang": [
+"37 44 45.17",
+"29 23 36.14",
+"112 51 46.80"
+],
+"raw": 8.11,
+"obs": 8.11,
+"se": 4.35,
+"area": 858938958.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.5415,
+0.9,
+0.5775
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.76,
+"note": "",
+"printed": [
+"37 44 44.43",
+"29 23 35.51",
+"112 51 44.41"
+]
+},
+{
+"id": "113",
+"v": [
+"Hal",
+"Bel",
+"Huck"
+],
+"ang": [
+"65 45 23.87",
+"3 20 53.27",
+"110 53 44.10"
+],
+"raw": 1.24,
+"obs": 1.24,
+"se": 0.23,
+"area": 44719257.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.5813,
+0.9,
+0.6167
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.01,
+"note": "",
+"printed": [
+"65 45 23.14",
+"3 20 52.78",
+"110 53 44.31"
+]
+},
+{
+"id": "114",
+"v": [
+"Rain",
+"Bel",
+"Hal"
+],
+"ang": [
+"27 30 38.15",
+"14 21 32.39",
+"138 07 49.09"
+],
+"raw": -0.37,
+"obs": -0.37,
+"se": 1.42,
+"area": 281150543.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.6205,
+0.9,
+0.6573
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.79,
+"note": "",
+"printed": [
+"27 30 38.90",
+"14 21 33.64",
+"138 07 48.88"
+]
+},
+{
+"id": "115",
+"v": [
+"Rain",
+"Bel",
+"Huck"
+],
+"ang": [
+"29 57 01.85",
+"17 42 25.66",
+"132 20 32.59"
+],
+"raw": 0.1,
+"obs": 0.1,
+"se": 1.7,
+"area": 336532337.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.6723,
+0.9,
+0.7077
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.6,
+"note": "",
+"printed": [
+"29 57 02.52",
+"17 42 26.42",
+"132 20 32.76"
+]
+},
+{
+"id": "116",
+"v": [
+"Rain",
+"Hal",
+"Huck"
+],
+"ang": [
+"2 26 23.70",
+"156 06 47.04",
+"21 26 48.49"
+],
+"raw": -0.77,
+"obs": -0.77,
+"se": 0.05,
+"area": 10662536.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.6988,
+0.9,
+0.7366
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.82,
+"note": "",
+"printed": [
+"2 26 23.62",
+"156 06 47.98",
+"21 26 48.45"
+]
+},
+{
+"id": "117",
+"v": [
+"Hurst",
+"Bel",
+"Huck"
+],
+"ang": [
+"44 39 58.99",
+"49 20 42.29",
+"85 59 25.14"
+],
+"raw": 6.42,
+"obs": 6.42,
+"se": 4.08,
+"area": 804583643.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.7414,
+0.9,
+0.777
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.32,
+"note": "",
+"printed": [
+"44 39 56.35",
+"49 20 41.62",
+"85 59 26.13"
+]
+},
+{
+"id": "118",
+"v": [
+"Hurst",
+"Bel",
+"Hal"
+],
+"ang": [
+"46 10 45.01",
+"45 59 49.02",
+"87 49 31.54"
+],
+"raw": 5.57,
+"obs": 5.57,
+"se": 3.96,
+"area": 781618663.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.7808,
+0.9,
+0.8176
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.61,
+"note": "",
+"printed": [
+"46 10 43.42",
+"45 59 48.84",
+"87 49 31.70"
+]
+},
+{
+"id": "119",
+"v": [
+"Hurst",
+"Bel",
+"Rain"
+],
+"ang": [
+"78 27 27.94",
+"31 38 16.63",
+"69 54 25.23"
+],
+"raw": 9.8,
+"obs": 9.8,
+"se": 4.18,
+"area": 823599307.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p26.webp",
+"box": [
+0.06,
+0.8218,
+0.9,
+0.8557
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -5.62,
+"note": "",
+"printed": [
+"78 27 26.41",
+"31 38 15.20",
+"69 54 22.57"
+]
+},
+{
+"id": "120",
+"v": [
+"Hurst",
+"Huck",
+"Hal"
+],
+"ang": [
+"1 30 46.04",
+"24 54 18.96",
+"153 34 55.41"
+],
+"raw": 0.41,
+"obs": 0.41,
+"se": 0.11,
+"area": 21754277.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.183,
+0.9,
+0.2186
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.3,
+"note": "",
+"printed": [
+"1 30 47.09",
+"24 54 18.18",
+"153 34 54.84"
+]
+},
+{
+"id": "121",
+"v": [
+"Hurst",
+"Huck",
+"Rain"
+],
+"ang": [
+"33 47 28.97",
+"46 21 07.45",
+"99 51 27.08"
+],
+"raw": 3.5,
+"obs": 3.5,
+"se": 1.8,
+"area": 355548001.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.2233,
+0.9,
+0.2584
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.7,
+"note": "",
+"printed": [
+"33 47 30.08",
+"46 21 06.63",
+"99 51 25.09"
+]
+},
+{
+"id": "122",
+"v": [
+"Hurst",
+"Hal",
+"Rain"
+],
+"ang": [
+"32 16 42.93",
+"50 18 17.55",
+"97 25 03.38"
+],
+"raw": 3.86,
+"obs": 3.86,
+"se": 1.64,
+"area": 323131187.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.2634,
+0.9,
+0.2983
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.22,
+"note": "",
+"printed": [
+"32 16 42.99",
+"50 18 17.18",
+"97 25 01.47"
+]
+},
+{
+"id": "123",
+"v": [
+"Pen",
+"Hal",
+"Rain"
+],
+"ang": [
+"33 28 15.44",
+"77 24 46.02",
+"69 06 59.36"
+],
+"raw": 0.82,
+"obs": 0.82,
+"se": 1.89,
+"area": 373923861.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.303,
+0.9,
+0.3385
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.07,
+"note": "",
+"printed": [
+"33 28 16.06",
+"77 24 46.43",
+"69 06 59.40"
+]
+},
+{
+"id": "124",
+"v": [
+"Pen",
+"Hal",
+"Hurst"
+],
+"ang": [
+"87 12 49.12",
+"27 06 29.29",
+"65 40 43.57"
+],
+"raw": 1.98,
+"obs": 1.98,
+"se": 1.64,
+"area": 324175268.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.3437,
+0.9,
+0.3791
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.34,
+"note": "",
+"printed": [
+"87 12 49.13",
+"27 06 29.25",
+"65 40 43.26"
+]
+},
+{
+"id": "125",
+"v": [
+"Pen",
+"Rain",
+"Hurst"
+],
+"ang": [
+"53 44 32.44",
+"28 18 03.94",
+"97 57 26.50"
+],
+"raw": 2.88,
+"obs": 2.88,
+"se": 1.39,
+"area": 273382594.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.3803,
+0.9,
+0.4161
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.49,
+"note": "",
+"printed": [
+"53 44 33.07",
+"28 18 02.07",
+"97 57 26.25"
+]
+},
+{
+"id": "126",
+"v": [
+"Tacoma south base",
+"Pen",
+"Hal"
+],
+"ang": [
+"69 10 39.05",
+"92 20 03.16",
+"18 29 19.01"
+],
+"raw": 1.22,
+"obs": 1.22,
+"se": 1.11,
+"area": 220023816.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.4234,
+0.9,
+0.4584
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.11,
+"note": "",
+"printed": [
+"69 10 39.96",
+"92 20 02.30",
+"18 29 18.85"
+]
+},
+{
+"id": "127",
+"v": [
+"Tacoma south base",
+"Pen",
+"Rain"
+],
+"ang": [
+"102 39 45.15",
+"58 51 46.48",
+"18 28 30.96"
+],
+"raw": 2.59,
+"obs": 2.59,
+"se": 1.0,
+"area": 196885588.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.4633,
+0.9,
+0.4961
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.59,
+"note": "",
+"printed": [
+"102 39 44.25",
+"58 51 46.24",
+"18 28 30.51"
+]
+},
+{
+"id": "128",
+"v": [
+"Tacoma south base",
+"Pen",
+"Hurst"
+],
+"ang": [
+"164 18 04.07",
+"5 07 14.04",
+"10 34 43.25"
+],
+"raw": 1.36,
+"obs": 1.36,
+"se": 0.05,
+"area": 9827375.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.5031,
+0.9,
+0.5456
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.31,
+"note": "",
+"printed": [
+"164 18 03.76",
+"5 07 13.16",
+"10 34 43.13"
+]
+},
+{
+"id": "129",
+"v": [
+"Tacoma south base",
+"Hal",
+"Rain"
+],
+"ang": [
+"33 29 06.10",
+"58 55 27.83",
+"87 35 30.40"
+],
+"raw": 4.33,
+"obs": 4.33,
+"se": 1.78,
+"area": 350785633.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.5434,
+0.9,
+0.5786
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.55,
+"note": "",
+"printed": [
+"33 29 04.28",
+"58 55 27.58",
+"87 35 29.92"
+]
+},
+{
+"id": "130",
+"v": [
+"Tacoma south base",
+"Hal",
+"Hurst"
+],
+"ang": [
+"95 07 25.02",
+"8 37 10.28",
+"76 15 26.82"
+],
+"raw": 2.12,
+"obs": 2.12,
+"se": 0.58,
+"area": 113978827.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.5792,
+0.9,
+0.6163
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.54,
+"note": "",
+"printed": [
+"95 07 23.80",
+"8 37 10.40",
+"76 15 26.38"
+]
+},
+{
+"id": "131",
+"v": [
+"Tacoma south base",
+"Rain",
+"Hurst"
+],
+"ang": [
+"61 38 18.92",
+"9 49 32.98",
+"108 32 09.75"
+],
+"raw": 1.65,
+"obs": 1.65,
+"se": 0.44,
+"area": 86324382.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.6333,
+0.9,
+0.6687
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.21,
+"note": "",
+"printed": [
+"61 38 19.51",
+"9 49 31.56",
+"108 32 09.37"
+]
+},
+{
+"id": "132",
+"v": [
+"Tacoma north base",
+"Pen",
+"Tacoma south base"
+],
+"ang": [
+"34 13 31.15",
+"33 41 27.43",
+"112 05 00.83"
+],
+"raw": -0.59,
+"obs": -0.59,
+"se": 0.35,
+"area": 68276558.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.6632,
+0.9,
+0.6976
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.94,
+"note": "",
+"printed": [
+"34 13 31.71",
+"33 41 27.66",
+"112 05 00.98"
+]
+},
+{
+"id": "133",
+"v": [
+"Tacoma north base",
+"Pen",
+"Hal"
+],
+"ang": [
+"35 11 10.64",
+"126 01 30.59",
+"18 47 21.54"
+],
+"raw": 2.77,
+"obs": 2.77,
+"se": 1.49,
+"area": 293411006.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.7035,
+0.9,
+0.7375
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.28,
+"note": "",
+"printed": [
+"35 11 10.18",
+"126 01 29.96",
+"18 47 21.35"
+]
+},
+{
+"id": "134",
+"v": [
+"Tacoma north base",
+"Pen",
+"Rain"
+],
+"ang": [
+"59 52 37.11",
+"92 33 13.91",
+"27 34 11.67"
+],
+"raw": 2.69,
+"obs": 2.69,
+"se": 1.93,
+"area": 378589932.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.7433,
+0.9,
+0.7782
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.76,
+"note": "",
+"printed": [
+"59 52 36.64",
+"92 33 13.90",
+"27 34 11.39"
+]
+},
+{
+"id": "135",
+"v": [
+"Tacoma north base",
+"Pen",
+"Hurst"
+],
+"ang": [
+"61 37 18.69",
+"38 48 41.47",
+"79 34 01.52"
+],
+"raw": 1.68,
+"obs": 1.68,
+"se": 0.58,
+"area": 113701416.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.7932,
+0.9,
+0.8287
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.1,
+"note": "",
+"printed": [
+"61 37 18.50",
+"38 48 40.82",
+"79 34 01.26"
+]
+},
+{
+"id": "136",
+"v": [
+"Tacoma north base",
+"Tacoma south base",
+"Hal"
+],
+"ang": [
+"0 57 39.49",
+"178 44 20.12",
+"0 18 02.53"
+],
+"raw": 2.14,
+"obs": 2.14,
+"se": 0.03,
+"area": 5110631.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Baldwin, A. L. (1913). The California-Washington arc of primary triangulation (Special Publication No. 13). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_california_washington/p27.webp",
+"box": [
+0.06,
+0.8234,
+0.9,
+0.856
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. The sea-level reduction is already in it. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.11,
+"note": "",
+"printed": [
+"0 57 38.47",
+"178 44 19.06",
+"0 18 02.50"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Kent",
+"lat": 39.967153,
+"lon": -122.737347
+},
+{
+"name": "Marysville Butte",
+"lat": 39.206211,
+"lon": -121.819872
+},
+{
+"name": "Snow Mountain east",
+"lat": 39.383891,
+"lon": -122.751346
+},
+{
+"name": "Lyons",
+"lat": 40.301695,
+"lon": -121.639169
+},
+{
+"name": "Round",
+"lat": 40.805523,
+"lon": -121.957465
+},
+{
+"name": "Spur",
+"lat": 41.404069,
+"lon": -122.24847
+},
+{
+"name": "Mears",
+"lat": 41.124872,
+"lon": -122.44785
+},
+{
+"name": "Boliver",
+"lat": 41.259882,
+"lon": -122.77967
+},
+{
+"name": "Gazelle astronomic station",
+"lat": 41.526736,
+"lon": -122.518967
+},
+{
+"name": "Soda",
+"lat": 42.065186,
+"lon": -122.478236
+},
+{
+"name": "Sterling",
+"lat": 42.01774,
+"lon": -122.886509
+},
+{
+"name": "Rust",
+"lat": 42.619703,
+"lon": -122.347263
+},
+{
+"name": "Onion",
+"lat": 42.692156,
+"lon": -123.2297
+},
+{
+"name": "Black",
+"lat": 43.160417,
+"lon": -122.463399
+},
+{
+"name": "White",
+"lat": 43.120674,
+"lon": -123.037434
+},
+{
+"name": "Scott",
+"lat": 43.37271,
+"lon": -123.064032
+},
+{
+"name": "Fairview",
+"lat": 43.586238,
+"lon": -122.652394
+},
+{
+"name": "Peterson",
+"lat": 44.510637,
+"lon": -122.968205
+},
+{
+"name": "Roman",
+"lat": 43.912511,
+"lon": -123.737496
+},
+{
+"name": "Mary",
+"lat": 44.504824,
+"lon": -123.551593
+},
+{
+"name": "Twin",
+"lat": 44.325389,
+"lon": -123.003174
+},
+{
+"name": "Ridge",
+"lat": 44.267236,
+"lon": -123.332205
+},
+{
+"name": "Rauch",
+"lat": 44.014157,
+"lon": -123.328377
+},
+{
+"name": "Willamette south base",
+"lat": 44.068585,
+"lon": -123.188314
+},
+{
+"name": "Willamette north base",
+"lat": 44.193632,
+"lon": -123.211644
+},
+{
+"name": "Toutle",
+"lat": 46.286227,
+"lon": -122.550825
+},
+{
+"name": "Lam",
+"lat": 46.132751,
+"lon": -122.461749
+},
+{
+"name": "Davis",
+"lat": 45.993737,
+"lon": -122.595741
+},
+{
+"name": "Hurst",
+"lat": 47.084042,
+"lon": -122.51249
+},
+{
+"name": "Hal",
+"lat": 46.731206,
+"lon": -122.452278
+},
+{
+"name": "Rain",
+"lat": 46.835296,
+"lon": -122.685951
+},
+{
+"name": "Pen",
+"lat": 47.03474,
+"lon": -122.286592
+},
+{
+"name": "Tacoma south base",
+"lat": 47.077455,
+"lon": -122.434839
+},
+{
+"name": "Tacoma north base",
+"lat": 47.185886,
+"lon": -122.432834
+},
+{
+"name": "Snow Mountain west",
+"lat": 39.377348,
+"lon": -122.75795
+},
+{
+"name": "Bally",
+"lat": 40.603316,
+"lon": -122.650103
+},
+{
+"name": "Yellow",
+"lat": 43.546903,
+"lon": -123.402658
+},
+{
+"name": "Spencer",
+"lat": 43.983532,
+"lon": -123.094791
+},
+{
+"name": "Len",
+"lat": 46.312547,
+"lon": -122.133476
+},
+{
+"name": "Huck",
+"lat": 46.712538,
+"lon": -122.434609
+},
+{
+"name": "Bel",
+"lat": 46.784717,
+"lon": -121.939677
+},
+{
+"name": "Mount Helena",
+"lat": 38.669745,
+"lon": -122.632728
+},
+{
+"name": "Red",
+"lat": 45.935347,
+"lon": -121.820096
+},
+{
+"name": "Yam",
+"lat": 45.062498,
+"lon": -123.142859
+},
+{
+"name": "Hult",
+"lat": 44.963375,
+"lon": -122.712646
+},
+{
+"name": "Barnes",
+"lat": 45.526813,
+"lon": -122.750009
+},
+{
+"name": "Larch",
+"lat": 45.533226,
+"lon": -122.086949
+},
+{
+"name": "Star",
+"lat": 45.746586,
+"lon": -122.237845
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US California-Washington arc",
+"vertices": [
+"Snow Mountain west",
+"Marysville Butte",
+"Mount Helena"
+],
+"angles_printed": [
+"69 11 10.85",
+"53 27 00.41",
+"57 22 03.77 .."
+],
+"corrections_printed": [
+"-0.71",
+"+1.32",
+""
+],
+"spherical_excess_printed": "15.64",
+"sides_m": {
+"Snow Mountain west-Marysville Butte": 83129.5,
+"Snow Mountain west-Mount Helena": 79298.6,
+"Marysville Butte-Mount Helena": 92269.8
+},
+"page": 20
+},
+{
+"no": "2",
+"section": "US California-Washington arc",
+"vertices": [
+"Snow Mountain east",
+"Marysville Butte",
+"Mount Helena"
+],
+"angles_printed": [
+"69 04 58.97",
+"54 01 43.40",
+"56 53 30.05"
+],
+"corrections_printed": [
+"+0.65",
+"+0.64",
+"+1.98"
+],
+"spherical_excess_printed": "15.69",
+"sides_m": {
+"Snow Mountain east-Marysville Butte": 82741.5,
+"Snow Mountain east-Mount Helena": 79942.8,
+"Marysville Butte-Mount Helena": 92269.8
+},
+"page": 20
+},
+{
+"no": "3",
+"section": "US California-Washington arc",
+"vertices": [
+"Snow Mountain east",
+"Marysville Butte",
+"Snow Mountain west"
+],
+"angles_printed": [
+"114 34 28.15",
+"0 34 41.67",
+"64 50 52.74"
+],
+"corrections_printed": [
+"-1.54",
+"+0.64",
+"-1.48"
+],
+"spherical_excess_printed": "0.18",
+"sides_m": {
+"Snow Mountain east-Marysville Butte": 82741.5,
+"Snow Mountain east-Snow Mountain west": 922.8,
+"Marysville Butte-Snow Mountain west": 83129.5
+},
+"page": 20
+},
+{
+"no": "4",
+"section": "US California-Washington arc",
+"vertices": [
+"Snow Mountain east",
+"Mount Helena",
+"Snow Mountain west"
+],
+"angles_printed": [
+"45 29 29.18",
+"0 28 33.72",
+"134 02 02.88"
+],
+"corrections_printed": [
+"-2.19",
+"-1.98",
+"-1.48"
+],
+"spherical_excess_printed": "0.13",
+"sides_m": {
+"Snow Mountain east-Mount Helena": 79942.8,
+"Snow Mountain east-Snow Mountain west": 922.8,
+"Mount Helena-Snow Mountain west": 79298.6
+},
+"page": 20
+},
+{
+"no": "5",
+"section": "US California-Washington arc",
+"vertices": [
+"Kent",
+"Marysville Butte",
+"Snow Mountain east"
+],
+"angles_printed": [
+"44 22 25.64",
+"33 11 28.15",
+"102 26 19.51"
+],
+"corrections_printed": [
+"-0.18",
+"+0.03",
+"+0.13"
+],
+"spherical_excess_printed": "13.28",
+"sides_m": {
+"Kent-Marysville Butte": 115540.2,
+"Kent-Snow Mountain east": 64768.5,
+"Marysville Butte-Snow Mountain east": 82741.5
+},
+"page": 20
+},
+{
+"no": "6",
+"section": "US California-Washington arc",
+"vertices": [
+"Lyons",
+"Marysville Butte",
+"Snow Mountain east"
+],
+"angles_printed": [
+"36 05 35.06",
+"83 06 42.00",
+"60 48 07.75"
+],
+"corrections_printed": [
+"+1.35",
+"+0.00",
+"-0.60"
+],
+"spherical_excess_printed": "25.56",
+"sides_m": {
+"Lyons-Marysville Butte": 122611.1,
+"Lyons-Snow Mountain east": 139446.4,
+"Marysville Butte-Snow Mountain east": 82741.5
+},
+"page": 20
+},
+{
+"no": "7",
+"section": "US California-Washington arc",
+"vertices": [
+"Lyons",
+"Marysville Butte",
+"Kent"
+],
+"angles_printed": [
+"61 23 36.35",
+"49 55 13.85",
+"68 41 37.45"
+],
+"corrections_printed": [
+"+0.43",
+"-0.03",
+"-0.54"
+],
+"spherical_excess_printed": "27.51",
+"sides_m": {
+"Lyons-Marysville Butte": 122611.1,
+"Lyons-Kent": 100696.8,
+"Marysville Butte-Kent": 115540.2
+},
+"page": 20
+},
+{
+"no": "8",
+"section": "US California-Washington arc",
+"vertices": [
+"Lyons",
+"Snow Mountain east",
+"Kent"
+],
+"angles_printed": [
+"25 18 01.29",
+"41 38 11.76",
+"113 04 03.09"
+],
+"corrections_printed": [
+"-0.92",
+"+0.72",
+"-0.71"
+],
+"spherical_excess_printed": "15.23",
+"sides_m": {
+"Lyons-Snow Mountain east": 139446.4,
+"Lyons-Kent": 100696.8,
+"Snow Mountain east-Kent": 64768.5
+},
+"page": 20
+},
+{
+"no": "9",
+"section": "US California-Washington arc",
+"vertices": [
+"Bally",
+"Lyons",
+"Kent"
+],
+"angles_printed": [
+"75 01 09.01",
+"42 57 09.05",
+"62 01 55.19"
+],
+"corrections_printed": [
+"+0.97",
+"+1.35",
+"+0.46"
+],
+"spherical_excess_printed": "16.03",
+"sides_m": {
+"Bally-Lyons": 92064.8,
+"Bally-Kent": 71026.9,
+"Lyons-Kent": 100696.8
+},
+"page": 20
+},
+{
+"no": "10",
+"section": "US California-Washington arc",
+"vertices": [
+"Round",
+"Lyons",
+"Kent"
+],
+"angles_printed": [
+"61 30 43.94",
+"85 39 57.60",
+"32 49 30.86"
+],
+"corrections_printed": [
+"+0.93",
+"+1.81",
+"+0.69"
+],
+"spherical_excess_printed": "15.83",
+"sides_m": {
+"Round-Lyons": 62103.9,
+"Round-Kent": 114242.5,
+"Lyons-Kent": 100696.8
+},
+"page": 20
+},
+{
+"no": "11",
+"section": "US California-Washington arc",
+"vertices": [
+"Round",
+"Lyons",
+"Bally"
+],
+"angles_printed": [
+"95 04 18.97",
+"42 42 48.55",
+"42 13 01.51"
+],
+"corrections_printed": [
+"+1.19",
+"+0.45",
+"-0.82"
+],
+"spherical_excess_printed": "9.85",
+"sides_m": {
+"Round-Lyons": 62103.9,
+"Round-Bally": 62695.1,
+"Lyons-Bally": 92064.8
+},
+"page": 20
+},
+{
+"no": "12",
+"section": "US California-Washington arc",
+"vertices": [
+"Round",
+"Kent",
+"Bally"
+],
+"angles_printed": [
+"33 33 35.03",
+"29 12 24.33",
+"117 14 10.52"
+],
+"corrections_printed": [
+"+0.26",
+"-0.23",
+"+0.14"
+],
+"spherical_excess_printed": "10.05",
+"sides_m": {
+"Round-Kent": 114242.5,
+"Round-Bally": 62695.1,
+"Kent-Bally": 71026.9
+},
+"page": 20
+},
+{
+"no": "13",
+"section": "US California-Washington arc",
+"vertices": [
+"Mears",
+"Round",
+"Bally"
+],
+"angles_printed": [
+"65 58 00.35",
+"61 35 09.97",
+"52 26 55.59 .."
+],
+"corrections_printed": [
+"+1.02",
+"+0.69",
+""
+],
+"spherical_excess_printed": "7.62",
+"sides_m": {
+"Mears-Round": 54422.8,
+"Mears-Bally": 60376.5,
+"Round-Bally": 62695.1
+},
+"page": 20
+},
+{
+"no": "14",
+"section": "US California-Washington arc",
+"vertices": [
+"Spur",
+"Round",
+"Bally"
+],
+"angles_printed": [
+"41 13 31.98",
+"90 39 51.55",
+"48 06 47.27"
+],
+"corrections_printed": [
+"+0.15",
+"+0.18",
+"+0.14"
+],
+"spherical_excess_printed": "11.27",
+"sides_m": {
+"Spur-Round": 70823.5,
+"Spur-Bally": 95128.7,
+"Round-Bally": 62695.1
+},
+"page": 20
+},
+{
+"no": "15",
+"section": "US California-Washington arc",
+"vertices": [
+"Spur",
+"Round",
+"Mears"
+],
+"angles_printed": [
+"48 40 16.72",
+"29 04 41.58",
+"102 15 08.24"
+],
+"corrections_printed": [
+"+0.03",
+"-0.51",
+"-1.31"
+],
+"spherical_excess_printed": "4.75",
+"sides_m": {
+"Spur-Round": 70823.5,
+"Spur-Mears": 35221.9,
+"Round-Mears": 54422.8
+},
+"page": 20
+},
+{
+"no": "16",
+"section": "US California-Washington arc",
+"vertices": [
+"Spur",
+"Bally",
+"Mears"
+],
+"angles_printed": [
+"7 26 44.74",
+"4 20 08.18 ..",
+"168 13 08.59"
+],
+"corrections_printed": [
+"-0.12",
+"",
+"-0.29"
+],
+"spherical_excess_printed": "1.1",
+"sides_m": {
+"Spur-Bally": 95128.7,
+"Spur-Mears": 35221.9,
+"Bally-Mears": 60376.5
+},
+"page": 20
+},
+{
+"no": "17",
+"section": "US California-Washington arc",
+"vertices": [
+"Boliver",
+"Spur",
+"Mears"
+],
+"angles_printed": [
+"48 10 40.06",
+"41 59 15.53",
+"89 50 06.58"
+],
+"corrections_printed": [
+"-0.10",
+"+0.39",
+"+0.37"
+],
+"spherical_excess_printed": "2.83",
+"sides_m": {
+"Boliver-Spur": 47264.0,
+"Boliver-Mears": 31618.3,
+"Spur-Mears": 35221.9
+},
+"page": 20
+},
+{
+"no": "18",
+"section": "US California-Washington arc",
+"vertices": [
+"Boliver",
+"Spur",
+"Bally"
+],
+"angles_printed": [
+"101 25 28.60",
+"49 26 00.27",
+"29 08 40.71"
+],
+"corrections_printed": [
+"-0.47",
+"+0.27",
+"-0.71"
+],
+"spherical_excess_printed": "8.67",
+"sides_m": {
+"Boliver-Spur": 47264.0,
+"Boliver-Bally": 73724.3,
+"Spur-Bally": 95128.7
+},
+"page": 21
+},
+{
+"no": "19",
+"section": "US California-Washington arc",
+"vertices": [
+"Boliver",
+"Mears",
+"Bally"
+],
+"angles_printed": [
+"53 14 48.54",
+"101 56 44.83",
+"24 48 31.82 .."
+],
+"corrections_printed": [
+"-0.37",
+"-0.08",
+""
+],
+"spherical_excess_printed": "4.74",
+"sides_m": {
+"Boliver-Mears": 31618.3,
+"Boliver-Bally": 73724.3,
+"Mears-Bally": 60376.5
+},
+"page": 21
+},
+{
+"no": "20",
+"section": "US California-Washington arc",
+"vertices": [
+"Gazelle astronomic station",
+"Soda",
+"Spur"
+],
+"angles_printed": [
+"117 46 06.02",
+"17 55 20.36",
+"44 18 39.50"
+],
+"corrections_printed": [
+"-1.03",
+"-0.39",
+"-0.91"
+],
+"spherical_excess_printed": "3.55",
+"sides_m": {
+"Gazelle astronomic station-Soda": 59900.2,
+"Gazelle astronomic station-Spur": 26387.0,
+"Soda-Spur": 75875.3
+},
+"page": 21
+},
+{
+"no": "21",
+"section": "US California-Washington arc",
+"vertices": [
+"Soda",
+"Spur",
+"Boliver"
+],
+"angles_printed": [
+"30 26 54.42",
+"95 06 45.80",
+"54 26 28.83"
+],
+"corrections_printed": [
+"+0.02",
+"-0.03",
+"+0.02"
+],
+"spherical_excess_printed": "9.06",
+"sides_m": {
+"Soda-Spur": 75875.3,
+"Soda-Boliver": 92897.9,
+"Spur-Boliver": 47264.0
+},
+"page": 21
+},
+{
+"no": "22",
+"section": "US California-Washington arc",
+"vertices": [
+"Sterling",
+"Soda",
+"Spur"
+],
+"angles_printed": [
+"60 51 45.00",
+"95 56 40.22",
+"23 11 41.22"
+],
+"corrections_printed": [
+"-0.07",
+"+0.37",
+"-0.19"
+],
+"spherical_excess_printed": "6.55",
+"sides_m": {
+"Sterling-Soda": 34213.0,
+"Sterling-Spur": 86401.6,
+"Soda-Spur": 75875.3
+},
+"page": 21
+},
+{
+"no": "23",
+"section": "US California-Washington arc",
+"vertices": [
+"Sterling",
+"Soda",
+"Boliver"
+],
+"angles_printed": [
+"92 55 29.38",
+"65 29 45.80",
+"21 34 52.65"
+],
+"corrections_printed": [
+"-0.19",
+"+0.34",
+"-0.64"
+],
+"spherical_excess_printed": "7.34",
+"sides_m": {
+"Sterling-Soda": 34213.0,
+"Sterling-Boliver": 84640.6,
+"Soda-Boliver": 92897.9
+},
+"page": 21
+},
+{
+"no": "24",
+"section": "US California-Washington arc",
+"vertices": [
+"Sterling",
+"Spur",
+"Boliver"
+],
+"angles_printed": [
+"32 03 44.38",
+"71 55 04.58",
+"76 01 21.48"
+],
+"corrections_printed": [
+"-0.12",
+"+0.16",
+"-0.63"
+],
+"spherical_excess_printed": "9.85",
+"sides_m": {
+"Sterling-Spur": 86401.6,
+"Sterling-Boliver": 84640.6,
+"Spur-Boliver": 47264.0
+},
+"page": 21
+},
+{
+"no": "25",
+"section": "US California-Washington arc",
+"vertices": [
+"Rust",
+"Soda",
+"Sterling"
+],
+"angles_printed": [
+"23 48 59.28",
+"108 37 07.28",
+"47 33 58.81"
+],
+"corrections_printed": [
+"-0.06",
+"+0.52",
+"-0.69"
+],
+"spherical_excess_printed": "5.14",
+"sides_m": {
+"Rust-Soda": 62533.4,
+"Rust-Sterling": 80293.5,
+"Soda-Sterling": 34213.0
+},
+"page": 21
+},
+{
+"no": "26",
+"section": "US California-Washington arc",
+"vertices": [
+"Onion",
+"Rust",
+"Soda"
+],
+"angles_printed": [
+"42 04 16.76",
+"86 39 45.53",
+"51 16 07.29"
+],
+"corrections_printed": [
+"+0.07",
+"+0.84",
+"+1.04"
+],
+"spherical_excess_printed": "11.53",
+"sides_m": {
+"Onion-Rust": 72802.9,
+"Onion-Soda": 93169.1,
+"Rust-Soda": 62533.4
+},
+"page": 21
+},
+{
+"no": "27",
+"section": "US California-Washington arc",
+"vertices": [
+"Onion",
+"Rust",
+"Sterling"
+],
+"angles_printed": [
+"63 09 25.85",
+"62 50 46.25",
+"53 59 59.21"
+],
+"corrections_printed": [
+"+0.54",
+"+0.90",
+"+0.45"
+],
+"spherical_excess_printed": "13.2",
+"sides_m": {
+"Onion-Rust": 72802.9,
+"Onion-Sterling": 80071.8,
+"Rust-Sterling": 80293.5
+},
+"page": 21
+},
+{
+"no": "28",
+"section": "US California-Washington arc",
+"vertices": [
+"Onion",
+"Soda",
+"Sterling"
+],
+"angles_printed": [
+"21 05 09.09",
+"57 20 59.99",
+"101 33 58.02"
+],
+"corrections_printed": [
+"+0.47",
+"-0.52",
+"-0.24"
+],
+"spherical_excess_printed": "6.81",
+"sides_m": {
+"Onion-Soda": 93169.1,
+"Onion-Sterling": 80071.8,
+"Soda-Sterling": 34213.0
+},
+"page": 21
+},
+{
+"no": "29",
+"section": "US California-Washington arc",
+"vertices": [
+"Black",
+"Rust",
+"Onion"
+],
+"angles_printed": [
+"59 31 56.35",
+"74 25 05.74",
+"46 03 05.60"
+],
+"corrections_printed": [
+"+2.06",
+"+0.95",
+"+0.12"
+],
+"spherical_excess_printed": "10.82",
+"sides_m": {
+"Black-Rust": 60812.1,
+"Black-Onion": 81362.2,
+"Rust-Onion": 72802.9
+},
+"page": 21
+},
+{
+"no": "30",
+"section": "US California-Washington arc",
+"vertices": [
+"White",
+"Black",
+"Rust"
+],
+"angles_printed": [
+"49 58 50.86",
+"93 48 34.84",
+"36 12 38.43"
+],
+"corrections_printed": [
+"+0.49",
+"+1.79",
+"+0.81"
+],
+"spherical_excess_printed": "7.22",
+"sides_m": {
+"White-Black": 46910.0,
+"White-Rust": 79232.1,
+"Black-Rust": 60812.1
+},
+"page": 21
+},
+{
+"no": "31",
+"section": "US California-Washington arc",
+"vertices": [
+"White",
+"Black",
+"Onion"
+],
+"angles_printed": [
+"113 55 02.30",
+"34 16 38.49",
+"31 48 25.91"
+],
+"corrections_printed": [
+"-0.16",
+"-0.28",
+"-0.81"
+],
+"spherical_excess_printed": "5.45",
+"sides_m": {
+"White-Black": 46910.0,
+"White-Onion": 50126.5,
+"Black-Onion": 81362.2
+},
+"page": 21
+},
+{
+"no": "32",
+"section": "US California-Washington arc",
+"vertices": [
+"White",
+"Rust",
+"Onion"
+],
+"angles_printed": [
+"63 56 11.44",
+"38 12 27.31",
+"77 51 31.51"
+],
+"corrections_printed": [
+"-0.66",
+"+0.14",
+"-0.69"
+],
+"spherical_excess_printed": "9.05",
+"sides_m": {
+"White-Rust": 79232.1,
+"White-Onion": 50126.5,
+"Rust-Onion": 72802.9
+},
+"page": 21
+},
+{
+"no": "33",
+"section": "US California-Washington arc",
+"vertices": [
+"Scott",
+"Black",
+"White"
+],
+"angles_printed": [
+"59 58 28.34",
+"31 13 13.08",
+"88 48 21.09"
+],
+"corrections_printed": [
+"+1.08",
+"+0.55",
+"-0.80"
+],
+"spherical_excess_printed": "3.34",
+"sides_m": {
+"Scott-Black": 54169.1,
+"Scott-White": 28083.5,
+"Black-White": 46910.0
+},
+"page": 21
+},
+{
+"no": "34",
+"section": "US California-Washington arc",
+"vertices": [
+"Fairview",
+"Black",
+"White"
+],
+"angles_printed": [
+"49 15 04.38",
+"77 19 42.10",
+"53 25 22.17"
+],
+"corrections_printed": [
+"-1.30",
+"-1.16",
+"-0.42"
+],
+"spherical_excess_printed": "5.77",
+"sides_m": {
+"Fairview-Black": 49726.1,
+"Fairview-White": 60413.4,
+"Black-White": 46910.0
+},
+"page": 21
+},
+{
+"no": "35",
+"section": "US California-Washington arc",
+"vertices": [
+"Fairview",
+"Black",
+"Scott"
+],
+"angles_printed": [
+"72 41 07.73",
+"46 06 29.02",
+"61 12 34.52"
+],
+"corrections_printed": [
+"-1.91",
+"-1.71",
+"-2.73"
+],
+"spherical_excess_printed": "4.92",
+"sides_m": {
+"Fairview-Black": 49726.1,
+"Fairview-Scott": 40889.4,
+"Black-Scott": 54169.1
+},
+"page": 22
+},
+{
+"no": "36",
+"section": "US California-Washington arc",
+"vertices": [
+"Fairview",
+"White",
+"Scott"
+],
+"angles_printed": [
+"23 26 03.35",
+"35 22 58.92",
+"121 11 02.86"
+],
+"corrections_printed": [
+"-0.61",
+"-0.38",
+"-1.65"
+],
+"spherical_excess_printed": "2.49",
+"sides_m": {
+"Fairview-White": 60413.4,
+"Fairview-Scott": 40889.4,
+"White-Scott": 28083.5
+},
+"page": 22
+},
+{
+"no": "37",
+"section": "US California-Washington arc",
+"vertices": [
+"Yellow",
+"Fairview",
+"Scott"
+],
+"angles_printed": [
+"39 29 38.33",
+"31 27 20.34",
+"109 03 02.62"
+],
+"corrections_printed": [
+"-0.11",
+"+0.79",
+"+1.32"
+],
+"spherical_excess_printed": "3.29",
+"sides_m": {
+"Yellow-Fairview": 60771.0,
+"Yellow-Scott": 33550.1,
+"Fairview-Scott": 40889.4
+},
+"page": 22
+},
+{
+"no": "38",
+"section": "US California-Washington arc",
+"vertices": [
+"Yellow",
+"Fairview",
+"White"
+],
+"angles_printed": [
+"62 13 50.26",
+"54 53 23.69",
+"62 52 54.01"
+],
+"corrections_printed": [
+"-0.27",
+"+0.17",
+"-0.24"
+],
+"spherical_excess_printed": "7.62",
+"sides_m": {
+"Yellow-Fairview": 60771.0,
+"Yellow-White": 55853.7,
+"Fairview-White": 60413.4
+},
+"page": 22
+},
+{
+"no": "39",
+"section": "US California-Washington arc",
+"vertices": [
+"Yellow",
+"Scott",
+"White"
+],
+"angles_printed": [
+"22 44 11.93",
+"129 45 54.52",
+"27 29 55.09"
+],
+"corrections_printed": [
+"-0.16",
+"+0.33",
+"+0.13"
+],
+"spherical_excess_printed": "1.84",
+"sides_m": {
+"Yellow-Scott": 33550.1,
+"Yellow-White": 55853.7,
+"Scott-White": 28083.5
+},
+"page": 22
+},
+{
+"no": "40",
+"section": "US California-Washington arc",
+"vertices": [
+"Spencer",
+"Fairview",
+"Yellow"
+],
+"angles_printed": [
+"66 13 21.07",
+"55 07 22.27",
+"58 39 21.94"
+],
+"corrections_printed": [
+"+1.08",
+"+0.97",
+"-0.16"
+],
+"spherical_excess_printed": "7.17",
+"sides_m": {
+"Spencer-Fairview": 56716.0,
+"Spencer-Yellow": 54479.5,
+"Fairview-Yellow": 60771.0
+},
+"page": 22
+},
+{
+"no": "41",
+"section": "US California-Washington arc",
+"vertices": [
+"Roman",
+"Spencer",
+"Fairview"
+],
+"angles_printed": [
+"31 04 11.58",
+"120 34 33.26",
+"28 21 21.42"
+],
+"corrections_printed": [
+"+0.03",
+"+0.12",
+"+0.05"
+],
+"spherical_excess_printed": "6.46",
+"sides_m": {
+"Roman-Spencer": 52195.2,
+"Roman-Fairview": 94618.6,
+"Spencer-Fairview": 56716.0
+},
+"page": 22
+},
+{
+"no": "42",
+"section": "US California-Washington arc",
+"vertices": [
+"Roman",
+"Spencer",
+"Yellow"
+],
+"angles_printed": [
+"65 12 45.72",
+"54 21 12.19",
+"60 26 09.17"
+],
+"corrections_printed": [
+"-0.39",
+"-0.96",
+"+0.13"
+],
+"spherical_excess_printed": "5.86",
+"sides_m": {
+"Roman-Spencer": 52195.2,
+"Roman-Yellow": 48763.8,
+"Spencer-Yellow": 54479.5
+},
+"page": 22
+},
+{
+"no": "43",
+"section": "US California-Washington arc",
+"vertices": [
+"Roman",
+"Fairview",
+"Yellow"
+],
+"angles_printed": [
+"34 08 34.14",
+"26 46 00.85",
+"119 05 31.11"
+],
+"corrections_printed": [
+"-0.42",
+"+0.93",
+"-0.04"
+],
+"spherical_excess_printed": "6.57",
+"sides_m": {
+"Roman-Fairview": 94618.6,
+"Roman-Yellow": 48763.8,
+"Fairview-Yellow": 60771.0
+},
+"page": 22
+},
+{
+"no": "44",
+"section": "US California-Washington arc",
+"vertices": [
+"Mary",
+"Spencer",
+"Roman"
+],
+"angles_printed": [
+"45 09 17.07",
+"66 25 22.67",
+"68 25 25.96"
+],
+"corrections_printed": [
+"+1.35",
+"+0.10",
+"+1.16"
+],
+"spherical_excess_printed": "8.31",
+"sides_m": {
+"Mary-Spencer": 68458.6,
+"Mary-Roman": 67471.4,
+"Spencer-Roman": 52195.2
+},
+"page": 22
+},
+{
+"no": "45",
+"section": "US California-Washington arc",
+"vertices": [
+"Peterson",
+"Spencer",
+"Mary"
+],
+"angles_printed": [
+"79 34 05.49",
+"41 47 58.84",
+"58 38 03.68"
+],
+"corrections_printed": [
+"-0.41",
+"+0.84",
+"-1.56"
+],
+"spherical_excess_printed": "6.88",
+"sides_m": {
+"Peterson-Spencer": 59436.1,
+"Peterson-Mary": 46396.2,
+"Spencer-Mary": 68458.6
+},
+"page": 22
+},
+{
+"no": "46",
+"section": "US California-Washington arc",
+"vertices": [
+"Peterson",
+"Spencer",
+"Roman"
+],
+"angles_printed": [
+"33 12 08.14",
+"108 13 21.51",
+"38 34 36.47"
+],
+"corrections_printed": [
+"+0.47",
+"+0.94",
+"-0.05"
+],
+"spherical_excess_printed": "7.48",
+"sides_m": {
+"Peterson-Spencer": 59436.1,
+"Peterson-Roman": 90538.3,
+"Spencer-Roman": 52195.2
+},
+"page": 22
+},
+{
+"no": "47",
+"section": "US California-Washington arc",
+"vertices": [
+"Peterson",
+"Roman",
+"Mary"
+],
+"angles_printed": [
+"46 21 57.35",
+"29 50 49.49",
+"103 47 20.75"
+],
+"corrections_printed": [
+"-0.88",
+"+1.20",
+"-0.20"
+],
+"spherical_excess_printed": "7.71",
+"sides_m": {
+"Peterson-Roman": 90538.3,
+"Peterson-Mary": 46396.2,
+"Roman-Mary": 67471.4
+},
+"page": 22
+},
+{
+"no": "48",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Spencer",
+"Roman"
+],
+"angles_printed": [
+"41 19 56.11",
+"109 21 40.89",
+"29 18 26.58"
+],
+"corrections_printed": [
+"+0.12",
+"+1.45",
+"-0.32"
+],
+"spherical_excess_printed": "4.83",
+"sides_m": {
+"Twin-Spencer": 38685.8,
+"Twin-Roman": 74563.9,
+"Spencer-Roman": 52195.2
+},
+"page": 22
+},
+{
+"no": "49",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Spencer",
+"Mary"
+],
+"angles_printed": [
+"103 46 25.82",
+"42 56 18.22",
+"33 17 18.17"
+],
+"corrections_printed": [
+"+0.59",
+"+1.36",
+"+0.41"
+],
+"spherical_excess_printed": "4.57",
+"sides_m": {
+"Twin-Spencer": 38685.8,
+"Twin-Mary": 48015.5,
+"Spencer-Mary": 68458.6
+},
+"page": 22
+},
+{
+"no": "50",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Spencer",
+"Peterson"
+],
+"angles_printed": [
+"176 44 23.07",
+"1 08 19.38",
+"2 07 17.11"
+],
+"corrections_printed": [
+"+0.33",
+"+0.52",
+"-0.30"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Twin-Spencer": 38685.8,
+"Twin-Peterson": 20772.2,
+"Spencer-Peterson": 59436.1
+},
+"page": 22
+},
+{
+"no": "51",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Roman",
+"Mary"
+],
+"angles_printed": [
+"62 26 29.71",
+"39 06 59.38",
+"78 26 35.24"
+],
+"corrections_printed": [
+"+0.48",
+"+1.48",
+"+1.76"
+],
+"spherical_excess_printed": "8.05",
+"sides_m": {
+"Twin-Roman": 74563.9,
+"Twin-Mary": 48015.5,
+"Roman-Mary": 67471.4
+},
+"page": 22
+},
+{
+"no": "52",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Roman",
+"Peterson"
+],
+"angles_printed": [
+"135 24 26.96",
+"9 16 09.89",
+"35 19 25.25"
+],
+"corrections_printed": [
+"+0.22",
+"+0.27",
+"+0.17"
+],
+"spherical_excess_printed": "2.76",
+"sides_m": {
+"Twin-Roman": 74563.9,
+"Twin-Peterson": 20772.2,
+"Roman-Peterson": 90538.3
+},
+"page": 23
+},
+{
+"no": "53",
+"section": "US California-Washington arc",
+"vertices": [
+"Twin",
+"Mary",
+"Peterson"
+],
+"angles_printed": [
+"72 57 56.71",
+"25 20 41.59",
+"81 41 21.18"
+],
+"corrections_printed": [
+"+0.27",
+"+1.96",
+"+0.71"
+],
+"spherical_excess_printed": "2.42",
+"sides_m": {
+"Twin-Mary": 48015.5,
+"Twin-Peterson": 20772.2,
+"Mary-Peterson": 46396.2
+},
+"page": 23
+},
+{
+"no": "54",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Mary",
+"Peterson"
+],
+"angles_printed": [
+"80 18 33.58",
+"57 24 47.22 ..",
+"42 16 43.14"
+],
+"corrections_printed": [
+"-0.54",
+"",
+"-0.26"
+],
+"spherical_excess_printed": "3.14",
+"sides_m": {
+"Ridge-Mary": 31664.1,
+"Ridge-Peterson": 39658.1,
+"Mary-Peterson": 46396.2
+},
+"page": 23
+},
+{
+"no": "55",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Mary",
+"Twin"
+],
+"angles_printed": [
+"109 29 46.43",
+"32 04 03.68 ..",
+"38 26 11.68"
+],
+"corrections_printed": [
+"+0.21",
+"",
+"+0.04"
+],
+"spherical_excess_printed": "2.04",
+"sides_m": {
+"Ridge-Mary": 31664.1,
+"Ridge-Twin": 27042.8,
+"Mary-Twin": 48015.5
+},
+"page": 23
+},
+{
+"no": "56",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Peterson",
+"Twin"
+],
+"angles_printed": [
+"29 11 12.85",
+"39 24 39.46",
+"111 24 08.93"
+],
+"corrections_printed": [
+"+0.75",
+"-0.45",
+"-0.22"
+],
+"spherical_excess_printed": "1.32",
+"sides_m": {
+"Ridge-Peterson": 39658.1,
+"Ridge-Twin": 27042.8,
+"Peterson-Twin": 20772.2
+},
+"page": 23
+},
+{
+"no": "57",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Peterson",
+"Spencer"
+],
+"angles_printed": [
+"101 57 41.26",
+"37 17 22.35",
+"40 44 59.53"
+],
+"corrections_printed": [
+"+1.14",
+"-0.15",
+"-0.51"
+],
+"spherical_excess_printed": "3.62",
+"sides_m": {
+"Ridge-Peterson": 39658.1,
+"Ridge-Spencer": 36807.8,
+"Peterson-Spencer": 59436.1
+},
+"page": 23
+},
+{
+"no": "58",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Twin",
+"Spencer"
+],
+"angles_printed": [
+"72 46 28.41",
+"65 20 14.14",
+"41 53 18.91"
+],
+"corrections_printed": [
+"+0.39",
+"+0.55",
+"+0.01"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Ridge-Twin": 27042.8,
+"Ridge-Spencer": 36807.8,
+"Twin-Spencer": 38685.8
+},
+"page": 23
+},
+{
+"no": "59",
+"section": "US California-Washington arc",
+"vertices": [
+"Ridge",
+"Spencer",
+"Mary"
+],
+"angles_printed": [
+"177 43 45.16",
+"1 02 59.31",
+"1 13 14.90 .."
+],
+"corrections_printed": [
+"-0.60",
+"+1.35",
+""
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"Ridge-Spencer": 36807.8,
+"Ridge-Mary": 31664.1,
+"Spencer-Mary": 68458.6
+},
+"page": 23
+},
+{
+"no": "60",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Ridge",
+"Peterson"
+],
+"angles_printed": [
+"28 01 55.90",
+"132 30 02.47",
+"19 28 01.92"
+],
+"corrections_printed": [
+"+1.11",
+"+0.64",
+"+0.04"
+],
+"spherical_excess_printed": "2.08",
+"sides_m": {
+"Rauch-Ridge": 28122.3,
+"Rauch-Peterson": 62214.1,
+"Ridge-Peterson": 39658.1
+},
+"page": 23
+},
+{
+"no": "61",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Ridge",
+"Twin"
+],
+"angles_printed": [
+"37 27 23.27",
+"103 18 49.62",
+"39 13 48.85"
+],
+"corrections_printed": [
+"+0.42",
+"-0.11",
+"-0.17"
+],
+"spherical_excess_printed": "1.88",
+"sides_m": {
+"Rauch-Ridge": 28122.3,
+"Rauch-Twin": 43271.6,
+"Ridge-Twin": 27042.8
+},
+"page": 23
+},
+{
+"no": "62",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Ridge",
+"Spencer"
+],
+"angles_printed": [
+"100 50 07.03",
+"30 32 21.21",
+"48 37 33.56"
+],
+"corrections_printed": [
+"+0.21",
+"-0.50",
+"-0.18"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"Rauch-Ridge": 28122.3,
+"Rauch-Spencer": 19042.5,
+"Ridge-Spencer": 36807.8
+},
+"page": 23
+},
+{
+"no": "63",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Peterson",
+"Twin"
+],
+"angles_printed": [
+"9 25 27.37",
+"19 56 37.54",
+"150 37 57.78"
+],
+"corrections_printed": [
+"-0.68",
+"-0.49",
+"-0.40"
+],
+"spherical_excess_printed": "1.12",
+"sides_m": {
+"Rauch-Peterson": 62214.1,
+"Rauch-Twin": 43271.6,
+"Peterson-Twin": 20772.2
+},
+"page": 23
+},
+{
+"no": "64",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Peterson",
+"Spencer"
+],
+"angles_printed": [
+"72 48 11.13",
+"17 49 20.43",
+"89 22 33.09"
+],
+"corrections_printed": [
+"-0.90",
+"-0.19",
+"-0.69"
+],
+"spherical_excess_printed": "2.87",
+"sides_m": {
+"Rauch-Peterson": 62214.1,
+"Rauch-Spencer": 19042.5,
+"Peterson-Spencer": 59436.1
+},
+"page": 23
+},
+{
+"no": "65",
+"section": "US California-Washington arc",
+"vertices": [
+"Rauch",
+"Twin",
+"Spencer"
+],
+"angles_printed": [
+"63 22 43.76",
+"26 06 25.29",
+"90 30 52.47"
+],
+"corrections_printed": [
+"-0.21",
+"+0.73",
+"-0.18"
+],
+"spherical_excess_printed": "1.86",
+"sides_m": {
+"Rauch-Twin": 43271.6,
+"Rauch-Spencer": 19042.5,
+"Twin-Spencer": 38685.8
+},
+"page": 23
+},
+{
+"no": "66",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Mary",
+"Ridge"
+],
+"angles_printed": [
+"3 16 30.82",
+"2 34 25.61 ..",
+"174 09 06.46"
+],
+"corrections_printed": [
+"-2.54",
+"",
+"-0.15"
+],
+"spherical_excess_printed": "0.2",
+"sides_m": {
+"Willamette south base-Mary": 56484.6,
+"Willamette south base-Ridge": 24893.1,
+"Mary-Ridge": 31664.1
+},
+"page": 23
+},
+{
+"no": "67",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Mary",
+"Peterson"
+],
+"angles_printed": [
+"50 21 57.62",
+"59 59 12.83 ..",
+"69 38 58.03"
+],
+"corrections_printed": [
+"-2.27",
+"",
+"-0.46"
+],
+"spherical_excess_printed": "5.75",
+"sides_m": {
+"Willamette south base-Mary": 56484.6,
+"Willamette south base-Peterson": 52166.7,
+"Mary-Peterson": 46396.2
+},
+"page": 23
+},
+{
+"no": "68",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Mary",
+"Twin"
+],
+"angles_printed": [
+"58 06 46.44",
+"34 38 29.29 ..",
+"87 14 50.24"
+],
+"corrections_printed": [
+"-2.47",
+"",
+"+0.40"
+],
+"spherical_excess_printed": "3.9",
+"sides_m": {
+"Willamette south base-Mary": 56484.6,
+"Willamette south base-Twin": 32144.9,
+"Mary-Twin": 48015.5
+},
+"page": 23
+},
+{
+"no": "69",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Mary",
+"Spencer"
+],
+"angles_printed": [
+"172 18 01.67",
+"1 21 10.71 ..",
+"6 20 51.27"
+],
+"corrections_printed": [
+"-2.29",
+"",
+"-1.13"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Willamette south base-Mary": 56484.6,
+"Willamette south base-Spencer": 12063.6,
+"Mary-Spencer": 68458.6
+},
+"page": 24
+},
+{
+"no": "70",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Ridge",
+"Peterson"
+],
+"angles_printed": [
+"47 05 26.80",
+"105 32 19.96",
+"27 22 14.89"
+],
+"corrections_printed": [
+"+0.27",
+"+0.69",
+"-0.20"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Willamette south base-Ridge": 24893.1,
+"Willamette south base-Peterson": 52166.7,
+"Ridge-Peterson": 39658.1
+},
+"page": 24
+},
+{
+"no": "71",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Ridge",
+"Twin"
+],
+"angles_printed": [
+"54 50 15.62",
+"76 21 07.11",
+"48 48 38.56"
+],
+"corrections_printed": [
+"+0.07",
+"-0.06",
+"+0.36"
+],
+"spherical_excess_printed": "1.66",
+"sides_m": {
+"Willamette south base-Ridge": 24893.1,
+"Willamette south base-Twin": 32144.9,
+"Ridge-Twin": 27042.8
+},
+"page": 24
+},
+{
+"no": "72",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Ridge",
+"Spencer"
+],
+"angles_printed": [
+"169 01 30.85",
+"3 34 38.70",
+"7 23 50.58"
+],
+"corrections_printed": [
+"+0.25",
+"-0.45",
+"+0.22"
+],
+"spherical_excess_printed": "0.15",
+"sides_m": {
+"Willamette south base-Ridge": 24893.1,
+"Willamette south base-Spencer": 12063.6,
+"Ridge-Spencer": 36807.8
+},
+"page": 24
+},
+{
+"no": "73",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Peterson",
+"Twin"
+],
+"angles_printed": [
+"7 44 48.82",
+"12 02 24.57",
+"160 12 47.49"
+],
+"corrections_printed": [
+"-0.20",
+"-0.25",
+"+0.14"
+],
+"spherical_excess_printed": "0.57",
+"sides_m": {
+"Willamette south base-Peterson": 52166.7,
+"Willamette south base-Twin": 32144.9,
+"Peterson-Twin": 20772.2
+},
+"page": 24
+},
+{
+"no": "74",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Peterson",
+"Spencer"
+],
+"angles_printed": [
+"121 56 04.05",
+"9 55 07.46",
+"48 08 50.11"
+],
+"corrections_printed": [
+"-0.02",
+"+0.06",
+"-0.30"
+],
+"spherical_excess_printed": "1.36",
+"sides_m": {
+"Willamette south base-Peterson": 52166.7,
+"Willamette south base-Spencer": 12063.6,
+"Peterson-Spencer": 59436.1
+},
+"page": 24
+},
+{
+"no": "75",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Twin",
+"Spencer"
+],
+"angles_printed": [
+"114 11 15.23",
+"16 31 35.58",
+"49 17 09.49"
+],
+"corrections_printed": [
+"+0.19",
+"+0.19",
+"+0.22"
+],
+"spherical_excess_printed": "0.9",
+"sides_m": {
+"Willamette south base-Twin": 32144.9,
+"Willamette south base-Spencer": 12063.6,
+"Twin-Spencer": 38685.8
+},
+"page": 24
+},
+{
+"no": "76",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Spencer",
+"Rauch"
+],
+"angles_printed": [
+"100 11 57.80",
+"41 13 42.98",
+"38 34 20.22"
+],
+"corrections_printed": [
+"-0.15",
+"-0.40",
+"-0.07"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Willamette south base-Spencer": 12063.6,
+"Willamette south base-Rauch": 12751.7,
+"Spencer-Rauch": 19042.5
+},
+"page": 24
+},
+{
+"no": "77",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Rauch",
+"Ridge"
+],
+"angles_printed": [
+"90 46 31.35",
+"62 15 46.81",
+"26 57 42.51"
+],
+"corrections_printed": [
+"-0.10",
+"+0.28",
+"-0.05"
+],
+"spherical_excess_printed": "0.8",
+"sides_m": {
+"Willamette south base-Rauch": 12751.7,
+"Willamette south base-Ridge": 24893.1,
+"Rauch-Ridge": 28122.3
+},
+"page": 24
+},
+{
+"no": "78",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Rauch",
+"Peterson"
+],
+"angles_printed": [
+"137 51 58.15",
+"34 13 50.91",
+"7 54 12.97"
+],
+"corrections_printed": [
+"+0.17",
+"-0.82",
+"-0.25"
+],
+"spherical_excess_printed": "1.13",
+"sides_m": {
+"Willamette south base-Rauch": 12751.7,
+"Willamette south base-Peterson": 52166.7,
+"Rauch-Peterson": 62214.1
+},
+"page": 24
+},
+{
+"no": "79",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette south base",
+"Rauch",
+"Twin"
+],
+"angles_printed": [
+"145 36 46.97",
+"24 48 23.54",
+"9 34 49.71"
+],
+"corrections_printed": [
+"-0.03",
+"-0.14",
+"+0.53"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Willamette south base-Rauch": 12751.7,
+"Willamette south base-Twin": 32144.9,
+"Rauch-Twin": 43271.6
+},
+"page": 24
+},
+{
+"no": "80",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Spencer",
+"Willamette south base"
+],
+"angles_printed": [
+"14 13 27.74",
+"16 35 31.23",
+"149 11 01.45"
+],
+"corrections_printed": [
+"-0.18",
+"+0.11",
+"-0.12"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Willamette north base-Spencer": 25150.9,
+"Willamette north base-Willamette south base": 14019.4,
+"Spencer-Willamette south base": 12063.6
+},
+"page": 24
+},
+{
+"no": "81",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Spencer",
+"Rauch"
+],
+"angles_printed": [
+"47 02 17.99",
+"57 49 14.21",
+"75 08 29.42"
+],
+"corrections_printed": [
+"+0.56",
+"-0.28",
+"-0.87"
+],
+"spherical_excess_printed": "1.03",
+"sides_m": {
+"Willamette north base-Spencer": 25150.9,
+"Willamette north base-Rauch": 22023.7,
+"Spencer-Rauch": 19042.5
+},
+"page": 24
+},
+{
+"no": "82",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Spencer",
+"Ridge"
+],
+"angles_printed": [
+"152 15 40.02",
+"9 11 40.65",
+"18 32 38.64"
+],
+"corrections_printed": [
+"+0.39",
+"-0.10",
+"+0.78"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Willamette north base-Spencer": 25150.9,
+"Willamette north base-Ridge": 12636.2,
+"Spencer-Ridge": 36807.8
+},
+"page": 24
+},
+{
+"no": "83",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Willamette south base",
+"Rauch"
+],
+"angles_printed": [
+"32 48 50.25",
+"110 37 00.75",
+"36 34 09.20"
+],
+"corrections_printed": [
+"+0.75",
+"+0.27",
+"-0.80"
+],
+"spherical_excess_printed": "0.42",
+"sides_m": {
+"Willamette north base-Willamette south base": 14019.4,
+"Willamette north base-Rauch": 22023.7,
+"Willamette south base-Rauch": 12751.7
+},
+"page": 24
+},
+{
+"no": "84",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Willamette south base",
+"Ridge"
+],
+"angles_printed": [
+"138 02 12.28",
+"19 50 29.40",
+"22 07 17.34"
+],
+"corrections_printed": [
+"+0.58",
+"+0.37",
+"+0.33"
+],
+"spherical_excess_printed": "0.3",
+"sides_m": {
+"Willamette north base-Willamette south base": 14019.4,
+"Willamette north base-Ridge": 12636.2,
+"Willamette south base-Ridge": 24893.1
+},
+"page": 24
+},
+{
+"no": "85",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Rauch",
+"Ridge"
+],
+"angles_printed": [
+"105 13 22.03",
+"25 41 37.61",
+"49 04 59.85"
+],
+"corrections_printed": [
+"-0.17",
+"+1.08",
+"+0.28"
+],
+"spherical_excess_printed": "0.68",
+"sides_m": {
+"Willamette north base-Rauch": 22023.7,
+"Willamette north base-Ridge": 12636.2,
+"Rauch-Ridge": 28122.3
+},
+"page": 24
+},
+{
+"no": "86",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Twin",
+"Spencer"
+],
+"angles_printed": [
+"109 30 55.49",
+"37 47 28.18",
+"32 41 38.26"
+],
+"corrections_printed": [
+"-0.68",
+"-0.03",
+"+0.11"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"Willamette north base-Twin": 22169.7,
+"Willamette north base-Spencer": 25150.9,
+"Twin-Spencer": 38685.8
+},
+"page": 25
+},
+{
+"no": "87",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Ridge",
+"Twin"
+],
+"angles_printed": [
+"98 13 24.49",
+"54 13 49.77",
+"27 32 45.96"
+],
+"corrections_printed": [
+"+0.29",
+"-0.39",
+"+0.58"
+],
+"spherical_excess_printed": "0.7",
+"sides_m": {
+"Willamette north base-Ridge": 12636.2,
+"Willamette north base-Twin": 22169.7,
+"Ridge-Twin": 27042.8
+},
+"page": 25
+},
+{
+"no": "88",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Twin",
+"Rauch"
+],
+"angles_printed": [
+"156 33 13.48",
+"11 41 02.89",
+"11 45 45.66"
+],
+"corrections_printed": [
+"-0.12",
+"-0.75",
+"-0.66"
+],
+"spherical_excess_printed": "0.5",
+"sides_m": {
+"Willamette north base-Twin": 22169.7,
+"Willamette north base-Rauch": 22023.7,
+"Twin-Rauch": 43271.6
+},
+"page": 25
+},
+{
+"no": "89",
+"section": "US California-Washington arc",
+"vertices": [
+"Willamette north base",
+"Twin",
+"Willamette south base"
+],
+"angles_printed": [
+"123 44 23.23",
+"21 15 52.60",
+"34 59 46.22"
+],
+"corrections_printed": [
+"-0.87",
+"-0.22",
+"-0.30"
+],
+"spherical_excess_printed": "0.66",
+"sides_m": {
+"Willamette north base-Twin": 22169.7,
+"Willamette north base-Willamette south base": 14019.4,
+"Twin-Willamette south base": 32144.9
+},
+"page": 25
+},
+{
+"no": "90",
+"section": "US California-Washington arc",
+"vertices": [
+"Yam",
+"Peterson",
+"Mary"
+],
+"angles_printed": [
+"40 28 18.32",
+"77 57 09.95",
+"61 34 37.27"
+],
+"corrections_printed": [
+"+0.01",
+"+0.63",
+"+1.06"
+],
+"spherical_excess_printed": "7.24",
+"sides_m": {
+"Yam-Peterson": 62864.8,
+"Yam-Mary": 69907.2,
+"Peterson-Mary": 46396.2
+},
+"page": 25
+},
+{
+"no": "91",
+"section": "US California-Washington arc",
+"vertices": [
+"Hult",
+"Peterson",
+"Mary"
+],
+"angles_printed": [
+"30 48 29.02",
+"112 25 13.49",
+"36 46 21.95"
+],
+"corrections_printed": [
+"+0.20",
+"+0.89",
+"+0.35"
+],
+"spherical_excess_printed": "5.9",
+"sides_m": {
+"Hult-Peterson": 54230.4,
+"Hult-Mary": 83742.4,
+"Peterson-Mary": 46396.2
+},
+"page": 25
+},
+{
+"no": "92",
+"section": "US California-Washington arc",
+"vertices": [
+"Hult",
+"Peterson",
+"Yam"
+],
+"angles_printed": [
+"86 08 19.33",
+"34 28 03.54",
+"59 23 41.58"
+],
+"corrections_printed": [
+"+0.38",
+"+0.26",
+"-0.20"
+],
+"spherical_excess_printed": "4.89",
+"sides_m": {
+"Hult-Peterson": 54230.4,
+"Hult-Yam": 35658.4,
+"Peterson-Yam": 62864.8
+},
+"page": 25
+},
+{
+"no": "93",
+"section": "US California-Washington arc",
+"vertices": [
+"Hult",
+"Mary",
+"Yam"
+],
+"angles_printed": [
+"55 19 50.31",
+"24 48 15.32",
+"99 51 59.90"
+],
+"corrections_printed": [
+"+0.18",
+"+0.71",
+"-0.19"
+],
+"spherical_excess_printed": "6.23",
+"sides_m": {
+"Hult-Mary": 83742.4,
+"Hult-Yam": 35658.4,
+"Mary-Yam": 69907.2
+},
+"page": 25
+},
+{
+"no": "94",
+"section": "US California-Washington arc",
+"vertices": [
+"Barnes",
+"Hult",
+"Yam"
+],
+"angles_printed": [
+"33 40 49.94",
+"69 11 05.28",
+"77 08 09.41"
+],
+"corrections_printed": [
+"+0.58",
+"+0.19",
+"-0.10"
+],
+"spherical_excess_printed": "5.3",
+"sides_m": {
+"Barnes-Hult": 62686.8,
+"Barnes-Yam": 60103.8,
+"Hult-Yam": 35658.4
+},
+"page": 25
+},
+{
+"no": "95",
+"section": "US California-Washington arc",
+"vertices": [
+"Larch",
+"Hult",
+"Yam"
+],
+"angles_printed": [
+"20 04 37.19",
+"109 25 49.52",
+"50 29 38.98"
+],
+"corrections_printed": [
+"-0.31",
+"+0.79",
+"+0.67"
+],
+"spherical_excess_printed": "6.84",
+"sides_m": {
+"Larch-Hult": 80147.9,
+"Larch-Yam": 97962.4,
+"Hult-Yam": 35658.4
+},
+"page": 25
+},
+{
+"no": "96",
+"section": "US California-Washington arc",
+"vertices": [
+"Larch",
+"Hult",
+"Barnes"
+],
+"angles_printed": [
+"51 25 36.99",
+"40 14 44.24",
+"88 19 47.53"
+],
+"corrections_printed": [
+"+0.02",
+"+0.60",
+"-1.15"
+],
+"spherical_excess_printed": "8.23",
+"sides_m": {
+"Larch-Hult": 80147.9,
+"Larch-Barnes": 51802.2,
+"Hult-Barnes": 62686.8
+},
+"page": 25
+},
+{
+"no": "97",
+"section": "US California-Washington arc",
+"vertices": [
+"Larch",
+"Yam",
+"Barnes"
+],
+"angles_printed": [
+"31 20 59.80",
+"26 38 30.43",
+"122 00 37.47"
+],
+"corrections_printed": [
+"+0.33",
+"-0.77",
+"-0.57"
+],
+"spherical_excess_printed": "6.69",
+"sides_m": {
+"Larch-Yam": 97962.4,
+"Larch-Barnes": 51802.2,
+"Yam-Barnes": 60103.8
+},
+"page": 25
+},
+{
+"no": "98",
+"section": "US California-Washington arc",
+"vertices": [
+"Star",
+"Larch",
+"Barnes"
+],
+"angles_printed": [
+"85 10 17.01",
+"64 13 06.42",
+"30 36 38.19"
+],
+"corrections_printed": [
+"+0.25",
+"+0.50",
+"+0.76"
+],
+"spherical_excess_printed": "3.13",
+"sides_m": {
+"Star-Larch": 26471.6,
+"Star-Barnes": 46811.9,
+"Larch-Barnes": 51802.2
+},
+"page": 25
+},
+{
+"no": "99",
+"section": "US California-Washington arc",
+"vertices": [
+"Davis",
+"Star",
+"Barnes"
+],
+"angles_printed": [
+"58 32 09.60",
+"76 04 01.19",
+"45 23 51.71"
+],
+"corrections_printed": [
+"+1.14",
+"+0.80",
+"+0.06"
+],
+"spherical_excess_printed": "4.5",
+"sides_m": {
+"Davis-Star": 39075.1,
+"Davis-Barnes": 53266.4,
+"Star-Barnes": 46811.9
+},
+"page": 25
+},
+{
+"no": "100",
+"section": "US California-Washington arc",
+"vertices": [
+"Red",
+"Larch",
+"Star"
+],
+"angles_printed": [
+"32 14 51.33",
+"51 09 49.14",
+"96 35 24.38"
+],
+"corrections_printed": [
+"-1.09",
+"-0.09",
+"-1.09"
+],
+"spherical_excess_printed": "2.58",
+"sides_m": {
+"Red-Larch": 49284.5,
+"Red-Star": 38644.7,
+"Larch-Star": 26471.6
+},
+"page": 25
+},
+{
+"no": "101",
+"section": "US California-Washington arc",
+"vertices": [
+"Red",
+"Star",
+"Davis"
+],
+"angles_printed": [
+"39 10 13.92",
+"102 10 17.42",
+"38 39 32.25"
+],
+"corrections_printed": [
+"+0.99",
+"+0.04",
+"-0.88"
+],
+"spherical_excess_printed": "3.74",
+"sides_m": {
+"Red-Star": 38644.7,
+"Red-Davis": 60473.2,
+"Star-Davis": 39075.1
+},
+"page": 25
+},
+{
+"no": "102",
+"section": "US California-Washington arc",
+"vertices": [
+"Lam",
+"Red",
+"Davis"
+],
+"angles_printed": [
+"100 18 34.68",
+"17 37 19.32",
+"62 04 08.55"
+],
+"corrections_printed": [
+"+0.00",
+"+0.46",
+"-0.49"
+],
+"spherical_excess_printed": "2.52",
+"sides_m": {
+"Lam-Red": 54305.4,
+"Lam-Davis": 18607.7,
+"Red-Davis": 60473.2
+},
+"page": 25
+},
+{
+"no": "103",
+"section": "US California-Washington arc",
+"vertices": [
+"Len",
+"Red",
+"Davis"
+],
+"angles_printed": [
+"75 30 57.08",
+"53 39 27.29",
+"50 49 39.87"
+],
+"corrections_printed": [
+"+0.64",
+"+0.24",
+"+0.86"
+],
+"spherical_excess_printed": "5.98",
+"sides_m": {
+"Len-Red": 48420.7,
+"Len-Davis": 50309.2,
+"Red-Davis": 60473.2
+},
+"page": 26
+},
+{
+"no": "104",
+"section": "US California-Washington arc",
+"vertices": [
+"Len",
+"Red",
+"Lam"
+],
+"angles_printed": [
+"81 58 16.36",
+"36 02 07.97",
+"61 59 39.51"
+],
+"corrections_printed": [
+"+0.66",
+"-0.22",
+"-0.36"
+],
+"spherical_excess_printed": "3.92",
+"sides_m": {
+"Len-Red": 48420.7,
+"Len-Lam": 32263.0,
+"Red-Lam": 54305.4
+},
+"page": 26
+},
+{
+"no": "105",
+"section": "US California-Washington arc",
+"vertices": [
+"Len",
+"Davis",
+"Lam"
+],
+"angles_printed": [
+"6 27 19.28",
+"11 14 28.68",
+"162 18 14.19"
+],
+"corrections_printed": [
+"+0.03",
+"-1.36",
+"-0.36"
+],
+"spherical_excess_printed": "0.46",
+"sides_m": {
+"Len-Davis": 50309.2,
+"Len-Lam": 32263.0,
+"Davis-Lam": 18607.7
+},
+"page": 26
+},
+{
+"no": "106",
+"section": "US California-Washington arc",
+"vertices": [
+"Toutle",
+"Len",
+"Lam"
+],
+"angles_printed": [
+"73 22 12.41",
+"33 06 33.88",
+"73 31 15.23"
+],
+"corrections_printed": [
+"+0.35",
+"-0.17",
+"-0.26"
+],
+"spherical_excess_printed": "1.44",
+"sides_m": {
+"Toutle-Len": 32288.2,
+"Toutle-Lam": 18392.5,
+"Len-Lam": 32263.0
+},
+"page": 26
+},
+{
+"no": "107",
+"section": "US California-Washington arc",
+"vertices": [
+"Toutle",
+"Len",
+"Davis"
+],
+"angles_printed": [
+"101 27 33.14",
+"39 33 53.16",
+"38 58 37.79"
+],
+"corrections_printed": [
+"-0.22",
+"-0.14",
+"-1.11"
+],
+"spherical_excess_printed": "2.62",
+"sides_m": {
+"Toutle-Len": 32288.2,
+"Toutle-Davis": 32696.0,
+"Len-Davis": 50309.2
+},
+"page": 26
+},
+{
+"no": "108",
+"section": "US California-Washington arc",
+"vertices": [
+"Toutle",
+"Lam",
+"Davis"
+],
+"angles_printed": [
+"28 05 20.73",
+"124 10 30.58",
+"27 44 09.11"
+],
+"corrections_printed": [
+"-0.57",
+"+0.62",
+"+0.25"
+],
+"spherical_excess_printed": "0.72",
+"sides_m": {
+"Toutle-Lam": 18392.5,
+"Toutle-Davis": 32696.0,
+"Lam-Davis": 18607.7
+},
+"page": 26
+},
+{
+"no": "109",
+"section": "US California-Washington arc",
+"vertices": [
+"Huck",
+"Len",
+"Toutle"
+],
+"angles_printed": [
+"38 16 41.50",
+"67 41 31.58",
+"74 01 52.41"
+],
+"corrections_printed": [
+"-0.96",
+"+0.83",
+"-1.57"
+],
+"spherical_excess_printed": "3.79",
+"sides_m": {
+"Huck-Len": 50110.9,
+"Huck-Toutle": 48221.4,
+"Len-Toutle": 32288.2
+},
+"page": 26
+},
+{
+"no": "110",
+"section": "US California-Washington arc",
+"vertices": [
+"Bel",
+"Len",
+"Toutle"
+],
+"angles_printed": [
+"24 34 29.48",
+"110 47 21.62",
+"44 38 16.27"
+],
+"corrections_printed": [
+"-0.62",
+"-1.64",
+"-0.94"
+],
+"spherical_excess_printed": "4.17",
+"sides_m": {
+"Bel-Len": 54551.1,
+"Bel-Toutle": 72585.3,
+"Len-Toutle": 32288.2
+},
+"page": 26
+},
+{
+"no": "111",
+"section": "US California-Washington arc",
+"vertices": [
+"Bel",
+"Len",
+"Huck"
+],
+"angles_printed": [
+"62 19 14.65",
+"43 05 50.04",
+"74 35 05.30"
+],
+"corrections_printed": [
+"-1.36",
+"-2.47",
+"-1.43"
+],
+"spherical_excess_printed": "4.73",
+"sides_m": {
+"Bel-Len": 54551.1,
+"Bel-Huck": 38661.6,
+"Len-Huck": 50110.9
+},
+"page": 26
+},
+{
+"no": "112",
+"section": "US California-Washington arc",
+"vertices": [
+"Bel",
+"Toutle",
+"Huck"
+],
+"angles_printed": [
+"37 44 45.17",
+"29 23 36.14",
+"112 51 46.80"
+],
+"corrections_printed": [
+"-0.74",
+"-0.63",
+"-2.39"
+],
+"spherical_excess_printed": "4.35",
+"sides_m": {
+"Bel-Toutle": 72585.3,
+"Bel-Huck": 38661.6,
+"Toutle-Huck": 48221.4
+},
+"page": 26
+},
+{
+"no": "113",
+"section": "US California-Washington arc",
+"vertices": [
+"Hal",
+"Bel",
+"Huck"
+],
+"angles_printed": [
+"65 45 23.87",
+"3 20 53.27",
+"110 53 44.10"
+],
+"corrections_printed": [
+"-0.73",
+"-0.49",
+"+0.21"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Hal-Bel": 39612.4,
+"Hal-Huck": 2476.2,
+"Bel-Huck": 38661.6
+},
+"page": 26
+},
+{
+"no": "114",
+"section": "US California-Washington arc",
+"vertices": [
+"Rain",
+"Bel",
+"Hal"
+],
+"angles_printed": [
+"27 30 38.15",
+"14 21 32.39",
+"138 07 49.09"
+],
+"corrections_printed": [
+"+0.75",
+"+1.25",
+"-0.21"
+],
+"spherical_excess_printed": "1.42",
+"sides_m": {
+"Rain-Bel": 57237.8,
+"Rain-Hal": 21267.8,
+"Bel-Hal": 39612.4
+},
+"page": 26
+},
+{
+"no": "115",
+"section": "US California-Washington arc",
+"vertices": [
+"Rain",
+"Bel",
+"Huck"
+],
+"angles_printed": [
+"29 57 01.85",
+"17 42 25.66",
+"132 20 32.59"
+],
+"corrections_printed": [
+"+0.67",
+"+0.76",
+"+0.17"
+],
+"spherical_excess_printed": "1.7",
+"sides_m": {
+"Rain-Bel": 57237.8,
+"Rain-Huck": 23553.3,
+"Bel-Huck": 38661.6
+},
+"page": 26
+},
+{
+"no": "116",
+"section": "US California-Washington arc",
+"vertices": [
+"Rain",
+"Hal",
+"Huck"
+],
+"angles_printed": [
+"2 26 23.70",
+"156 06 47.04",
+"21 26 48.49"
+],
+"corrections_printed": [
+"-0.08",
+"+0.94",
+"-0.04"
+],
+"spherical_excess_printed": "0.05",
+"sides_m": {
+"Rain-Hal": 21267.8,
+"Rain-Huck": 23553.3,
+"Hal-Huck": 2476.2
+},
+"page": 26
+},
+{
+"no": "117",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Bel",
+"Huck"
+],
+"angles_printed": [
+"44 39 58.99",
+"49 20 42.29",
+"85 59 25.14"
+],
+"corrections_printed": [
+"-2.64",
+"-0.67",
+"+0.99"
+],
+"spherical_excess_printed": "4.08",
+"sides_m": {
+"Hurst-Bel": 54863.4,
+"Hurst-Huck": 41723.7,
+"Bel-Huck": 38661.6
+},
+"page": 26
+},
+{
+"no": "118",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Bel",
+"Hal"
+],
+"angles_printed": [
+"46 10 45.01",
+"45 59 49.02",
+"87 49 31.54"
+],
+"corrections_printed": [
+"-1.59",
+"-0.18",
+"+0.16"
+],
+"spherical_excess_printed": "3.96",
+"sides_m": {
+"Hurst-Bel": 54863.4,
+"Hurst-Hal": 39491.5,
+"Bel-Hal": 39612.4
+},
+"page": 26
+},
+{
+"no": "119",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Bel",
+"Rain"
+],
+"angles_printed": [
+"78 27 27.94",
+"31 38 16.63",
+"69 54 25.23"
+],
+"corrections_printed": [
+"-1.53",
+"-1.43",
+"-2.66"
+],
+"spherical_excess_printed": "4.18",
+"sides_m": {
+"Hurst-Bel": 54863.4,
+"Hurst-Rain": 30643.2,
+"Bel-Rain": 57237.8
+},
+"page": 26
+},
+{
+"no": "120",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Huck",
+"Hal"
+],
+"angles_printed": [
+"1 30 46.04",
+"24 54 18.96",
+"153 34 55.41"
+],
+"corrections_printed": [
+"+1.05",
+"-0.78",
+"-0.57"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Hurst-Huck": 41723.7,
+"Hurst-Hal": 39491.5,
+"Huck-Hal": 2476.2
+},
+"page": 27
+},
+{
+"no": "121",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Huck",
+"Rain"
+],
+"angles_printed": [
+"33 47 28.97",
+"46 21 07.45",
+"99 51 27.08"
+],
+"corrections_printed": [
+"+1.11",
+"-0.82",
+"-1.99"
+],
+"spherical_excess_printed": "1.8",
+"sides_m": {
+"Hurst-Huck": 41723.7,
+"Hurst-Rain": 30643.2,
+"Huck-Rain": 23553.3
+},
+"page": 27
+},
+{
+"no": "122",
+"section": "US California-Washington arc",
+"vertices": [
+"Hurst",
+"Hal",
+"Rain"
+],
+"angles_printed": [
+"32 16 42.93",
+"50 18 17.55",
+"97 25 03.38"
+],
+"corrections_printed": [
+"+0.06",
+"-0.37",
+"-1.91"
+],
+"spherical_excess_printed": "1.64",
+"sides_m": {
+"Hurst-Hal": 39491.5,
+"Hurst-Rain": 30643.2,
+"Hal-Rain": 21267.8
+},
+"page": 27
+},
+{
+"no": "123",
+"section": "US California-Washington arc",
+"vertices": [
+"Pen",
+"Hal",
+"Rain"
+],
+"angles_printed": [
+"33 28 15.44",
+"77 24 46.02",
+"69 06 59.36"
+],
+"corrections_printed": [
+"+0.62",
+"+0.41",
+"+0.04"
+],
+"spherical_excess_printed": "1.89",
+"sides_m": {
+"Pen-Hal": 36029.2,
+"Pen-Rain": 37635.7,
+"Hal-Rain": 21267.8
+},
+"page": 27
+},
+{
+"no": "124",
+"section": "US California-Washington arc",
+"vertices": [
+"Pen",
+"Hal",
+"Hurst"
+],
+"angles_printed": [
+"87 12 49.12",
+"27 06 29.29",
+"65 40 43.57"
+],
+"corrections_printed": [
+"+0.01",
+"-0.04",
+"-0.31"
+],
+"spherical_excess_printed": "1.64",
+"sides_m": {
+"Pen-Hal": 36029.2,
+"Pen-Hurst": 18016.4,
+"Hal-Hurst": 39491.5
+},
+"page": 27
+},
+{
+"no": "125",
+"section": "US California-Washington arc",
+"vertices": [
+"Pen",
+"Rain",
+"Hurst"
+],
+"angles_printed": [
+"53 44 32.44",
+"28 18 03.94",
+"97 57 26.50"
+],
+"corrections_printed": [
+"+0.63",
+"-1.87",
+"-0.25"
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"Pen-Rain": 37635.7,
+"Pen-Hurst": 18016.4,
+"Rain-Hurst": 30643.2
+},
+"page": 27
+},
+{
+"no": "126",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Pen",
+"Hal"
+],
+"angles_printed": [
+"69 10 39.05",
+"92 20 03.16",
+"18 29 19.01"
+],
+"corrections_printed": [
+"+0.91",
+"-0.86",
+"-0.16"
+],
+"spherical_excess_printed": "1.11",
+"sides_m": {
+"Tacoma south base-Pen": 12223.7,
+"Tacoma south base-Hal": 38514.9,
+"Pen-Hal": 36029.2
+},
+"page": 27
+},
+{
+"no": "127",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Pen",
+"Rain"
+],
+"angles_printed": [
+"102 39 45.15",
+"58 51 46.48",
+"18 28 30.96"
+],
+"corrections_printed": [
+"-0.90",
+"-0.24",
+"-0.45"
+],
+"spherical_excess_printed": "1.0",
+"sides_m": {
+"Tacoma south base-Pen": 12223.7,
+"Tacoma south base-Rain": 33016.6,
+"Pen-Rain": 37635.7
+},
+"page": 27
+},
+{
+"no": "128",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Pen",
+"Hurst"
+],
+"angles_printed": [
+"164 18 04.07",
+"5 07 14.04",
+"10 34 43.25"
+],
+"corrections_printed": [
+"-0.31",
+"-0.88",
+"-0.12"
+],
+"spherical_excess_printed": "0.05",
+"sides_m": {
+"Tacoma south base-Pen": 12223.7,
+"Tacoma south base-Hurst": 5942.4,
+"Pen-Hurst": 18016.4
+},
+"page": 27
+},
+{
+"no": "129",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Hal",
+"Rain"
+],
+"angles_printed": [
+"33 29 06.10",
+"58 55 27.83",
+"87 35 30.40"
+],
+"corrections_printed": [
+"-1.82",
+"-0.25",
+"-0.48"
+],
+"spherical_excess_printed": "1.78",
+"sides_m": {
+"Tacoma south base-Hal": 38514.9,
+"Tacoma south base-Rain": 33016.6,
+"Hal-Rain": 21267.8
+},
+"page": 27
+},
+{
+"no": "130",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Hal",
+"Hurst"
+],
+"angles_printed": [
+"95 07 25.02",
+"8 37 10.28",
+"76 15 26.82"
+],
+"corrections_printed": [
+"-1.22",
+"+0.12",
+"-0.44"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Tacoma south base-Hal": 38514.9,
+"Tacoma south base-Hurst": 5942.4,
+"Hal-Hurst": 39491.5
+},
+"page": 27
+},
+{
+"no": "131",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma south base",
+"Rain",
+"Hurst"
+],
+"angles_printed": [
+"61 38 18.92",
+"9 49 32.98",
+"108 32 09.75"
+],
+"corrections_printed": [
+"+0.59",
+"-1.42",
+"-0.38"
+],
+"spherical_excess_printed": "0.44",
+"sides_m": {
+"Tacoma south base-Rain": 33016.6,
+"Tacoma south base-Hurst": 5942.4,
+"Rain-Hurst": 30643.2
+},
+"page": 27
+},
+{
+"no": "132",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma north base",
+"Pen",
+"Tacoma south base"
+],
+"angles_printed": [
+"34 13 31.15",
+"33 41 27.43",
+"112 05 00.83"
+],
+"corrections_printed": [
+"+0.56",
+"+0.23",
+"+0.15"
+],
+"spherical_excess_printed": "0.35",
+"sides_m": {
+"Tacoma north base-Pen": 20138.6,
+"Tacoma north base-Tacoma south base": 12055.6,
+"Pen-Tacoma south base": 12223.7
+},
+"page": 27
+},
+{
+"no": "133",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma north base",
+"Pen",
+"Hal"
+],
+"angles_printed": [
+"35 11 10.64",
+"126 01 30.59",
+"18 47 21.54"
+],
+"corrections_printed": [
+"-0.46",
+"-0.63",
+"-0.19"
+],
+"spherical_excess_printed": "1.49",
+"sides_m": {
+"Tacoma north base-Pen": 20138.6,
+"Tacoma north base-Hal": 50568.2,
+"Pen-Hal": 36029.2
+},
+"page": 27
+},
+{
+"no": "134",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma north base",
+"Pen",
+"Rain"
+],
+"angles_printed": [
+"59 52 37.11",
+"92 33 13.91",
+"27 34 11.67"
+],
+"corrections_printed": [
+"-0.47",
+"-0.01",
+"-0.28"
+],
+"spherical_excess_printed": "1.93",
+"sides_m": {
+"Tacoma north base-Pen": 20138.6,
+"Tacoma north base-Rain": 43468.9,
+"Pen-Rain": 37635.7
+},
+"page": 27
+},
+{
+"no": "135",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma north base",
+"Pen",
+"Hurst"
+],
+"angles_printed": [
+"61 37 18.69",
+"38 48 41.47",
+"79 34 01.52"
+],
+"corrections_printed": [
+"-0.19",
+"-0.65",
+"-0.26"
+],
+"spherical_excess_printed": "0.58",
+"sides_m": {
+"Tacoma north base-Pen": 20138.6,
+"Tacoma north base-Hurst": 12834.2,
+"Pen-Hurst": 18016.4
+},
+"page": 27
+},
+{
+"no": "136",
+"section": "US California-Washington arc",
+"vertices": [
+"Tacoma north base",
+"Tacoma south base",
+"Hal"
+],
+"angles_printed": [
+"0 57 39.49",
+"178 44 20.12",
+"0 18 02.53"
+],
+"corrections_printed": [
+"-1.02",
+"-1.06",
+"-0.03"
+],
+"spherical_excess_printed": "0.03",
+"sides_m": {
+"Tacoma north base-Tacoma south base": 12055.6,
+"Tacoma north base-Hal": 50568.2,
+"Tacoma south base-Hal": 38514.9
+},
+"page": 27
+}
+]
+},
+"bases": [
+{
+"id": "willamette_base",
+"type": "base",
+"survey": "us_california_washington",
+"name": "Willamette base",
+"country": "USA (Oregon)",
+"ends": [
+{
+"name": "Willamette north base",
+"lat": 44.19363221433783,
+"lon": -123.21164438578066
+},
+{
+"name": "Willamette south base",
+"lat": 44.06858497737342,
+"lon": -123.18831434077758
+}
+],
+"length_printed": "14019.38 m",
+"length_m": 14019.38,
+"apparatus": "Steel and invar tapes, 50 metres",
+"dates": "1906",
+"reductions": "reduced to sea level",
+"pages": "Baldwin (1913), p. 36"
+},
+{
+"id": "tacoma_base",
+"type": "base",
+"survey": "us_california_washington",
+"name": "Tacoma base",
+"country": "USA (Washington)",
+"ends": [
+{
+"name": "Tacoma north base",
+"lat": 47.18588621165784,
+"lon": -122.43283445097347
+},
+{
+"name": "Tacoma south base",
+"lat": 47.077455,
+"lon": -122.434839
+}
+],
+"length_printed": "12055.570 m",
+"length_m": 12055.57,
+"apparatus": "Steel and invar tapes, 50 metres",
+"dates": "1906",
+"reductions": "reduced to sea level",
+"pages": "Baldwin (1913), p. 38"
+}
+]
+}

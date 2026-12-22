@@ -1,0 +1,1629 @@
+{
+"id": "spain_lerida_meridian_1881",
+"title": "Spain, chain of the meridian of Lérida",
+"years": "1871 to 1877 (published 1881)",
+"region": "Spain, from the central Pyrenees to the Ebro delta, 40.8 to 42.8 N",
+"summary": "The first-order chain along the meridian of Lérida. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Buñero",
+"Monsech",
+"San Gervás"
+],
+"ang": [
+"36 40 52.087",
+"97 4 4.797",
+"46 15 3.260"
+],
+"raw": 0.144,
+"obs": 0.144,
+"se": 2.938,
+"area": 578022685.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 494-495 (Buñero)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p494_495.webp",
+"box": [
+[
+0.1756,
+0.1963,
+0.8909,
+0.2157
+],
+[
+0.1756,
+0.2139,
+0.8909,
+0.2333
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Monsech 71 51 31.118, San Gervás 35 10 39.031",
+"Buñero 0 0 0.000, San Gervás 97 4 4.797",
+"Buñero 46 15 3.260, Monsech 0 0 0.000"
+],
+"more": [
+[
+"Monsech, pp. 508-509",
+"spain_lerida_meridian_1881/v2p508_509.webp",
+[
+[
+0.176,
+0.4819,
+0.9014,
+0.5017
+],
+[
+0.176,
+0.5359,
+0.9014,
+0.5557
+]
+],
+"Marked: the measured directions from Monsech to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 508-509."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.1723,
+0.7355,
+0.1902
+],
+[
+0.195,
+0.1886,
+0.7355,
+0.2065
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Buñero",
+"Turbon",
+"San Gervás"
+],
+"ang": [
+"35 10 39.031",
+"89 22 54.345",
+"55 26 35.325"
+],
+"raw": 8.701,
+"obs": 8.701,
+"se": 3.205,
+"area": 630400117.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 494-495 (Buñero)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p494_495.webp",
+"box": [
+[
+0.1756,
+0.1787,
+0.8909,
+0.1981
+],
+[
+0.1756,
+0.1963,
+0.8909,
+0.2157
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Turbon 0 0 0.000, San Gervás 35 10 39.031",
+"Buñero 195 55 26.716, San Gervás 106 32 32.371",
+"Buñero 46 15 3.260, Turbon 101 41 38.585"
+],
+"more": [
+[
+"Turbon, p. 96",
+"spain_lerida_meridian_1881/v3p96.webp",
+[
+[
+0.2123,
+0.4159,
+0.8818,
+0.4337
+],
+[
+0.2123,
+0.4483,
+0.8818,
+0.4661
+]
+],
+"Marked: the measured directions from Turbon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 96."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.1886,
+0.7355,
+0.2065
+],
+[
+0.195,
+0.2049,
+0.7355,
+0.2228
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Lerida",
+"Almenara L",
+"Prades"
+],
+"ang": [
+"68 9 36.005",
+"61 26 5.095",
+"50 24 24.060"
+],
+"raw": 5.16,
+"obs": 5.16,
+"se": 4.227,
+"area": 831512663.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 500-501 (Lerida)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p500_501.webp",
+"box": [
+[
+0.176,
+0.7173,
+0.9602,
+0.7369
+],
+[
+0.176,
+0.8246,
+0.9602,
+0.8443
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almenara L 291 50 23.995, Prades 0 0 0.000",
+"Lerida 285 44 4.370, Prades 224 17 59.275",
+"Lerida 41 23 55.361, Almenara L 91 48 19.421"
+],
+"more": [
+[
+"Almenara L, p. 512",
+"spain_lerida_meridian_1881/v2p512.webp",
+[
+[
+0.1489,
+0.5056,
+0.8622,
+0.5254
+],
+[
+0.1489,
+0.5236,
+0.8622,
+0.5435
+]
+],
+"Marked: the measured directions from Almenara L to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 512."
+],
+[
+"Prades, p. 107",
+"spain_lerida_meridian_1881/v3p107.webp",
+[
+[
+0.1183,
+0.1807,
+0.7989,
+0.1986
+],
+[
+0.1183,
+0.197,
+0.7989,
+0.2149
+]
+],
+"Marked: the measured directions from Prades to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Lerida",
+"Pinjat",
+"Prades"
+],
+"ang": [
+"55 13 28.261",
+"83 22 38.911",
+"41 23 55.361"
+],
+"raw": 2.533,
+"obs": 2.533,
+"se": 2.839,
+"area": 558544249.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 500-501 (Lerida)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p500_501.webp",
+"box": [
+[
+0.176,
+0.7173,
+0.9602,
+0.7369
+],
+[
+0.176,
+0.7352,
+0.9602,
+0.7548
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pinjat 55 13 28.261, Prades 0 0 0.000",
+"Lerida 276 37 21.089, Prades 0 0 0.000",
+"Lerida 41 23 55.361, Pinjat 0 0 0.000"
+],
+"more": [
+[
+"Pinjat, p. 103",
+"spain_lerida_meridian_1881/v3p103.webp",
+[
+[
+0.1519,
+0.3987,
+0.8272,
+0.417
+],
+[
+0.1519,
+0.465,
+0.8272,
+0.4832
+]
+],
+"Marked: the measured directions from Pinjat to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 103."
+],
+[
+"Prades, p. 107",
+"spain_lerida_meridian_1881/v3p107.webp",
+[
+[
+0.1183,
+0.1644,
+0.7989,
+0.1823
+],
+[
+0.1183,
+0.1807,
+0.7989,
+0.1986
+]
+],
+"Marked: the measured directions from Prades to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Monsech",
+"Coscollet",
+"San Gervás"
+],
+"ang": [
+"67 35 49.986",
+"43 18 22.166",
+"69 5 50.797"
+],
+"raw": 2.949,
+"obs": 2.949,
+"se": 3.085,
+"area": 606807846.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 508-509 (Monsech)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p508_509.webp",
+"box": [
+[
+0.176,
+0.5359,
+0.9014,
+0.5557
+],
+[
+0.176,
+0.5539,
+0.9014,
+0.5737
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Coscollet 164 39 54.783, San Gervás 97 4 4.797",
+"Monsech 171 15 36.313, San Gervás 214 33 58.479",
+"Monsech 0 0 0.000, Coscollet 290 54 9.203"
+],
+"more": [
+[
+"Coscollet, pp. 518-519",
+"spain_lerida_meridian_1881/v2p518_519.webp",
+[
+[
+0.1753,
+0.5558,
+0.8408,
+0.5758
+],
+[
+0.1753,
+0.574,
+0.8408,
+0.594
+]
+],
+"Marked: the measured directions from Coscollet to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 518-519."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.1723,
+0.7355,
+0.1902
+],
+[
+0.195,
+0.2375,
+0.7355,
+0.2554
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Monsech",
+"Bizberri",
+"San Gervás"
+],
+"ang": [
+"7 45 38.586",
+"7 47 46.446",
+"164 26 35.179"
+],
+"raw": 0.211,
+"obs": 0.211,
+"se": 0.653,
+"area": 128521050.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 508-509 (Monsech)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p508_509.webp",
+"box": [
+[
+0.176,
+0.5179,
+0.9014,
+0.5377
+],
+[
+0.176,
+0.5359,
+0.9014,
+0.5557
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "The final list on p. 509 prints 89° 13′ 26.211″ from Monsech to Bizberri. Every measured direction on pp. 505 and 507 is 89° 18′. This row uses 89° 18′ 26.211″.",
+"printed": [
+"Bizberri 89 13 26.211, San Gervás 97 4 4.797",
+"Monsech 7 47 46.446, San Gervás 0 0 0.000",
+"Monsech 0 0 0.000, Bizberri 164 26 35.179"
+],
+"more": [
+[
+"Bizberri, p. 93",
+"spain_lerida_meridian_1881/v3p93.webp",
+[
+[
+0.1138,
+0.5375,
+0.8958,
+0.5555
+],
+[
+0.1138,
+0.5538,
+0.8958,
+0.5718
+]
+],
+"Marked: the measured directions from Bizberri to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 93."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.1723,
+0.7355,
+0.1902
+],
+[
+0.195,
+0.2212,
+0.7355,
+0.2391
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Monsech",
+"Turbon",
+"San Gervás"
+],
+"ang": [
+"38 7 54.105",
+"40 10 31.670",
+"101 41 38.585"
+],
+"raw": 4.36,
+"obs": 4.36,
+"se": 2.295,
+"area": 451381630.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 508-509 (Monsech)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p508_509.webp",
+"box": [
+[
+0.176,
+0.4999,
+0.9014,
+0.5197
+],
+[
+0.176,
+0.5359,
+0.9014,
+0.5557
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Turbon 58 56 10.692, San Gervás 97 4 4.797",
+"Monsech 146 43 4.041, San Gervás 106 32 32.371",
+"Monsech 0 0 0.000, Turbon 101 41 38.585"
+],
+"more": [
+[
+"Turbon, p. 96",
+"spain_lerida_meridian_1881/v3p96.webp",
+[
+[
+0.2123,
+0.4159,
+0.8818,
+0.4337
+],
+[
+0.2123,
+0.4321,
+0.8818,
+0.4499
+]
+],
+"Marked: the measured directions from Turbon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 96."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.1723,
+0.7355,
+0.1902
+],
+[
+0.195,
+0.2049,
+0.7355,
+0.2228
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Almenara L",
+"Pinos",
+"Prades"
+],
+"ang": [
+"109 31 7.267",
+"39 6 32.160",
+"31 22 27.429"
+],
+"raw": 6.856,
+"obs": 6.856,
+"se": 4.509,
+"area": 887015149.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 512 (Almenara L)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_lerida_meridian_1881/v2p512.webp",
+"box": [
+[
+0.1489,
+0.4875,
+0.8622,
+0.5074
+],
+[
+0.1489,
+0.5056,
+0.8622,
+0.5254
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Pinos 114 46 52.008, Prades 224 17 59.275",
+"Almenara L 291 49 44.655, Prades 252 43 12.495",
+"Almenara L 91 48 19.421, Pinos 123 10 46.850"
+],
+"more": [
+[
+"Pinos, pp. 528-529",
+"spain_lerida_meridian_1881/v2p528_529.webp",
+[
+[
+0.1752,
+0.594,
+0.8834,
+0.6139
+],
+[
+0.1752,
+0.6121,
+0.8834,
+0.632
+]
+],
+"Marked: the measured directions from Pinos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 528-529."
+],
+[
+"Prades, p. 107",
+"spain_lerida_meridian_1881/v3p107.webp",
+[
+[
+0.1183,
+0.197,
+0.7989,
+0.2149
+],
+[
+0.1183,
+0.2132,
+0.7989,
+0.2311
+]
+],
+"Marked: the measured directions from Prades to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Maupas",
+"Crabere",
+"Bizberri"
+],
+"ang": [
+"57 54 16.217",
+"52 48 27.812",
+"69 17 16.558"
+],
+"raw": 0.587,
+"obs": 0.587,
+"se": 1.552,
+"area": 305360106.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89 (Maupas)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p89.webp",
+"box": [
+[
+0.118,
+0.4733,
+0.8584,
+0.4917
+],
+[
+0.118,
+0.49,
+0.8584,
+0.5083
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Crabere 0 0 0.000, Bizberri 57 54 16.217",
+"Maupas 52 48 27.812, Bizberri 0 0 0.000",
+"Maupas 124 10 57.018, Crabere 193 28 13.576"
+],
+"more": [
+[
+"Crabere, p. 91",
+"spain_lerida_meridian_1881/v3p91.webp",
+[
+[
+0.1164,
+0.124,
+0.7741,
+0.1429
+],
+[
+0.1164,
+0.1412,
+0.7741,
+0.1601
+]
+],
+"Marked: the measured directions from Crabere to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 91."
+],
+[
+"Bizberri, p. 93",
+"spain_lerida_meridian_1881/v3p93.webp",
+[
+[
+0.1138,
+0.5865,
+0.8958,
+0.6045
+],
+[
+0.1138,
+0.6029,
+0.8958,
+0.6208
+]
+],
+"Marked: the measured directions from Bizberri to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 93."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Maupas",
+"Bizberri",
+"Turbon"
+],
+"ang": [
+"66 31 39.314",
+"67 24 3.929",
+"46 4 20.170"
+],
+"raw": 3.413,
+"obs": 3.413,
+"se": 1.834,
+"area": 360862162.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89 (Maupas)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p89.webp",
+"box": [
+[
+0.118,
+0.49,
+0.8584,
+0.5083
+],
+[
+0.118,
+0.5067,
+0.8584,
+0.525
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bizberri 57 54 16.217, Turbon 124 25 55.531",
+"Maupas 124 10 57.018, Turbon 56 46 53.089",
+"Maupas 0 0 0.000, Bizberri 46 4 20.170"
+],
+"more": [
+[
+"Bizberri, p. 93",
+"spain_lerida_meridian_1881/v3p93.webp",
+[
+[
+0.1138,
+0.5702,
+0.8958,
+0.5882
+],
+[
+0.1138,
+0.5865,
+0.8958,
+0.6045
+]
+],
+"Marked: the measured directions from Bizberri to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 93."
+],
+[
+"Turbon, p. 96",
+"spain_lerida_meridian_1881/v3p96.webp",
+[
+[
+0.2123,
+0.3834,
+0.8818,
+0.4013
+],
+[
+0.2123,
+0.3996,
+0.8818,
+0.4175
+]
+],
+"Marked: the measured directions from Turbon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 96."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Bizberri",
+"Turbon",
+"San Gervás"
+],
+"ang": [
+"56 46 53.089",
+"60 28 12.201",
+"62 44 56.594"
+],
+"raw": 1.884,
+"obs": 1.884,
+"se": 2.072,
+"area": 407652744.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 93 (Bizberri)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p93.webp",
+"box": [
+[
+0.1138,
+0.5375,
+0.8958,
+0.5555
+],
+[
+0.1138,
+0.5702,
+0.8958,
+0.5882
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Turbon 56 46 53.089, San Gervás 0 0 0.000",
+"Bizberri 46 4 20.170, San Gervás 106 32 32.371",
+"Bizberri 164 26 35.179, Turbon 101 41 38.585"
+],
+"more": [
+[
+"Turbon, p. 96",
+"spain_lerida_meridian_1881/v3p96.webp",
+[
+[
+0.2123,
+0.3996,
+0.8818,
+0.4175
+],
+[
+0.2123,
+0.4159,
+0.8818,
+0.4337
+]
+],
+"Marked: the measured directions from Turbon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 96."
+],
+[
+"San Gervás, p. 99",
+"spain_lerida_meridian_1881/v3p99.webp",
+[
+[
+0.195,
+0.2049,
+0.7355,
+0.2228
+],
+[
+0.195,
+0.2212,
+0.7355,
+0.2391
+]
+],
+"Marked: the measured directions from San Gervás to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 99."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Pinjat",
+"Prades",
+"Llaveria"
+],
+"ang": [
+"44 11 10.107",
+"69 52 26.882",
+"65 56 27.067"
+],
+"raw": 4.056,
+"obs": 4.056,
+"se": 2.544,
+"area": 500523753.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 103 (Pinjat)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p103.webp",
+"box": [
+[
+0.1519,
+0.3987,
+0.8272,
+0.417
+],
+[
+0.1519,
+0.4153,
+0.8272,
+0.4335
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Prades 0 0 0.000, Llaveria 44 11 10.107",
+"Pinjat 0 0 0.000, Llaveria 290 7 33.118",
+"Pinjat 277 16 25.070, Prades 343 12 52.137"
+],
+"more": [
+[
+"Prades, p. 107",
+"spain_lerida_meridian_1881/v3p107.webp",
+[
+[
+0.1183,
+0.1644,
+0.7989,
+0.1823
+],
+[
+0.1183,
+0.2458,
+0.7989,
+0.2636
+]
+],
+"Marked: the measured directions from Prades to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+],
+[
+"Llaveria, pp. 116-117",
+"spain_lerida_meridian_1881/v3p116_117.webp",
+[
+[
+0.1761,
+0.5416,
+0.8553,
+0.5595
+],
+[
+0.1761,
+0.5579,
+0.8553,
+0.5758
+]
+],
+"Marked: the measured directions from Llaveria to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 116-117."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Pinjat",
+"Llaveria",
+"Espina"
+],
+"ang": [
+"59 18 48.559",
+"77 38 42.110",
+"43 2 34.580"
+],
+"raw": 5.249,
+"obs": 5.249,
+"se": 4.62,
+"area": 908919526.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 103 (Pinjat)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p103.webp",
+"box": [
+[
+0.1519,
+0.4153,
+0.8272,
+0.4335
+],
+[
+0.1519,
+0.4319,
+0.8272,
+0.4501
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Llaveria 44 11 10.107, Espina 103 29 58.666",
+"Pinjat 277 16 25.070, Espina 199 37 42.960",
+"Pinjat 223 27 40.324, Llaveria 266 30 14.904"
+],
+"more": [
+[
+"Llaveria, pp. 116-117",
+"spain_lerida_meridian_1881/v3p116_117.webp",
+[
+[
+0.1761,
+0.5253,
+0.8553,
+0.5432
+],
+[
+0.1761,
+0.5416,
+0.8553,
+0.5595
+]
+],
+"Marked: the measured directions from Llaveria to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 116-117."
+],
+[
+"Espina, p. 121",
+"spain_lerida_meridian_1881/v3p121.webp",
+[
+[
+0.1297,
+0.1946,
+0.8023,
+0.2126
+],
+[
+0.1297,
+0.211,
+0.8023,
+0.229
+]
+],
+"Marked: the measured directions from Espina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 121."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Llaveria",
+"Espina",
+"Fangal"
+],
+"ang": [
+"51 38 36.228",
+"48 30 58.615",
+"79 50 26.364"
+],
+"raw": 1.207,
+"obs": 1.207,
+"se": 3.555,
+"area": 699317824.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_lerida_meridian_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4927,
+0.8553,
+0.5106
+],
+[
+0.1761,
+0.5253,
+0.8553,
+0.5432
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espina 199 37 42.960, Fangal 147 59 6.732",
+"Llaveria 266 30 14.904, Fangal 315 1 13.519",
+"Llaveria 136 17 46.034, Espina 56 27 19.670"
+],
+"more": [
+[
+"Espina, p. 121",
+"spain_lerida_meridian_1881/v3p121.webp",
+[
+[
+0.1297,
+0.211,
+0.8023,
+0.229
+],
+[
+0.1297,
+0.2274,
+0.8023,
+0.2454
+]
+],
+"Marked: the measured directions from Espina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 121."
+],
+[
+"Fangal, p. 125",
+"spain_lerida_meridian_1881/v3p125.webp",
+[
+[
+0.1162,
+0.1773,
+0.7924,
+0.1952
+],
+[
+0.1162,
+0.1936,
+0.7924,
+0.2115
+]
+],
+"Marked: the measured directions from Fangal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 125."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Buñero",
+"lat": 42.06194,
+"lon": 0.32389
+},
+{
+"name": "Lerida",
+"lat": 41.6175,
+"lon": 0.63639
+},
+{
+"name": "Monsech",
+"lat": 42.03972,
+"lon": 0.77611
+},
+{
+"name": "Almenara L",
+"lat": 41.75333,
+"lon": 1.07667
+},
+{
+"name": "Coscollet",
+"lat": 42.11417,
+"lon": 1.27722
+},
+{
+"name": "Pinos",
+"lat": 41.83361,
+"lon": 1.53861
+},
+{
+"name": "Maupas",
+"lat": 42.70139,
+"lon": 0.55528
+},
+{
+"name": "Crabere",
+"lat": 42.82583,
+"lon": 0.86806
+},
+{
+"name": "Bizberri",
+"lat": 42.59139,
+"lon": 0.81806
+},
+{
+"name": "Turbon",
+"lat": 42.41694,
+"lon": 0.515
+},
+{
+"name": "San Gervás",
+"lat": 42.31417,
+"lon": 0.84778
+},
+{
+"name": "Pinjat",
+"lat": 41.35139,
+"lon": 0.56861
+},
+{
+"name": "Prades",
+"lat": 41.32583,
+"lon": 1.01389
+},
+{
+"name": "Llaveria",
+"lat": 41.09222,
+"lon": 0.8725
+},
+{
+"name": "Espina",
+"lat": 40.87917,
+"lon": 0.37056
+},
+{
+"name": "Fangal",
+"lat": 40.76472,
+"lon": 0.80222
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Buñero",
+"Monsech",
+"San Gervás"
+],
+"angles_printed": [
+"Monsech 71 51 31.118, San Gervás 35 10 39.031",
+"Buñero 0 0 0.000, San Gervás 97 4 4.797",
+"Buñero 46 15 3.260, Monsech 0 0 0.000"
+],
+"sum_minus_180_printed": 0.144,
+"corrections_printed": null,
+"sides_m": {
+"Buñero-Monsech": 37514,
+"Monsech-San Gervás": 31051,
+"Buñero-San Gervás": 51547
+},
+"page": "Buñero pp. 494-495; Monsech pp. 508-509; San Gervás p. 99"
+},
+{
+"no": "2",
+"vertices": [
+"Buñero",
+"Turbon",
+"San Gervás"
+],
+"angles_printed": [
+"Turbon 0 0 0.000, San Gervás 35 10 39.031",
+"Buñero 195 55 26.716, San Gervás 106 32 32.371",
+"Buñero 46 15 3.260, Turbon 101 41 38.585"
+],
+"sum_minus_180_printed": 8.701,
+"corrections_printed": null,
+"sides_m": {
+"Buñero-Turbon": 42466,
+"Turbon-San Gervás": 29691,
+"Buñero-San Gervás": 51547
+},
+"page": "Buñero pp. 494-495; Turbon p. 96; San Gervás p. 99"
+},
+{
+"no": "3",
+"vertices": [
+"Lerida",
+"Almenara L",
+"Prades"
+],
+"angles_printed": [
+"Almenara L 291 50 23.995, Prades 0 0 0.000",
+"Lerida 285 44 4.370, Prades 224 17 59.275",
+"Lerida 41 23 55.361, Almenara L 91 48 19.421"
+],
+"sum_minus_180_printed": 5.16,
+"corrections_printed": null,
+"sides_m": {
+"Lerida-Almenara L": 39635,
+"Almenara L-Prades": 47763,
+"Lerida-Prades": 45202
+},
+"page": "Lerida pp. 500-501; Almenara L p. 512; Prades p. 107"
+},
+{
+"no": "4",
+"vertices": [
+"Lerida",
+"Pinjat",
+"Prades"
+],
+"angles_printed": [
+"Pinjat 55 13 28.261, Prades 0 0 0.000",
+"Lerida 276 37 21.089, Prades 0 0 0.000",
+"Lerida 41 23 55.361, Pinjat 0 0 0.000"
+],
+"sum_minus_180_printed": 2.533,
+"corrections_printed": null,
+"sides_m": {
+"Lerida-Pinjat": 30089,
+"Pinjat-Prades": 37375,
+"Lerida-Prades": 45202
+},
+"page": "Lerida pp. 500-501; Pinjat p. 103; Prades p. 107"
+},
+{
+"no": "5",
+"vertices": [
+"Monsech",
+"Coscollet",
+"San Gervás"
+],
+"angles_printed": [
+"Coscollet 164 39 54.783, San Gervás 97 4 4.797",
+"Monsech 171 15 36.313, San Gervás 214 33 58.479",
+"Monsech 0 0 0.000, Coscollet 290 54 9.203"
+],
+"sum_minus_180_printed": 2.949,
+"corrections_printed": null,
+"sides_m": {
+"Monsech-Coscollet": 42279,
+"Coscollet-San Gervás": 41839,
+"Monsech-San Gervás": 31051
+},
+"page": "Monsech pp. 508-509; Coscollet pp. 518-519; San Gervás p. 99"
+},
+{
+"no": "6",
+"vertices": [
+"Monsech",
+"Bizberri",
+"San Gervás"
+],
+"angles_printed": [
+"Bizberri 89 13 26.211, San Gervás 97 4 4.797",
+"Monsech 7 47 46.446, San Gervás 0 0 0.000",
+"Monsech 0 0 0.000, Bizberri 164 26 35.179"
+],
+"sum_minus_180_printed": 0.211,
+"corrections_printed": null,
+"sides_m": {
+"Monsech-Bizberri": 61370,
+"Bizberri-San Gervás": 30888,
+"Monsech-San Gervás": 31051
+},
+"page": "Monsech pp. 508-509; Bizberri p. 93; San Gervás p. 99"
+},
+{
+"no": "7",
+"vertices": [
+"Monsech",
+"Turbon",
+"San Gervás"
+],
+"angles_printed": [
+"Turbon 58 56 10.692, San Gervás 97 4 4.797",
+"Monsech 146 43 4.041, San Gervás 106 32 32.371",
+"Monsech 0 0 0.000, Turbon 101 41 38.585"
+],
+"sum_minus_180_printed": 4.36,
+"corrections_printed": null,
+"sides_m": {
+"Monsech-Turbon": 47115,
+"Turbon-San Gervás": 29691,
+"Monsech-San Gervás": 31051
+},
+"page": "Monsech pp. 508-509; Turbon p. 96; San Gervás p. 99"
+},
+{
+"no": "8",
+"vertices": [
+"Almenara L",
+"Pinos",
+"Prades"
+],
+"angles_printed": [
+"Pinos 114 46 52.008, Prades 224 17 59.275",
+"Almenara L 291 49 44.655, Prades 252 43 12.495",
+"Almenara L 91 48 19.421, Pinos 123 10 46.850"
+],
+"sum_minus_180_printed": 6.856,
+"corrections_printed": null,
+"sides_m": {
+"Almenara L-Pinos": 39413,
+"Pinos-Prades": 71373,
+"Almenara L-Prades": 47763
+},
+"page": "Almenara L p. 512; Pinos pp. 528-529; Prades p. 107"
+},
+{
+"no": "9",
+"vertices": [
+"Maupas",
+"Crabere",
+"Bizberri"
+],
+"angles_printed": [
+"Crabere 0 0 0.000, Bizberri 57 54 16.217",
+"Maupas 52 48 27.812, Bizberri 0 0 0.000",
+"Maupas 124 10 57.018, Crabere 193 28 13.576"
+],
+"sum_minus_180_printed": 0.587,
+"corrections_printed": null,
+"sides_m": {
+"Maupas-Crabere": 29092,
+"Crabere-Bizberri": 26361,
+"Maupas-Bizberri": 24770
+},
+"page": "Maupas p. 89; Crabere p. 91; Bizberri p. 93"
+},
+{
+"no": "10",
+"vertices": [
+"Maupas",
+"Bizberri",
+"Turbon"
+],
+"angles_printed": [
+"Bizberri 57 54 16.217, Turbon 124 25 55.531",
+"Maupas 124 10 57.018, Turbon 56 46 53.089",
+"Maupas 0 0 0.000, Bizberri 46 4 20.170"
+],
+"sum_minus_180_printed": 3.413,
+"corrections_printed": null,
+"sides_m": {
+"Maupas-Bizberri": 24770,
+"Bizberri-Turbon": 31555,
+"Maupas-Turbon": 31766
+},
+"page": "Maupas p. 89; Bizberri p. 93; Turbon p. 96"
+},
+{
+"no": "11",
+"vertices": [
+"Bizberri",
+"Turbon",
+"San Gervás"
+],
+"angles_printed": [
+"Turbon 56 46 53.089, San Gervás 0 0 0.000",
+"Bizberri 46 4 20.170, San Gervás 106 32 32.371",
+"Bizberri 164 26 35.179, Turbon 101 41 38.585"
+],
+"sum_minus_180_printed": 1.884,
+"corrections_printed": null,
+"sides_m": {
+"Bizberri-Turbon": 31555,
+"Turbon-San Gervás": 29691,
+"Bizberri-San Gervás": 30888
+},
+"page": "Bizberri p. 93; Turbon p. 96; San Gervás p. 99"
+},
+{
+"no": "12",
+"vertices": [
+"Pinjat",
+"Prades",
+"Llaveria"
+],
+"angles_printed": [
+"Prades 0 0 0.000, Llaveria 44 11 10.107",
+"Pinjat 0 0 0.000, Llaveria 290 7 33.118",
+"Pinjat 277 16 25.070, Prades 343 12 52.137"
+],
+"sum_minus_180_printed": 4.056,
+"corrections_printed": null,
+"sides_m": {
+"Pinjat-Prades": 37375,
+"Prades-Llaveria": 28523,
+"Pinjat-Llaveria": 38437
+},
+"page": "Pinjat p. 103; Prades p. 107; Llaveria pp. 116-117"
+},
+{
+"no": "13",
+"vertices": [
+"Pinjat",
+"Llaveria",
+"Espina"
+],
+"angles_printed": [
+"Llaveria 44 11 10.107, Espina 103 29 58.666",
+"Pinjat 277 16 25.070, Espina 199 37 42.960",
+"Pinjat 223 27 40.324, Llaveria 266 30 14.904"
+],
+"sum_minus_180_printed": 5.249,
+"corrections_printed": null,
+"sides_m": {
+"Pinjat-Llaveria": 38437,
+"Llaveria-Espina": 48410,
+"Pinjat-Espina": 55012
+},
+"page": "Pinjat p. 103; Llaveria pp. 116-117; Espina p. 121"
+},
+{
+"no": "14",
+"vertices": [
+"Llaveria",
+"Espina",
+"Fangal"
+],
+"angles_printed": [
+"Espina 199 37 42.960, Fangal 147 59 6.732",
+"Llaveria 266 30 14.904, Fangal 315 1 13.519",
+"Llaveria 136 17 46.034, Espina 56 27 19.670"
+],
+"sum_minus_180_printed": 1.207,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Espina": 48410,
+"Espina-Fangal": 38565,
+"Llaveria-Fangal": 36844
+},
+"page": "Llaveria pp. 116-117; Espina p. 121; Fangal p. 125"
+}
+]
+},
+"bases": []
+}

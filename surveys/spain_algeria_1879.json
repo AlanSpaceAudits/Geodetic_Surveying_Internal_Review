@@ -1,0 +1,253 @@
+{
+"id": "spain_algeria_1879",
+"title": "Spain-Algeria junction across the Mediterranean",
+"years": "1879 (published 1886)",
+"region": "Mulhacén and Tetica in Spain to M’Sabiha and Filhaoussen in Algeria, near 35 to 37 N",
+"summary": "Spanish and French officers joined the triangulations of Spain and Algeria across the sea in September and October 1879 with electric light signals seen at night. The four triangles have sides of 83 to 270 km. The most probable directions, reduced to the station centres, are printed on p. 88 with the spherical excess and the closing error of each triangle.",
+"angle_status": "Each angle is the difference of two printed directions, before the adjustment of the quadrilateral.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size (pp. 86, 88).",
+"refs": [
+"Ibáñez, C., & Perrier, F. (1886). Jonction géodésique et astronomique de l’Algérie avec l’Espagne. Imprimerie nationale."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Filhaoussen",
+"Tetica",
+"Mulhacén"
+],
+"ang": [
+"17 52 27.013",
+"89 39 16.210",
+"72 29 11.203"
+],
+"raw": 54.426,
+"obs": 54.426,
+"se": 54.165,
+"area": 10658930981.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Ibáñez, C., & Perrier, F. (1886). Jonction géodésique et astronomique de l’Algérie avec l’Espagne. Imprimerie nationale.",
+"img": "spain_algeria_1879/p88.webp",
+"box": [
+0.3914,
+0.5682,
+0.7514,
+0.5818
+],
+"src": "D",
+"how": "Angle = printed direction − printed direction. The page also prints the excess and the closing error.",
+"pc": -0.261,
+"note": ""
+},
+{
+"id": "2",
+"v": [
+"M'Sabiha",
+"Mulhacén",
+"Filhaoussen"
+],
+"ang": [
+"78 48 45.563",
+"22 28 45.269",
+"78 43 39.198"
+],
+"raw": 70.03,
+"obs": 70.03,
+"se": 70.744,
+"area": 13919765654.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Ibáñez, C., & Perrier, F. (1886). Jonction géodésique et astronomique de l’Algérie avec l’Espagne. Imprimerie nationale.",
+"img": "spain_algeria_1879/p88.webp",
+"box": [
+0.3914,
+0.5818,
+0.7514,
+0.5955
+],
+"src": "D",
+"how": "Angle = printed direction − printed direction. The page also prints the excess and the closing error.",
+"pc": 0.714,
+"note": "M’Sabiha: direction of Mulhacén printed 16 19 52.519. The printed closing errors of two triangles need 52.219."
+},
+{
+"id": "3",
+"v": [
+"M'Sabiha",
+"Tetica",
+"Mulhacén"
+],
+"ang": [
+"16 19 52.219",
+"113 40 27.271",
+"50 00 25.934"
+],
+"raw": 45.424,
+"obs": 45.424,
+"se": 43.498,
+"area": 8560031439.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Ibáñez, C., & Perrier, F. (1886). Jonction géodésique et astronomique de l’Algérie avec l’Espagne. Imprimerie nationale.",
+"img": "spain_algeria_1879/p88.webp",
+"box": [
+0.3914,
+0.596,
+0.7514,
+0.6097
+],
+"src": "D",
+"how": "Angle = printed direction − printed direction. The page also prints the excess and the closing error.",
+"pc": -1.926,
+"note": "M’Sabiha: direction of Mulhacén printed 16 19 52.519. The printed closing errors of two triangles need 52.219."
+},
+{
+"id": "4",
+"v": [
+"Filhaoussen",
+"M'Sabiha",
+"Tetica"
+],
+"ang": [
+"60 51 12.185",
+"95 08 37.782",
+"24 01 11.061"
+],
+"raw": 61.028,
+"obs": 61.028,
+"se": 60.076,
+"area": 11820866112.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Ibáñez, C., & Perrier, F. (1886). Jonction géodésique et astronomique de l’Algérie avec l’Espagne. Imprimerie nationale.",
+"img": "spain_algeria_1879/p88.webp",
+"box": [
+0.3914,
+0.6097,
+0.7514,
+0.6233
+],
+"src": "D",
+"how": "Angle = printed direction − printed direction. The page also prints the excess and the closing error.",
+"pc": -0.952,
+"note": ""
+}
+],
+"data": {
+"stations": [
+{
+"name": "Mulhacén",
+"lat": 37.05488611111111,
+"lon": -3.312190277777777
+},
+{
+"name": "Tetica",
+"lat": 37.254086111111114,
+"lon": -2.4136430555555553
+},
+{
+"name": "M'Sabiha",
+"lat": 35.660291666666666,
+"lon": -0.8490958333333327
+},
+{
+"name": "Filhaoussen",
+"lat": 35.00962222222222,
+"lon": -1.6904624999999998
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Filhaoussen",
+"Tetica",
+"Mulhacén"
+],
+"angles_printed": [
+"17 52 27.013",
+"89 39 16.210",
+"72 29 11.203"
+],
+"spherical_excess_printed": "54.165",
+"sides_m": {
+"Filhaoussen-Tetica": 257385.5,
+"Filhaoussen-Mulhacén": 269895.0,
+"Tetica-Mulhacén": 82813.8
+},
+"page": "p. 88"
+},
+{
+"no": "2",
+"vertices": [
+"M'Sabiha",
+"Mulhacén",
+"Filhaoussen"
+],
+"angles_printed": [
+"78 48 45.563",
+"22 28 45.269",
+"78 43 39.198"
+],
+"spherical_excess_printed": "70.744",
+"sides_m": {
+"M'Sabiha-Mulhacén": 269808.3,
+"M'Sabiha-Filhaoussen": 105165.4,
+"Mulhacén-Filhaoussen": 269895.0
+},
+"page": "p. 88"
+},
+{
+"no": "3",
+"vertices": [
+"M'Sabiha",
+"Tetica",
+"Mulhacén"
+],
+"angles_printed": [
+"16 19 52.219",
+"113 40 27.271",
+"50 00 25.934"
+],
+"spherical_excess_printed": "43.498",
+"sides_m": {
+"M'Sabiha-Tetica": 225683.9,
+"M'Sabiha-Mulhacén": 269808.3,
+"Tetica-Mulhacén": 82813.8
+},
+"page": "p. 88"
+},
+{
+"no": "4",
+"vertices": [
+"Filhaoussen",
+"M'Sabiha",
+"Tetica"
+],
+"angles_printed": [
+"60 51 12.185",
+"95 08 37.782",
+"24 01 11.061"
+],
+"spherical_excess_printed": "60.076",
+"sides_m": {
+"Filhaoussen-M'Sabiha": 105165.4,
+"Filhaoussen-Tetica": 257385.5,
+"M'Sabiha-Tetica": 225683.9
+},
+"page": "p. 88"
+}
+]
+},
+"bases": []
+}

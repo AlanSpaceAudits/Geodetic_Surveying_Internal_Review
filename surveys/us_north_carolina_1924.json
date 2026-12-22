@@ -1,0 +1,2573 @@
+{
+"id": "us_north_carolina_1924",
+"title": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"years": "1918",
+"region": "North Carolina, from Moore and Buffalo near the Virginia line southeast to Sanford",
+"summary": "The arc starts at the line Moore-Buffalo of the eastern oblique arc and ends at the precise traverse at Sanford. Each triangle in the table on pp. 150-151 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle. The directions were reduced to center (p. 145).",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Bull",
+"Moore",
+"Buffalo"
+],
+"ang": [
+"107 54 49.58",
+"30 28 24.86",
+"41 36 48.58"
+],
+"raw": null,
+"obs": null,
+"se": 2.03,
+"area": 398677780.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.2517,
+0.8756,
+0.2825
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Buffalo was not observed: the table prints no correction and no closure.",
+"printed": [
+"107 54 49.61",
+"30 28 23.84",
+"41 36 48.58"
+]
+},
+{
+"id": "2",
+"v": [
+"Stuart",
+"Moore",
+"Buffalo"
+],
+"ang": [
+"109 39 05.40",
+"31 09 18.94",
+"39 11 40.03"
+],
+"raw": null,
+"obs": null,
+"se": 1.99,
+"area": 391032421.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.2882,
+0.8756,
+0.3209
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": null,
+"note": "The angle at Buffalo was not observed: the table prints no correction and no closure.",
+"printed": [
+"109 39 04.89",
+"31 09 17.07",
+"39 11 40.03"
+]
+},
+{
+"id": "3",
+"v": [
+"Stuart",
+"Moore",
+"Bull"
+],
+"ang": [
+"162 49 16.74",
+"0 40 54.08",
+"16 29 49.18"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.03,
+"area": 6273964.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.3266,
+0.8756,
+0.3593
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.03,
+"note": "",
+"printed": [
+"162 49 17.04",
+"0 40 53.23",
+"16 29 49.76"
+]
+},
+{
+"id": "4",
+"v": [
+"Stuart",
+"Buffalo",
+"Bull"
+],
+"ang": [
+"53 10 11.34",
+"2 25 09.49",
+"124 24 38.76"
+],
+"raw": -0.41,
+"obs": -0.41,
+"se": 0.07,
+"area": 13919323.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.3654,
+0.8756,
+0.3981
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.48,
+"note": "",
+"printed": [
+"53 10 12.15",
+"2 25 08.55",
+"124 24 39.37"
+]
+},
+{
+"id": "5",
+"v": [
+"Cedder Mountain",
+"Moore",
+"Stuart"
+],
+"ang": [
+"54 03 56.58",
+"74 09 28.02",
+"51 46 39.28"
+],
+"raw": 3.88,
+"obs": 3.88,
+"se": 2.41,
+"area": 473425076.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.4034,
+0.8756,
+0.4361
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.47,
+"note": "",
+"printed": [
+"54 03 54.52",
+"74 09 27.91",
+"51 46 39.98"
+]
+},
+{
+"id": "6",
+"v": [
+"Cedder Mountain",
+"Moore",
+"Bull"
+],
+"ang": [
+"55 10 46.19",
+"74 50 22.10",
+"49 58 55.56"
+],
+"raw": 3.85,
+"obs": 3.85,
+"se": 2.51,
+"area": 494030487.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.4422,
+0.8756,
+0.4749
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.34,
+"note": "",
+"printed": [
+"55 10 46.29",
+"74 50 21.14",
+"49 58 55.08"
+]
+},
+{
+"id": "7",
+"v": [
+"Cedder Mountain",
+"Stuart",
+"Bull"
+],
+"ang": [
+"1 06 49.61",
+"145 24 03.98",
+"33 29 06.38"
+],
+"raw": -0.03,
+"obs": -0.03,
+"se": 0.07,
+"area": 14331446.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.4802,
+0.8756,
+0.5133
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.1,
+"note": "",
+"printed": [
+"1 06 51.77",
+"145 24 02.98",
+"33 29 05.32"
+]
+},
+{
+"id": "8",
+"v": [
+"Kernersville",
+"Moore",
+"Cedder Mountain"
+],
+"ang": [
+"51 26 46.14",
+"64 23 03.38",
+"64 10 12.33"
+],
+"raw": 1.85,
+"obs": 1.85,
+"se": 2.52,
+"area": 495565964.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.519,
+0.8756,
+0.5513
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.67,
+"note": "",
+"printed": [
+"51 26 45.56",
+"64 23 03.84",
+"64 10 13.12"
+]
+},
+{
+"id": "9",
+"v": [
+"Ogburn",
+"Kernersville",
+"Moore"
+],
+"ang": [
+"71 45 32.63",
+"77 34 47.48",
+"30 39 40.88"
+],
+"raw": 0.99,
+"obs": 0.99,
+"se": 1.69,
+"area": 331700274.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.5578,
+0.8756,
+0.5901
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.7,
+"note": "",
+"printed": [
+"71 45 33.20",
+"77 34 47.39",
+"30 39 41.10"
+]
+},
+{
+"id": "10",
+"v": [
+"Ogburn",
+"Kernersville",
+"Cedder Mountain"
+],
+"ang": [
+"129 23 55.42",
+"26 08 01.34",
+"24 28 02.23"
+],
+"raw": -1.01,
+"obs": -1.01,
+"se": 0.76,
+"area": 149873927.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.5962,
+0.8756,
+0.6289
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.77,
+"note": "",
+"printed": [
+"129 23 56.18",
+"26 08 01.83",
+"24 28 02.75"
+]
+},
+{
+"id": "11",
+"v": [
+"Ogburn",
+"Moore",
+"Cedder Mountain"
+],
+"ang": [
+"57 38 22.79",
+"33 43 22.50",
+"88 38 14.56"
+],
+"raw": -0.15,
+"obs": -0.15,
+"se": 1.59,
+"area": 313739618.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.6346,
+0.8756,
+0.6665
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.74,
+"note": "",
+"printed": [
+"57 38 22.98",
+"33 43 22.74",
+"88 38 15.87"
+]
+},
+{
+"id": "12",
+"v": [
+"Guilford",
+"Kernersville",
+"Ogburn"
+],
+"ang": [
+"64 08 38.54",
+"59 24 43.04",
+"56 26 41.72"
+],
+"raw": 3.3,
+"obs": 3.3,
+"se": 0.74,
+"area": 145386202.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.673,
+0.8756,
+0.7049
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.56,
+"note": "",
+"printed": [
+"64 08 37.60",
+"59 24 41.72",
+"56 26 41.42"
+]
+},
+{
+"id": "13",
+"v": [
+"High Point",
+"Kernersville",
+"Guilford"
+],
+"ang": [
+"56 35 40.75",
+"55 59 09.25",
+"67 25 09.88"
+],
+"raw": -0.12,
+"obs": -0.12,
+"se": 0.73,
+"area": 143391452.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.7114,
+0.8756,
+0.7433
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.85,
+"note": "",
+"printed": [
+"56 35 40.07",
+"55 59 09.86",
+"67 25 10.80"
+]
+},
+{
+"id": "14",
+"v": [
+"Greensboro",
+"High Point",
+"Guilford"
+],
+"ang": [
+"39 45 53.70",
+"18 19 57.25",
+"121 54 07.96"
+],
+"raw": -1.09,
+"obs": -1.09,
+"se": 0.33,
+"area": 64372352.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.7502,
+0.8756,
+0.7817
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.42,
+"note": "",
+"printed": [
+"39 45 54.02",
+"18 19 57.93",
+"121 54 08.38"
+]
+},
+{
+"id": "15",
+"v": [
+"Climax",
+"High Point",
+"Greensboro"
+],
+"ang": [
+"53 22 28.06",
+"44 48 16.80",
+"81 49 17.48"
+],
+"raw": 2.34,
+"obs": 2.34,
+"se": 1.2,
+"area": 236081606.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.7878,
+0.8756,
+0.8198
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.14,
+"note": "",
+"printed": [
+"53 22 28.05",
+"44 48 15.74",
+"81 49 17.41"
+]
+},
+{
+"id": "16",
+"v": [
+"Asheboro",
+"High Point",
+"Greensboro"
+],
+"ang": [
+"38 00 39.46",
+"93 16 46.61",
+"48 42 36.95"
+],
+"raw": 3.02,
+"obs": 3.02,
+"se": 1.68,
+"area": 330890255.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.827,
+0.8756,
+0.8586
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.34,
+"note": "",
+"printed": [
+"38 00 38.26",
+"93 16 45.75",
+"48 42 37.67"
+]
+},
+{
+"id": "17",
+"v": [
+"Asheboro",
+"High Point",
+"Climax"
+],
+"ang": [
+"66 26 49.46",
+"48 28 29.81",
+"65 04 42.18"
+],
+"raw": 1.45,
+"obs": 1.45,
+"se": 1.55,
+"area": 306034591.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.8654,
+0.8756,
+0.897
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.1,
+"note": "",
+"printed": [
+"66 26 49.10",
+"48 28 30.01",
+"65 04 42.44"
+]
+},
+{
+"id": "18",
+"v": [
+"Asheboro",
+"Greensboro",
+"Climax"
+],
+"ang": [
+"28 26 10.00",
+"33 06 40.53",
+"118 27 10.24"
+],
+"raw": 0.77,
+"obs": 0.77,
+"se": 1.07,
+"area": 211225942.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 150",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p150.webp",
+"box": [
+0.1042,
+0.9038,
+0.8756,
+0.9354
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.3,
+"note": "",
+"printed": [
+"28 26 10.84",
+"33 06 39.74",
+"118 27 10.49"
+]
+},
+{
+"id": "19",
+"v": [
+"Liberty",
+"Asheboro",
+"Climax"
+],
+"ang": [
+"76 56 02.81",
+"32 27 06.06",
+"70 36 52.99"
+],
+"raw": 1.86,
+"obs": 1.86,
+"se": 0.73,
+"area": 143207859.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.1802,
+0.8616,
+0.2114
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.13,
+"note": "",
+"printed": [
+"76 56 02.70",
+"32 27 05.53",
+"70 36 52.50"
+]
+},
+{
+"id": "20",
+"v": [
+"Ramsure",
+"Asheboro",
+"Liberty"
+],
+"ang": [
+"81 27 40.90",
+"49 40 43.67",
+"48 51 41.09"
+],
+"raw": 5.66,
+"obs": 5.66,
+"se": 0.76,
+"area": 150063004.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.2191,
+0.8616,
+0.2504
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -4.9,
+"note": "",
+"printed": [
+"81 27 38.57",
+"49 40 42.25",
+"48 51 39.94"
+]
+},
+{
+"id": "21",
+"v": [
+"Siler",
+"Ramsure",
+"Asheboro"
+],
+"ang": [
+"20 12 30.34",
+"138 15 20.08",
+"21 32 11.89"
+],
+"raw": 2.31,
+"obs": 2.31,
+"se": 0.54,
+"area": 106055785.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.2585,
+0.8616,
+0.2897
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.77,
+"note": "",
+"printed": [
+"20 12 31.35",
+"138 15 18.54",
+"21 32 10.65"
+]
+},
+{
+"id": "22",
+"v": [
+"Siler",
+"Ramsure",
+"Liberty"
+],
+"ang": [
+"59 02 04.78",
+"56 47 39.18",
+"64 10 13.87"
+],
+"raw": -2.17,
+"obs": -2.17,
+"se": 0.69,
+"area": 134924085.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.2975,
+0.8616,
+0.3287
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.86,
+"note": "",
+"printed": [
+"59 02 05.66",
+"56 47 39.97",
+"64 10 15.06"
+]
+},
+{
+"id": "23",
+"v": [
+"Siler",
+"Asheboro",
+"Liberty"
+],
+"ang": [
+"38 49 34.44",
+"28 08 31.78",
+"113 01 54.96"
+],
+"raw": 1.18,
+"obs": 1.18,
+"se": 0.91,
+"area": 178931305.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.3368,
+0.8616,
+0.3681
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.27,
+"note": "",
+"printed": [
+"38 49 34.31",
+"28 08 31.60",
+"113 01 55.00"
+]
+},
+{
+"id": "24",
+"v": [
+"Paul Beck",
+"Ramsure",
+"Siler"
+],
+"ang": [
+"64 58 03.61",
+"46 59 01.34",
+"68 02 58.32"
+],
+"raw": 3.27,
+"obs": 3.27,
+"se": 0.64,
+"area": 126691237.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.3754,
+0.8616,
+0.4066
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.63,
+"note": "",
+"printed": [
+"64 58 02.81",
+"46 59 01.06",
+"68 02 56.77"
+]
+},
+{
+"id": "25",
+"v": [
+"Ore Hill",
+"Paul Beck",
+"Ramsure"
+],
+"ang": [
+"55 57 12.44",
+"90 33 32.29",
+"33 29 15.32"
+],
+"raw": 0.05,
+"obs": 0.05,
+"se": 0.6,
+"area": 118107740.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.4144,
+0.8616,
+0.446
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.55,
+"note": "",
+"printed": [
+"55 57 13.88",
+"90 33 31.21",
+"33 29 15.51"
+]
+},
+{
+"id": "26",
+"v": [
+"Ore Hill",
+"Paul Beck",
+"Siler"
+],
+"ang": [
+"97 32 25.64",
+"25 35 28.68",
+"56 52 05.78"
+],
+"raw": 0.1,
+"obs": 0.1,
+"se": 0.21,
+"area": 40218331.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.4537,
+0.8616,
+0.4846
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.11,
+"note": "",
+"printed": [
+"97 32 25.25",
+"25 35 28.40",
+"56 52 06.56"
+]
+},
+{
+"id": "27",
+"v": [
+"Ore Hill",
+"Ramsure",
+"Siler"
+],
+"ang": [
+"41 35 13.20",
+"13 29 46.02",
+"124 55 04.10"
+],
+"raw": 3.32,
+"obs": 3.32,
+"se": 0.25,
+"area": 48801828.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.4927,
+0.8616,
+0.5239
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -3.07,
+"note": "",
+"printed": [
+"41 35 11.37",
+"13 29 45.55",
+"124 55 03.33"
+]
+},
+{
+"id": "28",
+"v": [
+"Carthage",
+"Ramsure",
+"Paul Beck"
+],
+"ang": [
+"12 58 32.05",
+"19 00 48.69",
+"148 00 37.45"
+],
+"raw": -1.81,
+"obs": -1.81,
+"se": 0.69,
+"area": 136337994.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.532,
+0.8616,
+0.5629
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.5,
+"note": "",
+"printed": [
+"12 58 33.66",
+"19 00 49.06",
+"148 00 37.97"
+]
+},
+{
+"id": "29",
+"v": [
+"Carthage",
+"Ramsure",
+"Ore Hill"
+],
+"ang": [
+"30 30 41.54",
+"52 30 04.01",
+"96 59 12.43"
+],
+"raw": -2.02,
+"obs": -2.02,
+"se": 2.03,
+"area": 400673292.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.571,
+0.8616,
+0.6019
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 4.05,
+"note": "",
+"printed": [
+"30 30 42.78",
+"52 30 04.57",
+"96 59 14.68"
+]
+},
+{
+"id": "30",
+"v": [
+"Carthage",
+"Paul Beck",
+"Ore Hill"
+],
+"ang": [
+"17 32 09.49",
+"121 25 50.26",
+"41 01 59.99"
+],
+"raw": -0.26,
+"obs": -0.26,
+"se": 0.74,
+"area": 146227557.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.6092,
+0.8616,
+0.6404
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.0,
+"note": "",
+"printed": [
+"17 32 09.12",
+"121 25 50.82",
+"41 02 00.80"
+]
+},
+{
+"id": "31",
+"v": [
+"Jonesboro",
+"Carthage",
+"Paul Beck"
+],
+"ang": [
+"51 35 28.17",
+"83 12 24.75",
+"45 12 07.70"
+],
+"raw": 0.62,
+"obs": 0.62,
+"se": 1.71,
+"area": 335765878.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.6485,
+0.8616,
+0.6798
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.09,
+"note": "",
+"printed": [
+"51 35 28.95",
+"83 12 24.29",
+"45 12 08.47"
+]
+},
+{
+"id": "32",
+"v": [
+"Jonesboro",
+"Carthage",
+"Ore Hill"
+],
+"ang": [
+"72 38 45.65",
+"65 40 15.26",
+"41 41 01.98"
+],
+"raw": 2.89,
+"obs": 2.89,
+"se": 2.04,
+"area": 400460378.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.6875,
+0.8616,
+0.7207
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.85,
+"note": "",
+"printed": [
+"72 38 45.22",
+"65 40 15.17",
+"41 41 01.65"
+]
+},
+{
+"id": "33",
+"v": [
+"Jonesboro",
+"Paul Beck",
+"Ore Hill"
+],
+"ang": [
+"21 03 17.48",
+"76 13 42.56",
+"82 43 01.97"
+],
+"raw": 2.01,
+"obs": 2.01,
+"se": 1.07,
+"area": 210922057.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.7261,
+0.8616,
+0.7581
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.94,
+"note": "",
+"printed": [
+"21 03 16.27",
+"76 13 42.35",
+"82 43 02.45"
+]
+},
+{
+"id": "34",
+"v": [
+"Lemon",
+"Carthage",
+"Jonesboro"
+],
+"ang": [
+"130 38 51.40",
+"21 28 03.25",
+"27 53 06.86"
+],
+"raw": 1.51,
+"obs": 1.51,
+"se": 0.35,
+"area": 69078272.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.7654,
+0.8616,
+0.7971
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.16,
+"note": "",
+"printed": [
+"130 38 50.49",
+"21 28 02.30",
+"27 53 07.56"
+]
+},
+{
+"id": "35",
+"v": [
+"Foch",
+"Carthage",
+"Lemon"
+],
+"ang": [
+"33 55 46.52",
+"101 13 58.95",
+"44 50 14.52"
+],
+"raw": -0.01,
+"obs": -0.01,
+"se": 0.73,
+"area": 144165473.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.8052,
+0.8616,
+0.836
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.74,
+"note": "",
+"printed": [
+"33 55 46.00",
+"101 13 59.66",
+"44 50 15.07"
+]
+},
+{
+"id": "36",
+"v": [
+"Sanford",
+"Jonesboro",
+"Lemon"
+],
+"ang": [
+"132 04 08.67",
+"39 05 32.61",
+"8 50 19.52"
+],
+"raw": 0.8,
+"obs": 0.8,
+"se": 0.05,
+"area": 9298184.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.8438,
+0.8616,
+0.8777
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.75,
+"note": "",
+"printed": [
+"132 04 09.04",
+"39 05 32.45",
+"8 50 18.56"
+]
+},
+{
+"id": "37",
+"v": [
+"Allenby",
+"Jonesboro",
+"Sanford"
+],
+"ang": [
+"18 10 35.45",
+"100 01 56.42",
+"61 47 27.83"
+],
+"raw": -0.3,
+"obs": -0.3,
+"se": 0.04,
+"area": 8489991.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.8835,
+0.8616,
+0.9159
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"18 10 35.70",
+"100 01 56.94",
+"61 47 27.40"
+]
+},
+{
+"id": "38",
+"v": [
+"Swan",
+"Lemon",
+"Jonesboro"
+],
+"ang": [
+"84 13 43.53",
+"46 46 21.03",
+"48 59 57.12"
+],
+"raw": 1.68,
+"obs": 1.68,
+"se": 0.2,
+"area": 39374863.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 151",
+"apa": "Sutcliffe, W. D., & Avers, H. G. (1924). Precise triangulation, traverse, and leveling in North Carolina (Special Publication No. 101). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_north_carolina_1924/p151.webp",
+"box": [
+0.0584,
+0.9228,
+0.8616,
+0.9556
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.48,
+"note": "",
+"printed": [
+"84 13 42.80",
+"46 46 21.14",
+"48 59 56.26"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Bull",
+"lat": 36.693,
+"lon": -80.22493
+},
+{
+"name": "Stuart",
+"lat": 36.68108,
+"lon": -80.223
+},
+{
+"name": "Cedder Mountain",
+"lat": 36.427433,
+"lon": -79.940486
+},
+{
+"name": "Kernersville",
+"lat": 36.125414,
+"lon": -80.07524
+},
+{
+"name": "Ogburn",
+"lat": 36.244971,
+"lon": -79.922508
+},
+{
+"name": "Guilford",
+"lat": 36.083017,
+"lon": -79.885905
+},
+{
+"name": "High Point",
+"lat": 35.958342,
+"lon": -80.005918
+},
+{
+"name": "Greensboro",
+"lat": 36.074629,
+"lon": -79.790594
+},
+{
+"name": "Climax",
+"lat": 35.90793,
+"lon": -79.693452
+},
+{
+"name": "Asheboro",
+"lat": 35.737151,
+"lon": -79.846851
+},
+{
+"name": "Liberty",
+"lat": 35.811707,
+"lon": -79.612648
+},
+{
+"name": "Ramsure",
+"lat": 35.663113,
+"lon": -79.678446
+},
+{
+"name": "Siler",
+"lat": 35.701307,
+"lon": -79.48066
+},
+{
+"name": "Paul Beck",
+"lat": 35.569019,
+"lon": -79.505414
+},
+{
+"name": "Ore Hill",
+"lat": 35.662412,
+"lon": -79.42742
+},
+{
+"name": "Carthage",
+"lat": 35.344462,
+"lon": -79.381711
+},
+{
+"name": "Jonesboro",
+"lat": 35.459188,
+"lon": -79.148088
+},
+{
+"name": "Lemon",
+"lat": 35.367169,
+"lon": -79.216184
+},
+{
+"name": "Foch",
+"lat": 35.17084,
+"lon": -79.387911
+},
+{
+"name": "Swan",
+"lat": 35.38415,
+"lon": -79.118725
+},
+{
+"name": "Sanford",
+"lat": 35.451686,
+"lon": -79.173713
+},
+{
+"name": "Allenby",
+"lat": 35.521205,
+"lon": -79.160981
+},
+{
+"name": "Moore",
+"lat": 36.398191,
+"lon": -80.283117
+},
+{
+"name": "Buffalo",
+"lat": 36.796153,
+"lon": -80.477513
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Bull",
+"Moore",
+"Buffalo"
+],
+"angles_printed": [
+"107 54 49.58",
+"30 28 24.86",
+"41 36 48.58"
+],
+"corrections_printed": [
+"+0.03",
+"-1.02",
+"—"
+],
+"spherical_excess_printed": "2.03",
+"sides_m": {
+"Bull-Moore": 33126.2,
+"Bull-Buffalo": 25296.5,
+"Moore-Buffalo": 47463.1
+},
+"page": 150
+},
+{
+"no": "2",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Stuart",
+"Moore",
+"Buffalo"
+],
+"angles_printed": [
+"109 39 05.40",
+"31 09 18.94",
+"39 11 40.03"
+],
+"corrections_printed": [
+"-0.51",
+"-1.87",
+"—"
+],
+"spherical_excess_printed": "1.99",
+"sides_m": {
+"Stuart-Moore": 31849.4,
+"Stuart-Buffalo": 26073.6,
+"Moore-Buffalo": 47463.1
+},
+"page": 150
+},
+{
+"no": "3",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Stuart",
+"Moore",
+"Bull"
+],
+"angles_printed": [
+"162 49 16.74",
+"0 40 54.08",
+"16 29 49.18"
+],
+"corrections_printed": [
+"+0.30",
+"-0.85",
+"+0.58"
+],
+"spherical_excess_printed": "0.03",
+"sides_m": {
+"Stuart-Moore": 31849.4,
+"Stuart-Bull": 1333.9,
+"Moore-Bull": 33126.2
+},
+"page": 150
+},
+{
+"no": "4",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Stuart",
+"Buffalo",
+"Bull"
+],
+"angles_printed": [
+"53 10 11.34",
+"2 25 09.49",
+"124 24 38.76"
+],
+"corrections_printed": [
+"+0.81",
+"-0.94",
+"+0.61"
+],
+"spherical_excess_printed": "0.07",
+"sides_m": {
+"Stuart-Buffalo": 26073.6,
+"Stuart-Bull": 1333.9,
+"Buffalo-Bull": 25296.5
+},
+"page": 150
+},
+{
+"no": "5",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Cedder Mountain",
+"Moore",
+"Stuart"
+],
+"angles_printed": [
+"54 03 56.58",
+"74 09 28.02",
+"51 46 39.28"
+],
+"corrections_printed": [
+"-2.06",
+"-0.11",
+"+0.70"
+],
+"spherical_excess_printed": "2.41",
+"sides_m": {
+"Cedder Mountain-Moore": 30902.7,
+"Cedder Mountain-Stuart": 37841.5,
+"Moore-Stuart": 31849.4
+},
+"page": 150
+},
+{
+"no": "6",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Cedder Mountain",
+"Moore",
+"Bull"
+],
+"angles_printed": [
+"55 10 46.19",
+"74 50 22.10",
+"49 58 55.56"
+],
+"corrections_printed": [
+"+0.10",
+"-0.96",
+"-0.48"
+],
+"spherical_excess_printed": "2.51",
+"sides_m": {
+"Cedder Mountain-Moore": 30902.7,
+"Cedder Mountain-Bull": 38946.9,
+"Moore-Bull": 33126.2
+},
+"page": 150
+},
+{
+"no": "7",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Cedder Mountain",
+"Stuart",
+"Bull"
+],
+"angles_printed": [
+"1 06 49.61",
+"145 24 03.98",
+"33 29 06.38"
+],
+"corrections_printed": [
+"+2.16",
+"-1.00",
+"-1.06"
+],
+"spherical_excess_printed": "0.07",
+"sides_m": {
+"Cedder Mountain-Stuart": 37841.5,
+"Cedder Mountain-Bull": 38946.9,
+"Stuart-Bull": 1333.9
+},
+"page": 150
+},
+{
+"no": "8",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Kernersville",
+"Moore",
+"Cedder Mountain"
+],
+"angles_printed": [
+"51 26 46.14",
+"64 23 03.38",
+"64 10 12.33"
+],
+"corrections_printed": [
+"-0.58",
+"+0.46",
+"+0.79"
+],
+"spherical_excess_printed": "2.52",
+"sides_m": {
+"Kernersville-Moore": 35568.5,
+"Kernersville-Cedder Mountain": 35632.6,
+"Moore-Cedder Mountain": 30902.7
+},
+"page": 150
+},
+{
+"no": "9",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ogburn",
+"Kernersville",
+"Moore"
+],
+"angles_printed": [
+"71 45 32.63",
+"77 34 47.48",
+"30 39 40.88"
+],
+"corrections_printed": [
+"+0.57",
+"-0.09",
+"+0.22"
+],
+"spherical_excess_printed": "1.69",
+"sides_m": {
+"Ogburn-Kernersville": 19098.3,
+"Ogburn-Moore": 36573.9,
+"Kernersville-Moore": 35568.5
+},
+"page": 150
+},
+{
+"no": "10",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ogburn",
+"Kernersville",
+"Cedder Mountain"
+],
+"angles_printed": [
+"129 23 55.42",
+"26 08 01.34",
+"24 28 02.23"
+],
+"corrections_printed": [
+"+0.76",
+"+0.49",
+"+0.52"
+],
+"spherical_excess_printed": "0.76",
+"sides_m": {
+"Ogburn-Kernersville": 19098.3,
+"Ogburn-Cedder Mountain": 20310.7,
+"Kernersville-Cedder Mountain": 35632.6
+},
+"page": 150
+},
+{
+"no": "11",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ogburn",
+"Moore",
+"Cedder Mountain"
+],
+"angles_printed": [
+"57 38 22.79",
+"33 43 22.50",
+"88 38 14.56"
+],
+"corrections_printed": [
+"+0.19",
+"+0.24",
+"+1.31"
+],
+"spherical_excess_printed": "1.59",
+"sides_m": {
+"Ogburn-Moore": 36573.9,
+"Ogburn-Cedder Mountain": 20310.7,
+"Moore-Cedder Mountain": 30902.7
+},
+"page": 150
+},
+{
+"no": "12",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Guilford",
+"Kernersville",
+"Ogburn"
+],
+"angles_printed": [
+"64 08 38.54",
+"59 24 43.04",
+"56 26 41.72"
+],
+"corrections_printed": [
+"-0.94",
+"-1.32",
+"-0.30"
+],
+"spherical_excess_printed": "0.74",
+"sides_m": {
+"Guilford-Kernersville": 17686.2,
+"Guilford-Ogburn": 18269.6,
+"Kernersville-Ogburn": 19098.3
+},
+"page": 150
+},
+{
+"no": "13",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"High Point",
+"Kernersville",
+"Guilford"
+],
+"angles_printed": [
+"56 35 40.75",
+"55 59 09.25",
+"67 25 09.88"
+],
+"corrections_printed": [
+"-0.68",
+"+0.61",
+"+0.92"
+],
+"spherical_excess_printed": "0.73",
+"sides_m": {
+"High Point-Kernersville": 19562.2,
+"High Point-Guilford": 17561.3,
+"Kernersville-Guilford": 17686.2
+},
+"page": 150
+},
+{
+"no": "14",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Greensboro",
+"High Point",
+"Guilford"
+],
+"angles_printed": [
+"39 45 53.70",
+"18 19 57.25",
+"121 54 07.96"
+],
+"corrections_printed": [
+"+0.32",
+"+0.68",
+"+0.42"
+],
+"spherical_excess_printed": "0.33",
+"sides_m": {
+"Greensboro-High Point": 23307.9,
+"Greensboro-Guilford": 8635.6,
+"High Point-Guilford": 17561.3
+},
+"page": 150
+},
+{
+"no": "15",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Climax",
+"High Point",
+"Greensboro"
+],
+"angles_printed": [
+"53 22 28.06",
+"44 48 16.80",
+"81 49 17.48"
+],
+"corrections_printed": [
+"-0.01",
+"-1.06",
+"-0.07"
+],
+"spherical_excess_printed": "1.20",
+"sides_m": {
+"Climax-High Point": 28746.9,
+"Climax-Greensboro": 20465.7,
+"High Point-Greensboro": 23307.9
+},
+"page": 150
+},
+{
+"no": "16",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Asheboro",
+"High Point",
+"Greensboro"
+],
+"angles_printed": [
+"38 00 39.46",
+"93 16 46.61",
+"48 42 36.95"
+],
+"corrections_printed": [
+"-1.20",
+"-0.86",
+"+0.72"
+],
+"spherical_excess_printed": "1.68",
+"sides_m": {
+"Asheboro-High Point": 28439.4,
+"Asheboro-Greensboro": 37787.5,
+"High Point-Greensboro": 23307.9
+},
+"page": 150
+},
+{
+"no": "17",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Asheboro",
+"High Point",
+"Climax"
+],
+"angles_printed": [
+"66 26 49.46",
+"48 28 29.81",
+"65 04 42.18"
+],
+"corrections_printed": [
+"-0.36",
+"+0.20",
+"+0.26"
+],
+"spherical_excess_printed": "1.55",
+"sides_m": {
+"Asheboro-High Point": 28439.4,
+"Asheboro-Climax": 23477.7,
+"High Point-Climax": 28746.9
+},
+"page": 150
+},
+{
+"no": "18",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Asheboro",
+"Greensboro",
+"Climax"
+],
+"angles_printed": [
+"28 26 10.00",
+"33 06 40.53",
+"118 27 10.24"
+],
+"corrections_printed": [
+"+0.84",
+"-0.79",
+"+0.25"
+],
+"spherical_excess_printed": "1.07",
+"sides_m": {
+"Asheboro-Greensboro": 37787.5,
+"Asheboro-Climax": 23477.7,
+"Greensboro-Climax": 20465.7
+},
+"page": 150
+},
+{
+"no": "19",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Liberty",
+"Asheboro",
+"Climax"
+],
+"angles_printed": [
+"76 56 02.81",
+"32 27 06.06",
+"70 36 52.99"
+],
+"corrections_printed": [
+"-0.11",
+"-0.53",
+"-0.49"
+],
+"spherical_excess_printed": "0.73",
+"sides_m": {
+"Liberty-Asheboro": 22735.4,
+"Liberty-Climax": 12932.6,
+"Asheboro-Climax": 23477.7
+},
+"page": 151
+},
+{
+"no": "20",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ramsure",
+"Asheboro",
+"Liberty"
+],
+"angles_printed": [
+"81 27 40.90",
+"49 40 43.67",
+"48 51 41.09"
+],
+"corrections_printed": [
+"-2.33",
+"-1.42",
+"-1.15"
+],
+"spherical_excess_printed": "0.76",
+"sides_m": {
+"Ramsure-Asheboro": 17314.3,
+"Ramsure-Liberty": 17528.3,
+"Asheboro-Liberty": 22735.4
+},
+"page": 151
+},
+{
+"no": "21",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Siler",
+"Ramsure",
+"Asheboro"
+],
+"angles_printed": [
+"20 12 30.34",
+"138 15 20.08",
+"21 32 11.89"
+],
+"corrections_printed": [
+"+1.01",
+"-1.54",
+"-1.24"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Siler-Ramsure": 18399.4,
+"Siler-Asheboro": 33372.3,
+"Ramsure-Asheboro": 17314.3
+},
+"page": 151
+},
+{
+"no": "22",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Siler",
+"Ramsure",
+"Liberty"
+],
+"angles_printed": [
+"59 02 04.78",
+"56 47 39.18",
+"64 10 13.87"
+],
+"corrections_printed": [
+"+0.88",
+"+0.79",
+"+1.19"
+],
+"spherical_excess_printed": "0.69",
+"sides_m": {
+"Siler-Ramsure": 18399.4,
+"Siler-Liberty": 17103.7,
+"Ramsure-Liberty": 17528.3
+},
+"page": 151
+},
+{
+"no": "23",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Siler",
+"Asheboro",
+"Liberty"
+],
+"angles_printed": [
+"38 49 34.44",
+"28 08 31.78",
+"113 01 54.96"
+],
+"corrections_printed": [
+"-0.13",
+"-0.18",
+"+0.04"
+],
+"spherical_excess_printed": "0.91",
+"sides_m": {
+"Siler-Asheboro": 33372.3,
+"Siler-Liberty": 17103.7,
+"Asheboro-Liberty": 22735.4
+},
+"page": 151
+},
+{
+"no": "24",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Paul Beck",
+"Ramsure",
+"Siler"
+],
+"angles_printed": [
+"64 58 03.61",
+"46 59 01.34",
+"68 02 58.32"
+],
+"corrections_printed": [
+"-0.80",
+"-0.28",
+"-1.55"
+],
+"spherical_excess_printed": "0.64",
+"sides_m": {
+"Paul Beck-Ramsure": 18834.7,
+"Paul Beck-Siler": 14847.6,
+"Ramsure-Siler": 18399.4
+},
+"page": 151
+},
+{
+"no": "25",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ore Hill",
+"Paul Beck",
+"Ramsure"
+],
+"angles_printed": [
+"55 57 12.44",
+"90 33 32.29",
+"33 29 15.32"
+],
+"corrections_printed": [
+"+1.44",
+"-1.08",
+"+0.19"
+],
+"spherical_excess_printed": "0.60",
+"sides_m": {
+"Ore Hill-Paul Beck": 12542.1,
+"Ore Hill-Ramsure": 22730.1,
+"Paul Beck-Ramsure": 18834.7
+},
+"page": 151
+},
+{
+"no": "26",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ore Hill",
+"Paul Beck",
+"Siler"
+],
+"angles_printed": [
+"97 32 25.64",
+"25 35 28.68",
+"56 52 05.78"
+],
+"corrections_printed": [
+"-0.39",
+"-0.28",
+"+0.78"
+],
+"spherical_excess_printed": "0.21",
+"sides_m": {
+"Ore Hill-Paul Beck": 12542.1,
+"Ore Hill-Siler": 6469.3,
+"Paul Beck-Siler": 14847.6
+},
+"page": 151
+},
+{
+"no": "27",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Ore Hill",
+"Ramsure",
+"Siler"
+],
+"angles_printed": [
+"41 35 13.20",
+"13 29 46.02",
+"124 55 04.10"
+],
+"corrections_printed": [
+"-1.83",
+"-0.47",
+"-0.77"
+],
+"spherical_excess_printed": "0.25",
+"sides_m": {
+"Ore Hill-Ramsure": 22730.1,
+"Ore Hill-Siler": 6469.3,
+"Ramsure-Siler": 18399.4
+},
+"page": 151
+},
+{
+"no": "28",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Carthage",
+"Ramsure",
+"Paul Beck"
+],
+"angles_printed": [
+"12 58 32.05",
+"19 00 48.69",
+"148 00 37.45"
+],
+"corrections_printed": [
+"+1.61",
+"+0.37",
+"+0.52"
+],
+"spherical_excess_printed": "0.69",
+"sides_m": {
+"Carthage-Ramsure": 44437.0,
+"Carthage-Paul Beck": 27327.7,
+"Ramsure-Paul Beck": 18834.7
+},
+"page": 151
+},
+{
+"no": "29",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Carthage",
+"Ramsure",
+"Ore Hill"
+],
+"angles_printed": [
+"30 30 41.54",
+"52 30 04.01",
+"96 59 12.43"
+],
+"corrections_printed": [
+"+1.24",
+"+0.56",
+"+2.25"
+],
+"spherical_excess_printed": "2.03",
+"sides_m": {
+"Carthage-Ramsure": 44437.0,
+"Carthage-Ore Hill": 35518.6,
+"Ramsure-Ore Hill": 22730.1
+},
+"page": 151
+},
+{
+"no": "30",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Carthage",
+"Paul Beck",
+"Ore Hill"
+],
+"angles_printed": [
+"17 32 09.49",
+"121 25 50.26",
+"41 01 59.99"
+],
+"corrections_printed": [
+"-0.37",
+"+0.56",
+"+0.81"
+],
+"spherical_excess_printed": "0.74",
+"sides_m": {
+"Carthage-Paul Beck": 27327.7,
+"Carthage-Ore Hill": 35518.6,
+"Paul Beck-Ore Hill": 12542.1
+},
+"page": 151
+},
+{
+"no": "31",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Jonesboro",
+"Carthage",
+"Paul Beck"
+],
+"angles_printed": [
+"51 35 28.17",
+"83 12 24.75",
+"45 12 07.70"
+],
+"corrections_printed": [
+"+0.78",
+"-0.46",
+"+0.77"
+],
+"spherical_excess_printed": "1.71",
+"sides_m": {
+"Jonesboro-Carthage": 24747.0,
+"Jonesboro-Paul Beck": 34629.8,
+"Carthage-Paul Beck": 27327.7
+},
+"page": 151
+},
+{
+"no": "32",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Jonesboro",
+"Carthage",
+"Ore Hill"
+],
+"angles_printed": [
+"72 38 45.65",
+"65 40 15.26",
+"41 41 01.98"
+],
+"corrections_printed": [
+"-0.43",
+"-0.09",
+"-0.33"
+],
+"spherical_excess_printed": "2.04",
+"sides_m": {
+"Jonesboro-Carthage": 24747.0,
+"Jonesboro-Ore Hill": 33907.8,
+"Carthage-Ore Hill": 35518.6
+},
+"page": 151
+},
+{
+"no": "33",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Jonesboro",
+"Paul Beck",
+"Ore Hill"
+],
+"angles_printed": [
+"21 03 17.48",
+"76 13 42.56",
+"82 43 01.97"
+],
+"corrections_printed": [
+"-1.21",
+"-0.21",
+"+0.48"
+],
+"spherical_excess_printed": "1.07",
+"sides_m": {
+"Jonesboro-Paul Beck": 34629.8,
+"Jonesboro-Ore Hill": 33907.8,
+"Paul Beck-Ore Hill": 12542.1
+},
+"page": 151
+},
+{
+"no": "34",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Lemon",
+"Carthage",
+"Jonesboro"
+],
+"angles_printed": [
+"130 38 51.40",
+"21 28 03.25",
+"27 53 06.86"
+],
+"corrections_printed": [
+"-0.91",
+"-0.95",
+"+0.70"
+],
+"spherical_excess_printed": "0.35",
+"sides_m": {
+"Lemon-Carthage": 15254.7,
+"Lemon-Jonesboro": 11936.5,
+"Carthage-Jonesboro": 24747.0
+},
+"page": 151
+},
+{
+"no": "35",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Foch",
+"Carthage",
+"Lemon"
+],
+"angles_printed": [
+"33 55 46.52",
+"101 13 58.95",
+"44 50 14.52"
+],
+"corrections_printed": [
+"-0.52",
+"+0.71",
+"+0.55"
+],
+"spherical_excess_printed": "0.73",
+"sides_m": {
+"Foch-Carthage": 19270.2,
+"Foch-Lemon": 26806.3,
+"Carthage-Lemon": 15254.7
+},
+"page": 151
+},
+{
+"no": "36",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Sanford",
+"Jonesboro",
+"Lemon"
+],
+"angles_printed": [
+"132 04 08.67",
+"39 05 32.61",
+"8 50 19.52"
+],
+"corrections_printed": [
+"+0.37",
+"-0.16",
+"-0.96"
+],
+"spherical_excess_printed": "0.05",
+"sides_m": {
+"Sanford-Jonesboro": 2470.6,
+"Sanford-Lemon": 10139.4,
+"Jonesboro-Lemon": 11936.5
+},
+"page": 151
+},
+{
+"no": "37",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Allenby",
+"Jonesboro",
+"Sanford"
+],
+"angles_printed": [
+"18 10 35.45",
+"100 01 56.42",
+"61 47 27.83"
+],
+"corrections_printed": [
+"+0.25",
+"+0.52",
+"-0.43"
+],
+"spherical_excess_printed": "0.04",
+"sides_m": {
+"Allenby-Jonesboro": 6979.4,
+"Allenby-Sanford": 7798.9,
+"Jonesboro-Sanford": 2470.6
+},
+"page": 151
+},
+{
+"no": "38",
+"section": "US arc from the eastern oblique arc to Sanford, North Carolina",
+"vertices": [
+"Swan",
+"Lemon",
+"Jonesboro"
+],
+"angles_printed": [
+"84 13 43.53",
+"46 46 21.03",
+"48 59 57.12"
+],
+"corrections_printed": [
+"-0.73",
+"+0.11",
+"-0.86"
+],
+"spherical_excess_printed": "0.20",
+"sides_m": {
+"Swan-Lemon": 9054.4,
+"Swan-Jonesboro": 8741.7,
+"Lemon-Jonesboro": 11936.5
+},
+"page": 151
+}
+]
+},
+"bases": []
+}

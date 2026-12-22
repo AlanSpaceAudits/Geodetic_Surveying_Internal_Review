@@ -1,0 +1,940 @@
+{
+"id": "norway_egeberg_base_1880",
+"title": "Norway, Egeberg base to Toaas and Kolsaas",
+"years": "1864 to 1880",
+"region": "Norway, Christiania (Oslo), 59.8 to 59.9 N",
+"summary": "The base on Egeberg is joined to the main side Toaas to Kolsaas by a net of small triangles. For each triangle the book prints the three observed angles, their sum, and 180° plus the spherical excess.",
+"angle_status": "Observed angles after the station adjustment and before the net adjustment.",
+"excess_formula": "The spherical excess is printed for each triangle.",
+"refs": [
+"Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius."
+],
+"rows": [
+{
+"id": "I",
+"v": [
+"Egeberg base, north end A",
+"Egeberg base, south end B",
+"Husbergö"
+],
+"ang": [
+"63 32 41.692",
+"67 59 45.431",
+"48 27 33.080"
+],
+"raw": 0.203,
+"obs": 0.203,
+"se": 0.043,
+"area": 8639925.4,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p44.webp",
+"box": [
+[
+0.02,
+0.4341,
+0.98,
+0.6341
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"63 32 41.692",
+"67 59 45.431",
+"48 27 33.080"
+]
+},
+{
+"id": "II",
+"v": [
+"Egeberg base, north end A",
+"Husbergö",
+"Christiania observatory"
+],
+"ang": [
+"83 12 59.547",
+"36 52 0.935",
+"59 54 58.474"
+],
+"raw": -1.044,
+"obs": -1.044,
+"se": 0.042,
+"area": 8230489.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p44.webp",
+"box": [
+[
+0.02,
+0.7553,
+0.98,
+0.9558
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"83 12 59.547",
+"36 52 0.935",
+"59 54 58.474"
+]
+},
+{
+"id": "III",
+"v": [
+"Egeberg base, south end B",
+"Husbergö",
+"Christiania observatory"
+],
+"ang": [
+"52 40 29.176",
+"85 19 34.015",
+"41 59 56.477"
+],
+"raw": -0.332,
+"obs": -0.332,
+"se": 0.067,
+"area": 13202784.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p45.webp",
+"box": [
+[
+0.02,
+0.0557,
+0.98,
+0.2243
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 40 29.176",
+"85 19 34.015",
+"41 59 56.477"
+]
+},
+{
+"id": "V",
+"v": [
+"Näsodtangen",
+"Egeberg base, north end A",
+"Egeberg base, south end B"
+],
+"ang": [
+"29 26 52.611",
+"90 12 22.355",
+"60 20 45.660"
+],
+"raw": 0.626,
+"obs": 0.626,
+"se": 0.069,
+"area": 13771256.5,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p45.webp",
+"box": [
+[
+0.02,
+0.7769,
+0.98,
+0.9635
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"29 26 52.611",
+"90 12 22.355",
+"60 20 45.660"
+]
+},
+{
+"id": "VI",
+"v": [
+"Näsodtangen",
+"Christiania observatory",
+"Egeberg base, south end B"
+],
+"ang": [
+"58 25 16.608",
+"76 33 14.962",
+"45 1 29.405"
+],
+"raw": 0.975,
+"obs": 0.975,
+"se": 0.101,
+"area": 19972928.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p46.webp",
+"box": [
+[
+0.02,
+0.0486,
+0.98,
+0.2185
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"58 25 16.608",
+"76 33 14.962",
+"45 1 29.405"
+]
+},
+{
+"id": "VII",
+"v": [
+"Näsodtangen",
+"Christiania observatory",
+"Husbergö"
+],
+"ang": [
+"69 2 55.459",
+"34 33 18.485",
+"76 23 46.410"
+],
+"raw": 0.354,
+"obs": 0.354,
+"se": 0.047,
+"area": 9293370.6,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 46",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p46.webp",
+"box": [
+[
+0.02,
+0.2819,
+0.98,
+0.4542
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"69 2 55.459",
+"34 33 18.485",
+"76 23 46.410"
+]
+},
+{
+"id": "X",
+"v": [
+"Egeberg base, north end A",
+"Egeberg base, south end B",
+"Toaas"
+],
+"ang": [
+"63 56 14.529",
+"94 13 38.507",
+"21 50 7.218"
+],
+"raw": 0.254,
+"obs": 0.254,
+"se": 0.095,
+"area": 18765238.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 47",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p47.webp",
+"box": [
+[
+0.02,
+0.5108,
+0.98,
+0.6905
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"63 56 14.529",
+"94 13 38.507",
+"21 50 7.218"
+]
+},
+{
+"id": "XI",
+"v": [
+"Egeberg base, south end B",
+"Christiania observatory",
+"Toaas"
+],
+"ang": [
+"78 54 22.252",
+"60 56 28.709",
+"40 9 9.960"
+],
+"raw": 0.921,
+"obs": 0.921,
+"se": 0.166,
+"area": 32898275.8,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 47",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p47.webp",
+"box": [
+[
+0.02,
+0.7646,
+0.98,
+0.9451
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"78 54 22.252",
+"60 56 28.709",
+"40 9 9.960"
+]
+},
+{
+"id": "XIII",
+"v": [
+"Kolsaas",
+"Christiania observatory",
+"Egeberg base, north end A"
+],
+"ang": [
+"5 12 46.530",
+"157 9 18.268",
+"17 37 53.518"
+],
+"raw": -1.684,
+"obs": -1.684,
+"se": 0.038,
+"area": 7437645.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p48.webp",
+"box": [
+[
+0.02,
+0.5046,
+0.98,
+0.6923
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"5 12 46.530",
+"157 9 18.268",
+"17 37 53.518"
+]
+},
+{
+"id": "XIV",
+"v": [
+"Kolsaas",
+"Egeberg base, north end A",
+"Egeberg base, south end B"
+],
+"ang": [
+"10 13 26.411",
+"129 7 47.719",
+"40 38 45.913"
+],
+"raw": 0.043,
+"obs": 0.043,
+"se": 0.113,
+"area": 22178461.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 48",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p48.webp",
+"box": [
+[
+0.02,
+0.7824,
+0.98,
+0.9671
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The page prints the excess as 0.012″. The printed sides give 0.113″, which is used here.",
+"printed": [
+"10 13 26.411",
+"129 7 47.719",
+"40 38 45.913"
+]
+},
+{
+"id": "XV",
+"v": [
+"Kolsaas",
+"Egeberg base, south end B",
+"Husbergö"
+],
+"ang": [
+"9 25 55.102",
+"27 20 59.518",
+"143 13 5.081"
+],
+"raw": -0.296,
+"obs": -0.296,
+"se": 0.095,
+"area": 18710019.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p49.webp",
+"box": [
+[
+0.02,
+0.0421,
+0.98,
+0.2281
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "The page prints the excess as 0.062″. The printed sides give 0.095″, which is used here. The three printed angles add up to 0.003″ less than the printed sum.",
+"printed": [
+"9 25 55.102",
+"27 20 59.518",
+"143 13 5.081"
+]
+},
+{
+"id": "XVI",
+"v": [
+"Kolsaas",
+"Husbergö",
+"Näsodtangen"
+],
+"ang": [
+"6 10 13.333",
+"18 30 15.344",
+"155 19 30.443"
+],
+"raw": -0.88,
+"obs": -0.88,
+"se": 0.036,
+"area": 7158495.7,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p49.webp",
+"box": [
+[
+0.02,
+0.31,
+0.98,
+0.4916
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"6 10 13.333",
+"18 30 15.344",
+"155 19 30.443"
+]
+},
+{
+"id": "XVII",
+"v": [
+"Toaas",
+"Christiania observatory",
+"Kolsaas"
+],
+"ang": [
+"52 46 2.878",
+"78 17 47.562",
+"48 56 9.549"
+],
+"raw": -0.011,
+"obs": -0.011,
+"se": 0.299,
+"area": 59223784.9,
+"ab": "printed sides",
+"use": 1,
+"why": "",
+"page": "p. 49",
+"apa": "Norwegische Commission der Europäischen Gradmessung (1880). Geodätische Arbeiten, Heft II: Die Verbindung der Basis bei Christiania mit der Hauptdreiecks-Seite Toaas-Kolsaas. Christiania: W. C. Fabritius.",
+"img": "norway_egeberg_base_1880/p49.webp",
+"box": [
+[
+0.02,
+0.5669,
+0.98,
+0.7485
+]
+],
+"src": "P",
+"how": "The three observed angles and their sum are printed. Observed excess = printed sum − 180°.",
+"pc": null,
+"note": "",
+"printed": [
+"52 46 2.878",
+"78 17 47.562",
+"48 56 9.549"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Egeberg base, north end A",
+"lat": 59.896057,
+"lon": 10.769299
+},
+{
+"name": "Egeberg base, south end B",
+"lat": 59.863765,
+"lon": 10.798301
+},
+{
+"name": "Husbergö",
+"lat": 59.862052,
+"lon": 10.714103
+},
+{
+"name": "Kolsaas",
+"lat": 59.929079,
+"lon": 10.518863
+},
+{
+"name": "Näsodtangen",
+"lat": 59.870432,
+"lon": 10.6556
+},
+{
+"name": "Christiania observatory",
+"lat": 59.912376,
+"lon": 10.718165
+},
+{
+"name": "Toaas",
+"lat": 59.822833,
+"lon": 10.648965
+}
+],
+"triangles": [
+{
+"no": "I",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Egeberg base, north end A",
+"Egeberg base, south end B",
+"Husbergö"
+],
+"angles_printed": [
+"63 32 41.692",
+"67 59 45.431",
+"48 27 33.080"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.043",
+"sides_m": {
+"Egeberg base, north end A-Egeberg base, south end B": 3947.344,
+"Egeberg base, north end A-Husbergö": 4889.616,
+"Egeberg base, south end B-Husbergö": 4721.52
+},
+"page": "p. 44"
+},
+{
+"no": "II",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Egeberg base, north end A",
+"Husbergö",
+"Christiania observatory"
+],
+"angles_printed": [
+"83 12 59.547",
+"36 52 0.935",
+"59 54 58.474"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.042",
+"sides_m": {
+"Egeberg base, north end A-Husbergö": 4889.616,
+"Egeberg base, north end A-Christiania observatory": 3390.249,
+"Husbergö-Christiania observatory": 5611.258
+},
+"page": "p. 44"
+},
+{
+"no": "III",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Egeberg base, south end B",
+"Husbergö",
+"Christiania observatory"
+],
+"angles_printed": [
+"52 40 29.176",
+"85 19 34.015",
+"41 59 56.477"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.067",
+"sides_m": {
+"Egeberg base, south end B-Husbergö": 4721.52,
+"Egeberg base, south end B-Christiania observatory": 7032.881,
+"Husbergö-Christiania observatory": 5611.258
+},
+"page": "p. 45"
+},
+{
+"no": "V",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Näsodtangen",
+"Egeberg base, north end A",
+"Egeberg base, south end B"
+],
+"angles_printed": [
+"29 26 52.611",
+"90 12 22.355",
+"60 20 45.660"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.069",
+"sides_m": {
+"Näsodtangen-Egeberg base, north end A": 6977.525,
+"Näsodtangen-Egeberg base, south end B": 8029.051,
+"Egeberg base, north end A-Egeberg base, south end B": 3947.344
+},
+"page": "p. 45"
+},
+{
+"no": "VI",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Näsodtangen",
+"Christiania observatory",
+"Egeberg base, south end B"
+],
+"angles_printed": [
+"58 25 16.608",
+"76 33 14.962",
+"45 1 29.405"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.101",
+"sides_m": {
+"Näsodtangen-Christiania observatory": 5839.948,
+"Näsodtangen-Egeberg base, south end B": 8029.051,
+"Christiania observatory-Egeberg base, south end B": 7032.881
+},
+"page": "p. 46"
+},
+{
+"no": "VII",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Näsodtangen",
+"Christiania observatory",
+"Husbergö"
+],
+"angles_printed": [
+"69 2 55.459",
+"34 33 18.485",
+"76 23 46.410"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.047",
+"sides_m": {
+"Näsodtangen-Christiania observatory": 5839.948,
+"Näsodtangen-Husbergö": 3408.011,
+"Christiania observatory-Husbergö": 5611.258
+},
+"page": "p. 46"
+},
+{
+"no": "X",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Egeberg base, north end A",
+"Egeberg base, south end B",
+"Toaas"
+],
+"angles_printed": [
+"63 56 14.529",
+"94 13 38.507",
+"21 50 7.218"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.095",
+"sides_m": {
+"Egeberg base, north end A-Egeberg base, south end B": 3947.344,
+"Egeberg base, north end A-Toaas": 10584.005,
+"Egeberg base, south end B-Toaas": 9533.715
+},
+"page": "p. 47"
+},
+{
+"no": "XI",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Egeberg base, south end B",
+"Christiania observatory",
+"Toaas"
+],
+"angles_printed": [
+"78 54 22.252",
+"60 56 28.709",
+"40 9 9.960"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.166",
+"sides_m": {
+"Egeberg base, south end B-Christiania observatory": 7032.881,
+"Egeberg base, south end B-Toaas": 9533.715,
+"Christiania observatory-Toaas": 10702.816
+},
+"page": "p. 47"
+},
+{
+"no": "XIII",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Kolsaas",
+"Christiania observatory",
+"Egeberg base, north end A"
+],
+"angles_printed": [
+"5 12 46.530",
+"157 9 18.268",
+"17 37 53.518"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.038",
+"sides_m": {
+"Kolsaas-Christiania observatory": 11301.898,
+"Kolsaas-Egeberg base, north end A": 14486.149,
+"Christiania observatory-Egeberg base, north end A": 3390.249
+},
+"page": "p. 48"
+},
+{
+"no": "XIV",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Kolsaas",
+"Egeberg base, north end A",
+"Egeberg base, south end B"
+],
+"angles_printed": [
+"10 13 26.411",
+"129 7 47.719",
+"40 38 45.913"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.012",
+"sides_m": {
+"Kolsaas-Egeberg base, north end A": 14486.149,
+"Kolsaas-Egeberg base, south end B": 17251.165,
+"Egeberg base, north end A-Egeberg base, south end B": 3947.344
+},
+"page": "p. 48"
+},
+{
+"no": "XV",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Kolsaas",
+"Egeberg base, south end B",
+"Husbergö"
+],
+"angles_printed": [
+"9 25 55.102",
+"27 20 59.518",
+"143 13 5.081"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.062",
+"sides_m": {
+"Kolsaas-Egeberg base, south end B": 17251.165,
+"Kolsaas-Husbergö": 13236.35,
+"Egeberg base, south end B-Husbergö": 4721.52
+},
+"page": "p. 49"
+},
+{
+"no": "XVI",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Kolsaas",
+"Husbergö",
+"Näsodtangen"
+],
+"angles_printed": [
+"6 10 13.333",
+"18 30 15.344",
+"155 19 30.443"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.036",
+"sides_m": {
+"Kolsaas-Husbergö": 13236.35,
+"Kolsaas-Näsodtangen": 10062.842,
+"Husbergö-Näsodtangen": 3408.011
+},
+"page": "p. 49"
+},
+{
+"no": "XVII",
+"section": "Norway, Egeberg base to Toaas and Kolsaas",
+"vertices": [
+"Toaas",
+"Christiania observatory",
+"Kolsaas"
+],
+"angles_printed": [
+"52 46 2.878",
+"78 17 47.562",
+"48 56 9.549"
+],
+"corrections_printed": [
+"—",
+"—",
+"—"
+],
+"spherical_excess_printed": "0.299",
+"sides_m": {
+"Toaas-Christiania observatory": 10702.816,
+"Toaas-Kolsaas": 13900.048,
+"Christiania observatory-Kolsaas": 11301.898
+},
+"page": "p. 49"
+}
+]
+},
+"bases": [
+{
+"id": "egeberg_base",
+"type": "base",
+"survey": "norway_egeberg_base_1880",
+"name": "Egeberg base",
+"country": "Norway",
+"ends": [
+{
+"name": "Egeberg base, north end A",
+"lat": 59.896057,
+"lon": 10.769299
+},
+{
+"name": "Egeberg base, south end B",
+"lat": 59.863765,
+"lon": 10.798301
+}
+],
+"length_printed": "3947.344 metres",
+"length_m": 3947.344,
+"apparatus": "Swedish base apparatus",
+"dates": "1864",
+"reductions": "",
+"pages": "p. 65"
+}
+]
+}

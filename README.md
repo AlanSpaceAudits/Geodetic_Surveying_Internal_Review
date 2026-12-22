@@ -8,9 +8,9 @@ A check of how the angles of the large triangulation surveys were observed, corr
 
 | Item | Open |
 |---|---|
-| **Master Triangle Table**: every triangle of 20 surveys, filterable and sortable, with the live sigma analysis and a chain map for each triangle | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Master_Triangle_Table.html) |
+| **Master Triangle Table**: every triangle of 90 surveys, filterable and sortable, with the live sigma analysis and a chain map for each triangle | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Master_Triangle_Table.html) |
 | The review: claims about the surveys checked against the printed reports, with every citation opening the page | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/review.html) |
-| World triangulation map: 19 surveys, 1,938 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
+| World triangulation map: 90 surveys, 8,879 of 8,886 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
 | The 39th-parallel arc, triangle by triangle (Schott, 1900) | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Transcontinental_Triangulation_Map.html) |
 | What the surveys measured and how they corrected it: 20 surveys side by side, every triangle stage by stage, station records and charts | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Survey_Measurements_and_Corrections.html) |
 | Sources with download links | [List](project_sources/master_source.md) |
@@ -30,8 +30,9 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | `review.html` | The written review. Each quotation carries a citation such as [1, p. 47]; click it to open the cited pages with the passage highlighted in pink and a note on what the page supports. |
 | `Master_Triangle_Table.html` | The master table. Built by `build/build_master.py` from `build/master_template.html`. |
 | `Survey_Measurements_and_Corrections.html` | Every survey's triangles stage by stage, station records, and comparison charts. Built by `build/build_corrections.py`. |
-| `World_Triangulation_Map.html` | Interactive map of every transcribed survey (19 surveys, 1,938 triangles). |
+| `World_Triangulation_Map.html` | Interactive map of every transcribed survey (90 surveys, 8,879 of 8,886 triangles). |
 | `Transcontinental_Triangulation_Map.html` | The same map for the U.S. arc of the 39th parallel alone (Schott, 1900), 504 triangles. |
+| `surveys/` | One data file for each survey transcribed for this repository: stations, triangles, printed angles, corrections, spherical excess, sides and page references. |
 | `project_sources/master_source.md` | Every source with full citation and download link. |
 | `project_sources/pdf/` | The source volumes. |
 | `analysis/` | Scripts and outputs for the calculations in the review. |
@@ -72,6 +73,7 @@ The **Minimum computed excess** slider drops every triangle whose computed exces
 
 - Status: whether all three angles were measured, the observed and computed excess, and whether it is in the fit.
 - **Angles table:** each corner's printed angle, whether it was measured, the figure-adjustment correction (where printed) and when the station was occupied.
+- **Station positions:** the printed latitudes and longitudes. A station without a printed position, or with one that contradicts its printed sides, is set from the printed side lengths of its triangles (`sim/place.py`). Positions are for drawing only and enter no excess or radius.
 - **Click a corner:** opens the station's own printed record. For the U.S. arc this is the station abstract page with the station heading and the two direction rows that make that angle highlighted, the two printed directions, their difference and the table angle; where the table's degrees or minutes differ from the station's directions while the seconds agree, the panel says whether the book or the transcription is at fault. For the other surveys it opens the station record pages with the printed values.
 - **Sides table:** each side's length, how the length is known (measured base, inside a base net, or carried through the angles from the named base nets), and whether each end sighted it.
 - **Open the printed page:** the triangle table page with the triangle's rows highlighted.
@@ -96,6 +98,7 @@ Length as printed, dates, observers, apparatus, probable error, reductions and r
 python3 build/build.py          # review.html
 python3 sim/build_map.py        # Transcontinental_Triangulation_Map.html
 python3 sim/build_world.py      # World_Triangulation_Map.html
+python3 sim/place.py            # self-check of the station placer
 python3 build/build_master.py   # Master_Triangle_Table.html (after build_world.py)
 ```
 

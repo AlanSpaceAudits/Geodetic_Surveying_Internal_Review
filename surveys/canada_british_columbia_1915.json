@@ -1,0 +1,3461 @@
+{
+"id": "canada_british_columbia_1915",
+"title": "Canada, British Columbia railway belt",
+"years": "1909 to 1912",
+"region": "Canada, Rocky Mountains to Salmon Arm, 50.6 to 51.7 N",
+"summary": "The net follows the Canadian Pacific Railway from the Kootenay valley to Salmon Arm, with a measured base at each end. The report prints the observed angle, the correction, the spherical angle, the excess and the side for each corner.",
+"angle_status": "Observed angles before the figure adjustment.",
+"excess_formula": "E = m a b sin C, with m for the mean latitude of the triangle (p. 16).",
+"refs": [
+"Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"C",
+"Kootenay base, A",
+"Kootenay base, B"
+],
+"ang": [
+"59 39 20",
+"88 25 58",
+"31 54 42"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.12,
+"area": 22461194.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p23.webp",
+"box": [
+[
+0.003,
+0.6083,
+0.997,
+0.6671
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"59 39 20",
+"88 25 58",
+"31 54 42"
+]
+},
+{
+"id": "2",
+"v": [
+"D",
+"Kootenay base, A",
+"Kootenay base, B"
+],
+"ang": [
+"55 40 42",
+"31 31 28",
+"92 47 50"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.12,
+"area": 23196430.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p23.webp",
+"box": [
+[
+0.003,
+0.68,
+0.997,
+0.7388
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"55 40 42",
+"31 31 28",
+"92 47 50"
+]
+},
+{
+"id": "3",
+"v": [
+"D",
+"Kootenay base, A",
+"C"
+],
+"ang": [
+"19 18 13",
+"119 57 26",
+"40 44 29"
+],
+"raw": 8.0,
+"obs": 8.0,
+"se": 0.12,
+"area": 23544014.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p23.webp",
+"box": [
+[
+0.003,
+0.7517,
+0.997,
+0.8105
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"19 18 13",
+"119 57 26",
+"40 44 29"
+]
+},
+{
+"id": "4",
+"v": [
+"D",
+"Kootenay base, B",
+"C"
+],
+"ang": [
+"36 22 29",
+"124 42 32",
+"18 54 51"
+],
+"raw": -8.0,
+"obs": -8.0,
+"se": 0.12,
+"area": 22113610.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p23.webp",
+"box": [
+[
+0.003,
+0.8234,
+0.997,
+0.8822
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"36 22 29",
+"124 42 32",
+"18 54 51"
+]
+},
+{
+"id": "5",
+"v": [
+"Kapristo",
+"D",
+"C"
+],
+"ang": [
+"41 40 34",
+"81 53 26",
+"56 26 03"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 0.6,
+"area": 117313113.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 23",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p23.webp",
+"box": [
+[
+0.003,
+0.8951,
+0.997,
+0.9539
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"41 40 34",
+"81 53 26",
+"56 26 03"
+]
+},
+{
+"id": "6",
+"v": [
+"King",
+"C",
+"Kapristo"
+],
+"ang": [
+"40 58 18",
+"30 35 48",
+"108 25 52.1"
+],
+"raw": -1.9,
+"obs": -1.9,
+"se": 0.8,
+"area": 154378072.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.4737,
+0.997,
+0.514
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"40 58 18",
+"30 35 48",
+"108 25 52.1"
+]
+},
+{
+"id": "7",
+"v": [
+"Laussedat",
+"King",
+"Kapristo"
+],
+"ang": [
+"19 58 18",
+"114 09 25",
+"45 52 20.2"
+],
+"raw": 3.2,
+"obs": 3.2,
+"se": 1.2,
+"area": 242226151.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.523,
+0.997,
+0.5633
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"19 58 18",
+"114 09 25",
+"45 52 20.2"
+]
+},
+{
+"id": "8",
+"v": [
+"North Fork",
+"Laussedat",
+"Kapristo"
+],
+"ang": [
+"66 18 30.3",
+"45 11 11",
+"68 30 24.1"
+],
+"raw": 5.4,
+"obs": 5.4,
+"se": 3.3,
+"area": 649843789.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.5723,
+0.997,
+0.6127
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "The page prints this triangle twice with the same angles. It is counted one time.",
+"printed": [
+"66 18 30.3",
+"45 11 11",
+"68 30 24.1"
+]
+},
+{
+"id": "9",
+"v": [
+"Spillimacheen",
+"C",
+"Kapristo"
+],
+"ang": [
+"38 21 42",
+"48 08 00",
+"93 30 21.3"
+],
+"raw": 3.3,
+"obs": 3.3,
+"se": 1.3,
+"area": 251064617.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.6216,
+0.997,
+0.662
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"38 21 42",
+"48 08 00",
+"93 30 21.3"
+]
+},
+{
+"id": "10",
+"v": [
+"North Fork",
+"Spillimacheen",
+"Kapristo"
+],
+"ang": [
+"48 16 56.1",
+"88 01 56",
+"43 41 02.3"
+],
+"raw": -5.6,
+"obs": -5.6,
+"se": 1.4,
+"area": 279113594.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.671,
+0.997,
+0.7113
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"48 16 56.1",
+"88 01 56",
+"43 41 02.3"
+]
+},
+{
+"id": "11",
+"v": [
+"Spillimacheen",
+"C",
+"King"
+],
+"ang": [
+"46 57 04",
+"78 43 48",
+"54 19 14"
+],
+"raw": 6.0,
+"obs": 6.0,
+"se": 2.4,
+"area": 478390711.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.7696,
+0.997,
+0.81
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"46 57 04",
+"78 43 48",
+"54 19 14"
+]
+},
+{
+"id": "12",
+"v": [
+"North Fork",
+"King",
+"Spillimacheen"
+],
+"ang": [
+"68 25 56.2",
+"32 07 26",
+"79 26 34"
+],
+"raw": -3.8,
+"obs": -3.8,
+"se": 2.2,
+"area": 444289542.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.8189,
+0.997,
+0.8593
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"68 25 56.2",
+"32 07 26",
+"79 26 34"
+]
+},
+{
+"id": "13",
+"v": [
+"King",
+"Kapristo",
+"North Fork"
+],
+"ang": [
+"45 28 22",
+"114 22 44.3",
+"20 09 00.1"
+],
+"raw": 6.4,
+"obs": 6.4,
+"se": 1.1,
+"area": 238123969.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.8683,
+0.997,
+0.9086
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"45 28 22",
+"114 22 44.3",
+"20 09 00.1"
+]
+},
+{
+"id": "14",
+"v": [
+"Laussedat",
+"North Fork",
+"King"
+],
+"ang": [
+"65 09 29",
+"46 09 30.1",
+"68 41 03"
+],
+"raw": 2.1,
+"obs": 2.1,
+"se": 3.31,
+"area": 653945971.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 24",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p24.webp",
+"box": [
+[
+0.003,
+0.9176,
+0.997,
+0.9579
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"65 09 29",
+"46 09 30.1",
+"68 41 03"
+]
+},
+{
+"id": "15",
+"v": [
+"Beavermouth",
+"North Fork",
+"Laussedat"
+],
+"ang": [
+"83 21 25.9",
+"53 31 53.2",
+"43 06 50"
+],
+"raw": 9.1,
+"obs": 9.1,
+"se": 2.6,
+"area": 515026614.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.5666,
+0.997,
+0.6089
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"83 21 25.9",
+"53 31 53.2",
+"43 06 50"
+]
+},
+{
+"id": "16",
+"v": [
+"Blackwater",
+"Beavermouth",
+"Laussedat"
+],
+"ang": [
+"73 02 54.3",
+"60 56 01.9",
+"46 01 10"
+],
+"raw": 6.2,
+"obs": 6.2,
+"se": 2.0,
+"area": 401145633.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.6191,
+0.997,
+0.6614
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"73 02 54.3",
+"60 56 01.9",
+"46 01 10"
+]
+},
+{
+"id": "17",
+"v": [
+"Cherub",
+"Beavermouth",
+"Blackwater"
+],
+"ang": [
+"61 32 42",
+"68 21 46.8",
+"50 05 30.3"
+],
+"raw": -0.9,
+"obs": -0.9,
+"se": 1.41,
+"area": 279992663.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.6715,
+0.997,
+0.7139
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"61 32 42",
+"68 21 46.8",
+"50 05 30.3"
+]
+},
+{
+"id": "18",
+"v": [
+"Cornice",
+"Beavermouth",
+"Cherub"
+],
+"ang": [
+"52 38 19.5",
+"56 32 15.8",
+"70 49 27"
+],
+"raw": 2.3,
+"obs": 2.3,
+"se": 1.3,
+"area": 260534889.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.724,
+0.997,
+0.7663
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"52 38 19.5",
+"56 32 15.8",
+"70 49 27"
+]
+},
+{
+"id": "19",
+"v": [
+"Bonney",
+"Beavermouth",
+"Cornice"
+],
+"ang": [
+"62 34 05",
+"45 51 02.3",
+"71 34 51"
+],
+"raw": -1.7,
+"obs": -1.7,
+"se": 1.4,
+"area": 284646074.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.7765,
+0.997,
+0.8188
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"62 34 05",
+"45 51 02.3",
+"71 34 51"
+]
+},
+{
+"id": "20",
+"v": [
+"Bonney",
+"Beavermouth",
+"North Fork"
+],
+"ang": [
+"68 51 02",
+"44 57 27.3",
+"66 11 25.1"
+],
+"raw": -5.6,
+"obs": -5.6,
+"se": 1.5,
+"area": 305450399.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.8289,
+0.997,
+0.8713
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"68 51 02",
+"44 57 27.3",
+"66 11 25.1"
+]
+},
+{
+"id": "21",
+"v": [
+"Bonney",
+"Beavermouth",
+"Cherub"
+],
+"ang": [
+"33 20 13",
+"102 23 18.1",
+"44 16 28"
+],
+"raw": -0.9,
+"obs": -0.9,
+"se": 1.6,
+"area": 326061726.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.8814,
+0.997,
+0.9237
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"33 20 13",
+"102 23 18.1",
+"44 16 28"
+]
+},
+{
+"id": "22",
+"v": [
+"Cornice",
+"Cherub",
+"Bonney"
+],
+"ang": [
+"124 13 10.5",
+"26 32 59",
+"29 13 52"
+],
+"raw": 1.5,
+"obs": 1.5,
+"se": 1.1,
+"area": 219119237.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 25",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p25.webp",
+"box": [
+[
+0.003,
+0.9339,
+0.997,
+0.9762
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"124 13 10.5",
+"26 32 59",
+"29 13 52"
+]
+},
+{
+"id": "23",
+"v": [
+"Albert",
+"Bonney",
+"Cornice"
+],
+"ang": [
+"40 26 19.18",
+"80 21 07.33",
+"59 12 35.89"
+],
+"raw": 2.4,
+"obs": 2.4,
+"se": 1.6,
+"area": 316678024.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.491,
+0.997,
+0.5325
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"40 26 19.18",
+"80 21 07.33",
+"59 12 35.89"
+]
+},
+{
+"id": "24",
+"v": [
+"Carnes",
+"Albert",
+"Cornice"
+],
+"ang": [
+"62 31 05.63",
+"39 14 33.71",
+"78 14 20.90"
+],
+"raw": 0.24,
+"obs": 0.24,
+"se": 1.98,
+"area": 391152019.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.5403,
+0.997,
+0.5818
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"62 31 05.63",
+"39 14 33.71",
+"78 14 20.90"
+]
+},
+{
+"id": "25",
+"v": [
+"Copeland",
+"Albert",
+"Carnes"
+],
+"ang": [
+"60 55 09.28",
+"51 00 00.42",
+"68 04 59.94"
+],
+"raw": 9.64,
+"obs": 9.64,
+"se": 2.85,
+"area": 562910186.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.5897,
+0.997,
+0.6312
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"60 55 09.28",
+"51 00 00.42",
+"68 04 59.94"
+]
+},
+{
+"id": "26",
+"v": [
+"Begbie",
+"Albert",
+"Copeland"
+],
+"ang": [
+"79 21 10.87",
+"46 35 12.88",
+"54 03 41.48"
+],
+"raw": 5.23,
+"obs": 5.23,
+"se": 2.33,
+"area": 460164545.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.639,
+0.997,
+0.6805
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "The page prints this triangle twice with the same angles. It is counted one time.",
+"printed": [
+"79 21 10.87",
+"46 35 12.88",
+"54 03 41.48"
+]
+},
+{
+"id": "27",
+"v": [
+"Incomappleux",
+"Albert",
+"Bonney"
+],
+"ang": [
+"38 19 03.23",
+"108 20 12.83",
+"33 20 43.94"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 1.81,
+"area": 358010569.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.6883,
+0.997,
+0.7298
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"38 19 03.23",
+"108 20 12.83",
+"33 20 43.94"
+]
+},
+{
+"id": "28",
+"v": [
+"Begbie",
+"Albert",
+"Incomappleux"
+],
+"ang": [
+"44 29 34.81",
+"74 23 40.98",
+"61 06 42.75"
+],
+"raw": -1.46,
+"obs": -1.46,
+"se": 2.04,
+"area": 402334263.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.7377,
+0.997,
+0.7792
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"44 29 34.81",
+"74 23 40.98",
+"61 06 42.75"
+]
+},
+{
+"id": "29",
+"v": [
+"Mackenzie",
+"Copeland",
+"Begbie"
+],
+"ang": [
+"74 12 29.42",
+"29 00 43.32 ..",
+"76 46 46.17"
+],
+"raw": null,
+"obs": null,
+"se": 1.04,
+"area": 206115795.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.8363,
+0.997,
+0.8778
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "The page prints no angle at Copeland. The value here is 180° + excess − the other two angles.",
+"printed": [
+"74 12 29.42",
+"—",
+"76 46 46.17"
+]
+},
+{
+"id": "30",
+"v": [
+"Mackenzie",
+"Copeland",
+"Albert"
+],
+"ang": [
+"110 29 00.98",
+"25 02 59.45 ..",
+"44 27 56.61"
+],
+"raw": null,
+"obs": null,
+"se": 1.23,
+"area": 243456913.4,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.8857,
+0.997,
+0.9271
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "The page prints no angle at Copeland. The value here is 180° + excess − the other two angles.",
+"printed": [
+"110 29 00.98",
+"—",
+"44 27 56.61"
+]
+},
+{
+"id": "31",
+"v": [
+"Revelstoke",
+"Begbie",
+"Mackenzie"
+],
+"ang": [
+"81 20 32.96",
+"32 35 08.37",
+"66 04 11.60"
+],
+"raw": -7.07,
+"obs": -7.07,
+"se": 0.26,
+"area": 53137851.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 26",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p26.webp",
+"box": [
+[
+0.003,
+0.935,
+0.997,
+0.9765
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"81 20 32.96",
+"32 35 08.37",
+"66 04 11.60"
+]
+},
+{
+"id": "32",
+"v": [
+"Griffin",
+"Begbie",
+"Copeland"
+],
+"ang": [
+"78 39 29.14",
+"52 35 19.73",
+"48 45 16.24"
+],
+"raw": 5.11,
+"obs": 5.11,
+"se": 1.29,
+"area": 255881794.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p27.webp",
+"box": [
+[
+0.003,
+0.6595,
+0.997,
+0.711
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"78 39 29.14",
+"52 35 19.73",
+"48 45 16.24"
+]
+},
+{
+"id": "33",
+"v": [
+"Queest",
+"Griffin",
+"Copeland"
+],
+"ang": [
+"41 39 00.13",
+"98 49 30.39",
+"39 31 34.18"
+],
+"raw": 4.7,
+"obs": 4.7,
+"se": 1.32,
+"area": 260877772.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p27.webp",
+"box": [
+[
+0.003,
+0.7212,
+0.997,
+0.7727
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"41 39 00.13",
+"98 49 30.39",
+"39 31 34.18"
+]
+},
+{
+"id": "34",
+"v": [
+"Mara",
+"Griffin",
+"Queest"
+],
+"ang": [
+"47 18 24.88",
+"57 09 42.26",
+"75 31 48.69"
+],
+"raw": -4.17,
+"obs": -4.17,
+"se": 1.42,
+"area": 279825913.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p27.webp",
+"box": [
+[
+0.003,
+0.7829,
+0.997,
+0.8344
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"47 18 24.88",
+"57 09 42.26",
+"75 31 48.69"
+]
+},
+{
+"id": "35",
+"v": [
+"Mabel",
+"Griffin",
+"Begbie"
+],
+"ang": [
+"40 36 39.02",
+"80 28 24.10",
+"58 54 57.07"
+],
+"raw": 0.19,
+"obs": 0.19,
+"se": 1.63,
+"area": 320579723.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p27.webp",
+"box": [
+[
+0.003,
+0.8447,
+0.997,
+0.8962
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"40 36 39.02",
+"80 28 24.10",
+"58 54 57.07"
+]
+},
+{
+"id": "36",
+"v": [
+"Mara",
+"Griffin",
+"Mabel"
+],
+"ang": [
+"66 40 36.49",
+"44 52 54.11",
+"68 26 29.98"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 1.55,
+"area": 305676827.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 27",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p27.webp",
+"box": [
+[
+0.003,
+0.9064,
+0.997,
+0.9579
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"66 40 36.49",
+"44 52 54.11",
+"68 26 29.98"
+]
+},
+{
+"id": "37",
+"v": [
+"Bastion",
+"Queest",
+"Mara"
+],
+"ang": [
+"70 25 36.07",
+"43 45 31.24",
+"65 48 52.62"
+],
+"raw": -0.07,
+"obs": -0.07,
+"se": 1.11,
+"area": 221211161.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.4789,
+0.997,
+0.522
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"70 25 36.07",
+"43 45 31.24",
+"65 48 52.62"
+]
+},
+{
+"id": "38",
+"v": [
+"Ida",
+"Mara",
+"Bastion"
+],
+"ang": [
+"38 02 52.17",
+"48 49 43.78",
+"93 07 28.28"
+],
+"raw": 4.23,
+"obs": 4.23,
+"se": 1.12,
+"area": 217087504.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.5335,
+0.997,
+0.5765
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"38 02 52.17",
+"48 49 43.78",
+"93 07 28.28"
+]
+},
+{
+"id": "39",
+"v": [
+"Ida",
+"Queest",
+"Mara"
+],
+"ang": [
+"29 30 19.86",
+"35 51 05.85",
+"114 38 36.40"
+],
+"raw": 2.11,
+"obs": 2.11,
+"se": 1.82,
+"area": 357096317.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.588,
+0.997,
+0.6311
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"29 30 19.86",
+"35 51 05.85",
+"114 38 36.40"
+]
+},
+{
+"id": "40",
+"v": [
+"Granite",
+"Ida",
+"Bastion"
+],
+"ang": [
+"86 47 58.91",
+"56 35 42.87",
+"36 36 13.99"
+],
+"raw": -4.23,
+"obs": -4.23,
+"se": 0.67,
+"area": 132386275.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.6426,
+0.997,
+0.6856
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"86 47 58.91",
+"56 35 42.87",
+"36 36 13.99"
+]
+},
+{
+"id": "41",
+"v": [
+"Granite",
+"Mara",
+"Bastion"
+],
+"ang": [
+"24 51 13.33",
+"25 25 03.39",
+"129 43 42.27"
+],
+"raw": -1.01,
+"obs": -1.01,
+"se": 0.71,
+"area": 139803994.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.6971,
+0.997,
+0.7402
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"24 51 13.33",
+"25 25 03.39",
+"129 43 42.27"
+]
+},
+{
+"id": "42",
+"v": [
+"Ida",
+"Granite",
+"Mara"
+],
+"ang": [
+"94 38 35.04",
+"61 56 45.58",
+"23 24 40.39"
+],
+"raw": 1.01,
+"obs": 1.01,
+"se": 1.06,
+"area": 209669785.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.7516,
+0.997,
+0.7947
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"94 38 35.04",
+"61 56 45.58",
+"23 24 40.39"
+]
+},
+{
+"id": "43",
+"v": [
+"Sugarloaf",
+"Granite",
+"Mara"
+],
+"ang": [
+"104 01 36.11",
+"42 08 45.94",
+"33 49 35.38"
+],
+"raw": -2.57,
+"obs": -2.57,
+"se": 1.17,
+"area": 229473505.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.8062,
+0.997,
+0.8493
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"104 01 36.11",
+"42 08 45.94",
+"33 49 35.38"
+]
+},
+{
+"id": "44",
+"v": [
+"Ida",
+"Granite",
+"Sugarloaf"
+],
+"ang": [
+"126 00 10.54",
+"19 47 59.64",
+"34 11 50.89"
+],
+"raw": 1.07,
+"obs": 1.07,
+"se": 0.23,
+"area": 46176953.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.8607,
+0.997,
+0.9038
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"126 00 10.54",
+"19 47 59.64",
+"34 11 50.89"
+]
+},
+{
+"id": "45",
+"v": [
+"Sugarloaf",
+"Ida",
+"Mara"
+],
+"ang": [
+"138 13 27.00",
+"31 21 35.50",
+"10 24 54.99"
+],
+"raw": -2.51,
+"obs": -2.51,
+"se": 0.34,
+"area": 65980673.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 28",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p28.webp",
+"box": [
+[
+0.003,
+0.9153,
+0.997,
+0.9583
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"138 13 27.00",
+"31 21 35.50",
+"10 24 54.99"
+]
+},
+{
+"id": "46",
+"v": [
+"Salmon Arm base, north end",
+"Granite",
+"Ida"
+],
+"ang": [
+"119 30 31.91",
+"28 22 31.34",
+"32 06 54.80"
+],
+"raw": -1.95,
+"obs": -1.95,
+"se": 0.14,
+"area": 27495195.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p29.webp",
+"box": [
+[
+0.003,
+0.5477,
+0.997,
+0.6288
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"119 30 31.91",
+"28 22 31.34",
+"32 06 54.80"
+]
+},
+{
+"id": "47",
+"v": [
+"Salmon Arm base, south end",
+"Granite",
+"Salmon Arm base, north end"
+],
+"ang": [
+"55 06 58.71",
+"52 53 59.56",
+"71 59 08.53"
+],
+"raw": 6.8,
+"obs": 6.8,
+"se": 0.17,
+"area": 32679235.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p29.webp",
+"box": [
+[
+0.003,
+0.6486,
+0.997,
+0.7297
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"55 06 58.71",
+"52 53 59.56",
+"71 59 08.53"
+]
+},
+{
+"id": "48",
+"v": [
+"Salmon Arm base, south end",
+"Granite",
+"Ida"
+],
+"ang": [
+"115 54 17.86",
+"24 31 28.22",
+"39 34 18.44"
+],
+"raw": 4.52,
+"obs": 4.52,
+"se": 0.13,
+"area": 27840534.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p29.webp",
+"box": [
+[
+0.003,
+0.7495,
+0.997,
+0.8306
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"115 54 17.86",
+"24 31 28.22",
+"39 34 18.44"
+]
+},
+{
+"id": "49",
+"v": [
+"Salmon Arm base, north end",
+"Ida",
+"Salmon Arm base, south end"
+],
+"ang": [
+"47 31 23.38",
+"71 41 13.24",
+"60 47 19.15"
+],
+"raw": -4.23,
+"obs": -4.23,
+"se": 0.11,
+"area": 22656493.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 29",
+"apa": "Parry, H. (1915). Report of the triangulation of the railway belt of British Columbia between Kootenay and Salmon Arm bases. Ottawa: Department of the Interior, Topographical Surveys Branch.",
+"img": "canada_british_columbia_1915/p29.webp",
+"box": [
+[
+0.003,
+0.8505,
+0.997,
+0.9315
+]
+],
+"src": "P",
+"how": "The three observed angles are printed. Observed excess = their sum − 180°. The computed excess is the sum of the three printed parts.",
+"pc": null,
+"note": "",
+"printed": [
+"47 31 23.38",
+"71 41 13.24",
+"60 47 19.15"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Kootenay base, A",
+"lat": 51.045383,
+"lon": -116.59055
+},
+{
+"name": "Kootenay base, B",
+"lat": 51.094006,
+"lon": -116.685297
+},
+{
+"name": "C",
+"lat": 51.082722,
+"lon": -116.544833
+},
+{
+"name": "D",
+"lat": 51.057728,
+"lon": -116.736975
+},
+{
+"name": "King",
+"lat": 51.340414,
+"lon": -116.651711
+},
+{
+"name": "Kapristo",
+"lat": 51.212322,
+"lon": -116.752592
+},
+{
+"name": "Laussedat",
+"lat": 51.571639,
+"lon": -116.958261
+},
+{
+"name": "Spillimacheen",
+"lat": 51.064792,
+"lon": -117.013811
+},
+{
+"name": "North Fork",
+"lat": 51.221031,
+"lon": -117.223183
+},
+{
+"name": "Blackwater",
+"lat": 51.690025,
+"lon": -117.378144
+},
+{
+"name": "Beavermouth",
+"lat": 51.455728,
+"lon": -117.425886
+},
+{
+"name": "Bonney",
+"lat": 51.204639,
+"lon": -117.543994
+},
+{
+"name": "Cherub",
+"lat": 51.554814,
+"lon": -117.715389
+},
+{
+"name": "Incomappleux",
+"lat": 50.827489,
+"lon": -117.761883
+},
+{
+"name": "Cornice",
+"lat": 51.34145,
+"lon": -117.772097
+},
+{
+"name": "Albert",
+"lat": 51.048028,
+"lon": -117.878156
+},
+{
+"name": "Carnes",
+"lat": 51.344981,
+"lon": -118.114622
+},
+{
+"name": "Revelstoke",
+"lat": 50.998428,
+"lon": -118.191125
+},
+{
+"name": "Mackenzie",
+"lat": 50.963506,
+"lon": -118.092219
+},
+{
+"name": "Begbie",
+"lat": 50.884697,
+"lon": -118.258414
+},
+{
+"name": "Copeland",
+"lat": 51.123114,
+"lon": -118.424967
+},
+{
+"name": "Griffin",
+"lat": 50.931583,
+"lon": -118.565611
+},
+{
+"name": "Mabel",
+"lat": 50.669286,
+"lon": -118.593931
+},
+{
+"name": "Queest",
+"lat": 50.986789,
+"lon": -118.873475
+},
+{
+"name": "Mara",
+"lat": 50.755786,
+"lon": -118.881486
+},
+{
+"name": "Bastion",
+"lat": 50.828394,
+"lon": -119.123311
+},
+{
+"name": "Sugarloaf",
+"lat": 50.636019,
+"lon": -119.161953
+},
+{
+"name": "Ida",
+"lat": 50.646022,
+"lon": -119.27815
+},
+{
+"name": "Granite",
+"lat": 50.754878,
+"lon": -119.370728
+},
+{
+"name": "Salmon Arm base, north end",
+"lat": 50.713436,
+"lon": -119.271142
+},
+{
+"name": "Salmon Arm base, south end",
+"lat": 50.667461,
+"lon": -119.361383
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "Figure 1",
+"vertices": [
+"C",
+"Kootenay base, A",
+"Kootenay base, B"
+],
+"angles_printed": [
+"59 39 20",
+"88 25 58",
+"31 54 42"
+],
+"corrections_printed": [
+"-0.49",
+"-1.36",
+"+1.97"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"C-Kootenay base, A": 5246.71,
+"C-Kootenay base, B": 9921.6,
+"Kootenay base, A-Kootenay base, B": 8565.574
+},
+"page": "p. 23"
+},
+{
+"no": "2",
+"section": "Figure 1",
+"vertices": [
+"D",
+"Kootenay base, A",
+"Kootenay base, B"
+],
+"angles_printed": [
+"55 40 42",
+"31 31 28",
+"92 47 50"
+],
+"corrections_printed": [
+"-0.44",
+"-0.08",
+"+0.64"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"D-Kootenay base, A": 10359.05,
+"D-Kootenay base, B": 5422.81,
+"Kootenay base, A-Kootenay base, B": 8565.574
+},
+"page": "p. 23"
+},
+{
+"no": "3",
+"section": "Figure 1",
+"vertices": [
+"D",
+"Kootenay base, A",
+"C"
+],
+"angles_printed": [
+"19 18 13",
+"119 57 26",
+"40 44 29"
+],
+"corrections_printed": [
+"-4.61",
+"-1.48",
+"-1.79"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"D-Kootenay base, A": 10359.05,
+"D-C": 13752.0,
+"Kootenay base, A-C": 5246.71
+},
+"page": "p. 23"
+},
+{
+"no": "4",
+"section": "Figure 1",
+"vertices": [
+"D",
+"Kootenay base, B",
+"C"
+],
+"angles_printed": [
+"36 22 29",
+"124 42 32",
+"18 54 51"
+],
+"corrections_printed": [
+"+4.21",
+"+2.57",
+"+1.34"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"D-Kootenay base, B": 5422.81,
+"D-C": 13752.0,
+"Kootenay base, B-C": 9921.6
+},
+"page": "p. 23"
+},
+{
+"no": "5",
+"section": "Figure 1",
+"vertices": [
+"Kapristo",
+"D",
+"C"
+],
+"angles_printed": [
+"41 40 34",
+"81 53 26",
+"56 26 03"
+],
+"corrections_printed": [
+"-0.93",
+"-0.67",
+"-0.80"
+],
+"spherical_excess_printed": "0.60",
+"sides_m": {
+"Kapristo-D": 17233.5,
+"Kapristo-C": 20475.5,
+"D-C": 13752.0
+},
+"page": "p. 23"
+},
+{
+"no": "6",
+"section": "Figure 2",
+"vertices": [
+"King",
+"C",
+"Kapristo"
+],
+"angles_printed": [
+"40 58 18",
+"30 35 48",
+"108 25 52.1"
+],
+"corrections_printed": [
+"+0.86",
+"+1.06",
+"+0.78"
+],
+"spherical_excess_printed": "0.80",
+"sides_m": {
+"King-C": 29625.7,
+"King-Kapristo": 15894.7,
+"C-Kapristo": 20475.5
+},
+"page": "p. 24"
+},
+{
+"no": "7",
+"section": "Figure 2",
+"vertices": [
+"Laussedat",
+"King",
+"Kapristo"
+],
+"angles_printed": [
+"19 58 18",
+"114 09 25",
+"45 52 20.2"
+],
+"corrections_printed": [
+"-1.89",
+"-0.27",
+"+0.16"
+],
+"spherical_excess_printed": "1.20",
+"sides_m": {
+"Laussedat-King": 33404.1,
+"Laussedat-Kapristo": 42462.2,
+"King-Kapristo": 15894.7
+},
+"page": "p. 24"
+},
+{
+"no": "8",
+"section": "Figure 2",
+"vertices": [
+"North Fork",
+"Laussedat",
+"Kapristo"
+],
+"angles_printed": [
+"66 18 30.3",
+"45 11 11",
+"68 30 24.1"
+],
+"corrections_printed": [
+"-2.04",
+"+1.97",
+"-2.03"
+],
+"spherical_excess_printed": "3.30",
+"sides_m": {
+"North Fork-Laussedat": 43145.7,
+"North Fork-Kapristo": 32895.6,
+"Laussedat-Kapristo": 42462.2
+},
+"page": "p. 24"
+},
+{
+"no": "9",
+"section": "Figure 2",
+"vertices": [
+"Spillimacheen",
+"C",
+"Kapristo"
+],
+"angles_printed": [
+"38 21 42",
+"48 08 00",
+"93 30 21.3"
+],
+"corrections_printed": [
+"-0.91",
+"-0.89",
+"-0.20"
+],
+"spherical_excess_printed": "1.30",
+"sides_m": {
+"Spillimacheen-C": 32930.4,
+"Spillimacheen-Kapristo": 24569.1,
+"C-Kapristo": 20475.5
+},
+"page": "p. 24"
+},
+{
+"no": "10",
+"section": "Figure 2",
+"vertices": [
+"North Fork",
+"Spillimacheen",
+"Kapristo"
+],
+"angles_printed": [
+"48 16 56.1",
+"88 01 56",
+"43 41 02.3"
+],
+"corrections_printed": [
+"+3.63",
+"+2.08",
+"+1.29"
+],
+"spherical_excess_printed": "1.40",
+"sides_m": {
+"North Fork-Spillimacheen": 22733.8,
+"North Fork-Kapristo": 32895.6,
+"Spillimacheen-Kapristo": 24569.1
+},
+"page": "p. 24"
+},
+{
+"no": "11",
+"section": "Figure 2",
+"vertices": [
+"Spillimacheen",
+"C",
+"King"
+],
+"angles_printed": [
+"46 57 04",
+"78 43 48",
+"54 19 14"
+],
+"corrections_printed": [
+"-0.87",
+"+0.17",
+"-2.90"
+],
+"spherical_excess_printed": "2.40",
+"sides_m": {
+"Spillimacheen-C": 32930.4,
+"Spillimacheen-King": 39758.8,
+"C-King": 29625.7
+},
+"page": "p. 24"
+},
+{
+"no": "12",
+"section": "Figure 2",
+"vertices": [
+"North Fork",
+"King",
+"Spillimacheen"
+],
+"angles_printed": [
+"68 25 56.2",
+"32 07 26",
+"79 26 34"
+],
+"corrections_printed": [
+"+1.75",
+"+2.39",
+"+1.86"
+],
+"spherical_excess_printed": "2.20",
+"sides_m": {
+"North Fork-King": 42028.5,
+"North Fork-Spillimacheen": 22733.8,
+"King-Spillimacheen": 39758.8
+},
+"page": "p. 24"
+},
+{
+"no": "13",
+"section": "Figure 2",
+"vertices": [
+"King",
+"Kapristo",
+"North Fork"
+],
+"angles_printed": [
+"45 28 22",
+"114 22 44.3",
+"20 09 00.1"
+],
+"corrections_printed": [
+"-1.34",
+"-1.95",
+"-2.01"
+],
+"spherical_excess_printed": "1.10",
+"sides_m": {
+"King-Kapristo": 15894.7,
+"King-North Fork": 42028.5,
+"Kapristo-North Fork": 32895.6
+},
+"page": "p. 24"
+},
+{
+"no": "14",
+"section": "Figure 2",
+"vertices": [
+"Laussedat",
+"North Fork",
+"King"
+],
+"angles_printed": [
+"65 09 29",
+"46 09 30.1",
+"68 41 03"
+],
+"corrections_printed": [
+"+0.08",
+"+0.11",
+"+1.02"
+],
+"spherical_excess_printed": "3.31",
+"sides_m": {
+"Laussedat-North Fork": 43145.7,
+"Laussedat-King": 33404.1,
+"North Fork-King": 42028.5
+},
+"page": "p. 24"
+},
+{
+"no": "15",
+"section": "Figure 3",
+"vertices": [
+"Beavermouth",
+"North Fork",
+"Laussedat"
+],
+"angles_printed": [
+"83 21 25.9",
+"53 31 53.2",
+"43 06 50"
+],
+"corrections_printed": [
+"-3.62",
+"-3.41",
+"+0.53"
+],
+"spherical_excess_printed": "2.60",
+"sides_m": {
+"Beavermouth-North Fork": 29687.3,
+"Beavermouth-Laussedat": 34931.1,
+"North Fork-Laussedat": 43145.7
+},
+"page": "p. 25"
+},
+{
+"no": "16",
+"section": "Figure 3",
+"vertices": [
+"Blackwater",
+"Beavermouth",
+"Laussedat"
+],
+"angles_printed": [
+"73 02 54.3",
+"60 56 01.9",
+"46 01 10"
+],
+"corrections_printed": [
+"-1.72",
+"-0.60",
+"-1.88"
+],
+"spherical_excess_printed": "2.00",
+"sides_m": {
+"Blackwater-Beavermouth": 26277.1,
+"Blackwater-Laussedat": 31918.7,
+"Beavermouth-Laussedat": 34931.1
+},
+"page": "p. 25"
+},
+{
+"no": "17",
+"section": "Figure 3",
+"vertices": [
+"Cherub",
+"Beavermouth",
+"Blackwater"
+],
+"angles_printed": [
+"61 32 42",
+"68 21 46.8",
+"50 05 30.3"
+],
+"corrections_printed": [
+"+0.54",
+"+1.16",
+"+0.61"
+],
+"spherical_excess_printed": "1.41",
+"sides_m": {
+"Cherub-Beavermouth": 22926.1,
+"Cherub-Blackwater": 27781.8,
+"Beavermouth-Blackwater": 26277.1
+},
+"page": "p. 25"
+},
+{
+"no": "18",
+"section": "Figure 3",
+"vertices": [
+"Cornice",
+"Beavermouth",
+"Cherub"
+],
+"angles_printed": [
+"52 38 19.5",
+"56 32 15.8",
+"70 49 27"
+],
+"corrections_printed": [
+"+0.33",
+"-0.72",
+"-0.61"
+],
+"spherical_excess_printed": "1.30",
+"sides_m": {
+"Cornice-Beavermouth": 27243.7,
+"Cornice-Cherub": 24063.2,
+"Beavermouth-Cherub": 22926.1
+},
+"page": "p. 25"
+},
+{
+"no": "19",
+"section": "Figure 3",
+"vertices": [
+"Bonney",
+"Beavermouth",
+"Cornice"
+],
+"angles_printed": [
+"62 34 05",
+"45 51 02.3",
+"71 34 51"
+],
+"corrections_printed": [
+"+1.64",
+"+1.43",
+"+0.03"
+],
+"spherical_excess_printed": "1.40",
+"sides_m": {
+"Bonney-Beavermouth": 29122.5,
+"Bonney-Cornice": 22024.6,
+"Beavermouth-Cornice": 27243.7
+},
+"page": "p. 25"
+},
+{
+"no": "20",
+"section": "Figure 3",
+"vertices": [
+"Bonney",
+"Beavermouth",
+"North Fork"
+],
+"angles_printed": [
+"68 51 02",
+"44 57 27.3",
+"66 11 25.1"
+],
+"corrections_printed": [
+"+0.01",
+"+2.35",
+"+4.74"
+],
+"spherical_excess_printed": "1.50",
+"sides_m": {
+"Bonney-Beavermouth": 29122.5,
+"Bonney-North Fork": 22491.7,
+"Beavermouth-North Fork": 29687.3
+},
+"page": "p. 25"
+},
+{
+"no": "21",
+"section": "Figure 3",
+"vertices": [
+"Bonney",
+"Beavermouth",
+"Cherub"
+],
+"angles_printed": [
+"33 20 13",
+"102 23 18.1",
+"44 16 28"
+],
+"corrections_printed": [
+"+0.73",
+"+0.71",
+"+1.06"
+],
+"spherical_excess_printed": "1.60",
+"sides_m": {
+"Bonney-Beavermouth": 29122.5,
+"Bonney-Cherub": 40745.6,
+"Beavermouth-Cherub": 22926.1
+},
+"page": "p. 25"
+},
+{
+"no": "22",
+"section": "Figure 3",
+"vertices": [
+"Cornice",
+"Cherub",
+"Bonney"
+],
+"angles_printed": [
+"124 13 10.5",
+"26 32 59",
+"29 13 52"
+],
+"corrections_printed": [
+"+0.36",
+"-1.67",
+"+0.91"
+],
+"spherical_excess_printed": "1.10",
+"sides_m": {
+"Cornice-Cherub": 24063.2,
+"Cornice-Bonney": 22024.6,
+"Cherub-Bonney": 40745.6
+},
+"page": "p. 25"
+},
+{
+"no": "23",
+"section": "Figure 4",
+"vertices": [
+"Albert",
+"Bonney",
+"Cornice"
+],
+"angles_printed": [
+"40 26 19.18",
+"80 21 07.33",
+"59 12 35.89"
+],
+"corrections_printed": [
+"-0.91",
+"+0.89",
+"-0.78"
+],
+"spherical_excess_printed": "1.60",
+"sides_m": {
+"Albert-Bonney": 29169.5,
+"Albert-Cornice": 33475.4,
+"Bonney-Cornice": 22024.6
+},
+"page": "p. 26"
+},
+{
+"no": "24",
+"section": "Figure 4",
+"vertices": [
+"Carnes",
+"Albert",
+"Cornice"
+],
+"angles_printed": [
+"62 31 05.63",
+"39 14 33.71",
+"78 14 20.90"
+],
+"corrections_printed": [
+"-0.40",
+"+1.31",
+"+0.83"
+],
+"spherical_excess_printed": "1.98",
+"sides_m": {
+"Carnes-Albert": 36941.3,
+"Carnes-Cornice": 23870.5,
+"Albert-Cornice": 33475.4
+},
+"page": "p. 26"
+},
+{
+"no": "25",
+"section": "Figure 4",
+"vertices": [
+"Copeland",
+"Albert",
+"Carnes"
+],
+"angles_printed": [
+"60 55 09.28",
+"51 00 00.42",
+"68 04 59.94"
+],
+"corrections_printed": [
+"-3.67",
+"-1.75",
+"-1.37"
+],
+"spherical_excess_printed": "2.85",
+"sides_m": {
+"Copeland-Albert": 39215.4,
+"Copeland-Carnes": 32850.1,
+"Albert-Carnes": 36941.3
+},
+"page": "p. 26"
+},
+{
+"no": "26",
+"section": "Figure 4",
+"vertices": [
+"Begbie",
+"Albert",
+"Copeland"
+],
+"angles_printed": [
+"79 21 10.87",
+"46 35 12.88",
+"54 03 41.48"
+],
+"corrections_printed": [
+"-3.55",
+"-0.64",
+"+1.30"
+],
+"spherical_excess_printed": "2.33",
+"sides_m": {
+"Begbie-Albert": 32307.0,
+"Begbie-Copeland": 28985.7,
+"Albert-Copeland": 39215.4
+},
+"page": "p. 26"
+},
+{
+"no": "27",
+"section": "Figure 4",
+"vertices": [
+"Incomappleux",
+"Albert",
+"Bonney"
+],
+"angles_printed": [
+"38 19 03.23",
+"108 20 12.83",
+"33 20 43.94"
+],
+"corrections_printed": [
+"+2.81",
+"+0.62",
+"-1.62"
+],
+"spherical_excess_printed": "1.81",
+"sides_m": {
+"Incomappleux-Albert": 25860.2,
+"Incomappleux-Bonney": 44656.6,
+"Albert-Bonney": 29169.5
+},
+"page": "p. 26"
+},
+{
+"no": "28",
+"section": "Figure 4",
+"vertices": [
+"Begbie",
+"Albert",
+"Incomappleux"
+],
+"angles_printed": [
+"44 29 34.81",
+"74 23 40.98",
+"61 06 42.75"
+],
+"corrections_printed": [
+"+3.56",
+"+1.50",
+"-1.56"
+],
+"spherical_excess_printed": "2.04",
+"sides_m": {
+"Begbie-Albert": 32307.0,
+"Begbie-Incomappleux": 35538.6,
+"Albert-Incomappleux": 25860.2
+},
+"page": "p. 26"
+},
+{
+"no": "29",
+"section": "Figure 4",
+"vertices": [
+"Mackenzie",
+"Copeland",
+"Begbie"
+],
+"angles_printed": [
+"74 12 29.42",
+"—",
+"76 46 46.17"
+],
+"corrections_printed": [
+"+2.16",
+"—",
+"-0.03"
+],
+"spherical_excess_printed": "1.04",
+"sides_m": {
+"Mackenzie-Copeland": 29324.2,
+"Mackenzie-Begbie": 14609.2,
+"Copeland-Begbie": 28985.7
+},
+"page": "p. 26"
+},
+{
+"no": "30",
+"section": "Figure 4",
+"vertices": [
+"Mackenzie",
+"Copeland",
+"Albert"
+],
+"angles_printed": [
+"110 29 00.98",
+"—",
+"44 27 56.61"
+],
+"corrections_printed": [
+"+1.14",
+"—",
+"+3.05"
+],
+"spherical_excess_printed": "1.23",
+"sides_m": {
+"Mackenzie-Copeland": 29324.2,
+"Mackenzie-Albert": 17724.7,
+"Copeland-Albert": 39215.4
+},
+"page": "p. 26"
+},
+{
+"no": "31",
+"section": "Figure 4",
+"vertices": [
+"Revelstoke",
+"Begbie",
+"Mackenzie"
+],
+"angles_printed": [
+"81 20 32.96",
+"32 35 08.37",
+"66 04 11.60"
+],
+"corrections_printed": [
+"+2.04",
+"+2.13",
+"+3.18"
+],
+"spherical_excess_printed": "0.26",
+"sides_m": {
+"Revelstoke-Begbie": 13507.3,
+"Revelstoke-Mackenzie": 7958.7,
+"Begbie-Mackenzie": 14609.2
+},
+"page": "p. 26"
+},
+{
+"no": "32",
+"section": "Figure 5",
+"vertices": [
+"Griffin",
+"Begbie",
+"Copeland"
+],
+"angles_printed": [
+"78 39 29.14",
+"52 35 19.73",
+"48 45 16.24"
+],
+"corrections_printed": [
+"-2.08",
+"-5.41",
+"+3.67"
+],
+"spherical_excess_printed": "1.29",
+"sides_m": {
+"Griffin-Begbie": 22228.6,
+"Griffin-Copeland": 23481.3,
+"Begbie-Copeland": 28985.7
+},
+"page": "p. 27"
+},
+{
+"no": "33",
+"section": "Figure 5",
+"vertices": [
+"Queest",
+"Griffin",
+"Copeland"
+],
+"angles_printed": [
+"41 39 00.13",
+"98 49 30.39",
+"39 31 34.18"
+],
+"corrections_printed": [
+"+2.51",
+"-1.12",
+"-4.76"
+],
+"spherical_excess_printed": "1.32",
+"sides_m": {
+"Queest-Griffin": 22485.8,
+"Queest-Copeland": 34914.0,
+"Griffin-Copeland": 23481.3
+},
+"page": "p. 27"
+},
+{
+"no": "34",
+"section": "Figure 5",
+"vertices": [
+"Mara",
+"Griffin",
+"Queest"
+],
+"angles_printed": [
+"47 18 24.88",
+"57 09 42.26",
+"75 31 48.69"
+],
+"corrections_printed": [
+"+3.17",
+"+3.01",
+"-0.59"
+],
+"spherical_excess_printed": "1.42",
+"sides_m": {
+"Mara-Griffin": 29622.3,
+"Mara-Queest": 25704.4,
+"Griffin-Queest": 22485.8
+},
+"page": "p. 27"
+},
+{
+"no": "35",
+"section": "Figure 5",
+"vertices": [
+"Mabel",
+"Griffin",
+"Begbie"
+],
+"angles_printed": [
+"40 36 39.02",
+"80 28 24.10",
+"58 54 57.07"
+],
+"corrections_printed": [
+"-4.78",
+"+0.82",
+"+5.40"
+],
+"spherical_excess_printed": "1.63",
+"sides_m": {
+"Mabel-Griffin": 29247.3,
+"Mabel-Begbie": 33679.6,
+"Griffin-Begbie": 22228.6
+},
+"page": "p. 27"
+},
+{
+"no": "36",
+"section": "Figure 5",
+"vertices": [
+"Mara",
+"Griffin",
+"Mabel"
+],
+"angles_printed": [
+"66 40 36.49",
+"44 52 54.11",
+"68 26 29.98"
+],
+"corrections_printed": [
+"-3.29",
+"-0.62",
+"+4.89"
+],
+"spherical_excess_printed": "1.55",
+"sides_m": {
+"Mara-Griffin": 29622.3,
+"Mara-Mabel": 22474.8,
+"Griffin-Mabel": 29247.3
+},
+"page": "p. 27"
+},
+{
+"no": "37",
+"section": "Figure 6",
+"vertices": [
+"Bastion",
+"Queest",
+"Mara"
+],
+"angles_printed": [
+"70 25 36.07",
+"43 45 31.24",
+"65 48 52.62"
+],
+"corrections_printed": [
+"+1.12",
+"+0.03",
+"+0.03"
+],
+"spherical_excess_printed": "1.11",
+"sides_m": {
+"Bastion-Queest": 24886.2,
+"Bastion-Mara": 18868.0,
+"Queest-Mara": 25704.4
+},
+"page": "p. 28"
+},
+{
+"no": "38",
+"section": "Figure 6",
+"vertices": [
+"Ida",
+"Mara",
+"Bastion"
+],
+"angles_printed": [
+"38 02 52.17",
+"48 49 43.78",
+"93 07 28.28"
+],
+"corrections_printed": [
+"-1.77",
+"+1.22",
+"-2.60"
+],
+"spherical_excess_printed": "1.12",
+"sides_m": {
+"Ida-Mara": 30568.9,
+"Ida-Bastion": 23045.0,
+"Mara-Bastion": 18868.0
+},
+"page": "p. 28"
+},
+{
+"no": "39",
+"section": "Figure 6",
+"vertices": [
+"Ida",
+"Queest",
+"Mara"
+],
+"angles_printed": [
+"29 30 19.86",
+"35 51 05.85",
+"114 38 36.40"
+],
+"corrections_printed": [
+"-3.44",
+"+2.03",
+"+1.12"
+],
+"spherical_excess_printed": "1.82",
+"sides_m": {
+"Ida-Queest": 47438.9,
+"Ida-Mara": 30568.9,
+"Queest-Mara": 25704.4
+},
+"page": "p. 28"
+},
+{
+"no": "40",
+"section": "Figure 6",
+"vertices": [
+"Granite",
+"Ida",
+"Bastion"
+],
+"angles_printed": [
+"86 47 58.91",
+"56 35 42.87",
+"36 36 13.99"
+],
+"corrections_printed": [
+"+0.91",
+"-0.07",
+"+4.07"
+],
+"spherical_excess_printed": "0.67",
+"sides_m": {
+"Granite-Ida": 13763.0,
+"Granite-Bastion": 19268.0,
+"Ida-Bastion": 23045.0
+},
+"page": "p. 28"
+},
+{
+"no": "41",
+"section": "Figure 6",
+"vertices": [
+"Granite",
+"Mara",
+"Bastion"
+],
+"angles_printed": [
+"24 51 13.33",
+"25 25 03.39",
+"129 43 42.27"
+],
+"corrections_printed": [
+"+0.09",
+"+0.17",
+"+1.47"
+],
+"spherical_excess_printed": "0.71",
+"sides_m": {
+"Granite-Mara": 34525.1,
+"Granite-Bastion": 19268.0,
+"Mara-Bastion": 18868.0
+},
+"page": "p. 28"
+},
+{
+"no": "42",
+"section": "Figure 6",
+"vertices": [
+"Ida",
+"Granite",
+"Mara"
+],
+"angles_printed": [
+"94 38 35.04",
+"61 56 45.58",
+"23 24 40.39"
+],
+"corrections_printed": [
+"-1.84",
+"+0.82",
+"+1.05"
+],
+"spherical_excess_printed": "1.06",
+"sides_m": {
+"Ida-Granite": 13763.04,
+"Ida-Mara": 30568.9,
+"Granite-Mara": 34525.1
+},
+"page": "p. 28"
+},
+{
+"no": "43",
+"section": "Figure 6",
+"vertices": [
+"Sugarloaf",
+"Granite",
+"Mara"
+],
+"angles_printed": [
+"104 01 36.11",
+"42 08 45.94",
+"33 49 35.38"
+],
+"corrections_printed": [
+"+2.66",
+"+0.91",
+"+0.17"
+],
+"spherical_excess_printed": "1.17",
+"sides_m": {
+"Sugarloaf-Granite": 19810.1,
+"Sugarloaf-Mara": 23879.3,
+"Granite-Mara": 34525.1
+},
+"page": "p. 28"
+},
+{
+"no": "44",
+"section": "Figure 6",
+"vertices": [
+"Ida",
+"Granite",
+"Sugarloaf"
+],
+"angles_printed": [
+"126 00 10.54",
+"19 47 59.64",
+"34 11 50.89"
+],
+"corrections_printed": [
+"+0.63",
+"+0.05",
+"-1.52"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Ida-Granite": 13763.04,
+"Ida-Sugarloaf": 8294.84,
+"Granite-Sugarloaf": 19810.1
+},
+"page": "p. 28"
+},
+{
+"no": "45",
+"section": "Figure 6",
+"vertices": [
+"Sugarloaf",
+"Ida",
+"Mara"
+],
+"angles_printed": [
+"138 13 27.00",
+"31 21 35.50",
+"10 24 54.99"
+],
+"corrections_printed": [
+"+1.31",
+"+2.46",
+"-0.96"
+],
+"spherical_excess_printed": "0.34",
+"sides_m": {
+"Sugarloaf-Ida": 8294.84,
+"Sugarloaf-Mara": 23879.3,
+"Ida-Mara": 30568.9
+},
+"page": "p. 28"
+},
+{
+"no": "46",
+"section": "Figure 7",
+"vertices": [
+"Salmon Arm base, north end",
+"Granite",
+"Ida"
+],
+"angles_printed": [
+"119 30 31.91",
+"28 22 31.34",
+"32 06 54.80"
+],
+"corrections_printed": [
+"-0.01",
+"-1.17",
+"+3.30"
+],
+"spherical_excess_printed": "0.14",
+"sides_m": {
+"Salmon Arm base, north end-Granite": 8407.58,
+"Salmon Arm base, north end-Ida": 7515.7,
+"Granite-Ida": 13763.04
+},
+"page": "p. 29"
+},
+{
+"no": "47",
+"section": "Figure 7",
+"vertices": [
+"Salmon Arm base, south end",
+"Granite",
+"Salmon Arm base, north end"
+],
+"angles_printed": [
+"55 06 58.71",
+"52 53 59.56",
+"71 59 08.53"
+],
+"corrections_printed": [
+"-3.72",
+"-1.41",
+"-1.44"
+],
+"spherical_excess_printed": "0.17",
+"sides_m": {
+"Salmon Arm base, south end-Granite": 9746.89,
+"Salmon Arm base, south end-Salmon Arm base, north end": 8174.652,
+"Granite-Salmon Arm base, north end": 8407.58
+},
+"page": "p. 29"
+},
+{
+"no": "48",
+"section": "Figure 7",
+"vertices": [
+"Salmon Arm base, south end",
+"Granite",
+"Ida"
+],
+"angles_printed": [
+"115 54 17.86",
+"24 31 28.22",
+"39 34 18.44"
+],
+"corrections_printed": [
+"-1.89",
+"-0.24",
+"-2.22"
+],
+"spherical_excess_printed": "0.13",
+"sides_m": {
+"Salmon Arm base, south end-Granite": 9746.88,
+"Salmon Arm base, south end-Ida": 6350.89,
+"Granite-Ida": 13763.04
+},
+"page": "p. 29"
+},
+{
+"no": "49",
+"section": "Figure 7",
+"vertices": [
+"Salmon Arm base, north end",
+"Ida",
+"Salmon Arm base, south end"
+],
+"angles_printed": [
+"47 31 23.38",
+"71 41 13.24",
+"60 47 19.15"
+],
+"corrections_printed": [
+"+1.43",
+"+1.08",
+"+1.83"
+],
+"spherical_excess_printed": "0.11",
+"sides_m": {
+"Salmon Arm base, north end-Ida": 7515.7,
+"Salmon Arm base, north end-Salmon Arm base, south end": 8174.652,
+"Ida-Salmon Arm base, south end": 6350.89
+},
+"page": "p. 29"
+}
+]
+},
+"bases": [
+{
+"id": "kootenay_base",
+"type": "base",
+"survey": "canada_british_columbia_1915",
+"name": "Kootenay base",
+"country": "Canada",
+"ends": [
+{
+"name": "Kootenay base, A",
+"lat": 51.045383,
+"lon": -116.59055
+},
+{
+"name": "Kootenay base, B",
+"lat": 51.094006,
+"lon": -116.685297
+}
+],
+"length_printed": "8565.574 m",
+"length_m": 8565.574,
+"apparatus": "Invar wires, 24 m long",
+"dates": "1909",
+"reductions": "",
+"pages": "pp. 7, 23"
+},
+{
+"id": "salmon_arm_base",
+"type": "base",
+"survey": "canada_british_columbia_1915",
+"name": "Salmon Arm base",
+"country": "Canada",
+"ends": [
+{
+"name": "Salmon Arm base, north end",
+"lat": 50.713436,
+"lon": -119.271142
+},
+{
+"name": "Salmon Arm base, south end",
+"lat": 50.667461,
+"lon": -119.361383
+}
+],
+"length_printed": "8174.652 m",
+"length_m": 8174.652,
+"apparatus": "Invar wires, 24 m long",
+"dates": "1912",
+"reductions": "",
+"pages": "pp. 7, 29"
+}
+]
+}

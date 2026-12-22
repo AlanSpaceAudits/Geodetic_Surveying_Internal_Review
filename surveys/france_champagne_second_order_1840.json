@@ -1,0 +1,4181 @@
+{
+"id": "france_champagne_second_order_1840",
+"title": "France, Champagne second-order net (Puissant)",
+"years": "1832 to 1837 (published 1840)",
+"region": "France, Paris to Saint-Dizier and Sedan, 48.7 to 49.4 N",
+"summary": "Second-order triangles that fill the space between Paris, Amiens, Sedan and Saint-Dizier. The page prints the measured angles, their sum, the error, the mean angles and the sides. The angles are printed to one ten-thousandth of a grade (0.32″).",
+"angle_status": "Measured angles, not corrected.",
+"excess_formula": "Area of the triangle ÷ R² (computed here). 1 grade = 0.9°.",
+"refs": [
+"Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Haut-Chêne",
+"Allement",
+"Mont-Aimé"
+],
+"ang": [
+"81 14 00.780",
+"77 20 08.988",
+"21 25 53.796"
+],
+"raw": 3.564,
+"obs": 3.564,
+"se": 0.304,
+"area": 59901408.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.3414,
+0.995,
+0.4097
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"90. 2595 gr",
+"85. 9287 gr",
+"23. 8129 gr"
+]
+},
+{
+"id": "2",
+"v": [
+"La Villeneuve",
+"Allement",
+"Haut-Chêne"
+],
+"ang": [
+"42 09 36.504",
+"30 30 36.000",
+"107 19 46.200"
+],
+"raw": -1.296,
+"obs": -1.296,
+"se": 0.083,
+"area": 16388354.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.4078,
+0.995,
+0.4761
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"46. 8446 gr",
+"33. 9000 gr",
+"119. 2550 gr"
+]
+},
+{
+"id": "3",
+"v": [
+"Champaubert",
+"La Villeneuve",
+"Allement"
+],
+"ang": [
+"46 23 01.824",
+"84 36 33.048",
+"49 00 14.760"
+],
+"raw": -10.368,
+"obs": -10.368,
+"se": 0.242,
+"area": 47650591.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.4732,
+0.995,
+0.5415
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"51. 5376 gr",
+"94. 0102 gr",
+"54. 4490 gr"
+]
+},
+{
+"id": "4",
+"v": [
+"Champaubert",
+"La Villeneuve",
+"Haut-Chêne"
+],
+"ang": [
+"28 54 22.968",
+"42 26 56.544",
+"108 38 36.924"
+],
+"raw": -3.564,
+"obs": -3.564,
+"se": 0.087,
+"area": 17178697.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.5401,
+0.995,
+0.6083
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"32. 1182 gr",
+"47. 1656 gr",
+"120. 7151 gr"
+]
+},
+{
+"id": "5",
+"v": [
+"Fromentières",
+"La Villeneuve",
+"Champaubert"
+],
+"ang": [
+"83 02 08.880",
+"31 39 34.776",
+"65 18 13.752"
+],
+"raw": -2.592,
+"obs": -2.592,
+"se": 0.122,
+"area": 23968199.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.6064,
+0.995,
+0.6747
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"92. 2620 gr",
+"35. 1774 gr",
+"72. 5598 gr"
+]
+},
+{
+"id": "6",
+"v": [
+"Saint-Barthélemy",
+"Doue",
+"Monceaux"
+],
+"ang": [
+"134 34 12.252",
+"22 09 25.884",
+"23 16 14.736"
+],
+"raw": -7.128,
+"obs": -7.128,
+"se": 0.406,
+"area": 79959013.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.6728,
+0.995,
+0.7411
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"149. 5223 gr",
+"24. 6191 gr",
+"25. 8564 gr"
+]
+},
+{
+"id": "7",
+"v": [
+"Villeperdue",
+"Saint-Barthélemy",
+"Monceaux"
+],
+"ang": [
+"69 25 12.216",
+"68 48 40.356",
+"41 45 52.200"
+],
+"raw": -15.228,
+"obs": -15.228,
+"se": 0.361,
+"area": 71079486.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.7387,
+0.995,
+0.807
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"77. 1334 gr",
+"76. 4569 gr",
+"46. 4050 gr"
+]
+},
+{
+"id": "8",
+"v": [
+"Issonge",
+"Saint-Gervais",
+"Mai (tour)"
+],
+"ang": [
+"93 01 28.668",
+"31 02 12.372",
+"55 56 14.424"
+],
+"raw": -4.536,
+"obs": -4.536,
+"se": 0.933,
+"area": 183867168.1,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 40",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p40.webp",
+"box": [
+[
+0.005,
+0.8051,
+0.995,
+0.8734
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "The position of Mai (tour) is calculated here from the printed sides.",
+"printed": [
+"103. 3607 gr",
+"34. 4853 gr",
+"62. 1526 gr"
+]
+},
+{
+"id": "9",
+"v": [
+"Issonge",
+"Mai (tour)",
+"Doue"
+],
+"ang": [
+"90 50 26.808",
+"51 57 23.580",
+"37 12 02.160"
+],
+"raw": -7.452,
+"obs": -7.452,
+"se": 0.757,
+"area": 149210148.4,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.1684,
+0.995,
+0.2365
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "The position of Mai (tour) is calculated here from the printed sides.",
+"printed": [
+"100. 9342 gr",
+"57. 7295 gr",
+"41. 3340 gr"
+]
+},
+{
+"id": "10",
+"v": [
+"La Chapelle-sur-Chézy",
+"Issonge",
+"Doue"
+],
+"ang": [
+"73 19 09.516",
+"59 25 25.212",
+"47 15 17.172"
+],
+"raw": -8.1,
+"obs": -8.1,
+"se": 0.651,
+"area": 128281268.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.2352,
+0.995,
+0.3033
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"81. 4659 gr",
+"66. 0263 gr",
+"52. 5053 gr"
+]
+},
+{
+"id": "11",
+"v": [
+"La Chapelle-sur-Chézy",
+"Doue",
+"Monceaux"
+],
+"ang": [
+"69 19 16.464",
+"73 50 14.460",
+"36 50 27.132"
+],
+"raw": -1.944,
+"obs": -1.944,
+"se": 1.194,
+"area": 235280499.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.3015,
+0.995,
+0.3696
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"77. 0236 gr",
+"82. 0415 gr",
+"40. 9343 gr"
+]
+},
+{
+"id": "12",
+"v": [
+"Plaisance",
+"Saint-Martin",
+"Saint-Gervais"
+],
+"ang": [
+"58 50 47.400",
+"34 21 19.872",
+"86 47 37.824"
+],
+"raw": -14.904,
+"obs": -14.904,
+"se": 0.826,
+"area": 162657038.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.3683,
+0.995,
+0.4363
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"65. 3850 gr",
+"38. 1728 gr",
+"96. 4376 gr"
+]
+},
+{
+"id": "13",
+"v": [
+"Plaisance",
+"Saint-Gervais",
+"Issonge"
+],
+"ang": [
+"121 40 28.884",
+"27 28 10.632",
+"30 51 19.512"
+],
+"raw": -0.972,
+"obs": -0.972,
+"se": 0.417,
+"area": 82239303.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.4346,
+0.995,
+0.5027
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"135. 1941 gr",
+"30. 5218 gr",
+"34. 2838 gr"
+]
+},
+{
+"id": "14",
+"v": [
+"Lauconnois",
+"Plaisance",
+"Issonge"
+],
+"ang": [
+"93 13 57.432",
+"58 56 02.976",
+"27 50 04.776"
+],
+"raw": 5.184,
+"obs": 5.184,
+"se": 0.177,
+"area": 34811809.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.5004,
+0.995,
+0.5685
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"103. 5918 gr",
+"65. 4824 gr",
+"30. 9274 gr"
+]
+},
+{
+"id": "15",
+"v": [
+"Lauconnois",
+"Issonge",
+"La Chapelle-sur-Chézy"
+],
+"ang": [
+"75 33 15.408",
+"58 00 47.484",
+"46 25 45.768"
+],
+"raw": -11.34,
+"obs": -11.34,
+"se": 0.368,
+"area": 72502341.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.5663,
+0.995,
+0.6344
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"83. 9492 gr",
+"64. 4591 gr",
+"51. 5882 gr"
+]
+},
+{
+"id": "16",
+"v": [
+"Ronchères",
+"Saint-Martin",
+"Saint-Gervais"
+],
+"ang": [
+"64 38 00.600",
+"80 19 29.028",
+"35 02 34.260"
+],
+"raw": 3.888,
+"obs": 3.888,
+"se": 0.785,
+"area": 154727583.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.6335,
+0.995,
+0.7016
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"71. 8150 gr",
+"89. 2497 gr",
+"38. 9365 gr"
+]
+},
+{
+"id": "17",
+"v": [
+"Saint-Lié",
+"Nauroy",
+"Mont-Saint-Aubœuf"
+],
+"ang": [
+"96 40 40.800",
+"28 12 42.336",
+"55 06 34.272"
+],
+"raw": -2.592,
+"obs": -2.592,
+"se": 1.076,
+"area": 212062508.0,
+"ab": "positions and sides",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.6998,
+0.995,
+0.7679
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "The position of Nauroy is calculated here from the printed sides.",
+"printed": [
+"107. 4200 gr",
+"31. 3464 gr",
+"61. 2328 gr"
+]
+},
+{
+"id": "18",
+"v": [
+"Saint-Lié",
+"Mont-Saint-Aubœuf",
+"Saint-Martin"
+],
+"ang": [
+"57 22 57.540",
+"80 45 08.352",
+"41 51 48.276"
+],
+"raw": -5.832,
+"obs": -5.832,
+"se": 0.778,
+"area": 153296822.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.7657,
+0.995,
+0.8338
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"63. 7585 gr",
+"89. 7248 gr",
+"46. 5149 gr"
+]
+},
+{
+"id": "19",
+"v": [
+"Saint-Antoine",
+"Saint-Lié",
+"Saint-Martin"
+],
+"ang": [
+"130 09 56.664",
+"22 23 33.144",
+"27 26 20.148"
+],
+"raw": -10.044,
+"obs": -10.044,
+"se": 0.314,
+"area": 61839473.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 41",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p41.webp",
+"box": [
+[
+0.005,
+0.832,
+0.995,
+0.9001
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"144. 6286 gr",
+"24. 8806 gr",
+"30. 4877 gr"
+]
+},
+{
+"id": "20",
+"v": [
+"Saint-Antoine",
+"Saint-Martin",
+"Ronchères"
+],
+"ang": [
+"80 23 39.480",
+"45 44 26.196",
+"53 51 46.224"
+],
+"raw": -8.1,
+"obs": -8.1,
+"se": 0.297,
+"area": 58509153.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.164,
+0.995,
+0.2321
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"89. 3270 gr",
+"50. 8229 gr",
+"59. 8476 gr"
+]
+},
+{
+"id": "21",
+"v": [
+"Olizy",
+"Saint-Lié",
+"Saint-Antoine"
+],
+"ang": [
+"91 37 22.692",
+"22 35 48.300",
+"65 46 45.768"
+],
+"raw": -3.24,
+"obs": -3.24,
+"se": 0.175,
+"area": 34383622.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.2294,
+0.995,
+0.2975
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "The printed position of Olizy is 9 m from the place that the printed sides give.",
+"printed": [
+"101. 8033 gr",
+"25. 1075 gr",
+"73. 0882 gr"
+]
+},
+{
+"id": "22",
+"v": [
+"Olizy",
+"Saint-Antoine",
+"Ronchères"
+],
+"ang": [
+"67 23 45.456",
+"83 39 28.044",
+"28 56 44.880"
+],
+"raw": -1.62,
+"obs": -1.62,
+"se": 0.139,
+"area": 27463926.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.2958,
+0.995,
+0.3638
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "The printed position of Olizy is 9 m from the place that the printed sides give.",
+"printed": [
+"74. 8844 gr",
+"92. 9531 gr",
+"32. 1620 gr"
+]
+},
+{
+"id": "23",
+"v": [
+"Chesniers",
+"Villers-Marmery",
+"Mont-Aimé"
+],
+"ang": [
+"93 36 12.960",
+"32 16 41.952",
+"54 07 05.412"
+],
+"raw": 0.324,
+"obs": 0.324,
+"se": 1.098,
+"area": 216239347.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.3625,
+0.995,
+0.4306
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"104. 0040 gr",
+"35. 8648 gr",
+"60. 1313 gr"
+]
+},
+{
+"id": "24",
+"v": [
+"Chesniers",
+"Mont-Aimé",
+"Soudé"
+],
+"ang": [
+"93 56 49.992",
+"44 12 02.880",
+"41 50 58.380"
+],
+"raw": -8.748,
+"obs": -8.748,
+"se": 0.756,
+"area": 148869400.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.4288,
+0.995,
+0.4969
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"104. 3858 gr",
+"49. 1120 gr",
+"46. 4995 gr"
+]
+},
+{
+"id": "25",
+"v": [
+"Chesniers",
+"Soudé",
+"Notre-Dame-de-l'Épine"
+],
+"ang": [
+"105 20 56.580",
+"40 51 22.392",
+"33 47 47.184"
+],
+"raw": 6.156,
+"obs": 6.156,
+"se": 0.898,
+"area": 176841205.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.4956,
+0.995,
+0.5637
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"117. 0545 gr",
+"45. 3958 gr",
+"37. 5516 gr"
+]
+},
+{
+"id": "26",
+"v": [
+"Chesniers",
+"Notre-Dame-de-l'Épine",
+"Villers-Marmery"
+],
+"ang": [
+"67 05 27.420",
+"65 27 15.804",
+"47 27 10.296"
+],
+"raw": -6.48,
+"obs": -6.48,
+"se": 1.245,
+"area": 245270744.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.5623,
+0.995,
+0.6304
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"74. 5455 gr",
+"72. 7271 gr",
+"52. 7254 gr"
+]
+},
+{
+"id": "27",
+"v": [
+"La Magdeleine",
+"Allement",
+"Mont-Aimé"
+],
+"ang": [
+"48 00 29.376",
+"10 29 25.116",
+"121 29 52.224"
+],
+"raw": -13.284,
+"obs": -13.284,
+"se": 0.176,
+"area": 34683900.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.6278,
+0.995,
+0.6958
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"53. 3424 gr",
+"11. 6559 gr",
+"134. 9976 gr"
+]
+},
+{
+"id": "28",
+"v": [
+"La Magdeleine",
+"Mont-Aimé",
+"Soudé"
+],
+"ang": [
+"41 53 43.296",
+"131 19 33.672",
+"06 46 31.692"
+],
+"raw": -11.34,
+"obs": -11.34,
+"se": 0.215,
+"area": 42355369.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.6941,
+0.995,
+0.7622
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"46. 5504 gr",
+"145. 9178 gr",
+"7. 5283 gr"
+]
+},
+{
+"id": "29",
+"v": [
+"La Magdeleine",
+"Mont-Aimé",
+"Notre-Dame-de-l'Épine"
+],
+"ang": [
+"96 39 54.792",
+"76 28 36.732",
+"06 51 21.996"
+],
+"raw": -6.48,
+"obs": -6.48,
+"se": 0.409,
+"area": 80603288.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.7595,
+0.995,
+0.8276
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"107. 4058 gr",
+"84. 9743 gr",
+"7. 6179 gr"
+]
+},
+{
+"id": "30",
+"v": [
+"La Magdeleine",
+"Mont-Aimé",
+"Chesniers"
+],
+"ang": [
+"77 54 11.160",
+"87 07 30.792",
+"14 58 05.088"
+],
+"raw": -12.96,
+"obs": -12.96,
+"se": 0.191,
+"area": 37674111.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 42",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p42.webp",
+"box": [
+[
+0.005,
+0.8254,
+0.995,
+0.8935
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"86. 5590 gr",
+"96. 8058 gr",
+"16. 6312 gr"
+]
+},
+{
+"id": "31",
+"v": [
+"Athis",
+"Mont-Aimé",
+"Chesniers"
+],
+"ang": [
+"56 38 29.724",
+"49 56 34.080",
+"73 24 41.616"
+],
+"raw": -14.58,
+"obs": -14.58,
+"se": 0.637,
+"area": 125420119.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.1742,
+0.995,
+0.242
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"62. 9351 gr",
+"55. 4920 gr",
+"81. 5684 gr"
+]
+},
+{
+"id": "32",
+"v": [
+"Athis",
+"Chesniers",
+"Notre-Dame-de-l'Épine"
+],
+"ang": [
+"55 02 13.776",
+"87 17 15.936",
+"37 40 17.976"
+],
+"raw": -12.312,
+"obs": -12.312,
+"se": 0.815,
+"area": 160640088.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.2407,
+0.995,
+0.3085
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"61. 1524 gr",
+"96. 9864 gr",
+"41. 8574 gr"
+]
+},
+{
+"id": "33",
+"v": [
+"Athis",
+"Notre-Dame-de-l'Épine",
+"Villers-Marmery"
+],
+"ang": [
+"79 03 26.136",
+"27 46 57.828",
+"73 09 25.020"
+],
+"raw": -11.016,
+"obs": -11.016,
+"se": 0.777,
+"area": 153162048.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.3072,
+0.995,
+0.3751
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"87. 8414 gr",
+"30. 8697 gr",
+"81. 2855 gr"
+]
+},
+{
+"id": "34",
+"v": [
+"Avize",
+"Chesniers",
+"Athis"
+],
+"ang": [
+"56 30 15.624",
+"34 43 02.028",
+"88 46 23.556"
+],
+"raw": -18.792,
+"obs": -18.792,
+"se": 0.416,
+"area": 81885781.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.3742,
+0.995,
+0.442
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"62. 7826 gr",
+"38. 5747 gr",
+"98. 6369 gr"
+]
+},
+{
+"id": "35",
+"v": [
+"Avize",
+"La Magdeleine",
+"Chesniers"
+],
+"ang": [
+"68 18 40.860",
+"87 57 51.444",
+"23 43 23.808"
+],
+"raw": -3.888,
+"obs": -3.888,
+"se": 0.327,
+"area": 64482353.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.4394,
+0.995,
+0.5072
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"75. 9015 gr",
+"97. 7381 gr",
+"26. 3592 gr"
+]
+},
+{
+"id": "36",
+"v": [
+"Mutigny",
+"Avize",
+"Athis"
+],
+"ang": [
+"61 32 05.280",
+"53 26 55.176",
+"65 00 46.260"
+],
+"raw": -13.284,
+"obs": -13.284,
+"se": 0.235,
+"area": 46331336.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.505,
+0.995,
+0.5729
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"68. 3720 gr",
+"59. 3874 gr",
+"72. 2365 gr"
+]
+},
+{
+"id": "37",
+"v": [
+"Boutache",
+"Plaisance",
+"Lauconnois"
+],
+"ang": [
+"38 14 40.560",
+"70 13 08.040",
+"71 32 34.080"
+],
+"raw": 22.68,
+"obs": 22.68,
+"se": 0.139,
+"area": 27409369.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.5716,
+0.995,
+0.6394
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"42. 4940 gr",
+"78. 0210 gr",
+"79. 4920 gr"
+]
+},
+{
+"id": "38",
+"v": [
+"Le Roc",
+"Boutache",
+"Lauconnois"
+],
+"ang": [
+"67 40 12.360",
+"56 47 17.196",
+"55 32 14.568"
+],
+"raw": -15.876,
+"obs": -15.876,
+"se": 0.166,
+"area": 32753854.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.6376,
+0.995,
+0.7055
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"75. 1890 gr",
+"63. 0979 gr",
+"61. 7082 gr"
+]
+},
+{
+"id": "39",
+"v": [
+"La Folie",
+"Boutache",
+"Le Roc"
+],
+"ang": [
+"82 36 49.644",
+"37 22 28.128",
+"60 00 35.424"
+],
+"raw": -6.804,
+"obs": -6.804,
+"se": 0.094,
+"area": 18496292.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.7028,
+0.995,
+0.7707
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"91. 7931 gr",
+"41. 5272 gr",
+"66. 6776 gr"
+]
+},
+{
+"id": "40",
+"v": [
+"Courcelles",
+"Boutache",
+"La Folie"
+],
+"ang": [
+"69 55 06.528",
+"24 57 17.424",
+"85 07 21.468"
+],
+"raw": -14.58,
+"obs": -14.58,
+"se": 0.06,
+"area": 11913341.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.7689,
+0.995,
+0.8368
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"77. 6872 gr",
+"27. 7276 gr",
+"94. 5807 gr"
+]
+},
+{
+"id": "41",
+"v": [
+"Soilly",
+"Courcelles",
+"La Folie"
+],
+"ang": [
+"37 38 01.896",
+"104 54 49.716",
+"37 26 57.048"
+],
+"raw": -11.34,
+"obs": -11.34,
+"se": 0.026,
+"area": 5168713.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 43",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p43.webp",
+"box": [
+[
+0.005,
+0.8346,
+0.995,
+0.9024
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"41. 8154 gr",
+"116. 5709 gr",
+"41. 6102 gr"
+]
+},
+{
+"id": "42",
+"v": [
+"Chassin",
+"Courcelles",
+"Soilly"
+],
+"ang": [
+"45 27 35.964",
+"76 09 55.692",
+"58 22 25.752"
+],
+"raw": -2.592,
+"obs": -2.592,
+"se": 0.031,
+"area": 6178896.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.1698,
+0.995,
+0.2374
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"50. 5111 gr",
+"84. 6283 gr",
+"64. 8598 gr"
+]
+},
+{
+"id": "43",
+"v": [
+"Champaillet",
+"Chassin",
+"Soilly"
+],
+"ang": [
+"71 15 04.644",
+"46 37 29.172",
+"62 07 20.352"
+],
+"raw": -5.832,
+"obs": -5.832,
+"se": 0.034,
+"area": 6707621.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.2356,
+0.995,
+0.3033
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"79. 1681 gr",
+"51. 8053 gr",
+"69. 0248 gr"
+]
+},
+{
+"id": "44",
+"v": [
+"Vandière",
+"Chassin",
+"Champaillet"
+],
+"ang": [
+"38 21 18.756",
+"63 36 14.364",
+"78 02 20.400"
+],
+"raw": -6.48,
+"obs": -6.48,
+"se": 0.062,
+"area": 12164794.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.3019,
+0.995,
+0.3696
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"42. 6169 gr",
+"70. 6711 gr",
+"86. 7100 gr"
+]
+},
+{
+"id": "45",
+"v": [
+"Les Savarts",
+"Vandière",
+"Champaillet"
+],
+"ang": [
+"28 13 51.024",
+"111 15 06.120",
+"40 30 56.052"
+],
+"raw": -6.804,
+"obs": -6.804,
+"se": 0.117,
+"area": 22981848.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.3687,
+0.995,
+0.4363
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"31. 3676 gr",
+"123. 6130 gr",
+"45. 0173 gr"
+]
+},
+{
+"id": "46",
+"v": [
+"La Cense-Quarrée",
+"Les Savarts",
+"Vandière"
+],
+"ang": [
+"84 20 37.896",
+"73 22 26.508",
+"22 17 01.752"
+],
+"raw": 6.156,
+"obs": 6.156,
+"se": 0.063,
+"area": 12362739.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.435,
+0.995,
+0.5027
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"93. 7154 gr",
+"81. 5267 gr",
+"24. 7598 gr"
+]
+},
+{
+"id": "47",
+"v": [
+"Les Moulins-à-Vent",
+"Les Savarts",
+"La Cense-Quarrée"
+],
+"ang": [
+"21 02 28.284",
+"106 53 46.788",
+"52 03 39.096"
+],
+"raw": -5.832,
+"obs": -5.832,
+"se": 0.052,
+"area": 10332036.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.5009,
+0.995,
+0.5685
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"23. 3791 gr",
+"118. 7737 gr",
+"57. 8454 gr"
+]
+},
+{
+"id": "48",
+"v": [
+"Martinet",
+"Les Moulins-à-Vent",
+"Les Savarts"
+],
+"ang": [
+"31 01 49.044",
+"132 33 30.852",
+"16 24 20.664"
+],
+"raw": -19.44,
+"obs": -19.44,
+"se": 0.049,
+"area": 9575045.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.5668,
+0.995,
+0.6344
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"34. 4781 gr",
+"147. 2873 gr",
+"18. 2286 gr"
+]
+},
+{
+"id": "49",
+"v": [
+"Mutigny",
+"Les Moulins-à-Vent",
+"Martinet"
+],
+"ang": [
+"26 14 54.924",
+"57 34 24.420",
+"96 10 27.372"
+],
+"raw": -13.284,
+"obs": -13.284,
+"se": 0.069,
+"area": 13513105.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.6322,
+0.995,
+0.6998
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"29. 1651 gr",
+"63. 9705 gr",
+"106. 8603 gr"
+]
+},
+{
+"id": "50",
+"v": [
+"Athis",
+"Mutigny",
+"Martinet"
+],
+"ang": [
+"24 35 51.468",
+"121 26 25.836",
+"33 57 40.428"
+],
+"raw": -2.268,
+"obs": -2.268,
+"se": 0.151,
+"area": 29696351.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.6985,
+0.995,
+0.7661
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"27. 3307 gr",
+"134. 9339 gr",
+"37. 7347 gr"
+]
+},
+{
+"id": "51",
+"v": [
+"Ay",
+"Bernon",
+"Sarran"
+],
+"ang": [
+"33 29 33.360 ..",
+"115 50 13.920",
+"30 40 12.720"
+],
+"raw": null,
+"obs": null,
+"se": 0.031,
+"area": 6193826.2,
+"ab": "positions and sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.7644,
+0.995,
+0.832
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "The position of Bernon is calculated here from the printed sides.",
+"printed": [
+"37. 2140 gr",
+"128. 7080 gr",
+"34. 0780 gr"
+]
+},
+{
+"id": "52",
+"v": [
+"Ay",
+"Sarran",
+"Mutigny"
+],
+"ang": [
+"133 25 36.480 ..",
+"10 10 50.880",
+"36 23 32.640"
+],
+"raw": null,
+"obs": null,
+"se": 0.022,
+"area": 4285405.6,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 44",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p44.webp",
+"box": [
+[
+0.005,
+0.8302,
+0.995,
+0.8979
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"148. 2520 gr",
+"11. 3120 gr",
+"40. 4360 gr"
+]
+},
+{
+"id": "53",
+"v": [
+"Château-Thierry",
+"La Chapelle-sur-Chézy",
+"Orme-au-Loup"
+],
+"ang": [
+"32 04 16.104",
+"18 28 03.504",
+"129 27 48.492"
+],
+"raw": 8.1,
+"obs": 8.1,
+"se": 0.067,
+"area": 13243606.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.1683,
+0.995,
+0.2376
+]
+],
+"src": "P",
+"how": "The printed angles are the measured angles, not corrected for the error (nota, p. 45). Observed excess = their sum − 200 grades.",
+"pc": null,
+"note": "",
+"printed": [
+"35. 6346 gr",
+"20. 5196 gr",
+"143. 8483 gr"
+]
+},
+{
+"id": "55",
+"v": [
+"Dormans",
+"Chassin",
+"Courcelles"
+],
+"ang": [
+"63 41 55.536 ..",
+"84 31 16.500",
+"31 46 47.964"
+],
+"raw": null,
+"obs": null,
+"se": 0.023,
+"area": 4444619.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.3031,
+0.995,
+0.3724
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"70. 7764 gr",
+"93. 9125 gr",
+"35. 3111 gr"
+]
+},
+{
+"id": "56",
+"v": [
+"Dormans",
+"Courcelles",
+"Soilly"
+],
+"ang": [
+"48 49 17.364 ..",
+"44 23 07.728",
+"86 47 34.908"
+],
+"raw": null,
+"obs": null,
+"se": 0.025,
+"area": 4942697.9,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.371,
+0.995,
+0.4403
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"54. 2461 gr",
+"49. 3172 gr",
+"96. 4367 gr"
+]
+},
+{
+"id": "57",
+"v": [
+"Épernay",
+"Montaigu",
+"Mutigny"
+],
+"ang": [
+"07 04 55.560 ..",
+"10 33 05.760",
+"162 21 58.680"
+],
+"raw": null,
+"obs": null,
+"se": 0.017,
+"area": 3435887.2,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.4389,
+0.995,
+0.5081
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"7. 8690 gr",
+"11. 7240 gr",
+"180. 4070 gr"
+]
+},
+{
+"id": "58",
+"v": [
+"Épernay",
+"Martinet",
+"Montaigu"
+],
+"ang": [
+"170 49 15.240 ..",
+"08 00 55.440",
+"01 09 49.320"
+],
+"raw": null,
+"obs": null,
+"se": 0.005,
+"area": 1071819.7,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.5053,
+0.995,
+0.5746
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"189. 8010 gr",
+"8. 9060 gr",
+"1. 2930 gr"
+]
+},
+{
+"id": "59",
+"v": [
+"Montmirail",
+"Marchais",
+"Villeperdue"
+],
+"ang": [
+"88 55 42.132 ..",
+"56 52 25.644",
+"34 11 52.224"
+],
+"raw": null,
+"obs": null,
+"se": 0.065,
+"area": 12853050.7,
+"ab": "positions and sides",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.5728,
+0.995,
+0.642
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "The position of Marchais is calculated here from the printed sides.",
+"printed": [
+"98. 8093 gr",
+"63. 1931 gr",
+"37. 9976 gr"
+]
+},
+{
+"id": "60",
+"v": [
+"Montmirail",
+"Saint-Barthélemy",
+"Villeperdue"
+],
+"ang": [
+"41 32 53.304 ..",
+"23 12 43.488",
+"115 14 23.208"
+],
+"raw": null,
+"obs": null,
+"se": 0.148,
+"area": 29153744.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 45",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_champagne_second_order_1840/p45.webp",
+"box": [
+[
+0.005,
+0.6402,
+0.995,
+0.7094
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"46. 1646 gr",
+"25. 7912 gr",
+"128. 0442 gr"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Haut-Chêne",
+"lat": 48.815703,
+"lon": 3.760669
+},
+{
+"name": "Allement",
+"lat": 48.761127,
+"lon": 3.80053
+},
+{
+"name": "Mont-Aimé",
+"lat": 48.862791,
+"lon": 3.9952
+},
+{
+"name": "La Villeneuve",
+"lat": 48.808953,
+"lon": 3.692026
+},
+{
+"name": "Champaubert",
+"lat": 48.878685,
+"lon": 3.777859
+},
+{
+"name": "Fromentières",
+"lat": 48.890493,
+"lon": 3.708082
+},
+{
+"name": "Doue",
+"lat": 48.869307,
+"lon": 3.168235
+},
+{
+"name": "Saint-Barthélemy",
+"lat": 48.81735,
+"lon": 3.361798
+},
+{
+"name": "Monceaux",
+"lat": 48.695571,
+"lon": 3.43747
+},
+{
+"name": "Villeperdue",
+"lat": 48.819186,
+"lon": 3.503629
+},
+{
+"name": "Saint-Gervais",
+"lat": 49.251105,
+"lon": 3.327382
+},
+{
+"name": "Issonge",
+"lat": 49.041972,
+"lon": 3.22948
+},
+{
+"name": "La Chapelle-sur-Chézy",
+"lat": 48.947877,
+"lon": 3.378583
+},
+{
+"name": "Plaisance",
+"lat": 49.121406,
+"lon": 3.363499
+},
+{
+"name": "Lauconnois",
+"lat": 49.066956,
+"lon": 3.379501
+},
+{
+"name": "Saint-Martin",
+"lat": 49.27563,
+"lon": 3.630493
+},
+{
+"name": "Ronchères",
+"lat": 49.148748,
+"lon": 3.621214
+},
+{
+"name": "Mont-Saint-Aubœuf",
+"lat": 49.342896,
+"lon": 3.882673
+},
+{
+"name": "Saint-Lié",
+"lat": 49.20534,
+"lon": 3.930571
+},
+{
+"name": "Saint-Antoine",
+"lat": 49.199481,
+"lon": 3.738754
+},
+{
+"name": "Olizy",
+"lat": 49.156272,
+"lon": 3.772198
+},
+{
+"name": "Notre-Dame-de-l'Épine",
+"lat": 48.977622,
+"lon": 4.471192
+},
+{
+"name": "Chesniers",
+"lat": 48.888009,
+"lon": 4.222441
+},
+{
+"name": "Villers-Marmery",
+"lat": 49.11741,
+"lon": 4.186585
+},
+{
+"name": "La Magdeleine",
+"lat": 48.902661,
+"lon": 3.988027
+},
+{
+"name": "Soudé",
+"lat": 48.733497,
+"lon": 4.278142
+},
+{
+"name": "Athis",
+"lat": 49.013109,
+"lon": 4.129453
+},
+{
+"name": "Avize",
+"lat": 48.969342,
+"lon": 4.001104
+},
+{
+"name": "Mutigny",
+"lat": 49.066182,
+"lon": 4.024738
+},
+{
+"name": "Boutache",
+"lat": 49.108275,
+"lon": 3.49138
+},
+{
+"name": "Le Roc",
+"lat": 49.033323,
+"lon": 3.483595
+},
+{
+"name": "La Folie",
+"lat": 49.053528,
+"lon": 3.546433
+},
+{
+"name": "Courcelles",
+"lat": 49.071789,
+"lon": 3.58165
+},
+{
+"name": "Soilly",
+"lat": 49.054194,
+"lon": 3.617407
+},
+{
+"name": "Chassin",
+"lat": 49.094019,
+"lon": 3.622942
+},
+{
+"name": "Champaillet",
+"lat": 49.06602,
+"lon": 3.660517
+},
+{
+"name": "Vandière",
+"lat": 49.109247,
+"lon": 3.709522
+},
+{
+"name": "Les Savarts",
+"lat": 49.089483,
+"lon": 3.818143
+},
+{
+"name": "La Cense-Quarrée",
+"lat": 49.065606,
+"lon": 3.795301
+},
+{
+"name": "Les Moulins-à-Vent",
+"lat": 49.073148,
+"lon": 3.909106
+},
+{
+"name": "Martinet",
+"lat": 49.042962,
+"lon": 3.932731
+},
+{
+"name": "Sarran",
+"lat": 49.000104,
+"lon": 3.99304
+},
+{
+"name": "Ay",
+"lat": 49.056246,
+"lon": 4.004002
+},
+{
+"name": "Château-Thierry",
+"lat": 49.046193,
+"lon": 3.398347
+},
+{
+"name": "Orme-au-Loup",
+"lat": 49.009176,
+"lon": 3.424024
+},
+{
+"name": "Dormans",
+"lat": 49.07691,
+"lon": 3.640402
+},
+{
+"name": "Montaigu",
+"lat": 49.067964,
+"lon": 4.078153
+},
+{
+"name": "Épernay",
+"lat": 49.047822,
+"lon": 3.95038
+},
+{
+"name": "Montmirail",
+"lat": 48.869964,
+"lon": 3.53818
+},
+{
+"name": "Mai (tour)",
+"lat": 49.074751,
+"lon": 3.028403
+},
+{
+"name": "Nauroy",
+"lat": 49.230914,
+"lon": 4.30225
+},
+{
+"name": "Bernon",
+"lat": 49.031959,
+"lon": 3.972114
+},
+{
+"name": "Marchais",
+"lat": 48.884629,
+"lon": 3.48608
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "",
+"vertices": [
+"Haut-Chêne",
+"Allement",
+"Mont-Aimé"
+],
+"angles_printed": [
+"90.2595 gr",
+"85.9287 gr",
+"23.8129 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Allement-Mont-Aimé": 18223.5,
+"Haut-Chêne-Mont-Aimé": 17990.3,
+"Haut-Chêne-Allement": 6737.3
+},
+"page": "p. 40"
+},
+{
+"no": "2",
+"section": "",
+"vertices": [
+"La Villeneuve",
+"Allement",
+"Haut-Chêne"
+],
+"angles_printed": [
+"46.8446 gr",
+"33.9000 gr",
+"119.2550 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Allement-Haut-Chêne": 6737.3,
+"La Villeneuve-Haut-Chêne": 5096.0,
+"La Villeneuve-Allement": 9582.0
+},
+"page": "p. 40"
+},
+{
+"no": "3",
+"section": "",
+"vertices": [
+"Champaubert",
+"La Villeneuve",
+"Allement"
+],
+"angles_printed": [
+"51.5376 gr",
+"94.0102 gr",
+"54.4490 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Villeneuve-Allement": 9582.0,
+"Champaubert-Allement": 13176.5,
+"Champaubert-La Villeneuve": 9989.4
+},
+"page": "p. 40"
+},
+{
+"no": "4",
+"section": "",
+"vertices": [
+"Champaubert",
+"La Villeneuve",
+"Haut-Chêne"
+],
+"angles_printed": [
+"32.1182 gr",
+"47.1656 gr",
+"120.7151 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Villeneuve-Haut-Chêne": 5096.0,
+"Champaubert-Haut-Chêne": 7115.5,
+"Champaubert-La Villeneuve": 9989.2
+},
+"page": "p. 40"
+},
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Fromentières",
+"La Villeneuve",
+"Champaubert"
+],
+"angles_printed": [
+"92.2620 gr",
+"35.1774 gr",
+"72.5598 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Villeneuve-Champaubert": 9989.3,
+"Fromentières-Champaubert": 5282.1,
+"Fromentières-La Villeneuve": 9143.1
+},
+"page": "p. 40"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Saint-Barthélemy",
+"Doue",
+"Monceaux"
+],
+"angles_printed": [
+"149.5223 gr",
+"24.6191 gr",
+"25.8564 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Doue-Monceaux": 27649.5,
+"Saint-Barthélemy-Monceaux": 14638.5,
+"Saint-Barthélemy-Doue": 15334.4
+},
+"page": "p. 40"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Villeperdue",
+"Saint-Barthélemy",
+"Monceaux"
+],
+"angles_printed": [
+"77.1334 gr",
+"76.4569 gr",
+"46.4050 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Barthélemy-Monceaux": 14638.5,
+"Villeperdue-Monceaux": 14579.3,
+"Villeperdue-Saint-Barthélemy": 10415.2
+},
+"page": "p. 40"
+},
+{
+"no": "8",
+"section": "",
+"vertices": [
+"Issonge",
+"Saint-Gervais",
+"Mai (tour)"
+],
+"angles_printed": [
+"103.3607 gr",
+"34.4853 gr",
+"62.1526 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Gervais-Mai (tour)": 29318.8,
+"Issonge-Mai (tour)": 15137.7,
+"Issonge-Saint-Gervais": 24322.4
+},
+"page": "p. 40"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Issonge",
+"Mai (tour)",
+"Doue"
+],
+"angles_printed": [
+"100.9342 gr",
+"57.7295 gr",
+"41.3340 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mai (tour)-Doue": 25034.1,
+"Issonge-Doue": 19717.8,
+"Issonge-Mai (tour)": 15137.7
+},
+"page": "p. 41"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"La Chapelle-sur-Chézy",
+"Issonge",
+"Doue"
+],
+"angles_printed": [
+"81.4659 gr",
+"66.0263 gr",
+"52.5053 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Issonge-Doue": 19717.8,
+"La Chapelle-sur-Chézy-Doue": 17720.2,
+"La Chapelle-sur-Chézy-Issonge": 15115.1
+},
+"page": "p. 41"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"La Chapelle-sur-Chézy",
+"Doue",
+"Monceaux"
+],
+"angles_printed": [
+"77.0236 gr",
+"82.0415 gr",
+"40.9343 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Doue-Monceaux": 27649.5,
+"La Chapelle-sur-Chézy-Monceaux": 28385.4,
+"La Chapelle-sur-Chézy-Doue": 17720.2
+},
+"page": "p. 41"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Plaisance",
+"Saint-Martin",
+"Saint-Gervais"
+],
+"angles_printed": [
+"65.3850 gr",
+"38.1728 gr",
+"96.4376 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Martin-Saint-Gervais": 22225.6,
+"Plaisance-Saint-Gervais": 14656.5,
+"Plaisance-Saint-Martin": 25930.1
+},
+"page": "p. 41"
+},
+{
+"no": "13",
+"section": "",
+"vertices": [
+"Plaisance",
+"Saint-Gervais",
+"Issonge"
+],
+"angles_printed": [
+"135.1941 gr",
+"30.5218 gr",
+"34.2838 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Gervais-Issonge": 24322.4,
+"Plaisance-Issonge": 13183.2,
+"Plaisance-Saint-Gervais": 14657.8
+},
+"page": "p. 41"
+},
+{
+"no": "14",
+"section": "",
+"vertices": [
+"Lauconnois",
+"Plaisance",
+"Issonge"
+],
+"angles_printed": [
+"103.5918 gr",
+"65.4824 gr",
+"30.9274 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Plaisance-Issonge": 13183.2,
+"Lauconnois-Issonge": 11310.3,
+"Lauconnois-Plaisance": 6165.0
+},
+"page": "p. 41"
+},
+{
+"no": "15",
+"section": "",
+"vertices": [
+"Lauconnois",
+"Issonge",
+"La Chapelle-sur-Chézy"
+],
+"angles_printed": [
+"83.9492 gr",
+"64.4591 gr",
+"51.5882 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Issonge-La Chapelle-sur-Chézy": 15115.1,
+"Lauconnois-La Chapelle-sur-Chézy": 13238.8,
+"Lauconnois-Issonge": 11309.2
+},
+"page": "p. 41"
+},
+{
+"no": "16",
+"section": "",
+"vertices": [
+"Ronchères",
+"Saint-Martin",
+"Saint-Gervais"
+],
+"angles_printed": [
+"71.8150 gr",
+"89.2497 gr",
+"38.9365 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Martin-Saint-Gervais": 22225.6,
+"Ronchères-Saint-Gervais": 24247.3,
+"Ronchères-Saint-Martin": 14123.3
+},
+"page": "p. 41"
+},
+{
+"no": "17",
+"section": "",
+"vertices": [
+"Saint-Lié",
+"Nauroy",
+"Mont-Saint-Aubœuf"
+],
+"angles_printed": [
+"107.4200 gr",
+"31.3464 gr",
+"61.2328 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Nauroy-Mont-Saint-Aubœuf": 32959.7,
+"Saint-Lié-Mont-Saint-Aubœuf": 15687.6,
+"Saint-Lié-Nauroy": 27219.9
+},
+"page": "p. 41"
+},
+{
+"no": "18",
+"section": "",
+"vertices": [
+"Saint-Lié",
+"Mont-Saint-Aubœuf",
+"Saint-Martin"
+],
+"angles_printed": [
+"63.7585 gr",
+"89.7248 gr",
+"46.5149 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Saint-Aubœuf-Saint-Martin": 19800.5,
+"Saint-Lié-Saint-Martin": 23202.3,
+"Saint-Lié-Mont-Saint-Aubœuf": 15688.3
+},
+"page": "p. 41"
+},
+{
+"no": "19",
+"section": "",
+"vertices": [
+"Saint-Antoine",
+"Saint-Lié",
+"Saint-Martin"
+],
+"angles_printed": [
+"144.6286 gr",
+"24.8806 gr",
+"30.4877 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Lié-Saint-Martin": 23202.3,
+"Saint-Antoine-Saint-Martin": 11567.1,
+"Saint-Antoine-Saint-Lié": 13991.7
+},
+"page": "p. 41"
+},
+{
+"no": "20",
+"section": "",
+"vertices": [
+"Saint-Antoine",
+"Saint-Martin",
+"Ronchères"
+],
+"angles_printed": [
+"89.3270 gr",
+"50.8229 gr",
+"59.8476 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Martin-Ronchères": 14123.3,
+"Saint-Antoine-Ronchères": 10258.9,
+"Saint-Antoine-Saint-Martin": 11568.4
+},
+"page": "p. 42"
+},
+{
+"no": "21",
+"section": "",
+"vertices": [
+"Olizy",
+"Saint-Lié",
+"Saint-Antoine"
+],
+"angles_printed": [
+"101.8033 gr",
+"25.1075 gr",
+"73.0882 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Lié-Saint-Antoine": 13991.7,
+"Olizy-Saint-Antoine": 5378.4,
+"Olizy-Saint-Lié": 12765.2
+},
+"page": "p. 42"
+},
+{
+"no": "22",
+"section": "",
+"vertices": [
+"Olizy",
+"Saint-Antoine",
+"Ronchères"
+],
+"angles_printed": [
+"74.8844 gr",
+"92.9531 gr",
+"32.1620 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Antoine-Ronchères": 10258.9,
+"Olizy-Ronchères": 11044.5,
+"Olizy-Saint-Antoine": 5378.3
+},
+"page": "p. 42"
+},
+{
+"no": "23",
+"section": "",
+"vertices": [
+"Chesniers",
+"Villers-Marmery",
+"Mont-Aimé"
+],
+"angles_printed": [
+"104.0040 gr",
+"35.8648 gr",
+"60.1313 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Villers-Marmery-Mont-Aimé": 31585.7,
+"Chesniers-Mont-Aimé": 16901.2,
+"Chesniers-Villers-Marmery": 25642.3
+},
+"page": "p. 42"
+},
+{
+"no": "24",
+"section": "",
+"vertices": [
+"Chesniers",
+"Mont-Aimé",
+"Soudé"
+],
+"angles_printed": [
+"104.3858 gr",
+"49.1120 gr",
+"46.4995 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Aimé-Soudé": 25269.9,
+"Chesniers-Soudé": 17659.7,
+"Chesniers-Mont-Aimé": 16899.9
+},
+"page": "p. 42"
+},
+{
+"no": "25",
+"section": "",
+"vertices": [
+"Chesniers",
+"Soudé",
+"Notre-Dame-de-l'Épine"
+],
+"angles_printed": [
+"117.0545 gr",
+"45.3958 gr",
+"37.5516 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Soudé-Notre-Dame-de-l'Épine": 30616.1,
+"Chesniers-Notre-Dame-de-l'Épine": 20768.4,
+"Chesniers-Soudé": 17659.6
+},
+"page": "p. 42"
+},
+{
+"no": "26",
+"section": "",
+"vertices": [
+"Chesniers",
+"Notre-Dame-de-l'Épine",
+"Villers-Marmery"
+],
+"angles_printed": [
+"74.5455 gr",
+"72.7271 gr",
+"52.7254 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Notre-Dame-de-l'Épine-Villers-Marmery": 25966.3,
+"Chesniers-Villers-Marmery": 25642.3,
+"Chesniers-Notre-Dame-de-l'Épine": 20768.1
+},
+"page": "p. 42"
+},
+{
+"no": "27",
+"section": "",
+"vertices": [
+"La Magdeleine",
+"Allement",
+"Mont-Aimé"
+],
+"angles_printed": [
+"53.3424 gr",
+"11.6559 gr",
+"134.9976 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Allement-Mont-Aimé": 18223.5,
+"La Magdeleine-Mont-Aimé": 4464.6,
+"La Magdeleine-Allement": 20905.7
+},
+"page": "p. 42"
+},
+{
+"no": "28",
+"section": "",
+"vertices": [
+"La Magdeleine",
+"Mont-Aimé",
+"Soudé"
+],
+"angles_printed": [
+"46.5504 gr",
+"145.9178 gr",
+"7.5283 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Aimé-Soudé": 25269.9,
+"La Magdeleine-Soudé": 28417.0,
+"La Magdeleine-Mont-Aimé": 4465.1
+},
+"page": "p. 42"
+},
+{
+"no": "29",
+"section": "",
+"vertices": [
+"La Magdeleine",
+"Mont-Aimé",
+"Notre-Dame-de-l'Épine"
+],
+"angles_printed": [
+"107.4058 gr",
+"84.9743 gr",
+"7.6179 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Aimé-Notre-Dame-de-l'Épine": 37140.7,
+"La Magdeleine-Notre-Dame-de-l'Épine": 36356.9,
+"La Magdeleine-Mont-Aimé": 4464.1
+},
+"page": "p. 42"
+},
+{
+"no": "30",
+"section": "",
+"vertices": [
+"La Magdeleine",
+"Mont-Aimé",
+"Chesniers"
+],
+"angles_printed": [
+"86.5590 gr",
+"96.8058 gr",
+"16.6312 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Aimé-Chesniers": 16900.5,
+"La Magdeleine-Chesniers": 17262.5,
+"La Magdeleine-Mont-Aimé": 4464.5
+},
+"page": "p. 42"
+},
+{
+"no": "31",
+"section": "",
+"vertices": [
+"Athis",
+"Mont-Aimé",
+"Chesniers"
+],
+"angles_printed": [
+"62.9351 gr",
+"55.4920 gr",
+"81.5684 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mont-Aimé-Chesniers": 16900.5,
+"Athis-Chesniers": 15487.3,
+"Athis-Mont-Aimé": 19391.8
+},
+"page": "p. 43"
+},
+{
+"no": "32",
+"section": "",
+"vertices": [
+"Athis",
+"Chesniers",
+"Notre-Dame-de-l'Épine"
+],
+"angles_printed": [
+"61.1524 gr",
+"96.9864 gr",
+"41.8574 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Chesniers-Notre-Dame-de-l'Épine": 20768.3,
+"Athis-Notre-Dame-de-l'Épine": 25313.2,
+"Athis-Chesniers": 15487.5
+},
+"page": "p. 43"
+},
+{
+"no": "33",
+"section": "",
+"vertices": [
+"Athis",
+"Notre-Dame-de-l'Épine",
+"Villers-Marmery"
+],
+"angles_printed": [
+"87.8414 gr",
+"30.8697 gr",
+"81.2855 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Notre-Dame-de-l'Épine-Villers-Marmery": 25966.3,
+"Athis-Villers-Marmery": 12328.0,
+"Athis-Notre-Dame-de-l'Épine": 25312.7
+},
+"page": "p. 43"
+},
+{
+"no": "34",
+"section": "",
+"vertices": [
+"Avize",
+"Chesniers",
+"Athis"
+],
+"angles_printed": [
+"62.7826 gr",
+"38.5747 gr",
+"98.6369 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Chesniers-Athis": 15487.4,
+"Avize-Athis": 10577.3,
+"Avize-Chesniers": 18567.0
+},
+"page": "p. 43"
+},
+{
+"no": "35",
+"section": "",
+"vertices": [
+"Avize",
+"La Magdeleine",
+"Chesniers"
+],
+"angles_printed": [
+"75.9015 gr",
+"97.7381 gr",
+"26.3592 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Magdeleine-Chesniers": 17262.5,
+"Avize-Chesniers": 18565.9,
+"Avize-La Magdeleine": 7474.3
+},
+"page": "p. 43"
+},
+{
+"no": "36",
+"section": "",
+"vertices": [
+"Mutigny",
+"Avize",
+"Athis"
+],
+"angles_printed": [
+"68.3720 gr",
+"59.3874 gr",
+"72.2365 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Avize-Athis": 10577.3,
+"Mutigny-Athis": 9665.5,
+"Mutigny-Avize": 10905.7
+},
+"page": "p. 43"
+},
+{
+"no": "37",
+"section": "",
+"vertices": [
+"Boutache",
+"Plaisance",
+"Lauconnois"
+],
+"angles_printed": [
+"42.4940 gr",
+"78.0210 gr",
+"79.4920 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Plaisance-Lauconnois": 6165.0,
+"Boutache-Lauconnois": 9371.7,
+"Boutache-Plaisance": 9447.1
+},
+"page": "p. 43"
+},
+{
+"no": "38",
+"section": "",
+"vertices": [
+"Le Roc",
+"Boutache",
+"Lauconnois"
+],
+"angles_printed": [
+"75.1890 gr",
+"63.0979 gr",
+"61.7082 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Boutache-Lauconnois": 9371.7,
+"Le Roc-Lauconnois": 8476.6,
+"Le Roc-Boutache": 8353.5
+},
+"page": "p. 43"
+},
+{
+"no": "39",
+"section": "",
+"vertices": [
+"La Folie",
+"Boutache",
+"Le Roc"
+],
+"angles_printed": [
+"91.7931 gr",
+"41.5272 gr",
+"66.6776 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Boutache-Le Roc": 8353.5,
+"La Folie-Le Roc": 5113.3,
+"La Folie-Boutache": 7295.7
+},
+"page": "p. 43"
+},
+{
+"no": "40",
+"section": "",
+"vertices": [
+"Courcelles",
+"Boutache",
+"La Folie"
+],
+"angles_printed": [
+"77.6872 gr",
+"27.7276 gr",
+"94.5807 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Boutache-La Folie": 7295.7,
+"Courcelles-La Folie": 3277.6,
+"Courcelles-Boutache": 7740.0
+},
+"page": "p. 43"
+},
+{
+"no": "41",
+"section": "",
+"vertices": [
+"Soilly",
+"Courcelles",
+"La Folie"
+],
+"angles_printed": [
+"41.8154 gr",
+"116.5709 gr",
+"41.6102 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Courcelles-La Folie": 3277.6,
+"Soilly-La Folie": 5186.7,
+"Soilly-Courcelles": 3263.8
+},
+"page": "p. 43"
+},
+{
+"no": "42",
+"section": "",
+"vertices": [
+"Chassin",
+"Courcelles",
+"Soilly"
+],
+"angles_printed": [
+"50.5111 gr",
+"84.6283 gr",
+"64.8598 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Courcelles-Soilly": 3263.8,
+"Chassin-Soilly": 4446.2,
+"Chassin-Courcelles": 3899.0
+},
+"page": "p. 44"
+},
+{
+"no": "43",
+"section": "",
+"vertices": [
+"Champaillet",
+"Chassin",
+"Soilly"
+],
+"angles_printed": [
+"79.1681 gr",
+"51.8053 gr",
+"69.0248 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Chassin-Soilly": 4446.2,
+"Champaillet-Soilly": 3413.0,
+"Champaillet-Chassin": 4150.5
+},
+"page": "p. 44"
+},
+{
+"no": "44",
+"section": "",
+"vertices": [
+"Vandière",
+"Chassin",
+"Champaillet"
+],
+"angles_printed": [
+"42.6169 gr",
+"70.6711 gr",
+"86.7100 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Chassin-Champaillet": 4150.5,
+"Vandière-Champaillet": 5991.1,
+"Vandière-Chassin": 6543.3
+},
+"page": "p. 44"
+},
+{
+"no": "45",
+"section": "",
+"vertices": [
+"Les Savarts",
+"Vandière",
+"Champaillet"
+],
+"angles_printed": [
+"31.3676 gr",
+"123.6130 gr",
+"45.0173 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Vandière-Champaillet": 5991.3,
+"Les Savarts-Champaillet": 11804.3,
+"Les Savarts-Vandière": 8228.4
+},
+"page": "p. 44"
+},
+{
+"no": "46",
+"section": "",
+"vertices": [
+"La Cense-Quarrée",
+"Les Savarts",
+"Vandière"
+],
+"angles_printed": [
+"93.7154 gr",
+"81.5267 gr",
+"24.7598 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Les Savarts-Vandière": 8228.4,
+"La Cense-Quarrée-Vandière": 7922.9,
+"La Cense-Quarrée-Les Savarts": 3135.3
+},
+"page": "p. 44"
+},
+{
+"no": "47",
+"section": "",
+"vertices": [
+"Les Moulins-à-Vent",
+"Les Savarts",
+"La Cense-Quarrée"
+],
+"angles_printed": [
+"23.3791 gr",
+"118.7737 gr",
+"57.8454 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Les Savarts-La Cense-Quarrée": 3135.3,
+"Les Moulins-à-Vent-La Cense-Quarrée": 8355.4,
+"Les Moulins-à-Vent-Les Savarts": 6887.0
+},
+"page": "p. 44"
+},
+{
+"no": "48",
+"section": "",
+"vertices": [
+"Martinet",
+"Les Moulins-à-Vent",
+"Les Savarts"
+],
+"angles_printed": [
+"34.4781 gr",
+"147.2873 gr",
+"18.2286 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Les Moulins-à-Vent-Les Savarts": 6887.0,
+"Martinet-Les Savarts": 9840.1,
+"Martinet-Les Moulins-à-Vent": 3773.6
+},
+"page": "p. 44"
+},
+{
+"no": "49",
+"section": "",
+"vertices": [
+"Mutigny",
+"Les Moulins-à-Vent",
+"Martinet"
+],
+"angles_printed": [
+"29.1651 gr",
+"63.9705 gr",
+"106.8603 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Les Moulins-à-Vent-Martinet": 3773.6,
+"Mutigny-Martinet": 7202.0,
+"Mutigny-Les Moulins-à-Vent": 8482.6
+},
+"page": "p. 44"
+},
+{
+"no": "50",
+"section": "",
+"vertices": [
+"Athis",
+"Mutigny",
+"Martinet"
+],
+"angles_printed": [
+"27.3307 gr",
+"134.9339 gr",
+"37.7347 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Mutigny-Martinet": 7202.0,
+"Athis-Martinet": 14761.8,
+"Athis-Mutigny": 9665.6
+},
+"page": "p. 44"
+},
+{
+"no": "51",
+"section": "",
+"vertices": [
+"Ay",
+"Bernon",
+"Sarran"
+],
+"angles_printed": [
+"37.2140 gr",
+"128.7080 gr",
+"34.0780 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Bernon-Sarran": 3858.5,
+"Ay-Sarran": 6293.0,
+"Ay-Bernon": 3567.0
+},
+"page": "p. 44"
+},
+{
+"no": "52",
+"section": "",
+"vertices": [
+"Ay",
+"Sarran",
+"Mutigny"
+],
+"angles_printed": [
+"148.2520 gr",
+"11.3120 gr",
+"40.4360 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Sarran-Mutigny": 7704.4,
+"Ay-Mutigny": 1875.0,
+"Ay-Sarran": 6294.0
+},
+"page": "p. 44"
+},
+{
+"no": "53",
+"section": "",
+"vertices": [
+"Château-Thierry",
+"La Chapelle-sur-Chézy",
+"Orme-au-Loup"
+],
+"angles_printed": [
+"35.6346 gr",
+"20.5196 gr",
+"143.8483 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"La Chapelle-sur-Chézy-Orme-au-Loup": 7583.9,
+"Château-Thierry-Orme-au-Loup": 4524.4,
+"Château-Thierry-La Chapelle-sur-Chézy": 11027.3
+},
+"page": "p. 45"
+},
+{
+"no": "55",
+"section": "",
+"vertices": [
+"Dormans",
+"Chassin",
+"Courcelles"
+],
+"angles_printed": [
+"70.7764 gr",
+"93.9125 gr",
+"35.3111 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Chassin-Courcelles": 3899.0,
+"Dormans-Courcelles": 4329.3,
+"Dormans-Chassin": 2290.6
+},
+"page": "p. 45"
+},
+{
+"no": "56",
+"section": "",
+"vertices": [
+"Dormans",
+"Courcelles",
+"Soilly"
+],
+"angles_printed": [
+"54.2461 gr",
+"49.3172 gr",
+"96.4367 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Courcelles-Soilly": 3263.8,
+"Dormans-Soilly": 3033.2,
+"Dormans-Courcelles": 4329.5
+},
+"page": "p. 45"
+},
+{
+"no": "57",
+"section": "",
+"vertices": [
+"Épernay",
+"Montaigu",
+"Mutigny"
+],
+"angles_printed": [
+"7.8690 gr",
+"11.7240 gr",
+"180.4070 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Montaigu-Mutigny": 3907.3,
+"Épernay-Mutigny": 5804.0,
+"Épernay-Montaigu": 9600.0
+},
+"page": "p. 45"
+},
+{
+"no": "58",
+"section": "",
+"vertices": [
+"Épernay",
+"Martinet",
+"Montaigu"
+],
+"angles_printed": [
+"189.8010 gr",
+"8.9060 gr",
+"1.2930 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Martinet-Montaigu": 10984.1,
+"Épernay-Montaigu": 9601.0,
+"Épernay-Martinet": 1398.0
+},
+"page": "p. 45"
+},
+{
+"no": "59",
+"section": "",
+"vertices": [
+"Montmirail",
+"Marchais",
+"Villeperdue"
+],
+"angles_printed": [
+"98.8093 gr",
+"63.1931 gr",
+"37.9976 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Marchais-Villeperdue": 7389.7,
+"Montmirail-Villeperdue": 6189.7,
+"Montmirail-Marchais": 4154.1
+},
+"page": "p. 45"
+},
+{
+"no": "60",
+"section": "",
+"vertices": [
+"Montmirail",
+"Saint-Barthélemy",
+"Villeperdue"
+],
+"angles_printed": [
+"46.1646 gr",
+"25.7912 gr",
+"128.0442 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "",
+"sides_m": {
+"Saint-Barthélemy-Villeperdue": 10415.2,
+"Montmirail-Villeperdue": 6189.2,
+"Montmirail-Saint-Barthélemy": 14204.1
+},
+"page": "p. 45"
+}
+]
+},
+"bases": []
+}

@@ -1,0 +1,864 @@
+{
+"id": "france_lower_seine_first_order_1840",
+"title": "France, lower Seine first-order net (Puissant)",
+"years": "1832 (published 1840)",
+"region": "France, west of Paris, 48.5 to 49.2 N",
+"summary": "First-order triangles that complete the space between Paris, Amiens, the Channel and the Seine, measured by Clément. The page prints the spherical angles, their sum, the error of each triangle, the mean angles and the sides.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Télégraphe de Broué",
+"Nonancourt",
+"Gâtelles"
+],
+"ang": [
+"59 17 57.692",
+"70 32 55.716",
+"50 09 08.438"
+],
+"raw": 1.847,
+"obs": 1.847,
+"se": 1.49,
+"area": 291402703.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.2413,
+0.995,
+0.3092
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.356,
+"note": "",
+"printed": [
+"65. 8881. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 3875. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 7247. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "2",
+"v": [
+"Tertre-Saint-Denis",
+"Nonancourt",
+"Télégraphe de Broué"
+],
+"ang": [
+"41 19 36.728",
+"37 26 34.444",
+"101 13 48.958"
+],
+"raw": 0.13,
+"obs": 0.13,
+"se": 1.264,
+"area": 249173088.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.3058,
+0.995,
+0.3736
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.134,
+"note": "",
+"printed": [
+"45. 9188. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 6033. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"112. 4781. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "3",
+"v": [
+"Tertre-Saint-Denis",
+"Les Alluets-le-Roi",
+"Chaufour"
+],
+"ang": [
+"142 38 45.193",
+"12 59 31.085",
+"24 21 50.785"
+],
+"raw": 7.063,
+"obs": 7.063,
+"se": 0.454,
+"area": 86674924.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.3732,
+0.995,
+0.441
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -6.61,
+"note": "",
+"printed": [
+"158. 4947. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"14. 4348. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"27. 0705. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "4",
+"v": [
+"Les Alluets-le-Roi",
+"Tertre-Saint-Denis",
+"Télégraphe de Broué"
+],
+"ang": [
+"38 21 00.958",
+"100 35 03.199",
+"41 03 56.264"
+],
+"raw": 0.421,
+"obs": 0.421,
+"se": 1.231,
+"area": 243409359.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.4395,
+0.995,
+0.5073
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.81,
+"note": "",
+"printed": [
+"42. 6114. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"111. 7603. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"45. 6285. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "5",
+"v": [
+"Grossœuvre",
+"Verneuil",
+"Nonancourt"
+],
+"ang": [
+"42 27 55.922",
+"36 49 59.063",
+"100 42 03.751"
+],
+"raw": -1.264,
+"obs": -1.264,
+"se": 0.907,
+"area": 181305008.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.5059,
+0.995,
+0.5737
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.171,
+"note": "",
+"printed": [
+"47. 1841. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"40. 9258. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"111. 8902. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "6",
+"v": [
+"Grossœuvre",
+"Nonancourt",
+"Tertre-Saint-Denis"
+],
+"ang": [
+"90 19 10.254",
+"58 25 50.671",
+"31 14 55.932"
+],
+"raw": -3.143,
+"obs": -3.143,
+"se": 1.361,
+"area": 269067009.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.5718,
+0.995,
+0.6396
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.504,
+"note": "",
+"printed": [
+"100. 3554. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"64. 9235. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"34. 7214. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "7",
+"v": [
+"Grossœuvre",
+"Chaufour",
+"Mesnil-Jourdain"
+],
+"ang": [
+"80 17 34.235",
+"56 36 33.019",
+"43 05 46.914"
+],
+"raw": -5.832,
+"obs": -5.832,
+"se": 1.555,
+"area": 305681567.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.6368,
+0.995,
+0.7046
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 7.387,
+"note": "",
+"printed": [
+"89. 2150. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 8998. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 8856. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "8",
+"v": [
+"Chaufour",
+"Grossœuvre",
+"Tertre-Saint-Denis"
+],
+"ang": [
+"113 05 32.320",
+"22 42 51.066",
+"44 11 38.947"
+],
+"raw": 2.333,
+"obs": 2.333,
+"se": 0.648,
+"area": 129292548.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p88.webp",
+"box": [
+[
+0.005,
+0.7027,
+0.995,
+0.7705
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.685,
+"note": "",
+"printed": [
+"125. 6579. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"25. 2378. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 1044. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "9",
+"v": [
+"Le Chêne",
+"Grossœuvre",
+"Mesnil-Jourdain"
+],
+"ang": [
+"54 11 17.365",
+"91 34 17.342",
+"34 14 26.167"
+],
+"raw": 0.875,
+"obs": 0.875,
+"se": 1.328,
+"area": 262859197.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p89.webp",
+"box": [
+[
+0.005,
+0.1897,
+0.995,
+0.2584
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.454,
+"note": "",
+"printed": [
+"60. 2091. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"101. 7461. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 0451. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "10",
+"v": [
+"Le Chêne",
+"Nonancourt",
+"Grossœuvre"
+],
+"ang": [
+"50 26 36.535",
+"54 27 11.027",
+"75 06 13.216"
+],
+"raw": 0.778,
+"obs": 0.778,
+"se": 0.842,
+"area": 167080495.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p89.webp",
+"box": [
+[
+0.005,
+0.2565,
+0.995,
+0.3253
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.065,
+"note": "",
+"printed": [
+"56. 0483. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 5034. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"83. 4485. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "11",
+"v": [
+"Le Chêne",
+"Verneuil",
+"Nonancourt"
+],
+"ang": [
+"59 44 18.683",
+"74 00 43.592",
+"46 14 52.800"
+],
+"raw": -4.925,
+"obs": -4.925,
+"se": 0.842,
+"area": 167066099.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p89.webp",
+"box": [
+[
+0.005,
+0.3229,
+0.995,
+0.3917
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.767,
+"note": "",
+"printed": [
+"66. 3767. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 2362. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 3872. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "12",
+"v": [
+"Le Chêne",
+"Verneuil",
+"Grossœuvre"
+],
+"ang": [
+"110 10 55.024",
+"37 10 44.562",
+"32 38 17.304"
+],
+"raw": -3.11,
+"obs": -3.11,
+"se": 0.778,
+"area": 152841586.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 89",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_lower_seine_first_order_1840/p89.webp",
+"box": [
+[
+0.005,
+0.3902,
+0.995,
+0.459
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.888,
+"note": "",
+"printed": [
+"122. 4247. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 3104. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"36. 2650. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Télégraphe de Broué",
+"lat": 48.753,
+"lon": 1.520186
+},
+{
+"name": "Nonancourt",
+"lat": 48.774202,
+"lon": 1.202175
+},
+{
+"name": "Gâtelles",
+"lat": 48.544384,
+"lon": 1.287266
+},
+{
+"name": "Tertre-Saint-Denis",
+"lat": 48.938866,
+"lon": 1.607054
+},
+{
+"name": "Les Alluets-le-Roi",
+"lat": 48.914813,
+"lon": 1.917483
+},
+{
+"name": "Chaufour",
+"lat": 49.016671,
+"lon": 1.484182
+},
+{
+"name": "Grossœuvre",
+"lat": 48.93699,
+"lon": 1.201157
+},
+{
+"name": "Verneuil",
+"lat": 48.739084,
+"lon": 0.929962
+},
+{
+"name": "Mesnil-Jourdain",
+"lat": 49.177635,
+"lon": 1.112584
+},
+{
+"name": "Le Chêne",
+"lat": 48.891864,
+"lon": 0.949618
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "",
+"vertices": [
+"Télégraphe de Broué",
+"Nonancourt",
+"Gâtelles"
+],
+"angles_printed": [
+"65.88814 gr",
+"78.38753 gr",
+"55.72479 gr"
+],
+"corrections_printed": [
+"-0.119″",
+"-0.119″",
+"-0.119″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Nonancourt-Gâtelles": 26309.7,
+"Télégraphe de Broué-Gâtelles": 28851.78,
+"Télégraphe de Broué-Nonancourt": 23491.73
+},
+"page": "p. 88"
+},
+{
+"no": "2",
+"section": "",
+"vertices": [
+"Tertre-Saint-Denis",
+"Nonancourt",
+"Télégraphe de Broué"
+],
+"angles_printed": [
+"45.91886 gr",
+"41.60334 gr",
+"112.47819 gr"
+],
+"corrections_printed": [
+"+0.378″",
+"+0.378″",
+"+0.378″"
+],
+"spherical_excess_printed": "3.9 centesimal seconds",
+"sides_m": {
+"Nonancourt-Télégraphe de Broué": 23491.73,
+"Tertre-Saint-Denis-Télégraphe de Broué": 21628.21,
+"Tertre-Saint-Denis-Nonancourt": 34893.3
+},
+"page": "p. 88"
+},
+{
+"no": "3",
+"section": "",
+"vertices": [
+"Tertre-Saint-Denis",
+"Les Alluets-le-Roi",
+"Chaufour"
+],
+"angles_printed": [
+"158.49475 gr",
+"14.43484 gr",
+"27.07055 gr"
+],
+"corrections_printed": [
+"-2.203″",
+"-2.203″",
+"-2.203″"
+],
+"spherical_excess_printed": "1.4 centesimal seconds",
+"sides_m": {
+"Les Alluets-le-Roi-Chaufour": 33680.81,
+"Tertre-Saint-Denis-Chaufour": 12478.91,
+"Tertre-Saint-Denis-Les Alluets-le-Roi": 22899.3
+},
+"page": "p. 88"
+},
+{
+"no": "4",
+"section": "",
+"vertices": [
+"Les Alluets-le-Roi",
+"Tertre-Saint-Denis",
+"Télégraphe de Broué"
+],
+"angles_printed": [
+"42.61149 gr",
+"111.76033 gr",
+"45.62856 gr"
+],
+"corrections_printed": [
+"+0.270″",
+"+0.270″",
+"+0.270″"
+],
+"spherical_excess_printed": "3.8 centesimal seconds",
+"sides_m": {
+"Tertre-Saint-Denis-Télégraphe de Broué": 21628.2,
+"Les Alluets-le-Roi-Télégraphe de Broué": 34264.91,
+"Les Alluets-le-Roi-Tertre-Saint-Denis": 22898.98
+},
+"page": "p. 88"
+},
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Grossœuvre",
+"Verneuil",
+"Nonancourt"
+],
+"angles_printed": [
+"47.18415 gr",
+"40.92586 gr",
+"111.89027 gr"
+],
+"corrections_printed": [
+"+0.724″",
+"+0.724″",
+"+0.724″"
+],
+"spherical_excess_printed": "2.8 centesimal seconds",
+"sides_m": {
+"Verneuil-Nonancourt": 20387.03,
+"Grossœuvre-Nonancourt": 18102.35,
+"Grossœuvre-Verneuil": 29671.23
+},
+"page": "p. 88"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Grossœuvre",
+"Nonancourt",
+"Tertre-Saint-Denis"
+],
+"angles_printed": [
+"100.35548 gr",
+"64.92351 gr",
+"34.72143 gr"
+],
+"corrections_printed": [
+"+1.501″",
+"+1.501″",
+"+1.501″"
+],
+"spherical_excess_printed": "4.2 centesimal seconds",
+"sides_m": {
+"Nonancourt-Tertre-Saint-Denis": 34893.3,
+"Grossœuvre-Tertre-Saint-Denis": 29729.94,
+"Grossœuvre-Nonancourt": 18101.56
+},
+"page": "p. 88"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Grossœuvre",
+"Chaufour",
+"Mesnil-Jourdain"
+],
+"angles_printed": [
+"89.21503 gr",
+"62.89984 gr",
+"47.88561 gr"
+],
+"corrections_printed": [
+"+2.462″",
+"+2.462″",
+"+2.462″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Chaufour-Mesnil-Jourdain": 32502.55,
+"Grossœuvre-Mesnil-Jourdain": 27531.87,
+"Grossœuvre-Chaufour": 22529.4
+},
+"page": "p. 88"
+},
+{
+"no": "8",
+"section": "",
+"vertices": [
+"Chaufour",
+"Grossœuvre",
+"Tertre-Saint-Denis"
+],
+"angles_printed": [
+"125.65795 gr",
+"25.23781 gr",
+"49.10444 gr"
+],
+"corrections_printed": [
+"-0.562″",
+"-0.562″",
+"-0.562″"
+],
+"spherical_excess_printed": "2.0 centesimal seconds",
+"sides_m": {
+"Grossœuvre-Tertre-Saint-Denis": 29729.94,
+"Chaufour-Tertre-Saint-Denis": 12479.55,
+"Chaufour-Grossœuvre": 22529.58
+},
+"page": "p. 88"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Le Chêne",
+"Grossœuvre",
+"Mesnil-Jourdain"
+],
+"angles_printed": [
+"60.20911 gr",
+"101.74614 gr",
+"38.04516 gr"
+],
+"corrections_printed": [
+"+0.151″",
+"+0.151″",
+"+0.151″"
+],
+"spherical_excess_printed": "4.1 centesimal seconds",
+"sides_m": {
+"Grossœuvre-Mesnil-Jourdain": 27531.87,
+"Le Chêne-Mesnil-Jourdain": 33937.7,
+"Le Chêne-Grossœuvre": 19102.86
+},
+"page": "p. 89"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"Le Chêne",
+"Nonancourt",
+"Grossœuvre"
+],
+"angles_printed": [
+"56.04832 gr",
+"60.50341 gr",
+"83.44853 gr"
+],
+"corrections_printed": [
+"+0.022″",
+"+0.022″",
+"+0.022″"
+],
+"spherical_excess_printed": "2.6 centesimal seconds",
+"sides_m": {
+"Nonancourt-Grossœuvre": 18101.96,
+"Le Chêne-Grossœuvre": 19103.15,
+"Le Chêne-Nonancourt": 22689.6
+},
+"page": "p. 89"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"Le Chêne",
+"Verneuil",
+"Nonancourt"
+],
+"angles_printed": [
+"66.37673 gr",
+"82.23627 gr",
+"51.38726 gr"
+],
+"corrections_printed": [
+"+1.922″",
+"+1.922″",
+"+1.922″"
+],
+"spherical_excess_printed": "2.6 centesimal seconds",
+"sides_m": {
+"Verneuil-Nonancourt": 20387.03,
+"Le Chêne-Nonancourt": 22690.3,
+"Le Chêne-Verneuil": 17049.68
+},
+"page": "p. 89"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Le Chêne",
+"Verneuil",
+"Grossœuvre"
+],
+"angles_printed": [
+"122.42479 gr",
+"41.31045 gr",
+"36.26500 gr"
+],
+"corrections_printed": [
+"+1.296″",
+"+1.296″",
+"+1.296″"
+],
+"spherical_excess_printed": "2.4 centesimal seconds",
+"sides_m": {
+"Verneuil-Grossœuvre": 29671.23,
+"Le Chêne-Grossœuvre": 19103.64,
+"Le Chêne-Verneuil": 17049.6
+},
+"page": "p. 89"
+}
+]
+},
+"bases": []
+}

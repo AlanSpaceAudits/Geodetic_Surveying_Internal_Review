@@ -1,0 +1,5158 @@
+{
+"id": "spain_east_coast_1881",
+"title": "Spain, chain of the east coast",
+"years": "1868 to 1877 (published 1881)",
+"region": "Spain, from the French border at the eastern Pyrenees along the Mediterranean coast to Cartagena, 37.6 to 42.7 N",
+"summary": "The first-order chain along the east coast. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Carche",
+"Maigmó",
+"Crevillente"
+],
+"ang": [
+"42 1 51.281",
+"41 25 54.330",
+"96 32 14.444"
+],
+"raw": 0.055,
+"obs": 0.055,
+"se": 2.528,
+"area": 497216579.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 141 (Carche)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p141.webp",
+"box": [
+[
+0.1741,
+0.8369,
+0.7354,
+0.8571
+],
+[
+0.1741,
+0.8553,
+0.7354,
+0.8756
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Maigmó 188 19 5.219, Crevillente 230 20 56.500",
+"Carche 197 29 32.998, Crevillente 156 3 38.668",
+"Carche 263 27 45.556, Maigmó 0 0 0.000"
+],
+"more": [
+[
+"Maigmó, p. 149",
+"spain_east_coast_1881/v2p149.webp",
+[
+[
+0.1641,
+0.5139,
+0.8698,
+0.5343
+],
+[
+0.1641,
+0.5324,
+0.8698,
+0.5528
+]
+],
+"Marked: the measured directions from Maigmó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+],
+[
+"Crevillente, pp. 208-209",
+"spain_east_coast_1881/v3p208_209.webp",
+[
+[
+0.1761,
+0.1503,
+0.7773,
+0.1685
+],
+[
+0.1761,
+0.266,
+0.7773,
+0.2842
+]
+],
+"Marked: the measured directions from Crevillente to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 208-209."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"La Oliva",
+"Egea",
+"Caroch"
+],
+"ang": [
+"50 8 46.258",
+"67 19 46.818",
+"62 31 28.625"
+],
+"raw": 1.701,
+"obs": 1.701,
+"se": 3.048,
+"area": 599594056.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 146 (La Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p146.webp",
+"box": [
+[
+0.2877,
+0.2413,
+0.8012,
+0.2614
+],
+[
+0.2877,
+0.2596,
+0.8012,
+0.2797
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Egea 225 46 46.618, Caroch 175 38 0.360",
+"La Oliva 178 13 54.205, Caroch 245 33 41.023",
+"La Oliva 200 20 27.433, Egea 137 48 58.808"
+],
+"more": [
+[
+"Egea, p. 153",
+"spain_east_coast_1881/v2p153.webp",
+[
+[
+0.1588,
+0.235,
+0.6987,
+0.2551
+],
+[
+0.1588,
+0.2533,
+0.6987,
+0.2734
+]
+],
+"Marked: the measured directions from Egea to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 153."
+],
+[
+"Caroch, p. 202",
+"spain_east_coast_1881/v3p202.webp",
+[
+[
+0.1906,
+0.6669,
+0.8791,
+0.6847
+],
+[
+0.1906,
+0.6831,
+0.8791,
+0.7009
+]
+],
+"Marked: the measured directions from Caroch to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 202."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Maigmó",
+"Aitana",
+"Santa Pola"
+],
+"ang": [
+"100 17 29.571",
+"38 39 53.405",
+"41 2 42.228"
+],
+"raw": 5.204,
+"obs": 5.204,
+"se": 3.046,
+"area": 599241132.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 149 (Maigmó)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p149.webp",
+"box": [
+[
+0.1641,
+0.477,
+0.8698,
+0.4973
+],
+[
+0.1641,
+0.4955,
+0.8698,
+0.5158
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aitana 0 0 0.000, Santa Pola 100 17 29.571",
+"Maigmó 0 0 0.000, Santa Pola 321 20 6.595",
+"Maigmó 0 0 0.000, Aitana 41 2 42.228"
+],
+"more": [
+[
+"Aitana, p. 156",
+"spain_east_coast_1881/v2p156.webp",
+[
+[
+0.27,
+0.4283,
+0.9534,
+0.4485
+],
+[
+0.27,
+0.52,
+0.9534,
+0.5401
+]
+],
+"Marked: the measured directions from Aitana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Santa Pola, p. 212",
+"spain_east_coast_1881/v3p212.webp",
+[
+[
+0.2783,
+0.7699,
+0.7963,
+0.7881
+],
+[
+0.2783,
+0.7864,
+0.7963,
+0.8046
+]
+],
+"Marked: the measured directions from Santa Pola to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 212."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Maigmó",
+"Crevillente",
+"Santa Pola"
+],
+"ang": [
+"55 46 9.097",
+"65 47 23.330",
+"58 26 30.269"
+],
+"raw": 2.696,
+"obs": 2.696,
+"se": 2.278,
+"area": 448203842.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 149 (Maigmó)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p149.webp",
+"box": [
+[
+0.1641,
+0.4955,
+0.8698,
+0.5158
+],
+[
+0.1641,
+0.5139,
+0.8698,
+0.5343
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Crevillente 156 3 38.668, Santa Pola 100 17 29.571",
+"Maigmó 0 0 0.000, Santa Pola 65 47 23.330",
+"Maigmó 0 0 0.000, Crevillente 301 33 29.731"
+],
+"more": [
+[
+"Crevillente, pp. 208-209",
+"spain_east_coast_1881/v3p208_209.webp",
+[
+[
+0.1761,
+0.1503,
+0.7773,
+0.1685
+],
+[
+0.1761,
+0.1833,
+0.7773,
+0.2015
+]
+],
+"Marked: the measured directions from Crevillente to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 208-209."
+],
+[
+"Santa Pola, p. 212",
+"spain_east_coast_1881/v3p212.webp",
+[
+[
+0.2783,
+0.7699,
+0.7963,
+0.7881
+],
+[
+0.2783,
+0.8361,
+0.7963,
+0.8543
+]
+],
+"Marked: the measured directions from Santa Pola to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 212."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Egea",
+"Monduber",
+"Besori"
+],
+"ang": [
+"56 10 11.121",
+"78 29 1.706",
+"45 20 53.066"
+],
+"raw": 5.893,
+"obs": 5.893,
+"se": 3.369,
+"area": 662752585.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 153 (Egea)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p153.webp",
+"box": [
+[
+0.1588,
+0.1801,
+0.6987,
+0.2002
+],
+[
+0.1588,
+0.2716,
+0.6987,
+0.2917
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Monduber 0 0 0.000, Besori 303 49 48.879",
+"Egea 123 14 20.610, Besori 201 43 22.316",
+"Egea 45 20 53.066, Monduber 0 0 0.000"
+],
+"more": [
+[
+"Monduber, p. 160",
+"spain_east_coast_1881/v2p160.webp",
+[
+[
+0.2659,
+0.46,
+0.8066,
+0.4803
+],
+[
+0.2659,
+0.4968,
+0.8066,
+0.517
+]
+],
+"Marked: the measured directions from Monduber to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 160."
+],
+[
+"Besori, p. 198",
+"spain_east_coast_1881/v3p198.webp",
+[
+[
+0.083,
+0.8098,
+0.8376,
+0.8276
+],
+[
+0.083,
+0.826,
+0.8376,
+0.8438
+]
+],
+"Marked: the measured directions from Besori to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Egea",
+"Monduber",
+"Caroch"
+],
+"ang": [
+"114 26 18.977",
+"32 30 12.688",
+"33 3 32.475"
+],
+"raw": 4.14,
+"obs": 4.14,
+"se": 2.641,
+"area": 519478288.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 153 (Egea)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p153.webp",
+"box": [
+[
+0.1588,
+0.1801,
+0.6987,
+0.2002
+],
+[
+0.1588,
+0.2533,
+0.6987,
+0.2734
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Monduber 0 0 0.000, Caroch 245 33 41.023",
+"Egea 123 14 20.610, Caroch 155 44 33.298",
+"Egea 137 48 58.808, Monduber 104 45 26.333"
+],
+"more": [
+[
+"Monduber, p. 160",
+"spain_east_coast_1881/v2p160.webp",
+[
+[
+0.2659,
+0.46,
+0.8066,
+0.4803
+],
+[
+0.2659,
+0.4784,
+0.8066,
+0.4986
+]
+],
+"Marked: the measured directions from Monduber to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 160."
+],
+[
+"Caroch, p. 202",
+"spain_east_coast_1881/v3p202.webp",
+[
+[
+0.1906,
+0.6507,
+0.8791,
+0.6685
+],
+[
+0.1906,
+0.6669,
+0.8791,
+0.6847
+]
+],
+"Marked: the measured directions from Caroch to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 202."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Egea",
+"Besori",
+"Caroch"
+],
+"ang": [
+"58 16 7.856",
+"44 16 28.263",
+"77 27 23.809"
+],
+"raw": -0.072,
+"obs": -0.072,
+"se": 3.397,
+"area": 668272798.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 153 (Egea)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p153.webp",
+"box": [
+[
+0.1588,
+0.2533,
+0.6987,
+0.2734
+],
+[
+0.1588,
+0.2716,
+0.6987,
+0.2917
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Besori 303 49 48.879, Caroch 245 33 41.023",
+"Egea 45 20 53.066, Caroch 89 37 21.329",
+"Egea 137 48 58.808, Besori 60 21 34.999"
+],
+"more": [
+[
+"Besori, p. 198",
+"spain_east_coast_1881/v3p198.webp",
+[
+[
+0.083,
+0.826,
+0.8376,
+0.8438
+],
+[
+0.083,
+0.8422,
+0.8376,
+0.86
+]
+],
+"Marked: the measured directions from Besori to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+],
+[
+"Caroch, p. 202",
+"spain_east_coast_1881/v3p202.webp",
+[
+[
+0.1906,
+0.6345,
+0.8791,
+0.6523
+],
+[
+0.1906,
+0.6669,
+0.8791,
+0.6847
+]
+],
+"Marked: the measured directions from Caroch to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 202."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Pina",
+"Espadan",
+"Salada"
+],
+"ang": [
+"102 47 41.588",
+"34 58 39.610",
+"42 13 37.202"
+],
+"raw": -1.6,
+"obs": -1.6,
+"se": 1.337,
+"area": 262935208.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 260 (Pina)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p260.webp",
+"box": [
+[
+0.2543,
+0.535,
+0.8489,
+0.555
+],
+[
+0.2543,
+0.5532,
+0.8489,
+0.5733
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espadan 199 57 34.406, Salada 302 45 15.994",
+"Pina 0 0 0.000, Salada 325 1 20.390",
+"Pina 0 0 0.000, Espadan 42 13 37.202"
+],
+"more": [
+[
+"Espadan, p. 267",
+"spain_east_coast_1881/v2p267.webp",
+[
+[
+0.2097,
+0.4922,
+0.9683,
+0.5122
+],
+[
+0.2097,
+0.583,
+0.9683,
+0.603
+]
+],
+"Marked: the measured directions from Espadan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+],
+[
+"Salada, p. 184",
+"spain_east_coast_1881/v3p184.webp",
+[
+[
+0.1713,
+0.1612,
+0.8544,
+0.1792
+],
+[
+0.1713,
+0.1776,
+0.8544,
+0.1956
+]
+],
+"Marked: the measured directions from Salada to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 184."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Peñagolosa",
+"Espadan",
+"Ares"
+],
+"ang": [
+"149 51 32.007",
+"14 35 13.751",
+"15 33 13.888"
+],
+"raw": -0.354,
+"obs": -0.354,
+"se": 1.493,
+"area": 293682212.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 263 (Peñagolosa)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p263.webp",
+"box": [
+[
+0.1845,
+0.2171,
+0.7317,
+0.2374
+],
+[
+0.1845,
+0.2909,
+0.7317,
+0.3112
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Espadan 69 19 33.648, Ares 279 28 1.641",
+"Peñagolosa 61 27 26.340, Ares 76 2 40.091",
+"Peñagolosa 177 21 46.058, Espadan 161 48 32.170"
+],
+"more": [
+[
+"Espadan, p. 267",
+"spain_east_coast_1881/v2p267.webp",
+[
+[
+0.2097,
+0.5104,
+0.9683,
+0.5303
+],
+[
+0.2097,
+0.5285,
+0.9683,
+0.5485
+]
+],
+"Marked: the measured directions from Espadan to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 267."
+],
+[
+"Ares, p. 180",
+"spain_east_coast_1881/v3p180.webp",
+[
+[
+0.0571,
+0.229,
+0.8755,
+0.2472
+],
+[
+0.0571,
+0.2456,
+0.8755,
+0.2638
+]
+],
+"Marked: the measured directions from Ares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 180."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Peñagolosa",
+"Desierto",
+"Ares"
+],
+"ang": [
+"80 31 58.359",
+"47 4 54.058",
+"52 23 10.330"
+],
+"raw": 2.747,
+"obs": 2.747,
+"se": 2.976,
+"area": 585418871.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 263 (Peñagolosa)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p263.webp",
+"box": [
+[
+0.1845,
+0.1986,
+0.7317,
+0.2189
+],
+[
+0.1845,
+0.2909,
+0.7317,
+0.3112
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Desierto 0 0 0.000, Ares 279 28 1.641",
+"Peñagolosa 54 40 56.407, Ares 101 45 50.465",
+"Peñagolosa 177 21 46.058, Desierto 124 58 35.728"
+],
+"more": [
+[
+"Desierto, p. 270",
+"spain_east_coast_1881/v2p270.webp",
+[
+[
+0.0294,
+0.639,
+0.784,
+0.6591
+],
+[
+0.0294,
+0.6573,
+0.784,
+0.6773
+]
+],
+"Marked: the measured directions from Desierto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 270."
+],
+[
+"Ares, p. 180",
+"spain_east_coast_1881/v3p180.webp",
+[
+[
+0.0571,
+0.2124,
+0.8755,
+0.2306
+],
+[
+0.0571,
+0.2456,
+0.8755,
+0.2638
+]
+],
+"Marked: the measured directions from Ares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 180."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Espadan",
+"Salada",
+"Rebalsadores"
+],
+"ang": [
+"73 36 15.291",
+"37 28 26.039",
+"68 55 22.812"
+],
+"raw": 4.142,
+"obs": 4.142,
+"se": 2.113,
+"area": 415759143.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 267 (Espadan)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p267.webp",
+"box": [
+[
+0.2097,
+0.5648,
+0.9683,
+0.5848
+],
+[
+0.2097,
+0.583,
+0.9683,
+0.603
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Salada 325 1 20.390, Rebalsadores 251 25 5.099",
+"Espadan 42 13 37.202, Rebalsadores 79 42 3.241",
+"Espadan 0 0 0.000, Salada 291 4 37.188"
+],
+"more": [
+[
+"Salada, p. 184",
+"spain_east_coast_1881/v3p184.webp",
+[
+[
+0.1713,
+0.1776,
+0.8544,
+0.1956
+],
+[
+0.1713,
+0.194,
+0.8544,
+0.2119
+]
+],
+"Marked: the measured directions from Salada to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 184."
+],
+[
+"Rebalsadores, p. 187",
+"spain_east_coast_1881/v3p187.webp",
+[
+[
+0.1405,
+0.3522,
+0.7991,
+0.3699
+],
+[
+0.1405,
+0.3844,
+0.7991,
+0.4022
+]
+],
+"Marked: the measured directions from Rebalsadores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 187."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Desierto",
+"Montsiá",
+"Ares"
+],
+"ang": [
+"53 20 48.603",
+"38 3 9.689",
+"88 36 7.033"
+],
+"raw": 5.325,
+"obs": 5.325,
+"se": 6.586,
+"area": 1295601804.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 270 (Desierto)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p270.webp",
+"box": [
+[
+0.0294,
+0.6573,
+0.784,
+0.6773
+],
+[
+0.0294,
+0.6755,
+0.784,
+0.6956
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montsiá 155 6 39.068, Ares 101 45 50.465",
+"Desierto 286 17 19.616, Ares 324 20 29.305",
+"Desierto 124 58 35.728, Montsiá 36 22 28.695"
+],
+"more": [
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.2421,
+0.9715,
+0.26
+],
+[
+0.1757,
+0.2583,
+0.9715,
+0.2762
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+],
+[
+"Ares, p. 180",
+"spain_east_coast_1881/v3p180.webp",
+[
+[
+0.0571,
+0.1958,
+0.8755,
+0.2141
+],
+[
+0.0571,
+0.2124,
+0.8755,
+0.2306
+]
+],
+"Marked: the measured directions from Ares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 180."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Pinos",
+"Rodos",
+"Montserrat"
+],
+"ang": [
+"49 18 37.282",
+"44 13 0.385",
+"86 28 24.570"
+],
+"raw": 2.237,
+"obs": 2.237,
+"se": 3.296,
+"area": 648466649.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 528-529 (Pinos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p528_529.webp",
+"box": [
+[
+0.1752,
+0.5578,
+0.8834,
+0.5777
+],
+[
+0.1752,
+0.5759,
+0.8834,
+0.5958
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rodos 122 28 21.070, Montserrat 171 46 58.352",
+"Pinos 232 43 40.156, Montserrat 188 30 39.771",
+"Pinos 273 31 35.430, Rodos 0 0 0.000"
+],
+"more": [
+[
+"Rodos, pp. 540-541",
+"spain_east_coast_1881/v2p540_541.webp",
+[
+[
+0.1757,
+0.8134,
+0.9582,
+0.8332
+],
+[
+0.1757,
+0.8314,
+0.9582,
+0.8511
+]
+],
+"Marked: the measured directions from Rodos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 540-541."
+],
+[
+"Montserrat, p. 139",
+"spain_east_coast_1881/v3p139.webp",
+[
+[
+0.1235,
+0.153,
+0.8112,
+0.1708
+],
+[
+0.1235,
+0.2341,
+0.8112,
+0.2519
+]
+],
+"Marked: the measured directions from Montserrat to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Rodos",
+"Matagalls",
+"Montserrat"
+],
+"ang": [
+"122 6 24.021",
+"37 13 24.341",
+"20 40 11.583"
+],
+"raw": -0.055,
+"obs": -0.055,
+"se": 1.773,
+"area": 348799418.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 540-541 (Rodos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p540_541.webp",
+"box": [
+[
+0.1757,
+0.7776,
+0.9582,
+0.7973
+],
+[
+0.1757,
+0.8134,
+0.9582,
+0.8332
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Matagalls 66 24 15.750, Montserrat 188 30 39.771",
+"Rodos 0 0 0.000, Montserrat 322 46 35.659",
+"Rodos 0 0 0.000, Matagalls 20 40 11.583"
+],
+"more": [
+[
+"Matagalls, p. 556",
+"spain_east_coast_1881/v2p556.webp",
+[
+[
+0.2682,
+0.5997,
+0.8101,
+0.6198
+],
+[
+0.2682,
+0.691,
+0.8101,
+0.7111
+]
+],
+"Marked: the measured directions from Matagalls to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 556."
+],
+[
+"Montserrat, p. 139",
+"spain_east_coast_1881/v3p139.webp",
+[
+[
+0.1235,
+0.153,
+0.8112,
+0.1708
+],
+[
+0.1235,
+0.1692,
+0.8112,
+0.1871
+]
+],
+"Marked: the measured directions from Montserrat to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Rodos",
+"Matagalls",
+"Matas"
+],
+"ang": [
+"60 56 25.286",
+"85 59 10.166",
+"33 4 25.385"
+],
+"raw": 0.837,
+"obs": 0.837,
+"se": 1.953,
+"area": 384159260.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 540-541 (Rodos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p540_541.webp",
+"box": [
+[
+0.1757,
+0.7776,
+0.9582,
+0.7973
+],
+[
+0.1757,
+0.7955,
+0.9582,
+0.8152
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Matagalls 66 24 15.750, Matas 127 20 41.036",
+"Rodos 0 0 0.000, Matas 274 0 49.834",
+"Rodos 0 0 0.000, Matagalls 33 4 25.385"
+],
+"more": [
+[
+"Matagalls, p. 556",
+"spain_east_coast_1881/v2p556.webp",
+[
+[
+0.2682,
+0.5997,
+0.8101,
+0.6198
+],
+[
+0.2682,
+0.6728,
+0.8101,
+0.6929
+]
+],
+"Marked: the measured directions from Matagalls to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 556."
+],
+[
+"Matas, p. 142",
+"spain_east_coast_1881/v3p142.webp",
+[
+[
+0.2573,
+0.1688,
+0.8019,
+0.1868
+],
+[
+0.2573,
+0.1851,
+0.8019,
+0.2031
+]
+],
+"Marked: the measured directions from Matas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Rodos",
+"Montserrat",
+"Matas"
+],
+"ang": [
+"61 9 58.735",
+"62 32 22.039",
+"56 17 44.216"
+],
+"raw": 4.99,
+"obs": 4.99,
+"se": 3.354,
+"area": 659902874.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 540-541 (Rodos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p540_541.webp",
+"box": [
+[
+0.1757,
+0.7955,
+0.9582,
+0.8152
+],
+[
+0.1757,
+0.8134,
+0.9582,
+0.8332
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montserrat 188 30 39.771, Matas 127 20 41.036",
+"Rodos 0 0 0.000, Matas 62 32 22.039",
+"Rodos 0 0 0.000, Montserrat 303 42 15.784"
+],
+"more": [
+[
+"Montserrat, p. 139",
+"spain_east_coast_1881/v3p139.webp",
+[
+[
+0.1235,
+0.153,
+0.8112,
+0.1708
+],
+[
+0.1235,
+0.1854,
+0.8112,
+0.2033
+]
+],
+"Marked: the measured directions from Montserrat to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+],
+[
+"Matas, p. 142",
+"spain_east_coast_1881/v3p142.webp",
+[
+[
+0.2573,
+0.1688,
+0.8019,
+0.1868
+],
+[
+0.2573,
+0.2177,
+0.8019,
+0.2357
+]
+],
+"Marked: the measured directions from Matas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Se-Calm",
+"Roca-Corva",
+"Salinas"
+],
+"ang": [
+"61 22 14.445",
+"84 24 43.292",
+"34 13 5.025"
+],
+"raw": 2.762,
+"obs": 2.762,
+"se": 2.537,
+"area": 499091131.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 552-553 (Se-Calm)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p552_553.webp",
+"box": [
+[
+0.1743,
+0.2002,
+0.8913,
+0.22
+],
+[
+0.1743,
+0.3083,
+0.8913,
+0.3281
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Roca-Corva 0 0 0.000, Salinas 298 37 45.555",
+"Se-Calm 0 0 0.000, Salinas 84 24 43.292",
+"Se-Calm 34 13 5.025, Roca-Corva 0 0 0.000"
+],
+"more": [
+[
+"Roca-Corva, p. 559",
+"spain_east_coast_1881/v2p559.webp",
+[
+[
+0.1583,
+0.1894,
+0.8901,
+0.2101
+],
+[
+0.1583,
+0.2082,
+0.8901,
+0.2289
+]
+],
+"Marked: the measured directions from Roca-Corva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 559."
+],
+[
+"Salinas, p. 135",
+"spain_east_coast_1881/v3p135.webp",
+[
+[
+0.1553,
+0.6796,
+0.7803,
+0.6981
+],
+[
+0.1553,
+0.6964,
+0.7803,
+0.715
+]
+],
+"Marked: the measured directions from Salinas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 135."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Se-Calm",
+"Canigou",
+"Salinas"
+],
+"ang": [
+"34 31 6.808",
+"74 18 35.563",
+"71 10 20.328"
+],
+"raw": 2.699,
+"obs": 2.699,
+"se": 2.851,
+"area": 560829878.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 552-553 (Se-Calm)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_east_coast_1881/v2p552_553.webp",
+"box": [
+[
+0.1743,
+0.2903,
+0.8913,
+0.3101
+],
+[
+0.1743,
+0.3083,
+0.8913,
+0.3281
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Canigou 264 6 38.747, Salinas 298 37 45.555",
+"Se-Calm 74 18 35.563, Salinas 0 0 0.000",
+"Se-Calm 34 13 5.025, Canigou 105 23 25.353"
+],
+"more": [
+[
+"Canigou, p. 131",
+"spain_east_coast_1881/v3p131.webp",
+[
+[
+0.1334,
+0.1709,
+0.8065,
+0.1886
+],
+[
+0.1334,
+0.187,
+0.8065,
+0.2048
+]
+],
+"Marked: the measured directions from Canigou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 131."
+],
+[
+"Salinas, p. 135",
+"spain_east_coast_1881/v3p135.webp",
+[
+[
+0.1553,
+0.6964,
+0.7803,
+0.715
+],
+[
+0.1553,
+0.7133,
+0.7803,
+0.7318
+]
+],
+"Marked: the measured directions from Salinas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 135."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Espuña",
+"Talayon",
+"Algarrobo"
+],
+"ang": [
+"41 45 3.354",
+"74 35 36.076",
+"63 39 22.951"
+],
+"raw": 2.381,
+"obs": 2.381,
+"se": 2.051,
+"area": 403487880.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77 (Espuña)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p77.webp",
+"box": [
+[
+0.1068,
+0.1977,
+0.8144,
+0.2158
+],
+[
+0.1068,
+0.2141,
+0.8144,
+0.2322
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Talayon 170 30 24.178, Algarrobo 128 45 20.824",
+"Espuña 141 52 44.449, Algarrobo 216 28 20.525",
+"Espuña 63 39 22.951, Talayon 0 0 0.000"
+],
+"more": [
+[
+"Talayon, p. 83",
+"spain_east_coast_1881/v3p83.webp",
+[
+[
+0.1609,
+0.3162,
+0.7462,
+0.3341
+],
+[
+0.1609,
+0.3325,
+0.7462,
+0.3503
+]
+],
+"Marked: the measured directions from Talayon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 83."
+],
+[
+"Algarrobo, p. 228",
+"spain_east_coast_1881/v3p228.webp",
+[
+[
+0.2254,
+0.3873,
+0.8916,
+0.4051
+],
+[
+0.2254,
+0.4197,
+0.8916,
+0.4375
+]
+],
+"Marked: the measured directions from Algarrobo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 228."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Espuña",
+"Columbares",
+"Algarrobo"
+],
+"ang": [
+"50 16 42.924",
+"46 48 44.682",
+"82 54 35.912"
+],
+"raw": 3.518,
+"obs": 3.518,
+"se": 3.467,
+"area": 682008004.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 77 (Espuña)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p77.webp",
+"box": [
+[
+0.1068,
+0.1812,
+0.8144,
+0.1993
+],
+[
+0.1068,
+0.1977,
+0.8144,
+0.2158
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Columbares 78 28 37.900, Algarrobo 128 45 20.824",
+"Espuña 46 48 44.682, Algarrobo 0 0 0.000",
+"Espuña 63 39 22.951, Columbares 146 33 58.863"
+],
+"more": [
+[
+"Columbares, pp. 218-219",
+"spain_east_coast_1881/v3p218_219.webp",
+[
+[
+0.1775,
+0.4678,
+0.7995,
+0.4856
+],
+[
+0.1775,
+0.5001,
+0.7995,
+0.5179
+]
+],
+"Marked: the measured directions from Columbares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 218-219."
+],
+[
+"Algarrobo, p. 228",
+"spain_east_coast_1881/v3p228.webp",
+[
+[
+0.2254,
+0.4197,
+0.8916,
+0.4375
+],
+[
+0.2254,
+0.4358,
+0.8916,
+0.4536
+]
+],
+"Marked: the measured directions from Algarrobo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 228."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Prades",
+"Llaveria",
+"Musara"
+],
+"ang": [
+"54 23 46.502",
+"16 47 7.863",
+"108 49 4.669"
+],
+"raw": -0.966,
+"obs": -0.966,
+"se": 0.513,
+"area": 100827400.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 107 (Prades)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p107.webp",
+"box": [
+[
+0.1183,
+0.2295,
+0.7989,
+0.2474
+],
+[
+0.1183,
+0.2458,
+0.7989,
+0.2636
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Llaveria 290 7 33.118, Musara 235 43 46.616",
+"Prades 343 12 52.137, Musara 0 0 0.000",
+"Prades 268 40 34.763, Llaveria 159 51 30.094"
+],
+"more": [
+[
+"Llaveria, pp. 116-117",
+"spain_east_coast_1881/v3p116_117.webp",
+[
+[
+0.1761,
+0.4438,
+0.8553,
+0.4617
+],
+[
+0.1761,
+0.5579,
+0.8553,
+0.5758
+]
+],
+"Marked: the measured directions from Llaveria to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 116-117."
+],
+[
+"Musara, pp. 158-159",
+"spain_east_coast_1881/v3p158_159.webp",
+[
+[
+0.1757,
+0.6327,
+0.9365,
+0.6506
+],
+[
+0.1757,
+0.6489,
+0.9365,
+0.6668
+]
+],
+"Marked: the measured directions from Musara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 158-159."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Llaveria",
+"Fangal",
+"Musara"
+],
+"ang": [
+"147 59 6.732",
+"12 42 13.223",
+"19 18 39.933"
+],
+"raw": -0.112,
+"obs": -0.112,
+"se": 1.217,
+"area": 239450323.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4438,
+0.8553,
+0.4617
+],
+[
+0.1761,
+0.4927,
+0.8553,
+0.5106
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Fangal 147 59 6.732, Musara 0 0 0.000",
+"Llaveria 136 17 46.034, Musara 148 59 59.257",
+"Llaveria 159 51 30.094, Fangal 140 32 50.161"
+],
+"more": [
+[
+"Fangal, p. 125",
+"spain_east_coast_1881/v3p125.webp",
+[
+[
+0.1162,
+0.1936,
+0.7924,
+0.2115
+],
+[
+0.1162,
+0.2099,
+0.7924,
+0.2277
+]
+],
+"Marked: the measured directions from Fangal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 125."
+],
+[
+"Musara, pp. 158-159",
+"spain_east_coast_1881/v3p158_159.webp",
+[
+[
+0.1757,
+0.6165,
+0.9365,
+0.6343
+],
+[
+0.1757,
+0.6327,
+0.9365,
+0.6506
+]
+],
+"Marked: the measured directions from Musara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 158-159."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"Llaveria",
+"Fangal",
+"Salou"
+],
+"ang": [
+"91 19 57.503",
+"34 49 53.262",
+"53 50 9.488"
+],
+"raw": 0.253,
+"obs": 0.253,
+"se": 2.441,
+"area": 480148414.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4764,
+0.8553,
+0.4943
+],
+[
+0.1761,
+0.4927,
+0.8553,
+0.5106
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Fangal 147 59 6.732, Salou 56 39 9.229",
+"Llaveria 136 17 46.034, Salou 171 7 39.296",
+"Llaveria 0 0 0.000, Fangal 306 9 50.512"
+],
+"more": [
+[
+"Fangal, p. 125",
+"spain_east_coast_1881/v3p125.webp",
+[
+[
+0.1162,
+0.1936,
+0.7924,
+0.2115
+],
+[
+0.1162,
+0.2261,
+0.7924,
+0.244
+]
+],
+"Marked: the measured directions from Fangal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 125."
+],
+[
+"Salou, p. 163",
+"spain_east_coast_1881/v3p163.webp",
+[
+[
+0.1691,
+0.5936,
+0.7993,
+0.6116
+],
+[
+0.1691,
+0.6591,
+0.7993,
+0.6771
+]
+],
+"Marked: the measured directions from Salou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 163."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"Llaveria",
+"Fangal",
+"Montsiá"
+],
+"ang": [
+"18 38 45.885",
+"136 17 46.034",
+"25 3 30.153"
+],
+"raw": 2.072,
+"obs": 2.072,
+"se": 1.8,
+"area": 354034610.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4927,
+0.8553,
+0.5106
+],
+[
+0.1761,
+0.509,
+0.8553,
+0.5269
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Fangal 147 59 6.732, Montsiá 166 37 52.617",
+"Llaveria 136 17 46.034, Montsiá 0 0 0.000",
+"Llaveria 97 56 39.908, Fangal 123 0 10.061"
+],
+"more": [
+[
+"Fangal, p. 125",
+"spain_east_coast_1881/v3p125.webp",
+[
+[
+0.1162,
+0.1611,
+0.7924,
+0.179
+],
+[
+0.1162,
+0.1936,
+0.7924,
+0.2115
+]
+],
+"Marked: the measured directions from Fangal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 125."
+],
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.1934,
+0.9715,
+0.2113
+],
+[
+0.1757,
+0.2259,
+0.9715,
+0.2437
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Llaveria",
+"Montagut",
+"Musara"
+],
+"ang": [
+"11 50 40.971",
+"8 17 51.466",
+"159 51 30.094"
+],
+"raw": 2.531,
+"obs": 2.531,
+"se": 0.748,
+"area": 147171799.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4438,
+0.8553,
+0.4617
+],
+[
+0.1761,
+0.4601,
+0.8553,
+0.478
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montagut 11 50 40.971, Musara 0 0 0.000",
+"Llaveria 177 46 59.273, Musara 186 4 50.739",
+"Llaveria 159 51 30.094, Montagut 0 0 0.000"
+],
+"more": [
+[
+"Montagut, p. 149",
+"spain_east_coast_1881/v3p149.webp",
+[
+[
+0.1177,
+0.2317,
+0.8164,
+0.2495
+],
+[
+0.1177,
+0.2478,
+0.8164,
+0.2656
+]
+],
+"Marked: the measured directions from Montagut to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+],
+[
+"Musara, pp. 158-159",
+"spain_east_coast_1881/v3p158_159.webp",
+[
+[
+0.1757,
+0.5678,
+0.9365,
+0.5857
+],
+[
+0.1757,
+0.6327,
+0.9365,
+0.6506
+]
+],
+"Marked: the measured directions from Musara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 158-159."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Llaveria",
+"Musara",
+"Salou"
+],
+"ang": [
+"56 39 9.229",
+"64 57 55.584",
+"58 22 56.440"
+],
+"raw": 1.253,
+"obs": 1.253,
+"se": 1.358,
+"area": 267058578.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 116-117 (Llaveria)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p116_117.webp",
+"box": [
+[
+0.1761,
+0.4438,
+0.8553,
+0.4617
+],
+[
+0.1761,
+0.4764,
+0.8553,
+0.4943
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Musara 0 0 0.000, Salou 56 39 9.229",
+"Llaveria 159 51 30.094, Salou 94 53 34.510",
+"Llaveria 0 0 0.000, Musara 58 22 56.440"
+],
+"more": [
+[
+"Musara, pp. 158-159",
+"spain_east_coast_1881/v3p158_159.webp",
+[
+[
+0.1757,
+0.6003,
+0.9365,
+0.6181
+],
+[
+0.1757,
+0.6327,
+0.9365,
+0.6506
+]
+],
+"Marked: the measured directions from Musara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 158-159."
+],
+[
+"Salou, p. 163",
+"spain_east_coast_1881/v3p163.webp",
+[
+[
+0.1691,
+0.5936,
+0.7993,
+0.6116
+],
+[
+0.1691,
+0.61,
+0.7993,
+0.628
+]
+],
+"Marked: the measured directions from Salou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 163."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Espina",
+"Fangal",
+"Montsiá"
+],
+"ang": [
+"44 58 46.481",
+"56 27 19.670",
+"78 33 58.017"
+],
+"raw": 4.168,
+"obs": 4.168,
+"se": 2.27,
+"area": 446575885.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 121 (Espina)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p121.webp",
+"box": [
+[
+0.1297,
+0.1619,
+0.8023,
+0.1799
+],
+[
+0.1297,
+0.2274,
+0.8023,
+0.2454
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Fangal 315 1 13.519, Montsiá 0 0 0.000",
+"Espina 56 27 19.670, Montsiá 0 0 0.000",
+"Espina 44 26 12.044, Fangal 123 0 10.061"
+],
+"more": [
+[
+"Fangal, p. 125",
+"spain_east_coast_1881/v3p125.webp",
+[
+[
+0.1162,
+0.1611,
+0.7924,
+0.179
+],
+[
+0.1162,
+0.1773,
+0.7924,
+0.1952
+]
+],
+"Marked: the measured directions from Fangal to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 125."
+],
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.1772,
+0.9715,
+0.1951
+],
+[
+0.1757,
+0.2259,
+0.9715,
+0.2437
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Espina",
+"Encanadé",
+"Montsiá"
+],
+"ang": [
+"74 41 31.853",
+"60 52 19.089",
+"44 26 12.044"
+],
+"raw": 2.986,
+"obs": 2.986,
+"se": 2.111,
+"area": 415237547.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 121 (Espina)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p121.webp",
+"box": [
+[
+0.1297,
+0.1619,
+0.8023,
+0.1799
+],
+[
+0.1297,
+0.1782,
+0.8023,
+0.1963
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Encanadé 74 41 31.853, Montsiá 0 0 0.000",
+"Espina 0 0 0.000, Montsiá 60 52 19.089",
+"Espina 44 26 12.044, Encanadé 0 0 0.000"
+],
+"more": [
+[
+"Encanadé, p. 167",
+"spain_east_coast_1881/v3p167.webp",
+[
+[
+0.2026,
+0.1691,
+0.7546,
+0.187
+],
+[
+0.2026,
+0.1854,
+0.7546,
+0.2032
+]
+],
+"Marked: the measured directions from Encanadé to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 167."
+],
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.161,
+0.9715,
+0.1788
+],
+[
+0.1757,
+0.1772,
+0.9715,
+0.1951
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Fangal",
+"Salou",
+"Montsiá"
+],
+"ang": [
+"171 7 39.296",
+"3 21 30.403",
+"5 30 47.620"
+],
+"raw": -2.681,
+"obs": -2.681,
+"se": 0.499,
+"area": 98159903.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 125 (Fangal)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p125.webp",
+"box": [
+[
+0.1162,
+0.1611,
+0.7924,
+0.179
+],
+[
+0.1162,
+0.2261,
+0.7924,
+0.244
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Salou 171 7 39.296, Montsiá 0 0 0.000",
+"Fangal 306 9 50.512, Montsiá 309 31 20.915",
+"Fangal 123 0 10.061, Salou 117 29 22.441"
+],
+"more": [
+[
+"Salou, p. 163",
+"spain_east_coast_1881/v3p163.webp",
+[
+[
+0.1691,
+0.6591,
+0.7993,
+0.6771
+],
+[
+0.1691,
+0.6755,
+0.7993,
+0.6935
+]
+],
+"Marked: the measured directions from Salou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 163."
+],
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.2097,
+0.9715,
+0.2275
+],
+[
+0.1757,
+0.2259,
+0.9715,
+0.2437
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Canigou",
+"Forceral",
+"Salinas"
+],
+"ang": [
+"72 20 19.292",
+"48 10 0.177",
+"59 29 41.949"
+],
+"raw": 1.418,
+"obs": 1.418,
+"se": 1.954,
+"area": 384389590.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 131 (Canigou)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p131.webp",
+"box": [
+[
+0.1334,
+0.1709,
+0.8065,
+0.1886
+],
+[
+0.1334,
+0.2032,
+0.8065,
+0.2209
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Forceral 287 39 40.708, Salinas 0 0 0.000",
+"Canigou 48 10 0.177, Salinas 0 0 0.000",
+"Canigou 105 23 25.353, Forceral 164 53 7.302"
+],
+"more": [
+[
+"Forceral, p. 133",
+"spain_east_coast_1881/v3p133.webp",
+[
+[
+0.1566,
+0.1332,
+0.8164,
+0.1528
+],
+[
+0.1566,
+0.1511,
+0.8164,
+0.1707
+]
+],
+"Marked: the measured directions from Forceral to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+],
+[
+"Salinas, p. 135",
+"spain_east_coast_1881/v3p135.webp",
+[
+[
+0.1553,
+0.7133,
+0.7803,
+0.7318
+],
+[
+0.1553,
+0.7301,
+0.7803,
+0.7487
+]
+],
+"Marked: the measured directions from Salinas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 135."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Montserrat",
+"Matas",
+"Morella"
+],
+"ang": [
+"59 29 19.859",
+"54 39 30.751",
+"65 51 11.138"
+],
+"raw": 1.748,
+"obs": 1.748,
+"se": 3.068,
+"area": 603612661.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 139 (Montserrat)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p139.webp",
+"box": [
+[
+0.1235,
+0.1854,
+0.8112,
+0.2033
+],
+[
+0.1235,
+0.2016,
+0.8112,
+0.2195
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Matas 62 32 22.039, Morella 122 1 41.898",
+"Montserrat 303 42 15.784, Morella 249 2 45.033",
+"Montserrat 59 7 3.051, Matas 124 58 14.189"
+],
+"more": [
+[
+"Matas, p. 142",
+"spain_east_coast_1881/v3p142.webp",
+[
+[
+0.2573,
+0.2014,
+0.8019,
+0.2194
+],
+[
+0.2573,
+0.2177,
+0.8019,
+0.2357
+]
+],
+"Marked: the measured directions from Matas to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 142."
+],
+[
+"Morella, p. 145",
+"spain_east_coast_1881/v3p145.webp",
+[
+[
+0.1395,
+0.3687,
+0.8647,
+0.3863
+],
+[
+0.1395,
+0.3847,
+0.8647,
+0.4023
+]
+],
+"Marked: the measured directions from Morella to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 145."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Montserrat",
+"Morella",
+"Montagut"
+],
+"ang": [
+"70 13 34.653",
+"59 7 3.051",
+"50 39 25.789"
+],
+"raw": 3.493,
+"obs": 3.493,
+"se": 3.322,
+"area": 653449390.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 139 (Montserrat)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p139.webp",
+"box": [
+[
+0.1235,
+0.2016,
+0.8112,
+0.2195
+],
+[
+0.1235,
+0.2179,
+0.8112,
+0.2357
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Morella 122 1 41.898, Montagut 192 15 16.551",
+"Montserrat 59 7 3.051, Montagut 0 0 0.000",
+"Montserrat 0 0 0.000, Morella 50 39 25.789"
+],
+"more": [
+[
+"Morella, p. 145",
+"spain_east_coast_1881/v3p145.webp",
+[
+[
+0.1395,
+0.3528,
+0.8647,
+0.3703
+],
+[
+0.1395,
+0.3687,
+0.8647,
+0.3863
+]
+],
+"Marked: the measured directions from Morella to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 145."
+],
+[
+"Montagut, p. 149",
+"spain_east_coast_1881/v3p149.webp",
+[
+[
+0.1177,
+0.1672,
+0.8164,
+0.1849
+],
+[
+0.1177,
+0.1995,
+0.8164,
+0.2172
+]
+],
+"Marked: the measured directions from Montagut to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Morella",
+"Montagut",
+"Salou"
+],
+"ang": [
+"39 16 28.310",
+"102 26 22.553",
+"38 17 12.882"
+],
+"raw": 3.745,
+"obs": 3.745,
+"se": 4.702,
+"area": 924956752.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 145 (Morella)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p145.webp",
+"box": [
+[
+0.1395,
+0.3528,
+0.8647,
+0.3703
+],
+[
+0.1395,
+0.4007,
+0.8647,
+0.4182
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montagut 0 0 0.000, Salou 320 43 31.690",
+"Morella 50 39 25.789, Salou 153 5 48.342",
+"Morella 148 47 36.252, Montagut 110 30 23.370"
+],
+"more": [
+[
+"Montagut, p. 149",
+"spain_east_coast_1881/v3p149.webp",
+[
+[
+0.1177,
+0.1995,
+0.8164,
+0.2172
+],
+[
+0.1177,
+0.2156,
+0.8164,
+0.2333
+]
+],
+"Marked: the measured directions from Montagut to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+],
+[
+"Salou, p. 163",
+"spain_east_coast_1881/v3p163.webp",
+[
+[
+0.1691,
+0.6263,
+0.7993,
+0.6443
+],
+[
+0.1691,
+0.6427,
+0.7993,
+0.6607
+]
+],
+"Marked: the measured directions from Salou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 163."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Montagut",
+"Musara",
+"Salou"
+],
+"ang": [
+"32 59 2.397",
+"94 53 34.510",
+"52 7 26.930"
+],
+"raw": 3.837,
+"obs": 3.837,
+"se": 2.121,
+"area": 417333421.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 149 (Montagut)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p149.webp",
+"box": [
+[
+0.1177,
+0.2156,
+0.8164,
+0.2333
+],
+[
+0.1177,
+0.2478,
+0.8164,
+0.2656
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Musara 186 4 50.739, Salou 153 5 48.342",
+"Montagut 0 0 0.000, Salou 94 53 34.510",
+"Montagut 110 30 23.370, Musara 58 22 56.440"
+],
+"more": [
+[
+"Musara, pp. 158-159",
+"spain_east_coast_1881/v3p158_159.webp",
+[
+[
+0.1757,
+0.5678,
+0.9365,
+0.5857
+],
+[
+0.1757,
+0.6003,
+0.9365,
+0.6181
+]
+],
+"Marked: the measured directions from Musara to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 158-159."
+],
+[
+"Salou, p. 163",
+"spain_east_coast_1881/v3p163.webp",
+[
+[
+0.1691,
+0.61,
+0.7993,
+0.628
+],
+[
+0.1691,
+0.6263,
+0.7993,
+0.6443
+]
+],
+"Marked: the measured directions from Salou to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 163."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Encanadé",
+"Montsiá",
+"Ares"
+],
+"ang": [
+"107 58 3.865",
+"35 39 30.695",
+"36 22 28.695"
+],
+"raw": 3.255,
+"obs": 3.255,
+"se": 3.115,
+"area": 612764650.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 167 (Encanadé)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p167.webp",
+"box": [
+[
+0.2026,
+0.1854,
+0.7546,
+0.2032
+],
+[
+0.2026,
+0.2178,
+0.7546,
+0.2357
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Montsiá 60 52 19.089, Ares 168 50 22.954",
+"Encanadé 0 0 0.000, Ares 324 20 29.305",
+"Encanadé 0 0 0.000, Montsiá 36 22 28.695"
+],
+"more": [
+[
+"Montsiá, pp. 174-175",
+"spain_east_coast_1881/v3p174_175.webp",
+[
+[
+0.1757,
+0.161,
+0.9715,
+0.1788
+],
+[
+0.1757,
+0.2583,
+0.9715,
+0.2762
+]
+],
+"Marked: the measured directions from Montsiá to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 174-175."
+],
+[
+"Ares, p. 180",
+"spain_east_coast_1881/v3p180.webp",
+[
+[
+0.0571,
+0.1792,
+0.8755,
+0.1975
+],
+[
+0.0571,
+0.1958,
+0.8755,
+0.2141
+]
+],
+"Marked: the measured directions from Ares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 180."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Salada",
+"Rebalsadores",
+"Rodana"
+],
+"ang": [
+"33 4 20.652",
+"84 0 1.227",
+"62 55 40.751"
+],
+"raw": 2.63,
+"obs": 2.63,
+"se": 2.177,
+"area": 428341185.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184 (Salada)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p184.webp",
+"box": [
+[
+0.1713,
+0.194,
+0.8544,
+0.2119
+],
+[
+0.1713,
+0.2103,
+0.8544,
+0.2283
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rebalsadores 79 42 3.241, Rodana 112 46 23.893",
+"Salada 291 4 37.188, Rodana 207 4 35.961",
+"Salada 297 4 19.249, Rebalsadores 0 0 0.000"
+],
+"more": [
+[
+"Rebalsadores, p. 187",
+"spain_east_coast_1881/v3p187.webp",
+[
+[
+0.1405,
+0.3683,
+0.7991,
+0.3861
+],
+[
+0.1405,
+0.3844,
+0.7991,
+0.4022
+]
+],
+"Marked: the measured directions from Rebalsadores to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 187."
+],
+[
+"Rodana, p. 190",
+"spain_east_coast_1881/v3p190.webp",
+[
+[
+0.1947,
+0.3864,
+0.9101,
+0.4041
+],
+[
+0.1947,
+0.4508,
+0.9101,
+0.4685
+]
+],
+"Marked: the measured directions from Rodana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 190."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"Salada",
+"Rodana",
+"Atalaya"
+],
+"ang": [
+"64 30 46.034",
+"48 23 27.283",
+"67 5 47.801"
+],
+"raw": 1.118,
+"obs": 1.118,
+"se": 3.266,
+"area": 642465450.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 184 (Salada)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p184.webp",
+"box": [
+[
+0.1713,
+0.2103,
+0.8544,
+0.2283
+],
+[
+0.1713,
+0.2267,
+0.8544,
+0.2447
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rodana 112 46 23.893, Atalaya 177 17 9.927",
+"Salada 297 4 19.249, Atalaya 248 40 51.966",
+"Salada 0 0 0.000, Rodana 67 5 47.801"
+],
+"more": [
+[
+"Rodana, p. 190",
+"spain_east_coast_1881/v3p190.webp",
+[
+[
+0.1947,
+0.4347,
+0.9101,
+0.4524
+],
+[
+0.1947,
+0.4508,
+0.9101,
+0.4685
+]
+],
+"Marked: the measured directions from Rodana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 190."
+],
+[
+"Atalaya, p. 192",
+"spain_east_coast_1881/v3p192.webp",
+[
+[
+0.03,
+0.6902,
+0.8001,
+0.7082
+],
+[
+0.03,
+0.7066,
+0.8001,
+0.7246
+]
+],
+"Marked: the measured directions from Atalaya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 192."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Rodana",
+"Atalaya",
+"Martés"
+],
+"ang": [
+"61 10 11.254",
+"53 59 18.041",
+"64 50 35.351"
+],
+"raw": 4.646,
+"obs": 4.646,
+"se": 3.348,
+"area": 658652189.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 190 (Rodana)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p190.webp",
+"box": [
+[
+0.1947,
+0.4186,
+0.9101,
+0.4363
+],
+[
+0.1947,
+0.4347,
+0.9101,
+0.4524
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Atalaya 248 40 51.966, Martés 187 30 40.712",
+"Rodana 67 5 47.801, Martés 121 5 5.842",
+"Rodana 64 50 35.351, Atalaya 0 0 0.000"
+],
+"more": [
+[
+"Atalaya, p. 192",
+"spain_east_coast_1881/v3p192.webp",
+[
+[
+0.03,
+0.7066,
+0.8001,
+0.7246
+],
+[
+0.03,
+0.7229,
+0.8001,
+0.7409
+]
+],
+"Marked: the measured directions from Atalaya to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 192."
+],
+[
+"Martés, p. 195",
+"spain_east_coast_1881/v3p195.webp",
+[
+[
+0.101,
+0.3707,
+0.7954,
+0.3884
+],
+[
+0.101,
+0.3868,
+0.7954,
+0.4045
+]
+],
+"Marked: the measured directions from Martés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 195."
+]
+]
+},
+{
+"id": "39",
+"v": [
+"Rodana",
+"Martés",
+"Besori"
+],
+"ang": [
+"66 11 9.491",
+"45 9 44.277",
+"68 39 5.877"
+],
+"raw": -0.355,
+"obs": -0.355,
+"se": 2.38,
+"area": 468149457.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 190 (Rodana)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p190.webp",
+"box": [
+[
+0.1947,
+0.4025,
+0.9101,
+0.4202
+],
+[
+0.1947,
+0.4186,
+0.9101,
+0.4363
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Martés 187 30 40.712, Besori 121 19 31.221",
+"Rodana 64 50 35.351, Besori 110 0 19.628",
+"Rodana 197 33 5.388, Martés 128 53 59.511"
+],
+"more": [
+[
+"Martés, p. 195",
+"spain_east_coast_1881/v3p195.webp",
+[
+[
+0.101,
+0.3868,
+0.7954,
+0.4045
+],
+[
+0.101,
+0.4029,
+0.7954,
+0.4207
+]
+],
+"Marked: the measured directions from Martés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 195."
+],
+[
+"Besori, p. 198",
+"spain_east_coast_1881/v3p198.webp",
+[
+[
+0.083,
+0.8584,
+0.8376,
+0.8762
+],
+[
+0.083,
+0.8746,
+0.8376,
+0.8924
+]
+],
+"Marked: the measured directions from Besori to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+]
+]
+},
+{
+"id": "40",
+"v": [
+"Martés",
+"Besori",
+"Caroch"
+],
+"ang": [
+"80 21 48.568",
+"39 16 38.182",
+"60 21 34.999"
+],
+"raw": 1.749,
+"obs": 1.749,
+"se": 2.369,
+"area": 466073086.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 195 (Martés)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p195.webp",
+"box": [
+[
+0.101,
+0.4029,
+0.7954,
+0.4207
+],
+[
+0.101,
+0.4191,
+0.7954,
+0.4368
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Besori 110 0 19.628, Caroch 190 22 8.196",
+"Martés 128 53 59.511, Caroch 89 37 21.329",
+"Martés 0 0 0.000, Besori 60 21 34.999"
+],
+"more": [
+[
+"Besori, p. 198",
+"spain_east_coast_1881/v3p198.webp",
+[
+[
+0.083,
+0.8422,
+0.8376,
+0.86
+],
+[
+0.083,
+0.8584,
+0.8376,
+0.8762
+]
+],
+"Marked: the measured directions from Besori to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 198."
+],
+[
+"Caroch, p. 202",
+"spain_east_coast_1881/v3p202.webp",
+[
+[
+0.1906,
+0.6183,
+0.8791,
+0.6361
+],
+[
+0.1906,
+0.6345,
+0.8791,
+0.6523
+]
+],
+"Marked: the measured directions from Caroch to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 202."
+]
+]
+},
+{
+"id": "41",
+"v": [
+"Crevillente",
+"Santa Pola",
+"Torrejón"
+],
+"ang": [
+"45 0 40.632",
+"77 24 39.158",
+"57 34 40.371"
+],
+"raw": 0.161,
+"obs": 0.161,
+"se": 1.981,
+"area": 389723083.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 208-209 (Crevillente)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p208_209.webp",
+"box": [
+[
+0.1761,
+0.1833,
+0.7773,
+0.2015
+],
+[
+0.1761,
+0.1999,
+0.7773,
+0.2181
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Pola 65 47 23.330, Torrejón 110 48 3.962",
+"Crevillente 301 33 29.731, Torrejón 224 8 50.573",
+"Crevillente 73 52 25.423, Santa Pola 131 27 5.794"
+],
+"more": [
+[
+"Santa Pola, p. 212",
+"spain_east_coast_1881/v3p212.webp",
+[
+[
+0.2783,
+0.803,
+0.7963,
+0.8212
+],
+[
+0.2783,
+0.8361,
+0.7963,
+0.8543
+]
+],
+"Marked: the measured directions from Santa Pola to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 212."
+],
+[
+"Torrejón, p. 222",
+"spain_east_coast_1881/v3p222.webp",
+[
+[
+0.1589,
+0.1805,
+0.8365,
+0.1986
+],
+[
+0.1589,
+0.2133,
+0.8365,
+0.2314
+]
+],
+"Marked: the measured directions from Torrejón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 222."
+]
+]
+},
+{
+"id": "42",
+"v": [
+"Crevillente",
+"Columbares",
+"Torrejón"
+],
+"ang": [
+"50 50 22.894",
+"55 17 14.281",
+"73 52 25.423"
+],
+"raw": 2.598,
+"obs": 2.598,
+"se": 2.932,
+"area": 576836200.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 208-209 (Crevillente)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p208_209.webp",
+"box": [
+[
+0.1761,
+0.1999,
+0.7773,
+0.2181
+],
+[
+0.1761,
+0.2329,
+0.7773,
+0.2511
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Columbares 161 38 26.856, Torrejón 110 48 3.962",
+"Crevillente 164 45 25.634, Torrejón 220 2 39.915",
+"Crevillente 73 52 25.423, Columbares 0 0 0.000"
+],
+"more": [
+[
+"Columbares, pp. 218-219",
+"spain_east_coast_1881/v3p218_219.webp",
+[
+[
+0.1775,
+0.5487,
+0.7995,
+0.5665
+],
+[
+0.1775,
+0.5811,
+0.7995,
+0.5989
+]
+],
+"Marked: the measured directions from Columbares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 218-219."
+],
+[
+"Torrejón, p. 222",
+"spain_east_coast_1881/v3p222.webp",
+[
+[
+0.1589,
+0.1641,
+0.8365,
+0.1822
+],
+[
+0.1589,
+0.1805,
+0.8365,
+0.1986
+]
+],
+"Marked: the measured directions from Torrejón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 222."
+]
+]
+},
+{
+"id": "43",
+"v": [
+"Santa Pola",
+"Columbares",
+"Torrejón"
+],
+"ang": [
+"27 39 25.234",
+"20 53 31.639",
+"131 27 5.794"
+],
+"raw": 2.667,
+"obs": 2.667,
+"se": 1.658,
+"area": 326185126.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 212 (Santa Pola)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p212.webp",
+"box": [
+[
+0.2783,
+0.803,
+0.7963,
+0.8212
+],
+[
+0.2783,
+0.8195,
+0.7963,
+0.8377
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Columbares 251 48 15.807, Torrejón 224 8 50.573",
+"Santa Pola 199 9 8.276, Torrejón 220 2 39.915",
+"Santa Pola 131 27 5.794, Columbares 0 0 0.000"
+],
+"more": [
+[
+"Columbares, pp. 218-219",
+"spain_east_coast_1881/v3p218_219.webp",
+[
+[
+0.1775,
+0.5649,
+0.7995,
+0.5827
+],
+[
+0.1775,
+0.5811,
+0.7995,
+0.5989
+]
+],
+"Marked: the measured directions from Columbares to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 218-219."
+],
+[
+"Torrejón, p. 222",
+"spain_east_coast_1881/v3p222.webp",
+[
+[
+0.1589,
+0.1641,
+0.8365,
+0.1822
+],
+[
+0.1589,
+0.2133,
+0.8365,
+0.2314
+]
+],
+"Marked: the measured directions from Torrejón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 222."
+]
+]
+},
+{
+"id": "44",
+"v": [
+"Columbares",
+"Torrejón",
+"Santi-Spíritus"
+],
+"ang": [
+"81 53 31.335",
+"52 56 36.589",
+"45 9 54.769"
+],
+"raw": 2.693,
+"obs": 2.693,
+"se": 3.209,
+"area": 631347465.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 218-219 (Columbares)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p218_219.webp",
+"box": [
+[
+0.1775,
+0.5811,
+0.7995,
+0.5989
+],
+[
+0.1775,
+0.5973,
+0.7995,
+0.6151
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Torrejón 220 2 39.915, Santi-Spíritus 301 56 11.250",
+"Columbares 0 0 0.000, Santi-Spíritus 307 3 23.411",
+"Columbares 0 0 0.000, Torrejón 45 9 54.769"
+],
+"more": [
+[
+"Torrejón, p. 222",
+"spain_east_coast_1881/v3p222.webp",
+[
+[
+0.1589,
+0.1641,
+0.8365,
+0.1822
+],
+[
+0.1589,
+0.2297,
+0.8365,
+0.2478
+]
+],
+"Marked: the measured directions from Torrejón to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 222."
+],
+[
+"Santi-Spíritus, p. 225",
+"spain_east_coast_1881/v3p225.webp",
+[
+[
+0.1646,
+0.1684,
+0.7652,
+0.1869
+],
+[
+0.1646,
+0.1852,
+0.7652,
+0.2037
+]
+],
+"Marked: the measured directions from Santi-Spíritus to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 225."
+]
+]
+},
+{
+"id": "45",
+"v": [
+"Columbares",
+"Santi-Spíritus",
+"Algarrobo"
+],
+"ang": [
+"58 3 48.750",
+"61 13 42.988",
+"60 42 32.599"
+],
+"raw": 4.337,
+"obs": 4.337,
+"se": 3.111,
+"area": 612100693.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 218-219 (Columbares)",
+"apa": "Instituto Geográfico y Estadístico. (1881). Memorias del Instituto Geográfico y Estadístico (Vol. 3). Madrid.",
+"img": "spain_east_coast_1881/v3p218_219.webp",
+"box": [
+[
+0.1775,
+0.4678,
+0.7995,
+0.4856
+],
+[
+0.1775,
+0.5973,
+0.7995,
+0.6151
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santi-Spíritus 301 56 11.250, Algarrobo 0 0 0.000",
+"Columbares 0 0 0.000, Algarrobo 298 46 17.012",
+"Columbares 146 33 58.863, Santi-Spíritus 207 16 31.462"
+],
+"more": [
+[
+"Santi-Spíritus, p. 225",
+"spain_east_coast_1881/v3p225.webp",
+[
+[
+0.1646,
+0.1684,
+0.7652,
+0.1869
+],
+[
+0.1646,
+0.202,
+0.7652,
+0.2204
+]
+],
+"Marked: the measured directions from Santi-Spíritus to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 225."
+],
+[
+"Algarrobo, p. 228",
+"spain_east_coast_1881/v3p228.webp",
+[
+[
+0.2254,
+0.4358,
+0.8916,
+0.4536
+],
+[
+0.2254,
+0.452,
+0.8916,
+0.4698
+]
+],
+"Marked: the measured directions from Algarrobo to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 228."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Carche",
+"lat": 38.4275,
+"lon": -1.15417
+},
+{
+"name": "La Oliva",
+"lat": 38.73778,
+"lon": -1.02056
+},
+{
+"name": "Maigmó",
+"lat": 38.50194,
+"lon": -0.62139
+},
+{
+"name": "Egea",
+"lat": 38.8875,
+"lon": -0.61722
+},
+{
+"name": "Aitana",
+"lat": 38.64944,
+"lon": -0.25639
+},
+{
+"name": "Monduber",
+"lat": 39.00917,
+"lon": -0.25667
+},
+{
+"name": "Pina",
+"lat": 40.02861,
+"lon": -0.61861
+},
+{
+"name": "Peñagolosa",
+"lat": 40.22278,
+"lon": -0.34
+},
+{
+"name": "Espadan",
+"lat": 39.90583,
+"lon": -0.37139
+},
+{
+"name": "Desierto",
+"lat": 40.08528,
+"lon": 0.04056
+},
+{
+"name": "Pinos",
+"lat": 41.83361,
+"lon": 1.53861
+},
+{
+"name": "Rodos",
+"lat": 41.84944,
+"lon": 2.13389
+},
+{
+"name": "Se-Calm",
+"lat": 42.125,
+"lon": 2.3975
+},
+{
+"name": "Matagalls",
+"lat": 41.80889,
+"lon": 2.39222
+},
+{
+"name": "Roca-Corva",
+"lat": 42.0725,
+"lon": 2.69583
+},
+{
+"name": "Espuña",
+"lat": 37.86306,
+"lon": -1.56556
+},
+{
+"name": "Talayon",
+"lat": 37.5625,
+"lon": -1.525
+},
+{
+"name": "Prades",
+"lat": 41.32583,
+"lon": 1.01389
+},
+{
+"name": "Llaveria",
+"lat": 41.09222,
+"lon": 0.8725
+},
+{
+"name": "Espina",
+"lat": 40.87917,
+"lon": 0.37056
+},
+{
+"name": "Fangal",
+"lat": 40.76472,
+"lon": 0.80222
+},
+{
+"name": "Canigou",
+"lat": 42.51889,
+"lon": 2.46611
+},
+{
+"name": "Forceral",
+"lat": 42.72694,
+"lon": 2.70972
+},
+{
+"name": "Salinas",
+"lat": 42.42528,
+"lon": 2.76139
+},
+{
+"name": "Montserrat",
+"lat": 41.60528,
+"lon": 1.82111
+},
+{
+"name": "Matas",
+"lat": 41.50472,
+"lon": 2.27639
+},
+{
+"name": "Morella",
+"lat": 41.29639,
+"lon": 1.925
+},
+{
+"name": "Montagut",
+"lat": 41.40694,
+"lon": 1.43194
+},
+{
+"name": "Musara",
+"lat": 41.25806,
+"lon": 1.06556
+},
+{
+"name": "Salou",
+"lat": 41.05944,
+"lon": 1.17972
+},
+{
+"name": "Encanadé",
+"lat": 40.72306,
+"lon": 0.13667
+},
+{
+"name": "Montsiá",
+"lat": 40.61361,
+"lon": 0.54
+},
+{
+"name": "Ares",
+"lat": 40.46833,
+"lon": -0.11861
+},
+{
+"name": "Salada",
+"lat": 39.89306,
+"lon": -0.7975
+},
+{
+"name": "Rebalsadores",
+"lat": 39.69833,
+"lon": -0.44
+},
+{
+"name": "Rodana",
+"lat": 39.54278,
+"lon": -0.61667
+},
+{
+"name": "Atalaya",
+"lat": 39.66778,
+"lon": -1.06639
+},
+{
+"name": "Martés",
+"lat": 39.32472,
+"lon": -0.93639
+},
+{
+"name": "Besori",
+"lat": 39.30278,
+"lon": -0.51972
+},
+{
+"name": "Caroch",
+"lat": 39.08944,
+"lon": -0.905
+},
+{
+"name": "Crevillente",
+"lat": 38.27778,
+"lon": -0.84889
+},
+{
+"name": "Santa Pola",
+"lat": 38.20861,
+"lon": -0.50722
+},
+{
+"name": "Columbares",
+"lat": 37.925,
+"lon": -1.0125
+},
+{
+"name": "Torrejón",
+"lat": 38.00111,
+"lon": -0.64167
+},
+{
+"name": "Santi-Spíritus",
+"lat": 37.61,
+"lon": -0.84667
+},
+{
+"name": "Algarrobo",
+"lat": 37.64472,
+"lon": -1.26194
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Carche",
+"Maigmó",
+"Crevillente"
+],
+"angles_printed": [
+"Maigmó 188 19 5.219, Crevillente 230 20 56.500",
+"Carche 197 29 32.998, Crevillente 156 3 38.668",
+"Carche 263 27 45.556, Maigmó 0 0 0.000"
+],
+"sum_minus_180_printed": 0.055,
+"corrections_printed": null,
+"sides_m": {
+"Carche-Maigmó": 47221,
+"Maigmó-Crevillente": 31843,
+"Carche-Crevillente": 31433
+},
+"page": "Carche p. 141; Maigmó p. 149; Crevillente pp. 208-209"
+},
+{
+"no": "2",
+"vertices": [
+"La Oliva",
+"Egea",
+"Caroch"
+],
+"angles_printed": [
+"Egea 225 46 46.618, Caroch 175 38 0.360",
+"La Oliva 178 13 54.205, Caroch 245 33 41.023",
+"La Oliva 200 20 27.433, Egea 137 48 58.808"
+],
+"sum_minus_180_printed": 1.701,
+"corrections_printed": null,
+"sides_m": {
+"La Oliva-Egea": 38770,
+"Egea-Caroch": 33526,
+"La Oliva-Caroch": 40301
+},
+"page": "La Oliva p. 146; Egea p. 153; Caroch p. 202"
+},
+{
+"no": "3",
+"vertices": [
+"Maigmó",
+"Aitana",
+"Santa Pola"
+],
+"angles_printed": [
+"Aitana 0 0 0.000, Santa Pola 100 17 29.571",
+"Maigmó 0 0 0.000, Santa Pola 321 20 6.595",
+"Maigmó 0 0 0.000, Aitana 41 2 42.228"
+],
+"sum_minus_180_printed": 5.204,
+"corrections_printed": null,
+"sides_m": {
+"Maigmó-Aitana": 35769,
+"Aitana-Santa Pola": 53607,
+"Maigmó-Santa Pola": 34052
+},
+"page": "Maigmó p. 149; Aitana p. 156; Santa Pola p. 212"
+},
+{
+"no": "4",
+"vertices": [
+"Maigmó",
+"Crevillente",
+"Santa Pola"
+],
+"angles_printed": [
+"Crevillente 156 3 38.668, Santa Pola 100 17 29.571",
+"Maigmó 0 0 0.000, Santa Pola 65 47 23.330",
+"Maigmó 0 0 0.000, Crevillente 301 33 29.731"
+],
+"sum_minus_180_printed": 2.696,
+"corrections_printed": null,
+"sides_m": {
+"Maigmó-Crevillente": 31843,
+"Crevillente-Santa Pola": 30876,
+"Maigmó-Santa Pola": 34052
+},
+"page": "Maigmó p. 149; Crevillente pp. 208-209; Santa Pola p. 212"
+},
+{
+"no": "5",
+"vertices": [
+"Egea",
+"Monduber",
+"Besori"
+],
+"angles_printed": [
+"Monduber 0 0 0.000, Besori 303 49 48.879",
+"Egea 123 14 20.610, Besori 201 43 22.316",
+"Egea 45 20 53.066, Monduber 0 0 0.000"
+],
+"sum_minus_180_printed": 5.893,
+"corrections_printed": null,
+"sides_m": {
+"Egea-Monduber": 34046,
+"Monduber-Besori": 39739,
+"Egea-Besori": 46863
+},
+"page": "Egea p. 153; Monduber p. 160; Besori p. 198"
+},
+{
+"no": "6",
+"vertices": [
+"Egea",
+"Monduber",
+"Caroch"
+],
+"angles_printed": [
+"Monduber 0 0 0.000, Caroch 245 33 41.023",
+"Egea 123 14 20.610, Caroch 155 44 33.298",
+"Egea 137 48 58.808, Monduber 104 45 26.333"
+],
+"sum_minus_180_printed": 4.14,
+"corrections_printed": null,
+"sides_m": {
+"Egea-Monduber": 34046,
+"Monduber-Caroch": 56820,
+"Egea-Caroch": 33526
+},
+"page": "Egea p. 153; Monduber p. 160; Caroch p. 202"
+},
+{
+"no": "7",
+"vertices": [
+"Egea",
+"Besori",
+"Caroch"
+],
+"angles_printed": [
+"Besori 303 49 48.879, Caroch 245 33 41.023",
+"Egea 45 20 53.066, Caroch 89 37 21.329",
+"Egea 137 48 58.808, Besori 60 21 34.999"
+],
+"sum_minus_180_printed": -0.072,
+"corrections_printed": null,
+"sides_m": {
+"Egea-Besori": 46863,
+"Besori-Caroch": 40845,
+"Egea-Caroch": 33526
+},
+"page": "Egea p. 153; Besori p. 198; Caroch p. 202"
+},
+{
+"no": "8",
+"vertices": [
+"Pina",
+"Espadan",
+"Salada"
+],
+"angles_printed": [
+"Espadan 199 57 34.406, Salada 302 45 15.994",
+"Pina 0 0 0.000, Salada 325 1 20.390",
+"Pina 0 0 0.000, Espadan 42 13 37.202"
+],
+"sum_minus_180_printed": -1.6,
+"corrections_printed": null,
+"sides_m": {
+"Pina-Espadan": 25136,
+"Espadan-Salada": 36464,
+"Pina-Salada": 21449
+},
+"page": "Pina p. 260; Espadan p. 267; Salada p. 184"
+},
+{
+"no": "9",
+"vertices": [
+"Peñagolosa",
+"Espadan",
+"Ares"
+],
+"angles_printed": [
+"Espadan 69 19 33.648, Ares 279 28 1.641",
+"Peñagolosa 61 27 26.340, Ares 76 2 40.091",
+"Peñagolosa 177 21 46.058, Espadan 161 48 32.170"
+],
+"sum_minus_180_printed": -0.354,
+"corrections_printed": null,
+"sides_m": {
+"Peñagolosa-Espadan": 35290,
+"Espadan-Ares": 66057,
+"Peñagolosa-Ares": 33121
+},
+"page": "Peñagolosa p. 263; Espadan p. 267; Ares p. 180"
+},
+{
+"no": "10",
+"vertices": [
+"Peñagolosa",
+"Desierto",
+"Ares"
+],
+"angles_printed": [
+"Desierto 0 0 0.000, Ares 279 28 1.641",
+"Peñagolosa 54 40 56.407, Ares 101 45 50.465",
+"Peñagolosa 177 21 46.058, Desierto 124 58 35.728"
+],
+"sum_minus_180_printed": 2.747,
+"corrections_printed": null,
+"sides_m": {
+"Peñagolosa-Desierto": 35834,
+"Desierto-Ares": 44632,
+"Peñagolosa-Ares": 33121
+},
+"page": "Peñagolosa p. 263; Desierto p. 270; Ares p. 180"
+},
+{
+"no": "11",
+"vertices": [
+"Espadan",
+"Salada",
+"Rebalsadores"
+],
+"angles_printed": [
+"Salada 325 1 20.390, Rebalsadores 251 25 5.099",
+"Espadan 42 13 37.202, Rebalsadores 79 42 3.241",
+"Espadan 0 0 0.000, Salada 291 4 37.188"
+],
+"sum_minus_180_printed": 4.142,
+"corrections_printed": null,
+"sides_m": {
+"Espadan-Salada": 36464,
+"Salada-Rebalsadores": 37478,
+"Espadan-Rebalsadores": 23774
+},
+"page": "Espadan p. 267; Salada p. 184; Rebalsadores p. 187"
+},
+{
+"no": "12",
+"vertices": [
+"Desierto",
+"Montsiá",
+"Ares"
+],
+"angles_printed": [
+"Montsiá 155 6 39.068, Ares 101 45 50.465",
+"Desierto 286 17 19.616, Ares 324 20 29.305",
+"Desierto 124 58 35.728, Montsiá 36 22 28.695"
+],
+"sum_minus_180_printed": 5.325,
+"corrections_printed": null,
+"sides_m": {
+"Desierto-Montsiá": 72395,
+"Montsiá-Ares": 58073,
+"Desierto-Ares": 44632
+},
+"page": "Desierto p. 270; Montsiá pp. 174-175; Ares p. 180"
+},
+{
+"no": "13",
+"vertices": [
+"Pinos",
+"Rodos",
+"Montserrat"
+],
+"angles_printed": [
+"Rodos 122 28 21.070, Montserrat 171 46 58.352",
+"Pinos 232 43 40.156, Montserrat 188 30 39.771",
+"Pinos 273 31 35.430, Rodos 0 0 0.000"
+],
+"sum_minus_180_printed": 2.237,
+"corrections_printed": null,
+"sides_m": {
+"Pinos-Rodos": 49467,
+"Rodos-Montserrat": 37582,
+"Pinos-Montserrat": 34576
+},
+"page": "Pinos pp. 528-529; Rodos pp. 540-541; Montserrat p. 139"
+},
+{
+"no": "14",
+"vertices": [
+"Rodos",
+"Matagalls",
+"Montserrat"
+],
+"angles_printed": [
+"Matagalls 66 24 15.750, Montserrat 188 30 39.771",
+"Rodos 0 0 0.000, Montserrat 322 46 35.659",
+"Rodos 0 0 0.000, Matagalls 20 40 11.583"
+],
+"sum_minus_180_printed": -0.055,
+"corrections_printed": null,
+"sides_m": {
+"Rodos-Matagalls": 21925,
+"Matagalls-Montserrat": 52632,
+"Rodos-Montserrat": 37582
+},
+"page": "Rodos pp. 540-541; Matagalls p. 556; Montserrat p. 139"
+},
+{
+"no": "15",
+"vertices": [
+"Rodos",
+"Matagalls",
+"Matas"
+],
+"angles_printed": [
+"Matagalls 66 24 15.750, Matas 127 20 41.036",
+"Rodos 0 0 0.000, Matas 274 0 49.834",
+"Rodos 0 0 0.000, Matagalls 33 4 25.385"
+],
+"sum_minus_180_printed": 0.837,
+"corrections_printed": null,
+"sides_m": {
+"Rodos-Matagalls": 21925,
+"Matagalls-Matas": 35130,
+"Rodos-Matas": 40079
+},
+"page": "Rodos pp. 540-541; Matagalls p. 556; Matas p. 142"
+},
+{
+"no": "16",
+"vertices": [
+"Rodos",
+"Montserrat",
+"Matas"
+],
+"angles_printed": [
+"Montserrat 188 30 39.771, Matas 127 20 41.036",
+"Rodos 0 0 0.000, Matas 62 32 22.039",
+"Rodos 0 0 0.000, Montserrat 303 42 15.784"
+],
+"sum_minus_180_printed": 4.99,
+"corrections_printed": null,
+"sides_m": {
+"Rodos-Montserrat": 37582,
+"Montserrat-Matas": 39585,
+"Rodos-Matas": 40079
+},
+"page": "Rodos pp. 540-541; Montserrat p. 139; Matas p. 142"
+},
+{
+"no": "17",
+"vertices": [
+"Se-Calm",
+"Roca-Corva",
+"Salinas"
+],
+"angles_printed": [
+"Roca-Corva 0 0 0.000, Salinas 298 37 45.555",
+"Se-Calm 0 0 0.000, Salinas 84 24 43.292",
+"Se-Calm 34 13 5.025, Roca-Corva 0 0 0.000"
+],
+"sum_minus_180_printed": 2.762,
+"corrections_printed": null,
+"sides_m": {
+"Se-Calm-Roca-Corva": 25355,
+"Roca-Corva-Salinas": 39553,
+"Se-Calm-Salinas": 44868
+},
+"page": "Se-Calm pp. 552-553; Roca-Corva p. 559; Salinas p. 135"
+},
+{
+"no": "18",
+"vertices": [
+"Se-Calm",
+"Canigou",
+"Salinas"
+],
+"angles_printed": [
+"Canigou 264 6 38.747, Salinas 298 37 45.555",
+"Se-Calm 74 18 35.563, Salinas 0 0 0.000",
+"Se-Calm 34 13 5.025, Canigou 105 23 25.353"
+],
+"sum_minus_180_printed": 2.699,
+"corrections_printed": null,
+"sides_m": {
+"Se-Calm-Canigou": 44112,
+"Canigou-Salinas": 26412,
+"Se-Calm-Salinas": 44868
+},
+"page": "Se-Calm pp. 552-553; Canigou p. 131; Salinas p. 135"
+},
+{
+"no": "19",
+"vertices": [
+"Espuña",
+"Talayon",
+"Algarrobo"
+],
+"angles_printed": [
+"Talayon 170 30 24.178, Algarrobo 128 45 20.824",
+"Espuña 141 52 44.449, Algarrobo 216 28 20.525",
+"Espuña 63 39 22.951, Talayon 0 0 0.000"
+],
+"sum_minus_180_printed": 2.381,
+"corrections_printed": null,
+"sides_m": {
+"Espuña-Talayon": 33546,
+"Talayon-Algarrobo": 24954,
+"Espuña-Algarrobo": 36095
+},
+"page": "Espuña p. 77; Talayon p. 83; Algarrobo p. 228"
+},
+{
+"no": "20",
+"vertices": [
+"Espuña",
+"Columbares",
+"Algarrobo"
+],
+"angles_printed": [
+"Columbares 78 28 37.900, Algarrobo 128 45 20.824",
+"Espuña 46 48 44.682, Algarrobo 0 0 0.000",
+"Espuña 63 39 22.951, Columbares 146 33 58.863"
+],
+"sum_minus_180_printed": 3.518,
+"corrections_printed": null,
+"sides_m": {
+"Espuña-Columbares": 49124,
+"Columbares-Algarrobo": 38082,
+"Espuña-Algarrobo": 36095
+},
+"page": "Espuña p. 77; Columbares pp. 218-219; Algarrobo p. 228"
+},
+{
+"no": "21",
+"vertices": [
+"Prades",
+"Llaveria",
+"Musara"
+],
+"angles_printed": [
+"Llaveria 290 7 33.118, Musara 235 43 46.616",
+"Prades 343 12 52.137, Musara 0 0 0.000",
+"Prades 268 40 34.763, Llaveria 159 51 30.094"
+],
+"sum_minus_180_printed": -0.966,
+"corrections_printed": null,
+"sides_m": {
+"Prades-Llaveria": 28523,
+"Llaveria-Musara": 24525,
+"Prades-Musara": 8682
+},
+"page": "Prades p. 107; Llaveria pp. 116-117; Musara pp. 158-159"
+},
+{
+"no": "22",
+"vertices": [
+"Llaveria",
+"Fangal",
+"Musara"
+],
+"angles_printed": [
+"Fangal 147 59 6.732, Musara 0 0 0.000",
+"Llaveria 136 17 46.034, Musara 148 59 59.257",
+"Llaveria 159 51 30.094, Fangal 140 32 50.161"
+],
+"sum_minus_180_printed": -0.112,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Fangal": 36844,
+"Fangal-Musara": 59089,
+"Llaveria-Musara": 24525
+},
+"page": "Llaveria pp. 116-117; Fangal p. 125; Musara pp. 158-159"
+},
+{
+"no": "23",
+"vertices": [
+"Llaveria",
+"Fangal",
+"Salou"
+],
+"angles_printed": [
+"Fangal 147 59 6.732, Salou 56 39 9.229",
+"Llaveria 136 17 46.034, Salou 171 7 39.296",
+"Llaveria 0 0 0.000, Fangal 306 9 50.512"
+],
+"sum_minus_180_printed": 0.253,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Fangal": 36844,
+"Fangal-Salou": 45631,
+"Llaveria-Salou": 26071
+},
+"page": "Llaveria pp. 116-117; Fangal p. 125; Salou p. 163"
+},
+{
+"no": "24",
+"vertices": [
+"Llaveria",
+"Fangal",
+"Montsiá"
+],
+"angles_printed": [
+"Fangal 147 59 6.732, Montsiá 166 37 52.617",
+"Llaveria 136 17 46.034, Montsiá 0 0 0.000",
+"Llaveria 97 56 39.908, Fangal 123 0 10.061"
+],
+"sum_minus_180_printed": 2.072,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Fangal": 36844,
+"Fangal-Montsiá": 27798,
+"Llaveria-Montsiá": 60085
+},
+"page": "Llaveria pp. 116-117; Fangal p. 125; Montsiá pp. 174-175"
+},
+{
+"no": "25",
+"vertices": [
+"Llaveria",
+"Montagut",
+"Musara"
+],
+"angles_printed": [
+"Montagut 11 50 40.971, Musara 0 0 0.000",
+"Llaveria 177 46 59.273, Musara 186 4 50.739",
+"Llaveria 159 51 30.094, Montagut 0 0 0.000"
+],
+"sum_minus_180_printed": 2.531,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Montagut": 58478,
+"Montagut-Musara": 34840,
+"Llaveria-Musara": 24525
+},
+"page": "Llaveria pp. 116-117; Montagut p. 149; Musara pp. 158-159"
+},
+{
+"no": "26",
+"vertices": [
+"Llaveria",
+"Musara",
+"Salou"
+],
+"angles_printed": [
+"Musara 0 0 0.000, Salou 56 39 9.229",
+"Llaveria 159 51 30.094, Salou 94 53 34.510",
+"Llaveria 0 0 0.000, Musara 58 22 56.440"
+],
+"sum_minus_180_printed": 1.253,
+"corrections_printed": null,
+"sides_m": {
+"Llaveria-Musara": 24525,
+"Musara-Salou": 24046,
+"Llaveria-Salou": 26071
+},
+"page": "Llaveria pp. 116-117; Musara pp. 158-159; Salou p. 163"
+},
+{
+"no": "27",
+"vertices": [
+"Espina",
+"Fangal",
+"Montsiá"
+],
+"angles_printed": [
+"Fangal 315 1 13.519, Montsiá 0 0 0.000",
+"Espina 56 27 19.670, Montsiá 0 0 0.000",
+"Espina 44 26 12.044, Fangal 123 0 10.061"
+],
+"sum_minus_180_printed": 4.168,
+"corrections_printed": null,
+"sides_m": {
+"Espina-Fangal": 38565,
+"Fangal-Montsiá": 27798,
+"Espina-Montsiá": 32775
+},
+"page": "Espina p. 121; Fangal p. 125; Montsiá pp. 174-175"
+},
+{
+"no": "28",
+"vertices": [
+"Espina",
+"Encanadé",
+"Montsiá"
+],
+"angles_printed": [
+"Encanadé 74 41 31.853, Montsiá 0 0 0.000",
+"Espina 0 0 0.000, Montsiá 60 52 19.089",
+"Espina 44 26 12.044, Encanadé 0 0 0.000"
+],
+"sum_minus_180_printed": 2.986,
+"corrections_printed": null,
+"sides_m": {
+"Espina-Encanadé": 26267,
+"Encanadé-Montsiá": 36201,
+"Espina-Montsiá": 32775
+},
+"page": "Espina p. 121; Encanadé p. 167; Montsiá pp. 174-175"
+},
+{
+"no": "29",
+"vertices": [
+"Fangal",
+"Salou",
+"Montsiá"
+],
+"angles_printed": [
+"Salou 171 7 39.296, Montsiá 0 0 0.000",
+"Fangal 306 9 50.512, Montsiá 309 31 20.915",
+"Fangal 123 0 10.061, Salou 117 29 22.441"
+],
+"sum_minus_180_printed": -2.681,
+"corrections_printed": null,
+"sides_m": {
+"Fangal-Salou": 45631,
+"Salou-Montsiá": 73220,
+"Fangal-Montsiá": 27798
+},
+"page": "Fangal p. 125; Salou p. 163; Montsiá pp. 174-175"
+},
+{
+"no": "30",
+"vertices": [
+"Canigou",
+"Forceral",
+"Salinas"
+],
+"angles_printed": [
+"Forceral 287 39 40.708, Salinas 0 0 0.000",
+"Canigou 48 10 0.177, Salinas 0 0 0.000",
+"Canigou 105 23 25.353, Forceral 164 53 7.302"
+],
+"sum_minus_180_printed": 1.418,
+"corrections_printed": null,
+"sides_m": {
+"Canigou-Forceral": 30551,
+"Forceral-Salinas": 33774,
+"Canigou-Salinas": 26412
+},
+"page": "Canigou p. 131; Forceral p. 133; Salinas p. 135"
+},
+{
+"no": "31",
+"vertices": [
+"Montserrat",
+"Matas",
+"Morella"
+],
+"angles_printed": [
+"Matas 62 32 22.039, Morella 122 1 41.898",
+"Montserrat 303 42 15.784, Morella 249 2 45.033",
+"Montserrat 59 7 3.051, Matas 124 58 14.189"
+],
+"sum_minus_180_printed": 1.748,
+"corrections_printed": null,
+"sides_m": {
+"Montserrat-Matas": 39585,
+"Matas-Morella": 37396,
+"Montserrat-Morella": 35383
+},
+"page": "Montserrat p. 139; Matas p. 142; Morella p. 145"
+},
+{
+"no": "32",
+"vertices": [
+"Montserrat",
+"Morella",
+"Montagut"
+],
+"angles_printed": [
+"Morella 122 1 41.898, Montagut 192 15 16.551",
+"Montserrat 59 7 3.051, Montagut 0 0 0.000",
+"Montserrat 0 0 0.000, Morella 50 39 25.789"
+],
+"sum_minus_180_printed": 3.493,
+"corrections_printed": null,
+"sides_m": {
+"Montserrat-Morella": 35383,
+"Morella-Montagut": 43045,
+"Montserrat-Montagut": 39249
+},
+"page": "Montserrat p. 139; Morella p. 145; Montagut p. 149"
+},
+{
+"no": "33",
+"vertices": [
+"Morella",
+"Montagut",
+"Salou"
+],
+"angles_printed": [
+"Montagut 0 0 0.000, Salou 320 43 31.690",
+"Morella 50 39 25.789, Salou 153 5 48.342",
+"Morella 148 47 36.252, Montagut 110 30 23.370"
+],
+"sum_minus_180_printed": 3.745,
+"corrections_printed": null,
+"sides_m": {
+"Morella-Montagut": 43045,
+"Montagut-Salou": 44001,
+"Morella-Salou": 67838
+},
+"page": "Morella p. 145; Montagut p. 149; Salou p. 163"
+},
+{
+"no": "34",
+"vertices": [
+"Montagut",
+"Musara",
+"Salou"
+],
+"angles_printed": [
+"Musara 186 4 50.739, Salou 153 5 48.342",
+"Montagut 0 0 0.000, Salou 94 53 34.510",
+"Montagut 110 30 23.370, Musara 58 22 56.440"
+],
+"sum_minus_180_printed": 3.837,
+"corrections_printed": null,
+"sides_m": {
+"Montagut-Musara": 34840,
+"Musara-Salou": 24046,
+"Montagut-Salou": 44001
+},
+"page": "Montagut p. 149; Musara pp. 158-159; Salou p. 163"
+},
+{
+"no": "35",
+"vertices": [
+"Encanadé",
+"Montsiá",
+"Ares"
+],
+"angles_printed": [
+"Montsiá 60 52 19.089, Ares 168 50 22.954",
+"Encanadé 0 0 0.000, Ares 324 20 29.305",
+"Encanadé 0 0 0.000, Montsiá 36 22 28.695"
+],
+"sum_minus_180_printed": 3.255,
+"corrections_printed": null,
+"sides_m": {
+"Encanadé-Montsiá": 36201,
+"Montsiá-Ares": 58073,
+"Encanadé-Ares": 35591
+},
+"page": "Encanadé p. 167; Montsiá pp. 174-175; Ares p. 180"
+},
+{
+"no": "36",
+"vertices": [
+"Salada",
+"Rebalsadores",
+"Rodana"
+],
+"angles_printed": [
+"Rebalsadores 79 42 3.241, Rodana 112 46 23.893",
+"Salada 291 4 37.188, Rodana 207 4 35.961",
+"Salada 297 4 19.249, Rebalsadores 0 0 0.000"
+],
+"sum_minus_180_printed": 2.63,
+"corrections_printed": null,
+"sides_m": {
+"Salada-Rebalsadores": 37478,
+"Rebalsadores-Rodana": 22984,
+"Salada-Rodana": 41863
+},
+"page": "Salada p. 184; Rebalsadores p. 187; Rodana p. 190"
+},
+{
+"no": "37",
+"vertices": [
+"Salada",
+"Rodana",
+"Atalaya"
+],
+"angles_printed": [
+"Rodana 112 46 23.893, Atalaya 177 17 9.927",
+"Salada 297 4 19.249, Atalaya 248 40 51.966",
+"Salada 0 0 0.000, Rodana 67 5 47.801"
+],
+"sum_minus_180_printed": 1.118,
+"corrections_printed": null,
+"sides_m": {
+"Salada-Rodana": 41863,
+"Rodana-Atalaya": 41037,
+"Salada-Atalaya": 34000
+},
+"page": "Salada p. 184; Rodana p. 190; Atalaya p. 192"
+},
+{
+"no": "38",
+"vertices": [
+"Rodana",
+"Atalaya",
+"Martés"
+],
+"angles_printed": [
+"Atalaya 248 40 51.966, Martés 187 30 40.712",
+"Rodana 67 5 47.801, Martés 121 5 5.842",
+"Rodana 64 50 35.351, Atalaya 0 0 0.000"
+],
+"sum_minus_180_printed": 4.646,
+"corrections_printed": null,
+"sides_m": {
+"Rodana-Atalaya": 41037,
+"Atalaya-Martés": 39691,
+"Rodana-Martés": 36654
+},
+"page": "Rodana p. 190; Atalaya p. 192; Martés p. 195"
+},
+{
+"no": "39",
+"vertices": [
+"Rodana",
+"Martés",
+"Besori"
+],
+"angles_printed": [
+"Martés 187 30 40.712, Besori 121 19 31.221",
+"Rodana 64 50 35.351, Besori 110 0 19.628",
+"Rodana 197 33 5.388, Martés 128 53 59.511"
+],
+"sum_minus_180_printed": -0.355,
+"corrections_printed": null,
+"sides_m": {
+"Rodana-Martés": 36654,
+"Martés-Besori": 36013,
+"Rodana-Besori": 27920
+},
+"page": "Rodana p. 190; Martés p. 195; Besori p. 198"
+},
+{
+"no": "40",
+"vertices": [
+"Martés",
+"Besori",
+"Caroch"
+],
+"angles_printed": [
+"Besori 110 0 19.628, Caroch 190 22 8.196",
+"Martés 128 53 59.511, Caroch 89 37 21.329",
+"Martés 0 0 0.000, Besori 60 21 34.999"
+],
+"sum_minus_180_printed": 1.749,
+"corrections_printed": null,
+"sides_m": {
+"Martés-Besori": 36013,
+"Besori-Caroch": 40845,
+"Martés-Caroch": 26258
+},
+"page": "Martés p. 195; Besori p. 198; Caroch p. 202"
+},
+{
+"no": "41",
+"vertices": [
+"Crevillente",
+"Santa Pola",
+"Torrejón"
+],
+"angles_printed": [
+"Santa Pola 65 47 23.330, Torrejón 110 48 3.962",
+"Crevillente 301 33 29.731, Torrejón 224 8 50.573",
+"Crevillente 73 52 25.423, Santa Pola 131 27 5.794"
+],
+"sum_minus_180_printed": 0.161,
+"corrections_printed": null,
+"sides_m": {
+"Crevillente-Santa Pola": 30876,
+"Santa Pola-Torrejón": 25872,
+"Crevillente-Torrejón": 35677
+},
+"page": "Crevillente pp. 208-209; Santa Pola p. 212; Torrejón p. 222"
+},
+{
+"no": "42",
+"vertices": [
+"Crevillente",
+"Columbares",
+"Torrejón"
+],
+"angles_printed": [
+"Columbares 161 38 26.856, Torrejón 110 48 3.962",
+"Crevillente 164 45 25.634, Torrejón 220 2 39.915",
+"Crevillente 73 52 25.423, Columbares 0 0 0.000"
+],
+"sum_minus_180_printed": 2.598,
+"corrections_printed": null,
+"sides_m": {
+"Crevillente-Columbares": 41700,
+"Columbares-Torrejón": 33661,
+"Crevillente-Torrejón": 35677
+},
+"page": "Crevillente pp. 208-209; Columbares pp. 218-219; Torrejón p. 222"
+},
+{
+"no": "43",
+"vertices": [
+"Santa Pola",
+"Columbares",
+"Torrejón"
+],
+"angles_printed": [
+"Columbares 251 48 15.807, Torrejón 224 8 50.573",
+"Santa Pola 199 9 8.276, Torrejón 220 2 39.915",
+"Santa Pola 131 27 5.794, Columbares 0 0 0.000"
+],
+"sum_minus_180_printed": 2.667,
+"corrections_printed": null,
+"sides_m": {
+"Santa Pola-Columbares": 54372,
+"Columbares-Torrejón": 33661,
+"Santa Pola-Torrejón": 25872
+},
+"page": "Santa Pola p. 212; Columbares pp. 218-219; Torrejón p. 222"
+},
+{
+"no": "44",
+"vertices": [
+"Columbares",
+"Torrejón",
+"Santi-Spíritus"
+],
+"angles_printed": [
+"Torrejón 220 2 39.915, Santi-Spíritus 301 56 11.250",
+"Columbares 0 0 0.000, Santi-Spíritus 307 3 23.411",
+"Columbares 0 0 0.000, Torrejón 45 9 54.769"
+],
+"sum_minus_180_printed": 2.693,
+"corrections_printed": null,
+"sides_m": {
+"Columbares-Torrejón": 33661,
+"Torrejón-Santi-Spíritus": 47010,
+"Columbares-Santi-Spíritus": 37889
+},
+"page": "Columbares pp. 218-219; Torrejón p. 222; Santi-Spíritus p. 225"
+},
+{
+"no": "45",
+"vertices": [
+"Columbares",
+"Santi-Spíritus",
+"Algarrobo"
+],
+"angles_printed": [
+"Santi-Spíritus 301 56 11.250, Algarrobo 0 0 0.000",
+"Columbares 0 0 0.000, Algarrobo 298 46 17.012",
+"Columbares 146 33 58.863, Santi-Spíritus 207 16 31.462"
+],
+"sum_minus_180_printed": 4.337,
+"corrections_printed": null,
+"sides_m": {
+"Columbares-Santi-Spíritus": 37889,
+"Santi-Spíritus-Algarrobo": 36856,
+"Columbares-Algarrobo": 38082
+},
+"page": "Columbares pp. 218-219; Santi-Spíritus p. 225; Algarrobo p. 228"
+}
+]
+},
+"bases": []
+}

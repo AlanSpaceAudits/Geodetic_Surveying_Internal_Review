@@ -1,0 +1,6446 @@
+{
+"id": "spain_badajoz_parallel_1878",
+"title": "Spain, chain of the parallel of Badajoz",
+"years": "1861 to 1869 (published 1878)",
+"region": "Spain, from the Portuguese border to the Mediterranean coast, 38.1 to 39.4 N",
+"summary": "The first-order chain along the parallel of Badajoz. The Memorias print the measured directions at every station. The table has every triangle whose three stations observed each other. A triangle that is only a sum or difference of smaller ones, or that is already in another chain, is left out.",
+"angle_status": "Each angle is the difference of two printed directions. The Memorias call them the most probable directions, reduced to the station centres. The network adjustment comes after this step and is not used.",
+"excess_formula": "Area of the triangle from the station positions in Ferrero (1899), divided by the square of the radius.",
+"refs": [
+"Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"Ferrero, A. (1899). Rapport sur les triangulations présenté à la douzième conférence générale à Stuttgart en 1898. Florence: G. Barbèra."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Daimiel",
+"Prieto",
+"Juego de Bolos"
+],
+"ang": [
+"46 34 5.625",
+"98 48 9.721",
+"34 37 47.421"
+],
+"raw": 2.767,
+"obs": 2.767,
+"se": 2.645,
+"area": 520398359.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 338 (Daimiel)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p338.webp",
+"box": [
+[
+0.12,
+0.5873,
+0.6925,
+0.6029
+],
+[
+0.12,
+0.6184,
+0.6925,
+0.634
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Prieto 193 4 11.163, Juego de Bolos 146 30 5.538",
+"Daimiel 102 45 47.104, Juego de Bolos 201 33 56.825",
+"Daimiel 97 43 49.323, Prieto 63 6 1.902"
+],
+"more": [
+[
+"Prieto, pp. 346-347",
+"spain_badajoz_parallel_1878/v1p346_347.webp",
+[
+[
+0.04,
+0.474,
+0.6597,
+0.4896
+],
+[
+0.04,
+0.5055,
+0.6597,
+0.5211
+]
+],
+"Marked: the measured directions from Prieto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 346-347."
+],
+[
+"Juego de Bolos, p. 115",
+"spain_badajoz_parallel_1878/v2p115.webp",
+[
+[
+0.137,
+0.7723,
+0.9457,
+0.7924
+],
+[
+0.137,
+0.7905,
+0.9457,
+0.8106
+]
+],
+"Marked: the measured directions from Juego de Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 115."
+]
+]
+},
+{
+"id": "2",
+"v": [
+"Palo",
+"Mojina",
+"Sierra-Gorda B"
+],
+"ang": [
+"64 18 15.601",
+"46 56 42.241",
+"68 45 4.318"
+],
+"raw": 2.16,
+"obs": 2.16,
+"se": 2.642,
+"area": 519776798.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 341 (Palo)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p341.webp",
+"box": [
+[
+0.12,
+0.3917,
+0.6892,
+0.4074
+],
+[
+0.12,
+0.4073,
+0.6892,
+0.423
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Mojina 146 12 23.208, Sierra-Gorda B 210 30 38.809",
+"Palo 288 41 43.274, Sierra-Gorda B 241 45 1.033",
+"Palo 0 0 0.000, Mojina 68 45 4.318"
+],
+"more": [
+[
+"Mojina, pp. 352-353",
+"spain_badajoz_parallel_1878/v1p352_353.webp",
+[
+[
+0.0397,
+0.6661,
+0.7501,
+0.6817
+],
+[
+0.0397,
+0.6819,
+0.7501,
+0.6975
+]
+],
+"Marked: the measured directions from Mojina to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 352-353."
+],
+[
+"Sierra-Gorda B, p. 112",
+"spain_badajoz_parallel_1878/v2p112.webp",
+[
+[
+0.2702,
+0.8064,
+0.8177,
+0.8263
+],
+[
+0.2702,
+0.8245,
+0.8177,
+0.8444
+]
+],
+"Marked: the measured directions from Sierra-Gorda B to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 112."
+]
+]
+},
+{
+"id": "3",
+"v": [
+"Prieto",
+"Estrella",
+"Cabeza de Buey"
+],
+"ang": [
+"60 39 15.906",
+"44 21 1.524",
+"74 59 46.404"
+],
+"raw": 3.834,
+"obs": 3.834,
+"se": 3.719,
+"area": 731698514.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 346-347 (Prieto)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p346_347.webp",
+"box": [
+[
+0.04,
+0.5213,
+0.6597,
+0.5369
+],
+[
+0.04,
+0.537,
+0.6597,
+0.5526
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Estrella 309 18 27.598, Cabeza de Buey 248 39 11.692",
+"Prieto 315 38 58.476, Cabeza de Buey 0 0 0.000",
+"Prieto 0 0 0.000, Estrella 285 0 13.596"
+],
+"more": [
+[
+"Estrella, pp. 358-359",
+"spain_badajoz_parallel_1878/v1p358_359.webp",
+[
+[
+0.0398,
+0.4333,
+0.6724,
+0.4489
+],
+[
+0.0398,
+0.5459,
+0.6724,
+0.5615
+]
+],
+"Marked: the measured directions from Estrella to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 358-359."
+],
+[
+"Cabeza de Buey, p. 119",
+"spain_badajoz_parallel_1878/v2p119.webp",
+[
+[
+0.1719,
+0.1763,
+0.7763,
+0.1966
+],
+[
+0.1719,
+0.2317,
+0.7763,
+0.252
+]
+],
+"Marked: the measured directions from Cabeza de Buey to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 119."
+]
+]
+},
+{
+"id": "4",
+"v": [
+"Prieto",
+"Juego de Bolos",
+"Cabeza de Buey"
+],
+"ang": [
+"47 5 14.867",
+"63 6 1.902",
+"69 48 46.186"
+],
+"raw": 2.955,
+"obs": 2.955,
+"se": 2.379,
+"area": 468062330.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 346-347 (Prieto)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p346_347.webp",
+"box": [
+[
+0.04,
+0.5055,
+0.6597,
+0.5211
+],
+[
+0.04,
+0.5213,
+0.6597,
+0.5369
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Juego de Bolos 201 33 56.825, Cabeza de Buey 248 39 11.692",
+"Prieto 63 6 1.902, Cabeza de Buey 0 0 0.000",
+"Prieto 0 0 0.000, Juego de Bolos 69 48 46.186"
+],
+"more": [
+[
+"Juego de Bolos, p. 115",
+"spain_badajoz_parallel_1878/v2p115.webp",
+[
+[
+0.137,
+0.7358,
+0.9457,
+0.7559
+],
+[
+0.137,
+0.7723,
+0.9457,
+0.7924
+]
+],
+"Marked: the measured directions from Juego de Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 115."
+],
+[
+"Cabeza de Buey, p. 119",
+"spain_badajoz_parallel_1878/v2p119.webp",
+[
+[
+0.1719,
+0.1763,
+0.7763,
+0.1966
+],
+[
+0.1719,
+0.1948,
+0.7763,
+0.2151
+]
+],
+"Marked: the measured directions from Cabeza de Buey to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 119."
+]
+]
+},
+{
+"id": "5",
+"v": [
+"Mojina",
+"Rebollera",
+"Judío"
+],
+"ang": [
+"56 40 12.106",
+"89 58 39.156",
+"33 21 13.923"
+],
+"raw": 5.185,
+"obs": 5.185,
+"se": 3.764,
+"area": 740522841.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 352-353 (Mojina)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p352_353.webp",
+"box": [
+[
+0.0397,
+0.6189,
+0.7501,
+0.6345
+],
+[
+0.0397,
+0.6346,
+0.7501,
+0.6502
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rebollera 145 3 24.927, Judío 201 43 37.033",
+"Mojina 0 0 0.000, Judío 270 1 20.844",
+"Mojina 163 4 1.715, Rebollera 196 25 15.638"
+],
+"more": [
+[
+"Rebollera, pp. 364-365",
+"spain_badajoz_parallel_1878/v1p364_365.webp",
+[
+[
+0.04,
+0.1384,
+0.6453,
+0.154
+],
+[
+0.04,
+0.2497,
+0.6453,
+0.2653
+]
+],
+"Marked: the measured directions from Rebollera to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 364-365."
+],
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.5149,
+0.787,
+0.5349
+],
+[
+0.2797,
+0.5331,
+0.787,
+0.5531
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+]
+]
+},
+{
+"id": "6",
+"v": [
+"Mojina",
+"Duranes",
+"Sierra-Gorda B"
+],
+"ang": [
+"13 6 32.358",
+"14 9 4.823",
+"152 44 25.103"
+],
+"raw": 2.284,
+"obs": 2.284,
+"se": 1.486,
+"area": 292231679.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 352-353 (Mojina)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p352_353.webp",
+"box": [
+[
+0.0397,
+0.6504,
+0.7501,
+0.666
+],
+[
+0.0397,
+0.6661,
+0.7501,
+0.6817
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Duranes 228 38 28.675, Sierra-Gorda B 241 45 1.033",
+"Mojina 242 53 9.958, Sierra-Gorda B 228 44 5.135",
+"Mojina 68 45 4.318, Duranes 221 29 29.421"
+],
+"more": [
+[
+"Duranes, p. 107",
+"spain_badajoz_parallel_1878/v2p107.webp",
+[
+[
+0.0747,
+0.2224,
+0.9243,
+0.2425
+],
+[
+0.0747,
+0.2407,
+0.9243,
+0.2607
+]
+],
+"Marked: the measured directions from Duranes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+],
+[
+"Sierra-Gorda B, p. 112",
+"spain_badajoz_parallel_1878/v2p112.webp",
+[
+[
+0.2702,
+0.8245,
+0.8177,
+0.8444
+],
+[
+0.2702,
+0.8607,
+0.8177,
+0.8807
+]
+],
+"Marked: the measured directions from Sierra-Gorda B to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 112."
+]
+]
+},
+{
+"id": "7",
+"v": [
+"Mojina",
+"Judío",
+"Sierra-Gorda B"
+],
+"ang": [
+"40 1 24.000",
+"40 2 8.373",
+"99 56 29.933"
+],
+"raw": 2.306,
+"obs": 2.306,
+"se": 3.444,
+"area": 677429389.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 352-353 (Mojina)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p352_353.webp",
+"box": [
+[
+0.0397,
+0.6346,
+0.7501,
+0.6502
+],
+[
+0.0397,
+0.6661,
+0.7501,
+0.6817
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Judío 201 43 37.033, Sierra-Gorda B 241 45 1.033",
+"Mojina 163 4 1.715, Sierra-Gorda B 123 1 53.342",
+"Mojina 68 45 4.318, Judío 168 41 34.251"
+],
+"more": [
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.4967,
+0.787,
+0.5167
+],
+[
+0.2797,
+0.5149,
+0.787,
+0.5349
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+],
+[
+"Sierra-Gorda B, p. 112",
+"spain_badajoz_parallel_1878/v2p112.webp",
+[
+[
+0.2702,
+0.8245,
+0.8177,
+0.8444
+],
+[
+0.2702,
+0.8426,
+0.8177,
+0.8626
+]
+],
+"Marked: the measured directions from Sierra-Gorda B to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 112."
+]
+]
+},
+{
+"id": "8",
+"v": [
+"Estrella",
+"Juego de Bolos",
+"Cabeza de Buey"
+],
+"ang": [
+"13 51 38.733",
+"21 19 49.483",
+"144 48 32.590"
+],
+"raw": 0.806,
+"obs": 0.806,
+"se": 1.819,
+"area": 357880092.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 358-359 (Estrella)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p358_359.webp",
+"box": [
+[
+0.0398,
+0.4333,
+0.6724,
+0.4489
+],
+[
+0.0398,
+0.562,
+0.6724,
+0.5776
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Juego de Bolos 346 8 21.267, Cabeza de Buey 0 0 0.000",
+"Estrella 21 19 49.483, Cabeza de Buey 0 0 0.000",
+"Estrella 285 0 13.596, Juego de Bolos 69 48 46.186"
+],
+"more": [
+[
+"Juego de Bolos, p. 115",
+"spain_badajoz_parallel_1878/v2p115.webp",
+[
+[
+0.137,
+0.7358,
+0.9457,
+0.7559
+],
+[
+0.137,
+0.7541,
+0.9457,
+0.7741
+]
+],
+"Marked: the measured directions from Juego de Bolos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 115."
+],
+[
+"Cabeza de Buey, p. 119",
+"spain_badajoz_parallel_1878/v2p119.webp",
+[
+[
+0.1719,
+0.1948,
+0.7763,
+0.2151
+],
+[
+0.1719,
+0.2317,
+0.7763,
+0.252
+]
+],
+"Marked: the measured directions from Cabeza de Buey to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 119."
+]
+]
+},
+{
+"id": "9",
+"v": [
+"Pedro-Gomez",
+"Magacela",
+"Repica"
+],
+"ang": [
+"31 34 28.458",
+"53 59 35.962",
+"94 26 0.341"
+],
+"raw": 4.761,
+"obs": 4.761,
+"se": 3.299,
+"area": 648930862.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 85 (Pedro-Gomez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p85.webp",
+"box": [
+[
+0.2173,
+0.4101,
+0.7541,
+0.4276
+],
+[
+0.2173,
+0.426,
+0.7541,
+0.4435
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Magacela 238 45 36.924, Repica 207 11 8.466",
+"Pedro-Gomez 238 4 39.711, Repica 292 4 15.673",
+"Pedro-Gomez 224 34 32.912, Magacela 130 8 32.571"
+],
+"more": [
+[
+"Magacela, p. 94",
+"spain_badajoz_parallel_1878/v1p94.webp",
+[
+[
+0.2026,
+0.6292,
+0.7995,
+0.6466
+],
+[
+0.2026,
+0.645,
+0.7995,
+0.6624
+]
+],
+"Marked: the measured directions from Magacela to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+],
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.2317,
+0.872,
+0.252
+],
+[
+0.168,
+0.2686,
+0.872,
+0.2889
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+]
+]
+},
+{
+"id": "10",
+"v": [
+"Montanchez",
+"Oliva",
+"Lobon"
+],
+"ang": [
+"44 38 48.904",
+"79 28 1.810",
+"55 53 18.380"
+],
+"raw": 9.094,
+"obs": 9.094,
+"se": 5.277,
+"area": 1038059038.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 88 (Montanchez)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p88.webp",
+"box": [
+[
+0.298,
+0.6539,
+0.9168,
+0.6714
+],
+[
+0.298,
+0.6698,
+0.9168,
+0.6873
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Oliva 177 34 25.217, Lobon 222 13 14.121",
+"Montanchez 294 38 9.678, Lobon 215 10 7.868",
+"Montanchez 234 59 42.243, Oliva 290 53 0.623"
+],
+"more": [
+[
+"Oliva, pp. 100-101",
+"spain_badajoz_parallel_1878/v1p100_101.webp",
+[
+[
+0.1764,
+0.2945,
+0.9511,
+0.3121
+],
+[
+0.1764,
+0.3105,
+0.9511,
+0.3281
+]
+],
+"Marked: the measured directions from Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.5353,
+0.7991,
+0.5554
+],
+[
+0.2918,
+0.5536,
+0.7991,
+0.5737
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "11",
+"v": [
+"Magacela",
+"Oliva",
+"Tiros"
+],
+"ang": [
+"124 23 30.518",
+"28 47 19.329",
+"26 49 11.913"
+],
+"raw": 1.76,
+"obs": 1.76,
+"se": 3.303,
+"area": 649733918.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 94 (Magacela)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p94.webp",
+"box": [
+[
+0.2026,
+0.566,
+0.7995,
+0.5834
+],
+[
+0.2026,
+0.5976,
+0.7995,
+0.615
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Oliva 124 23 30.518, Tiros 0 0 0.000",
+"Magacela 0 0 0.000, Tiros 28 47 19.329",
+"Magacela 71 6 1.391, Oliva 44 16 49.478"
+],
+"more": [
+[
+"Oliva, pp. 100-101",
+"spain_badajoz_parallel_1878/v1p100_101.webp",
+[
+[
+0.1764,
+0.1505,
+0.9511,
+0.1681
+],
+[
+0.1764,
+0.1825,
+0.9511,
+0.2001
+]
+],
+"Marked: the measured directions from Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+],
+[
+"Tiros, pp. 90-91",
+"spain_badajoz_parallel_1878/v2p90_91.webp",
+[
+[
+0.176,
+0.527,
+0.9417,
+0.5469
+],
+[
+0.176,
+0.5451,
+0.9417,
+0.565
+]
+],
+"Marked: the measured directions from Tiros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 90-91."
+]
+]
+},
+{
+"id": "12",
+"v": [
+"Magacela",
+"Oliva",
+"Motilla"
+],
+"ang": [
+"163 46 22.853",
+"9 58 17.074",
+"6 15 20.631"
+],
+"raw": 0.558,
+"obs": 0.558,
+"se": 1.663,
+"area": 327053083.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 94 (Magacela)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p94.webp",
+"box": [
+[
+0.2026,
+0.5976,
+0.7995,
+0.615
+],
+[
+0.2026,
+0.6608,
+0.7995,
+0.6782
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Oliva 124 23 30.518, Motilla 320 37 7.665",
+"Magacela 0 0 0.000, Motilla 9 58 17.074",
+"Magacela 41 33 12.688, Oliva 35 17 52.057"
+],
+"more": [
+[
+"Oliva, pp. 100-101",
+"spain_badajoz_parallel_1878/v1p100_101.webp",
+[
+[
+0.1764,
+0.1505,
+0.9511,
+0.1681
+],
+[
+0.1764,
+0.1665,
+0.9511,
+0.1841
+]
+],
+"Marked: the measured directions from Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+],
+[
+"Motilla, pp. 100-101",
+"spain_badajoz_parallel_1878/v2p100_101.webp",
+[
+[
+0.174,
+0.5208,
+0.9288,
+0.5409
+],
+[
+0.174,
+0.5391,
+0.9288,
+0.5592
+]
+],
+"Marked: the measured directions from Motilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+]
+]
+},
+{
+"id": "13",
+"v": [
+"Magacela",
+"Santa Inés",
+"Repica"
+],
+"ang": [
+"110 2 51.382",
+"27 35 41.908",
+"42 21 30.604"
+],
+"raw": 3.894,
+"obs": 3.894,
+"se": 2.927,
+"area": 575756773.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 94 (Magacela)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p94.webp",
+"box": [
+[
+0.2026,
+0.5818,
+0.7995,
+0.5992
+],
+[
+0.2026,
+0.645,
+0.7995,
+0.6624
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Inés 42 7 7.055, Repica 292 4 15.673",
+"Magacela 293 13 6.141, Repica 320 48 48.049",
+"Magacela 130 8 32.571, Santa Inés 87 47 1.967"
+],
+"more": [
+[
+"Santa Inés, pp. 106-107",
+"spain_badajoz_parallel_1878/v1p106_107.webp",
+[
+[
+0.1752,
+0.2402,
+0.7385,
+0.2578
+],
+[
+0.1752,
+0.2562,
+0.7385,
+0.2738
+]
+],
+"Marked: the measured directions from Santa Inés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 106-107."
+],
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.2133,
+0.872,
+0.2336
+],
+[
+0.168,
+0.2317,
+0.872,
+0.252
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+]
+]
+},
+{
+"id": "14",
+"v": [
+"Magacela",
+"Tiros",
+"Repica"
+],
+"ang": [
+"67 55 44.327",
+"41 46 52.868",
+"70 17 25.623"
+],
+"raw": 2.818,
+"obs": 2.818,
+"se": 2.805,
+"area": 551789494.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 94 (Magacela)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p94.webp",
+"box": [
+[
+0.2026,
+0.566,
+0.7995,
+0.5834
+],
+[
+0.2026,
+0.645,
+0.7995,
+0.6624
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tiros 0 0 0.000, Repica 292 4 15.673",
+"Magacela 71 6 1.391, Repica 112 52 54.259",
+"Magacela 130 8 32.571, Tiros 59 51 6.948"
+],
+"more": [
+[
+"Tiros, pp. 90-91",
+"spain_badajoz_parallel_1878/v2p90_91.webp",
+[
+[
+0.176,
+0.5451,
+0.9417,
+0.565
+],
+[
+0.176,
+0.5995,
+0.9417,
+0.6194
+]
+],
+"Marked: the measured directions from Tiros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 90-91."
+],
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.1948,
+0.872,
+0.2151
+],
+[
+0.168,
+0.2317,
+0.872,
+0.252
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+]
+]
+},
+{
+"id": "15",
+"v": [
+"Magacela",
+"Repica",
+"Motilla"
+],
+"ang": [
+"28 32 51.992",
+"130 8 32.571",
+"21 18 38.208"
+],
+"raw": 2.771,
+"obs": 2.771,
+"se": 2.155,
+"area": 424010159.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 94 (Magacela)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p94.webp",
+"box": [
+[
+0.2026,
+0.645,
+0.7995,
+0.6624
+],
+[
+0.2026,
+0.6608,
+0.7995,
+0.6782
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Repica 292 4 15.673, Motilla 320 37 7.665",
+"Magacela 130 8 32.571, Motilla 0 0 0.000",
+"Magacela 41 33 12.688, Repica 62 51 50.896"
+],
+"more": [
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.1764,
+0.872,
+0.1967
+],
+[
+0.168,
+0.2317,
+0.872,
+0.252
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+],
+[
+"Motilla, pp. 100-101",
+"spain_badajoz_parallel_1878/v2p100_101.webp",
+[
+[
+0.174,
+0.5391,
+0.9288,
+0.5592
+],
+[
+0.174,
+0.5574,
+0.9288,
+0.5775
+]
+],
+"Marked: the measured directions from Motilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+]
+]
+},
+{
+"id": "16",
+"v": [
+"Oliva",
+"Santa Inés",
+"Tiros"
+],
+"ang": [
+"23 9 38.292",
+"112 33 34.836",
+"44 16 49.478"
+],
+"raw": 2.606,
+"obs": 2.606,
+"se": 3.736,
+"area": 734952356.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.1825,
+0.9511,
+0.2001
+],
+[
+0.1764,
+0.1985,
+0.9511,
+0.2161
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Santa Inés 51 56 57.621, Tiros 28 47 19.329",
+"Oliva 247 26 25.164, Tiros 0 0 0.000",
+"Oliva 44 16 49.478, Santa Inés 0 0 0.000"
+],
+"more": [
+[
+"Santa Inés, pp. 106-107",
+"spain_badajoz_parallel_1878/v1p106_107.webp",
+[
+[
+0.1752,
+0.1444,
+0.7385,
+0.162
+],
+[
+0.1752,
+0.2243,
+0.7385,
+0.2418
+]
+],
+"Marked: the measured directions from Santa Inés to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 106-107."
+],
+[
+"Tiros, pp. 90-91",
+"spain_badajoz_parallel_1878/v2p90_91.webp",
+[
+[
+0.176,
+0.5088,
+0.9417,
+0.5288
+],
+[
+0.176,
+0.527,
+0.9417,
+0.5469
+]
+],
+"Marked: the measured directions from Tiros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 90-91."
+]
+]
+},
+{
+"id": "17",
+"v": [
+"Oliva",
+"Bienvenida S",
+"Sierra-Vieja"
+],
+"ang": [
+"48 57 50.625",
+"55 42 54.965",
+"75 19 17.681"
+],
+"raw": 3.271,
+"obs": 3.271,
+"se": 4.882,
+"area": 960343457.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.2145,
+0.9511,
+0.2321
+],
+[
+0.1764,
+0.2465,
+0.9511,
+0.2641
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Bienvenida S 113 19 29.662, Sierra-Vieja 162 17 20.287",
+"Oliva 55 42 54.965, Sierra-Vieja 0 0 0.000",
+"Oliva 284 40 42.319, Bienvenida S 0 0 0.000"
+],
+"more": [
+[
+"Bienvenida S, p. 109",
+"spain_badajoz_parallel_1878/v1p109.webp",
+[
+[
+0.2045,
+0.1397,
+0.74,
+0.1572
+],
+[
+0.2045,
+0.1556,
+0.74,
+0.1732
+]
+],
+"Marked: the measured directions from Bienvenida S to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 109."
+],
+[
+"Sierra-Vieja, p. 84",
+"spain_badajoz_parallel_1878/v2p84.webp",
+[
+[
+0.051,
+0.6203,
+0.9676,
+0.6405
+],
+[
+0.051,
+0.7122,
+0.9676,
+0.7324
+]
+],
+"Marked: the measured directions from Sierra-Vieja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 84."
+]
+]
+},
+{
+"id": "18",
+"v": [
+"Oliva",
+"Reducto",
+"Lobon"
+],
+"ang": [
+"1 13 48.656",
+"1 38 57.450",
+"177 7 16.527"
+],
+"raw": 2.633,
+"obs": 2.633,
+"se": 0.169,
+"area": 33173464.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.2785,
+0.9511,
+0.2961
+],
+[
+0.1764,
+0.2945,
+0.9511,
+0.3121
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Reducto 213 56 19.212, Lobon 215 10 7.868",
+"Oliva 267 33 9.539, Lobon 265 54 12.089",
+"Oliva 290 53 0.623, Reducto 108 0 17.150"
+],
+"more": [
+[
+"Reducto, p. 76",
+"spain_badajoz_parallel_1878/v2p76.webp",
+[
+[
+0.2056,
+0.2366,
+0.9284,
+0.2566
+],
+[
+0.2056,
+0.2548,
+0.9284,
+0.2748
+]
+],
+"Marked: the measured directions from Reducto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 76."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.4987,
+0.7991,
+0.5188
+],
+[
+0.2918,
+0.5536,
+0.7991,
+0.5737
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "19",
+"v": [
+"Oliva",
+"Alor",
+"Lobon"
+],
+"ang": [
+"24 1 53.565",
+"21 52 8.835",
+"134 6 2.855"
+],
+"raw": 5.255,
+"obs": 5.255,
+"se": 3.572,
+"area": 702737327.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.2625,
+0.9511,
+0.2801
+],
+[
+0.1764,
+0.2945,
+0.9511,
+0.3121
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Alor 191 8 14.303, Lobon 215 10 7.868",
+"Oliva 331 6 10.507, Lobon 309 14 1.672",
+"Oliva 290 53 0.623, Alor 64 59 3.478"
+],
+"more": [
+[
+"Alor, p. 79",
+"spain_badajoz_parallel_1878/v2p79.webp",
+[
+[
+0.1808,
+0.5458,
+0.7486,
+0.5657
+],
+[
+0.1808,
+0.5639,
+0.7486,
+0.5837
+]
+],
+"Marked: the measured directions from Alor to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 79."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.462,
+0.7991,
+0.4822
+],
+[
+0.2918,
+0.5536,
+0.7991,
+0.5737
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "20",
+"v": [
+"Oliva",
+"Lobon",
+"Sierra-Vieja"
+],
+"ang": [
+"52 52 47.581",
+"69 6 59.377",
+"58 0 17.885"
+],
+"raw": 4.843,
+"obs": 4.843,
+"se": 3.999,
+"area": 786698626.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p100_101.webp",
+"box": [
+[
+0.1764,
+0.2465,
+0.9511,
+0.2641
+],
+[
+0.1764,
+0.2945,
+0.9511,
+0.3121
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Lobon 215 10 7.868, Sierra-Vieja 162 17 20.287",
+"Oliva 290 53 0.623, Sierra-Vieja 0 0 0.000",
+"Oliva 284 40 42.319, Lobon 226 40 24.434"
+],
+"more": [
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.4437,
+0.7991,
+0.4639
+],
+[
+0.2918,
+0.5536,
+0.7991,
+0.5737
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+],
+[
+"Sierra-Vieja, p. 84",
+"spain_badajoz_parallel_1878/v2p84.webp",
+[
+[
+0.051,
+0.6938,
+0.9676,
+0.714
+],
+[
+0.051,
+0.7122,
+0.9676,
+0.7324
+]
+],
+"Marked: the measured directions from Sierra-Vieja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 84."
+]
+]
+},
+{
+"id": "21",
+"v": [
+"Santa Inés",
+"Tiros",
+"Repica"
+],
+"ang": [
+"39 11 11.951",
+"112 52 54.259",
+"27 55 55.019"
+],
+"raw": 1.229,
+"obs": 1.229,
+"se": 2.831,
+"area": 556861094.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 106-107 (Santa Inés)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p106_107.webp",
+"box": [
+[
+0.1752,
+0.1444,
+0.7385,
+0.162
+],
+[
+0.1752,
+0.2562,
+0.7385,
+0.2738
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tiros 0 0 0.000, Repica 320 48 48.049",
+"Santa Inés 0 0 0.000, Repica 112 52 54.259",
+"Santa Inés 87 47 1.967, Tiros 59 51 6.948"
+],
+"more": [
+[
+"Tiros, pp. 90-91",
+"spain_badajoz_parallel_1878/v2p90_91.webp",
+[
+[
+0.176,
+0.5088,
+0.9417,
+0.5288
+],
+[
+0.176,
+0.5995,
+0.9417,
+0.6194
+]
+],
+"Marked: the measured directions from Tiros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 90-91."
+],
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.1948,
+0.872,
+0.2151
+],
+[
+0.168,
+0.2133,
+0.872,
+0.2336
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+]
+]
+},
+{
+"id": "22",
+"v": [
+"Santa Inés",
+"Tiros",
+"Horcon"
+],
+"ang": [
+"27 14 50.404",
+"130 42 16.334",
+"22 2 56.468"
+],
+"raw": 3.206,
+"obs": 3.206,
+"se": 2.108,
+"area": 414719433.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 106-107 (Santa Inés)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p106_107.webp",
+"box": [
+[
+0.1752,
+0.1444,
+0.7385,
+0.162
+],
+[
+0.1752,
+0.1604,
+0.7385,
+0.178
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tiros 0 0 0.000, Horcon 27 14 50.404",
+"Santa Inés 0 0 0.000, Horcon 229 17 43.666",
+"Santa Inés 337 57 3.532, Tiros 0 0 0.000"
+],
+"more": [
+[
+"Tiros, pp. 90-91",
+"spain_badajoz_parallel_1878/v2p90_91.webp",
+[
+[
+0.176,
+0.5088,
+0.9417,
+0.5288
+],
+[
+0.176,
+0.672,
+0.9417,
+0.692
+]
+],
+"Marked: the measured directions from Tiros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 90-91."
+],
+[
+"Horcon, p. 104",
+"spain_badajoz_parallel_1878/v2p104.webp",
+[
+[
+0.1662,
+0.1735,
+0.7833,
+0.1934
+],
+[
+0.1662,
+0.2459,
+0.7833,
+0.2658
+]
+],
+"Marked: the measured directions from Horcon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 104."
+]
+]
+},
+{
+"id": "23",
+"v": [
+"Bienvenida S",
+"Tentudia",
+"Sierra-Vieja"
+],
+"ang": [
+"92 55 1.206",
+"53 49 30.797",
+"33 15 32.176"
+],
+"raw": 4.179,
+"obs": 4.179,
+"se": 3.125,
+"area": 614661120.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 109 (Bienvenida S)",
+"apa": "Instituto Geográfico y Estadístico. (1875). Memorias del Instituto Geográfico y Estadístico (Vol. 1). Madrid.",
+"img": "spain_badajoz_parallel_1878/v1p109.webp",
+"box": [
+[
+0.2045,
+0.1397,
+0.74,
+0.1572
+],
+[
+0.2045,
+0.2034,
+0.74,
+0.221
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Tentudia 267 4 58.794, Sierra-Vieja 0 0 0.000",
+"Bienvenida S 53 49 30.797, Sierra-Vieja 0 0 0.000",
+"Bienvenida S 0 0 0.000, Tentudia 33 15 32.176"
+],
+"more": [
+[
+"Tentudia, p. 114",
+"spain_badajoz_parallel_1878/v1p114.webp",
+[
+[
+0.0241,
+0.1581,
+0.8124,
+0.1756
+],
+[
+0.0241,
+0.1741,
+0.8124,
+0.1916
+]
+],
+"Marked: the measured directions from Tentudia to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 114."
+],
+[
+"Sierra-Vieja, p. 84",
+"spain_badajoz_parallel_1878/v2p84.webp",
+[
+[
+0.051,
+0.6203,
+0.9676,
+0.6405
+],
+[
+0.051,
+0.6387,
+0.9676,
+0.6589
+]
+],
+"Marked: the measured directions from Sierra-Vieja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 84."
+]
+]
+},
+{
+"id": "24",
+"v": [
+"Contenda",
+"Rego",
+"Reducto"
+],
+"ang": [
+"68 14 19.589",
+"42 57 4.625",
+"68 48 34.453"
+],
+"raw": -1.333,
+"obs": -1.333,
+"se": 1.076,
+"area": 211632566.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70 (Contenda)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p70.webp",
+"box": [
+[
+0.2451,
+0.1932,
+0.8399,
+0.2134
+],
+[
+0.2451,
+0.23,
+0.8399,
+0.2502
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rego 68 14 19.589, Reducto 0 0 0.000",
+"Contenda 246 7 37.379, Reducto 289 4 42.004",
+"Contenda 129 56 59.203, Rego 61 8 24.750"
+],
+"more": [
+[
+"Rego, p. 73",
+"spain_badajoz_parallel_1878/v2p73.webp",
+[
+[
+0.2314,
+0.1789,
+0.6933,
+0.1992
+],
+[
+0.2314,
+0.1974,
+0.6933,
+0.2176
+]
+],
+"Marked: the measured directions from Rego to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 73."
+],
+[
+"Reducto, p. 76",
+"spain_badajoz_parallel_1878/v2p76.webp",
+[
+[
+0.2056,
+0.2001,
+0.9284,
+0.2202
+],
+[
+0.2056,
+0.2183,
+0.9284,
+0.2384
+]
+],
+"Marked: the measured directions from Reducto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 76."
+]
+]
+},
+{
+"id": "25",
+"v": [
+"Contenda",
+"Rego",
+"Alor"
+],
+"ang": [
+"36 3 44.540",
+"113 52 22.621",
+"30 3 52.217"
+],
+"raw": -0.622,
+"obs": -0.622,
+"se": 1.702,
+"area": 334885449.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70 (Contenda)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p70.webp",
+"box": [
+[
+0.2451,
+0.2116,
+0.8399,
+0.2318
+],
+[
+0.2451,
+0.23,
+0.8399,
+0.2502
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Rego 68 14 19.589, Alor 32 10 35.049",
+"Contenda 246 7 37.379, Alor 0 0 0.000",
+"Contenda 248 28 32.937, Rego 218 24 40.720"
+],
+"more": [
+[
+"Rego, p. 73",
+"spain_badajoz_parallel_1878/v2p73.webp",
+[
+[
+0.2314,
+0.1605,
+0.6933,
+0.1808
+],
+[
+0.2314,
+0.1789,
+0.6933,
+0.1992
+]
+],
+"Marked: the measured directions from Rego to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 73."
+],
+[
+"Alor, p. 79",
+"spain_badajoz_parallel_1878/v2p79.webp",
+[
+[
+0.1808,
+0.4917,
+0.7486,
+0.5116
+],
+[
+0.1808,
+0.5098,
+0.7486,
+0.5296
+]
+],
+"Marked: the measured directions from Alor to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 79."
+]
+]
+},
+{
+"id": "26",
+"v": [
+"Contenda",
+"Reducto",
+"Alor"
+],
+"ang": [
+"32 10 35.049",
+"129 56 59.203",
+"17 52 26.186"
+],
+"raw": 0.438,
+"obs": 0.438,
+"se": 1.124,
+"area": 221122452.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70 (Contenda)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p70.webp",
+"box": [
+[
+0.2451,
+0.1932,
+0.8399,
+0.2134
+],
+[
+0.2451,
+0.2116,
+0.8399,
+0.2318
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Reducto 0 0 0.000, Alor 32 10 35.049",
+"Contenda 129 56 59.203, Alor 0 0 0.000",
+"Contenda 248 28 32.937, Reducto 266 20 59.123"
+],
+"more": [
+[
+"Reducto, p. 76",
+"spain_badajoz_parallel_1878/v2p76.webp",
+[
+[
+0.2056,
+0.1819,
+0.9284,
+0.2019
+],
+[
+0.2056,
+0.2183,
+0.9284,
+0.2384
+]
+],
+"Marked: the measured directions from Reducto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 76."
+],
+[
+"Alor, p. 79",
+"spain_badajoz_parallel_1878/v2p79.webp",
+[
+[
+0.1808,
+0.5098,
+0.7486,
+0.5296
+],
+[
+0.1808,
+0.5278,
+0.7486,
+0.5476
+]
+],
+"Marked: the measured directions from Alor to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 79."
+]
+]
+},
+{
+"id": "27",
+"v": [
+"Contenda",
+"Reducto",
+"Lobon"
+],
+"ang": [
+"28 12 2.819",
+"135 57 12.886",
+"15 50 44.235"
+],
+"raw": -0.06,
+"obs": -0.06,
+"se": 1.019,
+"area": 200549411.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 70 (Contenda)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p70.webp",
+"box": [
+[
+0.2451,
+0.1932,
+0.8399,
+0.2134
+],
+[
+0.2451,
+0.2484,
+0.8399,
+0.2686
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Reducto 0 0 0.000, Lobon 331 47 57.181",
+"Contenda 129 56 59.203, Lobon 265 54 12.089",
+"Contenda 123 51 1.385, Reducto 108 0 17.150"
+],
+"more": [
+[
+"Reducto, p. 76",
+"spain_badajoz_parallel_1878/v2p76.webp",
+[
+[
+0.2056,
+0.2183,
+0.9284,
+0.2384
+],
+[
+0.2056,
+0.2366,
+0.9284,
+0.2566
+]
+],
+"Marked: the measured directions from Reducto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 76."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.4987,
+0.7991,
+0.5188
+],
+[
+0.2918,
+0.517,
+0.7991,
+0.5371
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "28",
+"v": [
+"Rego",
+"Reducto",
+"Lobon"
+],
+"ang": [
+"13 52 33.366",
+"155 14 12.661",
+"10 53 16.193"
+],
+"raw": 2.22,
+"obs": 2.22,
+"se": 0.836,
+"area": 164429039.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 73 (Rego)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p73.webp",
+"box": [
+[
+0.2314,
+0.1974,
+0.6933,
+0.2176
+],
+[
+0.2314,
+0.2158,
+0.6933,
+0.236
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Reducto 289 4 42.004, Lobon 302 57 15.370",
+"Rego 61 8 24.750, Lobon 265 54 12.089",
+"Rego 97 7 0.957, Reducto 108 0 17.150"
+],
+"more": [
+[
+"Reducto, p. 76",
+"spain_badajoz_parallel_1878/v2p76.webp",
+[
+[
+0.2056,
+0.2001,
+0.9284,
+0.2202
+],
+[
+0.2056,
+0.2366,
+0.9284,
+0.2566
+]
+],
+"Marked: the measured directions from Reducto to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 76."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.4804,
+0.7991,
+0.5005
+],
+[
+0.2918,
+0.4987,
+0.7991,
+0.5188
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "29",
+"v": [
+"Reducto",
+"Alor",
+"Lobon"
+],
+"ang": [
+"94 5 47.911",
+"42 53 2.549",
+"43 1 13.672"
+],
+"raw": 4.132,
+"obs": 4.132,
+"se": 2.532,
+"area": 498141228.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76 (Reducto)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p76.webp",
+"box": [
+[
+0.2056,
+0.1819,
+0.9284,
+0.2019
+],
+[
+0.2056,
+0.2366,
+0.9284,
+0.2566
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Alor 0 0 0.000, Lobon 265 54 12.089",
+"Reducto 266 20 59.123, Lobon 309 14 1.672",
+"Reducto 108 0 17.150, Alor 64 59 3.478"
+],
+"more": [
+[
+"Alor, p. 79",
+"spain_badajoz_parallel_1878/v2p79.webp",
+[
+[
+0.1808,
+0.5278,
+0.7486,
+0.5476
+],
+[
+0.1808,
+0.5458,
+0.7486,
+0.5657
+]
+],
+"Marked: the measured directions from Alor to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 79."
+],
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.462,
+0.7991,
+0.4822
+],
+[
+0.2918,
+0.4987,
+0.7991,
+0.5188
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+]
+]
+},
+{
+"id": "30",
+"v": [
+"Reducto",
+"Alor",
+"Sierra-Vieja"
+],
+"ang": [
+"53 18 47.808",
+"93 39 0.877",
+"33 2 15.391"
+],
+"raw": 4.076,
+"obs": 4.076,
+"se": 3.737,
+"area": 735169458.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76 (Reducto)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p76.webp",
+"box": [
+[
+0.2056,
+0.1819,
+0.9284,
+0.2019
+],
+[
+0.2056,
+0.273,
+0.9284,
+0.2931
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Alor 0 0 0.000, Sierra-Vieja 306 41 12.192",
+"Reducto 266 20 59.123, Sierra-Vieja 0 0 0.000",
+"Reducto 195 27 36.741, Alor 162 25 21.350"
+],
+"more": [
+[
+"Alor, p. 79",
+"spain_badajoz_parallel_1878/v2p79.webp",
+[
+[
+0.1808,
+0.4737,
+0.7486,
+0.4935
+],
+[
+0.1808,
+0.5278,
+0.7486,
+0.5476
+]
+],
+"Marked: the measured directions from Alor to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 79."
+],
+[
+"Sierra-Vieja, p. 84",
+"spain_badajoz_parallel_1878/v2p84.webp",
+[
+[
+0.051,
+0.6571,
+0.9676,
+0.6773
+],
+[
+0.051,
+0.6754,
+0.9676,
+0.6956
+]
+],
+"Marked: the measured directions from Sierra-Vieja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 84."
+]
+]
+},
+{
+"id": "31",
+"v": [
+"Reducto",
+"Lobon",
+"Sierra-Vieja"
+],
+"ang": [
+"40 47 0.103",
+"108 0 17.150",
+"31 12 47.693"
+],
+"raw": 4.946,
+"obs": 4.946,
+"se": 3.035,
+"area": 597043159.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 76 (Reducto)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p76.webp",
+"box": [
+[
+0.2056,
+0.2366,
+0.9284,
+0.2566
+],
+[
+0.2056,
+0.273,
+0.9284,
+0.2931
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Lobon 265 54 12.089, Sierra-Vieja 306 41 12.192",
+"Reducto 108 0 17.150, Sierra-Vieja 0 0 0.000",
+"Reducto 195 27 36.741, Lobon 226 40 24.434"
+],
+"more": [
+[
+"Lobon, p. 82",
+"spain_badajoz_parallel_1878/v2p82.webp",
+[
+[
+0.2918,
+0.4437,
+0.7991,
+0.4639
+],
+[
+0.2918,
+0.4987,
+0.7991,
+0.5188
+]
+],
+"Marked: the measured directions from Lobon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 82."
+],
+[
+"Sierra-Vieja, p. 84",
+"spain_badajoz_parallel_1878/v2p84.webp",
+[
+[
+0.051,
+0.6754,
+0.9676,
+0.6956
+],
+[
+0.051,
+0.6938,
+0.9676,
+0.714
+]
+],
+"Marked: the measured directions from Sierra-Vieja to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 84."
+]
+]
+},
+{
+"id": "32",
+"v": [
+"Tiros",
+"Repica",
+"Motilla"
+],
+"ang": [
+"57 17 5.859",
+"59 51 6.948",
+"62 51 50.896"
+],
+"raw": 3.703,
+"obs": 3.703,
+"se": 3.389,
+"area": 666695783.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 90-91 (Tiros)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p90_91.webp",
+"box": [
+[
+0.176,
+0.5995,
+0.9417,
+0.6194
+],
+[
+0.176,
+0.6176,
+0.9417,
+0.6376
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Repica 112 52 54.259, Motilla 170 10 0.118",
+"Tiros 59 51 6.948, Motilla 0 0 0.000",
+"Tiros 0 0 0.000, Repica 62 51 50.896"
+],
+"more": [
+[
+"Repica, p. 94",
+"spain_badajoz_parallel_1878/v2p94.webp",
+[
+[
+0.168,
+0.1764,
+0.872,
+0.1967
+],
+[
+0.168,
+0.1948,
+0.872,
+0.2151
+]
+],
+"Marked: the measured directions from Repica to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 94."
+],
+[
+"Motilla, pp. 100-101",
+"spain_badajoz_parallel_1878/v2p100_101.webp",
+[
+[
+0.174,
+0.5026,
+0.9288,
+0.5226
+],
+[
+0.174,
+0.5574,
+0.9288,
+0.5775
+]
+],
+"Marked: the measured directions from Motilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+]
+]
+},
+{
+"id": "33",
+"v": [
+"Tiros",
+"Motilla",
+"Horcon"
+],
+"ang": [
+"59 7 43.548",
+"56 48 13.788",
+"64 4 7.831"
+],
+"raw": 5.167,
+"obs": 5.167,
+"se": 3.127,
+"area": 615076647.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 90-91 (Tiros)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p90_91.webp",
+"box": [
+[
+0.176,
+0.6176,
+0.9417,
+0.6376
+],
+[
+0.176,
+0.672,
+0.9417,
+0.692
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Motilla 170 10 0.118, Horcon 229 17 43.666",
+"Tiros 0 0 0.000, Horcon 303 11 46.212",
+"Tiros 0 0 0.000, Motilla 64 4 7.831"
+],
+"more": [
+[
+"Motilla, pp. 100-101",
+"spain_badajoz_parallel_1878/v2p100_101.webp",
+[
+[
+0.174,
+0.5026,
+0.9288,
+0.5226
+],
+[
+0.174,
+0.6487,
+0.9288,
+0.6688
+]
+],
+"Marked: the measured directions from Motilla to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"pp. 100-101."
+],
+[
+"Horcon, p. 104",
+"spain_badajoz_parallel_1878/v2p104.webp",
+[
+[
+0.1662,
+0.1735,
+0.7833,
+0.1934
+],
+[
+0.1662,
+0.1916,
+0.7833,
+0.2115
+]
+],
+"Marked: the measured directions from Horcon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 104."
+]
+]
+},
+{
+"id": "34",
+"v": [
+"Tiros",
+"Horcon",
+"Duranes"
+],
+"ang": [
+"28 35 11.756",
+"122 14 26.182",
+"29 10 25.833"
+],
+"raw": 3.771,
+"obs": 3.771,
+"se": 2.815,
+"area": 553690378.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 90-91 (Tiros)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p90_91.webp",
+"box": [
+[
+0.176,
+0.6358,
+0.9417,
+0.6557
+],
+[
+0.176,
+0.672,
+0.9417,
+0.692
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Horcon 229 17 43.666, Duranes 200 42 31.910",
+"Tiros 0 0 0.000, Duranes 122 14 26.182",
+"Tiros 29 10 25.833, Horcon 0 0 0.000"
+],
+"more": [
+[
+"Horcon, p. 104",
+"spain_badajoz_parallel_1878/v2p104.webp",
+[
+[
+0.1662,
+0.1735,
+0.7833,
+0.1934
+],
+[
+0.1662,
+0.2097,
+0.7833,
+0.2296
+]
+],
+"Marked: the measured directions from Horcon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 104."
+],
+[
+"Duranes, p. 107",
+"spain_badajoz_parallel_1878/v2p107.webp",
+[
+[
+0.0747,
+0.1678,
+0.9243,
+0.1878
+],
+[
+0.0747,
+0.186,
+0.9243,
+0.206
+]
+],
+"Marked: the measured directions from Duranes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+]
+]
+},
+{
+"id": "35",
+"v": [
+"Tiros",
+"Horcon",
+"Judío"
+],
+"ang": [
+"2 24 1.290",
+"175 8 48.618",
+"2 27 11.783"
+],
+"raw": 1.691,
+"obs": 1.691,
+"se": 0.28,
+"area": 55140598.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 90-91 (Tiros)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p90_91.webp",
+"box": [
+[
+0.176,
+0.6539,
+0.9417,
+0.6738
+],
+[
+0.176,
+0.672,
+0.9417,
+0.692
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Horcon 229 17 43.666, Judío 226 53 42.376",
+"Tiros 0 0 0.000, Judío 175 8 48.618",
+"Tiros 2 27 11.783, Horcon 0 0 0.000"
+],
+"more": [
+[
+"Horcon, p. 104",
+"spain_badajoz_parallel_1878/v2p104.webp",
+[
+[
+0.1662,
+0.1735,
+0.7833,
+0.1934
+],
+[
+0.1662,
+0.2278,
+0.7833,
+0.2477
+]
+],
+"Marked: the measured directions from Horcon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 104."
+],
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.4241,
+0.787,
+0.444
+],
+[
+0.2797,
+0.4422,
+0.787,
+0.4622
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+]
+]
+},
+{
+"id": "36",
+"v": [
+"Motilla",
+"Horcon",
+"Duranes"
+],
+"ang": [
+"58 39 5.337",
+"58 10 18.351",
+"63 10 39.767"
+],
+"raw": 3.455,
+"obs": 3.455,
+"se": 2.898,
+"area": 570143329.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Motilla)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p100_101.webp",
+"box": [
+[
+0.174,
+0.6122,
+0.9288,
+0.6323
+],
+[
+0.174,
+0.6487,
+0.9288,
+0.6688
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Horcon 303 11 46.212, Duranes 244 32 40.875",
+"Motilla 64 4 7.831, Duranes 122 14 26.182",
+"Motilla 63 10 39.767, Horcon 0 0 0.000"
+],
+"more": [
+[
+"Horcon, p. 104",
+"spain_badajoz_parallel_1878/v2p104.webp",
+[
+[
+0.1662,
+0.1916,
+0.7833,
+0.2115
+],
+[
+0.1662,
+0.2097,
+0.7833,
+0.2296
+]
+],
+"Marked: the measured directions from Horcon to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 104."
+],
+[
+"Duranes, p. 107",
+"spain_badajoz_parallel_1878/v2p107.webp",
+[
+[
+0.0747,
+0.1678,
+0.9243,
+0.1878
+],
+[
+0.0747,
+0.2042,
+0.9243,
+0.2243
+]
+],
+"Marked: the measured directions from Duranes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+]
+]
+},
+{
+"id": "37",
+"v": [
+"Motilla",
+"Duranes",
+"Judío"
+],
+"ang": [
+"25 7 8.346",
+"126 32 6.800",
+"28 20 48.804"
+],
+"raw": 3.95,
+"obs": 3.95,
+"se": 2.322,
+"area": 456728823.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "pp. 100-101 (Motilla)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p100_101.webp",
+"box": [
+[
+0.174,
+0.6122,
+0.9288,
+0.6323
+],
+[
+0.174,
+0.6304,
+0.9288,
+0.6505
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Duranes 244 32 40.875, Judío 269 39 49.221",
+"Motilla 63 10 39.767, Judío 296 38 32.967",
+"Motilla 35 23 22.891, Duranes 63 44 11.695"
+],
+"more": [
+[
+"Duranes, p. 107",
+"spain_badajoz_parallel_1878/v2p107.webp",
+[
+[
+0.0747,
+0.2042,
+0.9243,
+0.2243
+],
+[
+0.0747,
+0.2589,
+0.9243,
+0.2789
+]
+],
+"Marked: the measured directions from Duranes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+],
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.4604,
+0.787,
+0.4804
+],
+[
+0.2797,
+0.4786,
+0.787,
+0.4986
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+]
+]
+},
+{
+"id": "38",
+"v": [
+"Horcon",
+"Duranes",
+"Judío"
+],
+"ang": [
+"52 54 22.436",
+"63 21 27.033",
+"63 44 11.695"
+],
+"raw": 1.164,
+"obs": 1.164,
+"se": 2.596,
+"area": 510756451.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 104 (Horcon)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p104.webp",
+"box": [
+[
+0.1662,
+0.2097,
+0.7833,
+0.2296
+],
+[
+0.1662,
+0.2278,
+0.7833,
+0.2477
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Duranes 122 14 26.182, Judío 175 8 48.618",
+"Horcon 0 0 0.000, Judío 296 38 32.967",
+"Horcon 0 0 0.000, Duranes 63 44 11.695"
+],
+"more": [
+[
+"Duranes, p. 107",
+"spain_badajoz_parallel_1878/v2p107.webp",
+[
+[
+0.0747,
+0.1678,
+0.9243,
+0.1878
+],
+[
+0.0747,
+0.2589,
+0.9243,
+0.2789
+]
+],
+"Marked: the measured directions from Duranes to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 107."
+],
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.4241,
+0.787,
+0.444
+],
+[
+0.2797,
+0.4786,
+0.787,
+0.4986
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+]
+]
+},
+{
+"id": "39",
+"v": [
+"Duranes",
+"Judío",
+"Sierra-Gorda B"
+],
+"ang": [
+"67 54 27.832",
+"59 17 41.647",
+"52 47 55.170"
+],
+"raw": 4.649,
+"obs": 4.649,
+"se": 2.584,
+"area": 508403350.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 107 (Duranes)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p107.webp",
+"box": [
+[
+0.0747,
+0.2224,
+0.9243,
+0.2425
+],
+[
+0.0747,
+0.2589,
+0.9243,
+0.2789
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Judío 296 38 32.967, Sierra-Gorda B 228 44 5.135",
+"Duranes 63 44 11.695, Sierra-Gorda B 123 1 53.342",
+"Duranes 221 29 29.421, Judío 168 41 34.251"
+],
+"more": [
+[
+"Judío, p. 110",
+"spain_badajoz_parallel_1878/v2p110.webp",
+[
+[
+0.2797,
+0.4786,
+0.787,
+0.4986
+],
+[
+0.2797,
+0.4967,
+0.787,
+0.5167
+]
+],
+"Marked: the measured directions from Judío to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 110."
+],
+[
+"Sierra-Gorda B, p. 112",
+"spain_badajoz_parallel_1878/v2p112.webp",
+[
+[
+0.2702,
+0.8426,
+0.8177,
+0.8626
+],
+[
+0.2702,
+0.8607,
+0.8177,
+0.8807
+]
+],
+"Marked: the measured directions from Sierra-Gorda B to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 112."
+]
+]
+},
+{
+"id": "40",
+"v": [
+"Juego de Bolos",
+"Cabeza de Buey",
+"Castellanos"
+],
+"ang": [
+"52 19 51.743",
+"75 30 12.082",
+"52 9 57.482"
+],
+"raw": 1.307,
+"obs": 1.307,
+"se": 2.021,
+"area": 397637541.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 115 (Juego de Bolos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p115.webp",
+"box": [
+[
+0.137,
+0.7358,
+0.9457,
+0.7559
+],
+[
+0.137,
+0.8452,
+0.9457,
+0.8653
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cabeza de Buey 0 0 0.000, Castellanos 307 40 8.257",
+"Juego de Bolos 69 48 46.186, Castellanos 145 18 58.268",
+"Juego de Bolos 52 9 57.482, Cabeza de Buey 0 0 0.000"
+],
+"more": [
+[
+"Cabeza de Buey, p. 119",
+"spain_badajoz_parallel_1878/v2p119.webp",
+[
+[
+0.1719,
+0.1948,
+0.7763,
+0.2151
+],
+[
+0.1719,
+0.2132,
+0.7763,
+0.2335
+]
+],
+"Marked: the measured directions from Cabeza de Buey to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 119."
+],
+[
+"Castellanos, p. 121",
+"spain_badajoz_parallel_1878/v2p121.webp",
+[
+[
+0.241,
+0.1548,
+0.7007,
+0.1746
+],
+[
+0.241,
+0.1728,
+0.7007,
+0.1925
+]
+],
+"Marked: the measured directions from Castellanos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 121."
+]
+]
+},
+{
+"id": "41",
+"v": [
+"Juego de Bolos",
+"Castellanos",
+"Barreros"
+],
+"ang": [
+"66 31 47.768",
+"74 4 31.245",
+"39 23 46.401"
+],
+"raw": 5.414,
+"obs": 5.414,
+"se": 4.349,
+"area": 855546711.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 115 (Juego de Bolos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p115.webp",
+"box": [
+[
+0.137,
+0.8088,
+0.9457,
+0.8288
+],
+[
+0.137,
+0.8452,
+0.9457,
+0.8653
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Castellanos 307 40 8.257, Barreros 241 8 20.489",
+"Juego de Bolos 52 9 57.482, Barreros 126 14 28.727",
+"Juego de Bolos 134 36 15.414, Castellanos 95 12 29.013"
+],
+"more": [
+[
+"Castellanos, p. 121",
+"spain_badajoz_parallel_1878/v2p121.webp",
+[
+[
+0.241,
+0.1728,
+0.7007,
+0.1925
+],
+[
+0.241,
+0.1907,
+0.7007,
+0.2105
+]
+],
+"Marked: the measured directions from Castellanos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 121."
+],
+[
+"Barreros, p. 124",
+"spain_badajoz_parallel_1878/v2p124.webp",
+[
+[
+0.2509,
+0.1974,
+0.7993,
+0.2177
+],
+[
+0.2509,
+0.2344,
+0.7993,
+0.2547
+]
+],
+"Marked: the measured directions from Barreros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 124."
+]
+]
+},
+{
+"id": "42",
+"v": [
+"Juego de Bolos",
+"Castellanos",
+"Almenaras"
+],
+"ang": [
+"23 33 11.644",
+"134 40 44.124",
+"21 46 5.946"
+],
+"raw": 1.714,
+"obs": 1.714,
+"se": 2.395,
+"area": 471115250.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 115 (Juego de Bolos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p115.webp",
+"box": [
+[
+0.137,
+0.827,
+0.9457,
+0.8471
+],
+[
+0.137,
+0.8452,
+0.9457,
+0.8653
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Castellanos 307 40 8.257, Almenaras 284 6 56.613",
+"Juego de Bolos 52 9 57.482, Almenaras 186 50 41.606",
+"Juego de Bolos 21 46 5.946, Castellanos 0 0 0.000"
+],
+"more": [
+[
+"Castellanos, p. 121",
+"spain_badajoz_parallel_1878/v2p121.webp",
+[
+[
+0.241,
+0.1728,
+0.7007,
+0.1925
+],
+[
+0.241,
+0.2087,
+0.7007,
+0.2284
+]
+],
+"Marked: the measured directions from Castellanos to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 121."
+],
+[
+"Almenaras, p. 127",
+"spain_badajoz_parallel_1878/v2p127.webp",
+[
+[
+0.0562,
+0.1776,
+0.7415,
+0.1979
+],
+[
+0.0562,
+0.196,
+0.7415,
+0.2163
+]
+],
+"Marked: the measured directions from Almenaras to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 127."
+]
+]
+},
+{
+"id": "43",
+"v": [
+"Castellanos",
+"Barreros",
+"Almenaras"
+],
+"ang": [
+"60 36 12.879",
+"45 41 29.875",
+"73 42 19.575"
+],
+"raw": 2.329,
+"obs": 2.329,
+"se": 4.246,
+"area": 835232861.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 121 (Castellanos)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p121.webp",
+"box": [
+[
+0.241,
+0.1907,
+0.7007,
+0.2105
+],
+[
+0.241,
+0.2087,
+0.7007,
+0.2284
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Barreros 126 14 28.727, Almenaras 186 50 41.606",
+"Castellanos 95 12 29.013, Almenaras 49 30 59.138",
+"Castellanos 0 0 0.000, Barreros 73 42 19.575"
+],
+"more": [
+[
+"Barreros, p. 124",
+"spain_badajoz_parallel_1878/v2p124.webp",
+[
+[
+0.2509,
+0.179,
+0.7993,
+0.1993
+],
+[
+0.2509,
+0.1974,
+0.7993,
+0.2177
+]
+],
+"Marked: the measured directions from Barreros to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 124."
+],
+[
+"Almenaras, p. 127",
+"spain_badajoz_parallel_1878/v2p127.webp",
+[
+[
+0.0562,
+0.1776,
+0.7415,
+0.1979
+],
+[
+0.0562,
+0.2145,
+0.7415,
+0.2347
+]
+],
+"Marked: the measured directions from Almenaras to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 127."
+]
+]
+},
+{
+"id": "44",
+"v": [
+"Barreros",
+"Almenaras",
+"Roble"
+],
+"ang": [
+"49 30 59.138",
+"62 41 25.477",
+"67 47 40.039"
+],
+"raw": 4.654,
+"obs": 4.654,
+"se": 3.934,
+"area": 773982876.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 124 (Barreros)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p124.webp",
+"box": [
+[
+0.2509,
+0.1605,
+0.7993,
+0.1808
+],
+[
+0.2509,
+0.179,
+0.7993,
+0.1993
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Almenaras 49 30 59.138, Roble 0 0 0.000",
+"Barreros 73 42 19.575, Roble 136 23 45.052",
+"Barreros 67 47 40.039, Almenaras 0 0 0.000"
+],
+"more": [
+[
+"Almenaras, p. 127",
+"spain_badajoz_parallel_1878/v2p127.webp",
+[
+[
+0.0562,
+0.2145,
+0.7415,
+0.2347
+],
+[
+0.0562,
+0.2329,
+0.7415,
+0.2531
+]
+],
+"Marked: the measured directions from Almenaras to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 127."
+],
+[
+"Roble, p. 130",
+"spain_badajoz_parallel_1878/v2p130.webp",
+[
+[
+0.2372,
+0.1671,
+0.8175,
+0.1872
+],
+[
+0.2372,
+0.1854,
+0.8175,
+0.2055
+]
+],
+"Marked: the measured directions from Roble to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 130."
+]
+]
+},
+{
+"id": "45",
+"v": [
+"Almenaras",
+"Roble",
+"Porron"
+],
+"ang": [
+"41 32 17.429",
+"90 14 1.748",
+"48 13 43.374"
+],
+"raw": 2.551,
+"obs": 2.551,
+"se": 3.233,
+"area": 636023842.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 127 (Almenaras)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p127.webp",
+"box": [
+[
+0.0562,
+0.2329,
+0.7415,
+0.2531
+],
+[
+0.0562,
+0.2697,
+0.7415,
+0.29
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Roble 136 23 45.052, Porron 177 56 2.481",
+"Almenaras 0 0 0.000, Porron 269 45 58.252",
+"Almenaras 0 0 0.000, Roble 48 13 43.374"
+],
+"more": [
+[
+"Roble, p. 130",
+"spain_badajoz_parallel_1878/v2p130.webp",
+[
+[
+0.2372,
+0.1671,
+0.8175,
+0.1872
+],
+[
+0.2372,
+0.2584,
+0.8175,
+0.2785
+]
+],
+"Marked: the measured directions from Roble to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 130."
+],
+[
+"Porron, p. 133",
+"spain_badajoz_parallel_1878/v2p133.webp",
+[
+[
+0.1762,
+0.1833,
+0.7995,
+0.2031
+],
+[
+0.1762,
+0.2013,
+0.7995,
+0.221
+]
+],
+"Marked: the measured directions from Porron to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+]
+]
+},
+{
+"id": "46",
+"v": [
+"Roble",
+"Porron",
+"Madroño"
+],
+"ang": [
+"46 29 29.375",
+"89 24 31.067",
+"44 6 0.716"
+],
+"raw": 1.158,
+"obs": 1.158,
+"se": 2.994,
+"area": 589035079.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Roble)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p130.webp",
+"box": [
+[
+0.2372,
+0.2219,
+0.8175,
+0.242
+],
+[
+0.2372,
+0.2584,
+0.8175,
+0.2785
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Porron 269 45 58.252, Madroño 223 16 28.877",
+"Roble 48 13 43.374, Madroño 137 38 14.441",
+"Roble 155 25 57.611, Porron 111 19 56.895"
+],
+"more": [
+[
+"Porron, p. 133",
+"spain_badajoz_parallel_1878/v2p133.webp",
+[
+[
+0.1762,
+0.2013,
+0.7995,
+0.221
+],
+[
+0.1762,
+0.2192,
+0.7995,
+0.239
+]
+],
+"Marked: the measured directions from Porron to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+],
+[
+"Madroño, p. 136",
+"spain_badajoz_parallel_1878/v2p136.webp",
+[
+[
+0.1779,
+0.4809,
+0.7837,
+0.501
+],
+[
+0.1779,
+0.4992,
+0.7837,
+0.5193
+]
+],
+"Marked: the measured directions from Madroño to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 136."
+]
+]
+},
+{
+"id": "47",
+"v": [
+"Roble",
+"Porron",
+"Cabeza del Asno"
+],
+"ang": [
+"14 30 52.528",
+"150 48 35.211",
+"14 40 34.353"
+],
+"raw": 2.092,
+"obs": 2.092,
+"se": 1.387,
+"area": 272935861.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 130 (Roble)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p130.webp",
+"box": [
+[
+0.2372,
+0.2401,
+0.8175,
+0.2602
+],
+[
+0.2372,
+0.2584,
+0.8175,
+0.2785
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Porron 269 45 58.252, Cabeza del Asno 255 15 5.724",
+"Roble 48 13 43.374, Cabeza del Asno 199 2 18.585",
+"Roble 130 7 29.394, Porron 115 26 55.041"
+],
+"more": [
+[
+"Porron, p. 133",
+"spain_badajoz_parallel_1878/v2p133.webp",
+[
+[
+0.1762,
+0.2013,
+0.7995,
+0.221
+],
+[
+0.1762,
+0.2552,
+0.7995,
+0.275
+]
+],
+"Marked: the measured directions from Porron to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 133."
+],
+[
+"Cabeza del Asno, p. 139",
+"spain_badajoz_parallel_1878/v2p139.webp",
+[
+[
+0.1619,
+0.217,
+0.8455,
+0.2369
+],
+[
+0.1619,
+0.2351,
+0.8455,
+0.255
+]
+],
+"Marked: the measured directions from Cabeza del Asno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+]
+]
+},
+{
+"id": "48",
+"v": [
+"Porron",
+"Madroño",
+"Cabeza del Asno"
+],
+"ang": [
+"61 24 4.144",
+"56 47 8.459",
+"61 48 52.625"
+],
+"raw": 5.228,
+"obs": 5.228,
+"se": 2.601,
+"area": 511738653.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 133 (Porron)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p133.webp",
+"box": [
+[
+0.1762,
+0.2192,
+0.7995,
+0.239
+],
+[
+0.1762,
+0.2552,
+0.7995,
+0.275
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Madroño 137 38 14.441, Cabeza del Asno 199 2 18.585",
+"Porron 111 19 56.895, Cabeza del Asno 54 32 48.436",
+"Porron 115 26 55.041, Madroño 177 15 47.666"
+],
+"more": [
+[
+"Madroño, p. 136",
+"spain_badajoz_parallel_1878/v2p136.webp",
+[
+[
+0.1779,
+0.4626,
+0.7837,
+0.4827
+],
+[
+0.1779,
+0.4809,
+0.7837,
+0.501
+]
+],
+"Marked: the measured directions from Madroño to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 136."
+],
+[
+"Cabeza del Asno, p. 139",
+"spain_badajoz_parallel_1878/v2p139.webp",
+[
+[
+0.1619,
+0.217,
+0.8455,
+0.2369
+],
+[
+0.1619,
+0.2532,
+0.8455,
+0.2731
+]
+],
+"Marked: the measured directions from Cabeza del Asno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+]
+]
+},
+{
+"id": "49",
+"v": [
+"Porron",
+"Cabeza del Asno",
+"Carche"
+],
+"ang": [
+"24 20 41.909",
+"132 26 26.273",
+"23 12 52.449"
+],
+"raw": 0.631,
+"obs": 0.631,
+"se": 2.169,
+"area": 426666031.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 133 (Porron)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p133.webp",
+"box": [
+[
+0.1762,
+0.2372,
+0.7995,
+0.257
+],
+[
+0.1762,
+0.2552,
+0.7995,
+0.275
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cabeza del Asno 199 2 18.585, Carche 174 41 36.676",
+"Porron 115 26 55.041, Carche 247 53 21.314",
+"Porron 23 12 52.449, Cabeza del Asno 0 0 0.000"
+],
+"more": [
+[
+"Cabeza del Asno, p. 139",
+"spain_badajoz_parallel_1878/v2p139.webp",
+[
+[
+0.1619,
+0.217,
+0.8455,
+0.2369
+],
+[
+0.1619,
+0.2713,
+0.8455,
+0.2913
+]
+],
+"Marked: the measured directions from Cabeza del Asno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+],
+[
+"Carche, p. 141",
+"spain_badajoz_parallel_1878/v2p141.webp",
+[
+[
+0.1741,
+0.7632,
+0.7354,
+0.7835
+],
+[
+0.1741,
+0.7816,
+0.7354,
+0.8019
+]
+],
+"Marked: the measured directions from Carche to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 141."
+]
+]
+},
+{
+"id": "50",
+"v": [
+"Madroño",
+"Cabeza del Asno",
+"Carche"
+],
+"ang": [
+"54 32 48.436",
+"70 37 33.648",
+"54 49 39.459"
+],
+"raw": 1.543,
+"obs": 1.543,
+"se": 2.911,
+"area": 572715923.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 136 (Madroño)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p136.webp",
+"box": [
+[
+0.1779,
+0.4443,
+0.7837,
+0.4645
+],
+[
+0.1779,
+0.4626,
+0.7837,
+0.4827
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Cabeza del Asno 54 32 48.436, Carche 0 0 0.000",
+"Madroño 177 15 47.666, Carche 247 53 21.314",
+"Madroño 54 49 39.459, Cabeza del Asno 0 0 0.000"
+],
+"more": [
+[
+"Cabeza del Asno, p. 139",
+"spain_badajoz_parallel_1878/v2p139.webp",
+[
+[
+0.1619,
+0.2532,
+0.8455,
+0.2731
+],
+[
+0.1619,
+0.2713,
+0.8455,
+0.2913
+]
+],
+"Marked: the measured directions from Cabeza del Asno to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 139."
+],
+[
+"Carche, p. 141",
+"spain_badajoz_parallel_1878/v2p141.webp",
+[
+[
+0.1741,
+0.7632,
+0.7354,
+0.7835
+],
+[
+0.1741,
+0.8001,
+0.7354,
+0.8203
+]
+],
+"Marked: the measured directions from Carche to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 141."
+]
+]
+},
+{
+"id": "51",
+"v": [
+"Madroño",
+"Carche",
+"La Oliva"
+],
+"ang": [
+"49 48 25.689",
+"72 20 35.663",
+"57 51 1.295"
+],
+"raw": 2.647,
+"obs": 2.647,
+"se": 3.548,
+"area": 697966093.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 136 (Madroño)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p136.webp",
+"box": [
+[
+0.1779,
+0.4443,
+0.7837,
+0.4645
+],
+[
+0.1779,
+0.5541,
+0.7837,
+0.5742
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Carche 0 0 0.000, La Oliva 310 11 34.311",
+"Madroño 54 49 39.459, La Oliva 127 10 15.122",
+"Madroño 57 51 1.295, Carche 0 0 0.000"
+],
+"more": [
+[
+"Carche, p. 141",
+"spain_badajoz_parallel_1878/v2p141.webp",
+[
+[
+0.1741,
+0.8001,
+0.7354,
+0.8203
+],
+[
+0.1741,
+0.8185,
+0.7354,
+0.8387
+]
+],
+"Marked: the measured directions from Carche to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 141."
+],
+[
+"La Oliva, p. 146",
+"spain_badajoz_parallel_1878/v2p146.webp",
+[
+[
+0.2877,
+0.1864,
+0.8012,
+0.2065
+],
+[
+0.2877,
+0.2047,
+0.8012,
+0.2248
+]
+],
+"Marked: the measured directions from La Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 146."
+]
+]
+},
+{
+"id": "52",
+"v": [
+"Carche",
+"La Oliva",
+"Maigmó"
+],
+"ang": [
+"61 8 50.097",
+"71 50 28.296",
+"47 0 44.113"
+],
+"raw": 2.506,
+"obs": 2.506,
+"se": 3.821,
+"area": 751605908.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 141 (Carche)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p141.webp",
+"box": [
+[
+0.1741,
+0.8185,
+0.7354,
+0.8387
+],
+[
+0.1741,
+0.8369,
+0.7354,
+0.8571
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"La Oliva 127 10 15.122, Maigmó 188 19 5.219",
+"Carche 0 0 0.000, Maigmó 288 9 31.704",
+"Carche 197 29 32.998, La Oliva 244 30 17.111"
+],
+"more": [
+[
+"La Oliva, p. 146",
+"spain_badajoz_parallel_1878/v2p146.webp",
+[
+[
+0.2877,
+0.1864,
+0.8012,
+0.2065
+],
+[
+0.2877,
+0.2962,
+0.8012,
+0.3163
+]
+],
+"Marked: the measured directions from La Oliva to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 146."
+],
+[
+"Maigmó, p. 149",
+"spain_badajoz_parallel_1878/v2p149.webp",
+[
+[
+0.1641,
+0.5324,
+0.8698,
+0.5528
+],
+[
+0.1641,
+0.5509,
+0.8698,
+0.5713
+]
+],
+"Marked: the measured directions from Maigmó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+]
+]
+},
+{
+"id": "53",
+"v": [
+"La Oliva",
+"Maigmó",
+"Aitana"
+],
+"ang": [
+"28 44 6.065",
+"115 29 42.889",
+"35 46 13.953"
+],
+"raw": 2.907,
+"obs": 2.907,
+"se": 3.569,
+"area": 702180818.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 146 (La Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p146.webp",
+"box": [
+[
+0.2877,
+0.2779,
+0.8012,
+0.298
+],
+[
+0.2877,
+0.2962,
+0.8012,
+0.3163
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Maigmó 288 9 31.704, Aitana 259 25 25.639",
+"La Oliva 244 30 17.111, Aitana 0 0 0.000",
+"La Oliva 35 46 13.953, Maigmó 0 0 0.000"
+],
+"more": [
+[
+"Maigmó, p. 149",
+"spain_badajoz_parallel_1878/v2p149.webp",
+[
+[
+0.1641,
+0.477,
+0.8698,
+0.4973
+],
+[
+0.1641,
+0.5509,
+0.8698,
+0.5713
+]
+],
+"Marked: the measured directions from Maigmó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 149."
+],
+[
+"Aitana, p. 156",
+"spain_badajoz_parallel_1878/v2p156.webp",
+[
+[
+0.27,
+0.4283,
+0.9534,
+0.4485
+],
+[
+0.27,
+0.4466,
+0.9534,
+0.4668
+]
+],
+"Marked: the measured directions from Aitana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "54",
+"v": [
+"La Oliva",
+"Egea",
+"Aitana"
+],
+"ang": [
+"33 38 39.021",
+"114 46 56.455",
+"31 34 30.689"
+],
+"raw": 6.165,
+"obs": 6.165,
+"se": 3.67,
+"area": 721949428.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 146 (La Oliva)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p146.webp",
+"box": [
+[
+0.2877,
+0.2596,
+0.8012,
+0.2797
+],
+[
+0.2877,
+0.2779,
+0.8012,
+0.298
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Egea 225 46 46.618, Aitana 259 25 25.639",
+"La Oliva 178 13 54.205, Aitana 63 26 57.750",
+"La Oliva 35 46 13.953, Egea 67 20 44.642"
+],
+"more": [
+[
+"Egea, p. 153",
+"spain_badajoz_parallel_1878/v2p153.webp",
+[
+[
+0.1588,
+0.1984,
+0.6987,
+0.2185
+],
+[
+0.1588,
+0.235,
+0.6987,
+0.2551
+]
+],
+"Marked: the measured directions from Egea to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 153."
+],
+[
+"Aitana, p. 156",
+"spain_badajoz_parallel_1878/v2p156.webp",
+[
+[
+0.27,
+0.4466,
+0.9534,
+0.4668
+],
+[
+0.27,
+0.465,
+0.9534,
+0.4851
+]
+],
+"Marked: the measured directions from Aitana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "55",
+"v": [
+"Maigmó",
+"Egea",
+"Aitana"
+],
+"ang": [
+"62 8 46.563",
+"50 30 32.519",
+"67 20 44.642"
+],
+"raw": 3.724,
+"obs": 3.724,
+"se": 3.441,
+"area": 676846529.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 149 (Maigmó)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p149.webp",
+"box": [
+[
+0.1641,
+0.477,
+0.8698,
+0.4973
+],
+[
+0.1641,
+0.5694,
+0.8698,
+0.5897
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Egea 297 51 13.437, Aitana 0 0 0.000",
+"Maigmó 113 57 30.269, Aitana 63 26 57.750",
+"Maigmó 0 0 0.000, Egea 67 20 44.642"
+],
+"more": [
+[
+"Egea, p. 153",
+"spain_badajoz_parallel_1878/v2p153.webp",
+[
+[
+0.1588,
+0.1984,
+0.6987,
+0.2185
+],
+[
+0.1588,
+0.2167,
+0.6987,
+0.2368
+]
+],
+"Marked: the measured directions from Egea to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 153."
+],
+[
+"Aitana, p. 156",
+"spain_badajoz_parallel_1878/v2p156.webp",
+[
+[
+0.27,
+0.4283,
+0.9534,
+0.4485
+],
+[
+0.27,
+0.465,
+0.9534,
+0.4851
+]
+],
+"Marked: the measured directions from Aitana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+]
+]
+},
+{
+"id": "56",
+"v": [
+"Egea",
+"Aitana",
+"Monduber"
+],
+"ang": [
+"63 26 57.750",
+"49 44 29.526",
+"66 48 33.352"
+],
+"raw": 0.628,
+"obs": 0.628,
+"se": 3.175,
+"area": 624642126.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 153 (Egea)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p153.webp",
+"box": [
+[
+0.1588,
+0.1801,
+0.6987,
+0.2002
+],
+[
+0.1588,
+0.1984,
+0.6987,
+0.2185
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Aitana 63 26 57.750, Monduber 0 0 0.000",
+"Egea 67 20 44.642, Monduber 117 5 14.168",
+"Egea 123 14 20.610, Aitana 56 25 47.258"
+],
+"more": [
+[
+"Aitana, p. 156",
+"spain_badajoz_parallel_1878/v2p156.webp",
+[
+[
+0.27,
+0.465,
+0.9534,
+0.4851
+],
+[
+0.27,
+0.4833,
+0.9534,
+0.5035
+]
+],
+"Marked: the measured directions from Aitana to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 156."
+],
+[
+"Monduber, p. 160",
+"spain_badajoz_parallel_1878/v2p160.webp",
+[
+[
+0.2659,
+0.4417,
+0.8066,
+0.4619
+],
+[
+0.2659,
+0.46,
+0.8066,
+0.4803
+]
+],
+"Marked: the measured directions from Monduber to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 160."
+]
+]
+},
+{
+"id": "57",
+"v": [
+"Aitana",
+"Monduber",
+"Mongó"
+],
+"ang": [
+"63 33 3.152",
+"56 25 47.258",
+"60 1 17.186"
+],
+"raw": 7.596,
+"obs": 7.596,
+"se": 3.488,
+"area": 686113159.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 156 (Aitana)",
+"apa": "Instituto Geográfico y Estadístico. (1878). Memorias del Instituto Geográfico y Estadístico (Vol. 2). Madrid.",
+"img": "spain_badajoz_parallel_1878/v2p156.webp",
+"box": [
+[
+0.27,
+0.4833,
+0.9534,
+0.5035
+],
+[
+0.27,
+0.5016,
+0.9534,
+0.5218
+]
+],
+"src": "D",
+"how": "Difference of the two most probable directions at each station, before the network adjustment.",
+"pc": null,
+"note": "",
+"printed": [
+"Monduber 117 5 14.168, Mongó 180 38 17.320",
+"Aitana 56 25 47.258, Mongó 0 0 0.000",
+"Aitana 0 0 0.000, Monduber 60 1 17.186"
+],
+"more": [
+[
+"Monduber, p. 160",
+"spain_badajoz_parallel_1878/v2p160.webp",
+[
+[
+0.2659,
+0.4233,
+0.8066,
+0.4435
+],
+[
+0.2659,
+0.4417,
+0.8066,
+0.4619
+]
+],
+"Marked: the measured directions from Monduber to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 160."
+],
+[
+"Mongó, p. 162",
+"spain_badajoz_parallel_1878/v2p162.webp",
+[
+[
+0.2736,
+0.6812,
+0.7808,
+0.7023
+],
+[
+0.2736,
+0.7004,
+0.7808,
+0.7215
+]
+],
+"Marked: the measured directions from Mongó to the other two stations. Their difference is the measured angle. The numbers in brackets stand for corrections that the network adjustment finds later. They are not used here.",
+"p. 162."
+]
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Daimiel",
+"lat": 39.07194,
+"lon": -3.60667
+},
+{
+"name": "Palo",
+"lat": 38.99472,
+"lon": -3.96583
+},
+{
+"name": "Prieto",
+"lat": 38.82528,
+"lon": -3.50722
+},
+{
+"name": "Mojina",
+"lat": 38.65639,
+"lon": -3.87556
+},
+{
+"name": "Estrella",
+"lat": 38.39667,
+"lon": -3.59417
+},
+{
+"name": "Rebollera",
+"lat": 38.40056,
+"lon": -4.02444
+},
+{
+"name": "Juego de Bolos",
+"lat": 38.87417,
+"lon": -3.08917
+},
+{
+"name": "Cabeza de Buey",
+"lat": 38.62972,
+"lon": -3.19361
+},
+{
+"name": "Pedro-Gomez",
+"lat": 39.39333,
+"lon": -5.70833
+},
+{
+"name": "Montanchez",
+"lat": 39.21472,
+"lon": -6.11361
+},
+{
+"name": "Magacela",
+"lat": 38.89556,
+"lon": -5.72833
+},
+{
+"name": "Oliva",
+"lat": 38.76583,
+"lon": -6.13861
+},
+{
+"name": "Santa Inés",
+"lat": 38.52667,
+"lon": -5.60972
+},
+{
+"name": "Bienvenida S",
+"lat": 38.27389,
+"lon": -6.15139
+},
+{
+"name": "Tentudia",
+"lat": 38.05417,
+"lon": -6.32861
+},
+{
+"name": "Contenda",
+"lat": 39.03111,
+"lon": -7.09722
+},
+{
+"name": "Rego",
+"lat": 38.83972,
+"lon": -7.24889
+},
+{
+"name": "Reducto",
+"lat": 38.89861,
+"lon": -6.9725
+},
+{
+"name": "Alor",
+"lat": 38.62167,
+"lon": -7.05861
+},
+{
+"name": "Lobon",
+"lat": 38.85056,
+"lon": -6.61389
+},
+{
+"name": "Sierra-Vieja",
+"lat": 38.49583,
+"lon": -6.54889
+},
+{
+"name": "Tiros",
+"lat": 38.69,
+"lon": -5.33611
+},
+{
+"name": "Repica",
+"lat": 39.0425,
+"lon": -5.45111
+},
+{
+"name": "Motilla",
+"lat": 38.94806,
+"lon": -5.02722
+},
+{
+"name": "Horcon",
+"lat": 38.62,
+"lon": -4.92611
+},
+{
+"name": "Duranes",
+"lat": 38.84944,
+"lon": -4.63611
+},
+{
+"name": "Judío",
+"lat": 38.57694,
+"lon": -4.51972
+},
+{
+"name": "Sierra-Gorda B",
+"lat": 38.82944,
+"lon": -4.24056
+},
+{
+"name": "Castellanos",
+"lat": 38.61139,
+"lon": -2.86472
+},
+{
+"name": "Barreros",
+"lat": 38.95889,
+"lon": -2.48583
+},
+{
+"name": "Almenaras",
+"lat": 38.54556,
+"lon": -2.43917
+},
+{
+"name": "Roble",
+"lat": 38.7275,
+"lon": -2.07167
+},
+{
+"name": "Porron",
+"lat": 38.47139,
+"lon": -1.86556
+},
+{
+"name": "Madroño",
+"lat": 38.64194,
+"lon": -1.52722
+},
+{
+"name": "Cabeza del Asno",
+"lat": 38.3275,
+"lon": -1.53139
+},
+{
+"name": "Carche",
+"lat": 38.4275,
+"lon": -1.15417
+},
+{
+"name": "La Oliva",
+"lat": 38.73778,
+"lon": -1.02056
+},
+{
+"name": "Maigmó",
+"lat": 38.50194,
+"lon": -0.62139
+},
+{
+"name": "Egea",
+"lat": 38.8875,
+"lon": -0.61722
+},
+{
+"name": "Aitana",
+"lat": 38.64944,
+"lon": -0.25639
+},
+{
+"name": "Monduber",
+"lat": 39.00917,
+"lon": -0.25667
+},
+{
+"name": "Mongó",
+"lat": 38.80333,
+"lon": 0.13917
+}
+],
+"triangles": [
+{
+"no": "1",
+"vertices": [
+"Daimiel",
+"Prieto",
+"Juego de Bolos"
+],
+"angles_printed": [
+"Prieto 193 4 11.163, Juego de Bolos 146 30 5.538",
+"Daimiel 102 45 47.104, Juego de Bolos 201 33 56.825",
+"Daimiel 97 43 49.323, Prieto 63 6 1.902"
+],
+"sum_minus_180_printed": 2.767,
+"corrections_printed": null,
+"sides_m": {
+"Daimiel-Prieto": 28705,
+"Prieto-Juego de Bolos": 36690,
+"Daimiel-Juego de Bolos": 49927
+},
+"page": "Daimiel p. 338; Prieto pp. 346-347; Juego de Bolos p. 115"
+},
+{
+"no": "2",
+"vertices": [
+"Palo",
+"Mojina",
+"Sierra-Gorda B"
+],
+"angles_printed": [
+"Mojina 146 12 23.208, Sierra-Gorda B 210 30 38.809",
+"Palo 288 41 43.274, Sierra-Gorda B 241 45 1.033",
+"Palo 0 0 0.000, Mojina 68 45 4.318"
+],
+"sum_minus_180_printed": 2.16,
+"corrections_printed": null,
+"sides_m": {
+"Palo-Mojina": 38364,
+"Mojina-Sierra-Gorda B": 37090,
+"Palo-Sierra-Gorda B": 30070
+},
+"page": "Palo p. 341; Mojina pp. 352-353; Sierra-Gorda B p. 112"
+},
+{
+"no": "3",
+"vertices": [
+"Prieto",
+"Estrella",
+"Cabeza de Buey"
+],
+"angles_printed": [
+"Estrella 309 18 27.598, Cabeza de Buey 248 39 11.692",
+"Prieto 315 38 58.476, Cabeza de Buey 0 0 0.000",
+"Prieto 0 0 0.000, Estrella 285 0 13.596"
+],
+"sum_minus_180_printed": 3.834,
+"corrections_printed": null,
+"sides_m": {
+"Prieto-Estrella": 48173,
+"Estrella-Cabeza de Buey": 43466,
+"Prieto-Cabeza de Buey": 34852
+},
+"page": "Prieto pp. 346-347; Estrella pp. 358-359; Cabeza de Buey p. 119"
+},
+{
+"no": "4",
+"vertices": [
+"Prieto",
+"Juego de Bolos",
+"Cabeza de Buey"
+],
+"angles_printed": [
+"Juego de Bolos 201 33 56.825, Cabeza de Buey 248 39 11.692",
+"Prieto 63 6 1.902, Cabeza de Buey 0 0 0.000",
+"Prieto 0 0 0.000, Juego de Bolos 69 48 46.186"
+],
+"sum_minus_180_printed": 2.955,
+"corrections_printed": null,
+"sides_m": {
+"Prieto-Juego de Bolos": 36690,
+"Juego de Bolos-Cabeza de Buey": 28611,
+"Prieto-Cabeza de Buey": 34852
+},
+"page": "Prieto pp. 346-347; Juego de Bolos p. 115; Cabeza de Buey p. 119"
+},
+{
+"no": "5",
+"vertices": [
+"Mojina",
+"Rebollera",
+"Judío"
+],
+"angles_printed": [
+"Rebollera 145 3 24.927, Judío 201 43 37.033",
+"Mojina 0 0 0.000, Judío 270 1 20.844",
+"Mojina 163 4 1.715, Rebollera 196 25 15.638"
+],
+"sum_minus_180_printed": 5.185,
+"corrections_printed": null,
+"sides_m": {
+"Mojina-Rebollera": 31223,
+"Rebollera-Judío": 47435,
+"Mojina-Judío": 56784
+},
+"page": "Mojina pp. 352-353; Rebollera pp. 364-365; Judío p. 110"
+},
+{
+"no": "6",
+"vertices": [
+"Mojina",
+"Duranes",
+"Sierra-Gorda B"
+],
+"angles_printed": [
+"Duranes 228 38 28.675, Sierra-Gorda B 241 45 1.033",
+"Mojina 242 53 9.958, Sierra-Gorda B 228 44 5.135",
+"Mojina 68 45 4.318, Duranes 221 29 29.421"
+],
+"sum_minus_180_printed": 2.284,
+"corrections_printed": null,
+"sides_m": {
+"Mojina-Duranes": 69491,
+"Duranes-Sierra-Gorda B": 34410,
+"Mojina-Sierra-Gorda B": 37090
+},
+"page": "Mojina pp. 352-353; Duranes p. 107; Sierra-Gorda B p. 112"
+},
+{
+"no": "7",
+"vertices": [
+"Mojina",
+"Judío",
+"Sierra-Gorda B"
+],
+"angles_printed": [
+"Judío 201 43 37.033, Sierra-Gorda B 241 45 1.033",
+"Mojina 163 4 1.715, Sierra-Gorda B 123 1 53.342",
+"Mojina 68 45 4.318, Judío 168 41 34.251"
+],
+"sum_minus_180_printed": 2.306,
+"corrections_printed": null,
+"sides_m": {
+"Mojina-Judío": 56784,
+"Judío-Sierra-Gorda B": 37082,
+"Mojina-Sierra-Gorda B": 37090
+},
+"page": "Mojina pp. 352-353; Judío p. 110; Sierra-Gorda B p. 112"
+},
+{
+"no": "8",
+"vertices": [
+"Estrella",
+"Juego de Bolos",
+"Cabeza de Buey"
+],
+"angles_printed": [
+"Juego de Bolos 346 8 21.267, Cabeza de Buey 0 0 0.000",
+"Estrella 21 19 49.483, Cabeza de Buey 0 0 0.000",
+"Estrella 285 0 13.596, Juego de Bolos 69 48 46.186"
+],
+"sum_minus_180_printed": 0.806,
+"corrections_printed": null,
+"sides_m": {
+"Estrella-Juego de Bolos": 68862,
+"Juego de Bolos-Cabeza de Buey": 28611,
+"Estrella-Cabeza de Buey": 43466
+},
+"page": "Estrella pp. 358-359; Juego de Bolos p. 115; Cabeza de Buey p. 119"
+},
+{
+"no": "9",
+"vertices": [
+"Pedro-Gomez",
+"Magacela",
+"Repica"
+],
+"angles_printed": [
+"Magacela 238 45 36.924, Repica 207 11 8.466",
+"Pedro-Gomez 238 4 39.711, Repica 292 4 15.673",
+"Pedro-Gomez 224 34 32.912, Magacela 130 8 32.571"
+],
+"sum_minus_180_printed": 4.761,
+"corrections_printed": null,
+"sides_m": {
+"Pedro-Gomez-Magacela": 55283,
+"Magacela-Repica": 29037,
+"Pedro-Gomez-Repica": 44834
+},
+"page": "Pedro-Gomez p. 85; Magacela p. 94; Repica p. 94"
+},
+{
+"no": "10",
+"vertices": [
+"Montanchez",
+"Oliva",
+"Lobon"
+],
+"angles_printed": [
+"Oliva 177 34 25.217, Lobon 222 13 14.121",
+"Montanchez 294 38 9.678, Lobon 215 10 7.868",
+"Montanchez 234 59 42.243, Oliva 290 53 0.623"
+],
+"sum_minus_180_printed": 9.094,
+"corrections_printed": null,
+"sides_m": {
+"Montanchez-Oliva": 49875,
+"Oliva-Lobon": 42335,
+"Montanchez-Lobon": 59245
+},
+"page": "Montanchez p. 88; Oliva pp. 100-101; Lobon p. 82"
+},
+{
+"no": "11",
+"vertices": [
+"Magacela",
+"Oliva",
+"Tiros"
+],
+"angles_printed": [
+"Oliva 124 23 30.518, Tiros 0 0 0.000",
+"Magacela 0 0 0.000, Tiros 28 47 19.329",
+"Magacela 71 6 1.391, Oliva 44 16 49.478"
+],
+"sum_minus_180_printed": 1.76,
+"corrections_printed": null,
+"sides_m": {
+"Magacela-Oliva": 38421,
+"Oliva-Tiros": 70280,
+"Magacela-Tiros": 41006
+},
+"page": "Magacela p. 94; Oliva pp. 100-101; Tiros pp. 90-91"
+},
+{
+"no": "12",
+"vertices": [
+"Magacela",
+"Oliva",
+"Motilla"
+],
+"angles_printed": [
+"Oliva 124 23 30.518, Motilla 320 37 7.665",
+"Magacela 0 0 0.000, Motilla 9 58 17.074",
+"Magacela 41 33 12.688, Oliva 35 17 52.057"
+],
+"sum_minus_180_printed": 0.558,
+"corrections_printed": null,
+"sides_m": {
+"Magacela-Oliva": 38421,
+"Oliva-Motilla": 98555,
+"Magacela-Motilla": 61073
+},
+"page": "Magacela p. 94; Oliva pp. 100-101; Motilla pp. 100-101"
+},
+{
+"no": "13",
+"vertices": [
+"Magacela",
+"Santa Inés",
+"Repica"
+],
+"angles_printed": [
+"Santa Inés 42 7 7.055, Repica 292 4 15.673",
+"Magacela 293 13 6.141, Repica 320 48 48.049",
+"Magacela 130 8 32.571, Santa Inés 87 47 1.967"
+],
+"sum_minus_180_printed": 3.894,
+"corrections_printed": null,
+"sides_m": {
+"Magacela-Santa Inés": 42225,
+"Santa Inés-Repica": 58892,
+"Magacela-Repica": 29037
+},
+"page": "Magacela p. 94; Santa Inés pp. 106-107; Repica p. 94"
+},
+{
+"no": "14",
+"vertices": [
+"Magacela",
+"Tiros",
+"Repica"
+],
+"angles_printed": [
+"Tiros 0 0 0.000, Repica 292 4 15.673",
+"Magacela 71 6 1.391, Repica 112 52 54.259",
+"Magacela 130 8 32.571, Tiros 59 51 6.948"
+],
+"sum_minus_180_printed": 2.818,
+"corrections_printed": null,
+"sides_m": {
+"Magacela-Tiros": 41006,
+"Tiros-Repica": 40380,
+"Magacela-Repica": 29037
+},
+"page": "Magacela p. 94; Tiros pp. 90-91; Repica p. 94"
+},
+{
+"no": "15",
+"vertices": [
+"Magacela",
+"Repica",
+"Motilla"
+],
+"angles_printed": [
+"Repica 292 4 15.673, Motilla 320 37 7.665",
+"Magacela 130 8 32.571, Motilla 0 0 0.000",
+"Magacela 41 33 12.688, Repica 62 51 50.896"
+],
+"sum_minus_180_printed": 2.771,
+"corrections_printed": null,
+"sides_m": {
+"Magacela-Repica": 29037,
+"Repica-Motilla": 38185,
+"Magacela-Motilla": 61073
+},
+"page": "Magacela p. 94; Repica p. 94; Motilla pp. 100-101"
+},
+{
+"no": "16",
+"vertices": [
+"Oliva",
+"Santa Inés",
+"Tiros"
+],
+"angles_printed": [
+"Santa Inés 51 56 57.621, Tiros 28 47 19.329",
+"Oliva 247 26 25.164, Tiros 0 0 0.000",
+"Oliva 44 16 49.478, Santa Inés 0 0 0.000"
+],
+"sum_minus_180_printed": 2.606,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Santa Inés": 53143,
+"Santa Inés-Tiros": 29942,
+"Oliva-Tiros": 70280
+},
+"page": "Oliva pp. 100-101; Santa Inés pp. 106-107; Tiros pp. 90-91"
+},
+{
+"no": "17",
+"vertices": [
+"Oliva",
+"Bienvenida S",
+"Sierra-Vieja"
+],
+"angles_printed": [
+"Bienvenida S 113 19 29.662, Sierra-Vieja 162 17 20.287",
+"Oliva 55 42 54.965, Sierra-Vieja 0 0 0.000",
+"Oliva 284 40 42.319, Bienvenida S 0 0 0.000"
+],
+"sum_minus_180_printed": 3.271,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Bienvenida S": 54614,
+"Bienvenida S-Sierra-Vieja": 42576,
+"Oliva-Sierra-Vieja": 46627
+},
+"page": "Oliva pp. 100-101; Bienvenida S p. 109; Sierra-Vieja p. 84"
+},
+{
+"no": "18",
+"vertices": [
+"Oliva",
+"Reducto",
+"Lobon"
+],
+"angles_printed": [
+"Reducto 213 56 19.212, Lobon 215 10 7.868",
+"Oliva 267 33 9.539, Lobon 265 54 12.089",
+"Oliva 290 53 0.623, Reducto 108 0 17.150"
+],
+"sum_minus_180_printed": 2.633,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Reducto": 73883,
+"Reducto-Lobon": 31570,
+"Oliva-Lobon": 42335
+},
+"page": "Oliva pp. 100-101; Reducto p. 76; Lobon p. 82"
+},
+{
+"no": "19",
+"vertices": [
+"Oliva",
+"Alor",
+"Lobon"
+],
+"angles_printed": [
+"Alor 191 8 14.303, Lobon 215 10 7.868",
+"Oliva 331 6 10.507, Lobon 309 14 1.672",
+"Oliva 290 53 0.623, Alor 64 59 3.478"
+],
+"sum_minus_180_printed": 5.255,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Alor": 81613,
+"Alor-Lobon": 46263,
+"Oliva-Lobon": 42335
+},
+"page": "Oliva pp. 100-101; Alor p. 79; Lobon p. 82"
+},
+{
+"no": "20",
+"vertices": [
+"Oliva",
+"Lobon",
+"Sierra-Vieja"
+],
+"angles_printed": [
+"Lobon 215 10 7.868, Sierra-Vieja 162 17 20.287",
+"Oliva 290 53 0.623, Sierra-Vieja 0 0 0.000",
+"Oliva 284 40 42.319, Lobon 226 40 24.434"
+],
+"sum_minus_180_printed": 4.843,
+"corrections_printed": null,
+"sides_m": {
+"Oliva-Lobon": 42335,
+"Lobon-Sierra-Vieja": 39777,
+"Oliva-Sierra-Vieja": 46627
+},
+"page": "Oliva pp. 100-101; Lobon p. 82; Sierra-Vieja p. 84"
+},
+{
+"no": "21",
+"vertices": [
+"Santa Inés",
+"Tiros",
+"Repica"
+],
+"angles_printed": [
+"Tiros 0 0 0.000, Repica 320 48 48.049",
+"Santa Inés 0 0 0.000, Repica 112 52 54.259",
+"Santa Inés 87 47 1.967, Tiros 59 51 6.948"
+],
+"sum_minus_180_printed": 1.229,
+"corrections_printed": null,
+"sides_m": {
+"Santa Inés-Tiros": 29942,
+"Tiros-Repica": 40380,
+"Santa Inés-Repica": 58892
+},
+"page": "Santa Inés pp. 106-107; Tiros pp. 90-91; Repica p. 94"
+},
+{
+"no": "22",
+"vertices": [
+"Santa Inés",
+"Tiros",
+"Horcon"
+],
+"angles_printed": [
+"Tiros 0 0 0.000, Horcon 27 14 50.404",
+"Santa Inés 0 0 0.000, Horcon 229 17 43.666",
+"Santa Inés 337 57 3.532, Tiros 0 0 0.000"
+],
+"sum_minus_180_printed": 3.206,
+"corrections_printed": null,
+"sides_m": {
+"Santa Inés-Tiros": 29942,
+"Tiros-Horcon": 36520,
+"Santa Inés-Horcon": 60460
+},
+"page": "Santa Inés pp. 106-107; Tiros pp. 90-91; Horcon p. 104"
+},
+{
+"no": "23",
+"vertices": [
+"Bienvenida S",
+"Tentudia",
+"Sierra-Vieja"
+],
+"angles_printed": [
+"Tentudia 267 4 58.794, Sierra-Vieja 0 0 0.000",
+"Bienvenida S 53 49 30.797, Sierra-Vieja 0 0 0.000",
+"Bienvenida S 0 0 0.000, Tentudia 33 15 32.176"
+],
+"sum_minus_180_printed": 4.179,
+"corrections_printed": null,
+"sides_m": {
+"Bienvenida S-Tentudia": 28911,
+"Tentudia-Sierra-Vieja": 52673,
+"Bienvenida S-Sierra-Vieja": 42576
+},
+"page": "Bienvenida S p. 109; Tentudia p. 114; Sierra-Vieja p. 84"
+},
+{
+"no": "24",
+"vertices": [
+"Contenda",
+"Rego",
+"Reducto"
+],
+"angles_printed": [
+"Rego 68 14 19.589, Reducto 0 0 0.000",
+"Contenda 246 7 37.379, Reducto 289 4 42.004",
+"Contenda 129 56 59.203, Rego 61 8 24.750"
+],
+"sum_minus_180_printed": -1.333,
+"corrections_printed": null,
+"sides_m": {
+"Contenda-Rego": 24984,
+"Rego-Reducto": 24859,
+"Contenda-Reducto": 18252
+},
+"page": "Contenda p. 70; Rego p. 73; Reducto p. 76"
+},
+{
+"no": "25",
+"vertices": [
+"Contenda",
+"Rego",
+"Alor"
+],
+"angles_printed": [
+"Rego 68 14 19.589, Alor 32 10 35.049",
+"Contenda 246 7 37.379, Alor 0 0 0.000",
+"Contenda 248 28 32.937, Rego 218 24 40.720"
+],
+"sum_minus_180_printed": -0.622,
+"corrections_printed": null,
+"sides_m": {
+"Contenda-Rego": 24984,
+"Rego-Alor": 29317,
+"Contenda-Alor": 45572
+},
+"page": "Contenda p. 70; Rego p. 73; Alor p. 79"
+},
+{
+"no": "26",
+"vertices": [
+"Contenda",
+"Reducto",
+"Alor"
+],
+"angles_printed": [
+"Reducto 0 0 0.000, Alor 32 10 35.049",
+"Contenda 129 56 59.203, Alor 0 0 0.000",
+"Contenda 248 28 32.937, Reducto 266 20 59.123"
+],
+"sum_minus_180_printed": 0.438,
+"corrections_printed": null,
+"sides_m": {
+"Contenda-Reducto": 18252,
+"Reducto-Alor": 31638,
+"Contenda-Alor": 45572
+},
+"page": "Contenda p. 70; Reducto p. 76; Alor p. 79"
+},
+{
+"no": "27",
+"vertices": [
+"Contenda",
+"Reducto",
+"Lobon"
+],
+"angles_printed": [
+"Reducto 0 0 0.000, Lobon 331 47 57.181",
+"Contenda 129 56 59.203, Lobon 265 54 12.089",
+"Contenda 123 51 1.385, Reducto 108 0 17.150"
+],
+"sum_minus_180_printed": -0.06,
+"corrections_printed": null,
+"sides_m": {
+"Contenda-Reducto": 18252,
+"Reducto-Lobon": 31570,
+"Contenda-Lobon": 46446
+},
+"page": "Contenda p. 70; Reducto p. 76; Lobon p. 82"
+},
+{
+"no": "28",
+"vertices": [
+"Rego",
+"Reducto",
+"Lobon"
+],
+"angles_printed": [
+"Reducto 289 4 42.004, Lobon 302 57 15.370",
+"Rego 61 8 24.750, Lobon 265 54 12.089",
+"Rego 97 7 0.957, Reducto 108 0 17.150"
+],
+"sum_minus_180_printed": 2.22,
+"corrections_printed": null,
+"sides_m": {
+"Rego-Reducto": 24859,
+"Reducto-Lobon": 31570,
+"Rego-Lobon": 55134
+},
+"page": "Rego p. 73; Reducto p. 76; Lobon p. 82"
+},
+{
+"no": "29",
+"vertices": [
+"Reducto",
+"Alor",
+"Lobon"
+],
+"angles_printed": [
+"Alor 0 0 0.000, Lobon 265 54 12.089",
+"Reducto 266 20 59.123, Lobon 309 14 1.672",
+"Reducto 108 0 17.150, Alor 64 59 3.478"
+],
+"sum_minus_180_printed": 4.132,
+"corrections_printed": null,
+"sides_m": {
+"Reducto-Alor": 31638,
+"Alor-Lobon": 46263,
+"Reducto-Lobon": 31570
+},
+"page": "Reducto p. 76; Alor p. 79; Lobon p. 82"
+},
+{
+"no": "30",
+"vertices": [
+"Reducto",
+"Alor",
+"Sierra-Vieja"
+],
+"angles_printed": [
+"Alor 0 0 0.000, Sierra-Vieja 306 41 12.192",
+"Reducto 266 20 59.123, Sierra-Vieja 0 0 0.000",
+"Reducto 195 27 36.741, Alor 162 25 21.350"
+],
+"sum_minus_180_printed": 4.076,
+"corrections_printed": null,
+"sides_m": {
+"Reducto-Alor": 31638,
+"Alor-Sierra-Vieja": 46567,
+"Reducto-Sierra-Vieja": 57935
+},
+"page": "Reducto p. 76; Alor p. 79; Sierra-Vieja p. 84"
+},
+{
+"no": "31",
+"vertices": [
+"Reducto",
+"Lobon",
+"Sierra-Vieja"
+],
+"angles_printed": [
+"Lobon 265 54 12.089, Sierra-Vieja 306 41 12.192",
+"Reducto 108 0 17.150, Sierra-Vieja 0 0 0.000",
+"Reducto 195 27 36.741, Lobon 226 40 24.434"
+],
+"sum_minus_180_printed": 4.946,
+"corrections_printed": null,
+"sides_m": {
+"Reducto-Lobon": 31570,
+"Lobon-Sierra-Vieja": 39777,
+"Reducto-Sierra-Vieja": 57935
+},
+"page": "Reducto p. 76; Lobon p. 82; Sierra-Vieja p. 84"
+},
+{
+"no": "32",
+"vertices": [
+"Tiros",
+"Repica",
+"Motilla"
+],
+"angles_printed": [
+"Repica 112 52 54.259, Motilla 170 10 0.118",
+"Tiros 59 51 6.948, Motilla 0 0 0.000",
+"Tiros 0 0 0.000, Repica 62 51 50.896"
+],
+"sum_minus_180_printed": 3.703,
+"corrections_printed": null,
+"sides_m": {
+"Tiros-Repica": 40380,
+"Repica-Motilla": 38185,
+"Tiros-Motilla": 39242
+},
+"page": "Tiros pp. 90-91; Repica p. 94; Motilla pp. 100-101"
+},
+{
+"no": "33",
+"vertices": [
+"Tiros",
+"Motilla",
+"Horcon"
+],
+"angles_printed": [
+"Motilla 170 10 0.118, Horcon 229 17 43.666",
+"Tiros 0 0 0.000, Horcon 303 11 46.212",
+"Tiros 0 0 0.000, Motilla 64 4 7.831"
+],
+"sum_minus_180_printed": 5.167,
+"corrections_printed": null,
+"sides_m": {
+"Tiros-Motilla": 39242,
+"Motilla-Horcon": 37459,
+"Tiros-Horcon": 36520
+},
+"page": "Tiros pp. 90-91; Motilla pp. 100-101; Horcon p. 104"
+},
+{
+"no": "34",
+"vertices": [
+"Tiros",
+"Horcon",
+"Duranes"
+],
+"angles_printed": [
+"Horcon 229 17 43.666, Duranes 200 42 31.910",
+"Tiros 0 0 0.000, Duranes 122 14 26.182",
+"Tiros 29 10 25.833, Horcon 0 0 0.000"
+],
+"sum_minus_180_printed": 3.771,
+"corrections_printed": null,
+"sides_m": {
+"Tiros-Horcon": 36520,
+"Horcon-Duranes": 35837,
+"Tiros-Duranes": 63349
+},
+"page": "Tiros pp. 90-91; Horcon p. 104; Duranes p. 107"
+},
+{
+"no": "35",
+"vertices": [
+"Tiros",
+"Horcon",
+"Judío"
+],
+"angles_printed": [
+"Horcon 229 17 43.666, Judío 226 53 42.376",
+"Tiros 0 0 0.000, Judío 175 8 48.618",
+"Tiros 2 27 11.783, Horcon 0 0 0.000"
+],
+"sum_minus_180_printed": 1.691,
+"corrections_printed": null,
+"sides_m": {
+"Tiros-Horcon": 36520,
+"Horcon-Judío": 35719,
+"Tiros-Judío": 72175
+},
+"page": "Tiros pp. 90-91; Horcon p. 104; Judío p. 110"
+},
+{
+"no": "36",
+"vertices": [
+"Motilla",
+"Horcon",
+"Duranes"
+],
+"angles_printed": [
+"Horcon 303 11 46.212, Duranes 244 32 40.875",
+"Motilla 64 4 7.831, Duranes 122 14 26.182",
+"Motilla 63 10 39.767, Horcon 0 0 0.000"
+],
+"sum_minus_180_printed": 3.455,
+"corrections_printed": null,
+"sides_m": {
+"Motilla-Horcon": 37459,
+"Horcon-Duranes": 35837,
+"Motilla-Duranes": 35647
+},
+"page": "Motilla pp. 100-101; Horcon p. 104; Duranes p. 107"
+},
+{
+"no": "37",
+"vertices": [
+"Motilla",
+"Duranes",
+"Judío"
+],
+"angles_printed": [
+"Duranes 244 32 40.875, Judío 269 39 49.221",
+"Motilla 63 10 39.767, Judío 296 38 32.967",
+"Motilla 35 23 22.891, Duranes 63 44 11.695"
+],
+"sum_minus_180_printed": 3.95,
+"corrections_printed": null,
+"sides_m": {
+"Motilla-Duranes": 35647,
+"Duranes-Judío": 31896,
+"Motilla-Judío": 60349
+},
+"page": "Motilla pp. 100-101; Duranes p. 107; Judío p. 110"
+},
+{
+"no": "38",
+"vertices": [
+"Horcon",
+"Duranes",
+"Judío"
+],
+"angles_printed": [
+"Duranes 122 14 26.182, Judío 175 8 48.618",
+"Horcon 0 0 0.000, Judío 296 38 32.967",
+"Horcon 0 0 0.000, Duranes 63 44 11.695"
+],
+"sum_minus_180_printed": 1.164,
+"corrections_printed": null,
+"sides_m": {
+"Horcon-Duranes": 35837,
+"Duranes-Judío": 31896,
+"Horcon-Judío": 35719
+},
+"page": "Horcon p. 104; Duranes p. 107; Judío p. 110"
+},
+{
+"no": "39",
+"vertices": [
+"Duranes",
+"Judío",
+"Sierra-Gorda B"
+],
+"angles_printed": [
+"Judío 296 38 32.967, Sierra-Gorda B 228 44 5.135",
+"Duranes 63 44 11.695, Sierra-Gorda B 123 1 53.342",
+"Duranes 221 29 29.421, Judío 168 41 34.251"
+],
+"sum_minus_180_printed": 4.649,
+"corrections_printed": null,
+"sides_m": {
+"Duranes-Judío": 31896,
+"Judío-Sierra-Gorda B": 37082,
+"Duranes-Sierra-Gorda B": 34410
+},
+"page": "Duranes p. 107; Judío p. 110; Sierra-Gorda B p. 112"
+},
+{
+"no": "40",
+"vertices": [
+"Juego de Bolos",
+"Cabeza de Buey",
+"Castellanos"
+],
+"angles_printed": [
+"Cabeza de Buey 0 0 0.000, Castellanos 307 40 8.257",
+"Juego de Bolos 69 48 46.186, Castellanos 145 18 58.268",
+"Juego de Bolos 52 9 57.482, Cabeza de Buey 0 0 0.000"
+],
+"sum_minus_180_printed": 1.307,
+"corrections_printed": null,
+"sides_m": {
+"Juego de Bolos-Cabeza de Buey": 28611,
+"Cabeza de Buey-Castellanos": 28711,
+"Juego de Bolos-Castellanos": 35092
+},
+"page": "Juego de Bolos p. 115; Cabeza de Buey p. 119; Castellanos p. 121"
+},
+{
+"no": "41",
+"vertices": [
+"Juego de Bolos",
+"Castellanos",
+"Barreros"
+],
+"angles_printed": [
+"Castellanos 307 40 8.257, Barreros 241 8 20.489",
+"Juego de Bolos 52 9 57.482, Barreros 126 14 28.727",
+"Juego de Bolos 134 36 15.414, Castellanos 95 12 29.013"
+],
+"sum_minus_180_printed": 5.414,
+"corrections_printed": null,
+"sides_m": {
+"Juego de Bolos-Castellanos": 35092,
+"Castellanos-Barreros": 50708,
+"Juego de Bolos-Barreros": 53158
+},
+"page": "Juego de Bolos p. 115; Castellanos p. 121; Barreros p. 124"
+},
+{
+"no": "42",
+"vertices": [
+"Juego de Bolos",
+"Castellanos",
+"Almenaras"
+],
+"angles_printed": [
+"Castellanos 307 40 8.257, Almenaras 284 6 56.613",
+"Juego de Bolos 52 9 57.482, Almenaras 186 50 41.606",
+"Juego de Bolos 21 46 5.946, Castellanos 0 0 0.000"
+],
+"sum_minus_180_printed": 1.714,
+"corrections_printed": null,
+"sides_m": {
+"Juego de Bolos-Castellanos": 35092,
+"Castellanos-Almenaras": 37791,
+"Juego de Bolos-Almenaras": 67276
+},
+"page": "Juego de Bolos p. 115; Castellanos p. 121; Almenaras p. 127"
+},
+{
+"no": "43",
+"vertices": [
+"Castellanos",
+"Barreros",
+"Almenaras"
+],
+"angles_printed": [
+"Barreros 126 14 28.727, Almenaras 186 50 41.606",
+"Castellanos 95 12 29.013, Almenaras 49 30 59.138",
+"Castellanos 0 0 0.000, Barreros 73 42 19.575"
+],
+"sum_minus_180_printed": 2.329,
+"corrections_printed": null,
+"sides_m": {
+"Castellanos-Barreros": 50708,
+"Barreros-Almenaras": 46058,
+"Castellanos-Almenaras": 37791
+},
+"page": "Castellanos p. 121; Barreros p. 124; Almenaras p. 127"
+},
+{
+"no": "44",
+"vertices": [
+"Barreros",
+"Almenaras",
+"Roble"
+],
+"angles_printed": [
+"Almenaras 49 30 59.138, Roble 0 0 0.000",
+"Barreros 73 42 19.575, Roble 136 23 45.052",
+"Barreros 67 47 40.039, Almenaras 0 0 0.000"
+],
+"sum_minus_180_printed": 4.654,
+"corrections_printed": null,
+"sides_m": {
+"Barreros-Almenaras": 46058,
+"Almenaras-Roble": 37834,
+"Barreros-Roble": 44184
+},
+"page": "Barreros p. 124; Almenaras p. 127; Roble p. 130"
+},
+{
+"no": "45",
+"vertices": [
+"Almenaras",
+"Roble",
+"Porron"
+],
+"angles_printed": [
+"Roble 136 23 45.052, Porron 177 56 2.481",
+"Almenaras 0 0 0.000, Porron 269 45 58.252",
+"Almenaras 0 0 0.000, Roble 48 13 43.374"
+],
+"sum_minus_180_printed": 2.551,
+"corrections_printed": null,
+"sides_m": {
+"Almenaras-Roble": 37834,
+"Roble-Porron": 33622,
+"Almenaras-Porron": 50699
+},
+"page": "Almenaras p. 127; Roble p. 130; Porron p. 133"
+},
+{
+"no": "46",
+"vertices": [
+"Roble",
+"Porron",
+"Madroño"
+],
+"angles_printed": [
+"Porron 269 45 58.252, Madroño 223 16 28.877",
+"Roble 48 13 43.374, Madroño 137 38 14.441",
+"Roble 155 25 57.611, Porron 111 19 56.895"
+],
+"sum_minus_180_printed": 1.158,
+"corrections_printed": null,
+"sides_m": {
+"Roble-Porron": 33622,
+"Porron-Madroño": 35041,
+"Roble-Madroño": 48309
+},
+"page": "Roble p. 130; Porron p. 133; Madroño p. 136"
+},
+{
+"no": "47",
+"vertices": [
+"Roble",
+"Porron",
+"Cabeza del Asno"
+],
+"angles_printed": [
+"Porron 269 45 58.252, Cabeza del Asno 255 15 5.724",
+"Roble 48 13 43.374, Cabeza del Asno 199 2 18.585",
+"Roble 130 7 29.394, Porron 115 26 55.041"
+],
+"sum_minus_180_printed": 2.092,
+"corrections_printed": null,
+"sides_m": {
+"Roble-Porron": 33622,
+"Porron-Cabeza del Asno": 33271,
+"Roble-Cabeza del Asno": 64731
+},
+"page": "Roble p. 130; Porron p. 133; Cabeza del Asno p. 139"
+},
+{
+"no": "48",
+"vertices": [
+"Porron",
+"Madroño",
+"Cabeza del Asno"
+],
+"angles_printed": [
+"Madroño 137 38 14.441, Cabeza del Asno 199 2 18.585",
+"Porron 111 19 56.895, Cabeza del Asno 54 32 48.436",
+"Porron 115 26 55.041, Madroño 177 15 47.666"
+],
+"sum_minus_180_printed": 5.228,
+"corrections_printed": null,
+"sides_m": {
+"Porron-Madroño": 35041,
+"Madroño-Cabeza del Asno": 34903,
+"Porron-Cabeza del Asno": 33271
+},
+"page": "Porron p. 133; Madroño p. 136; Cabeza del Asno p. 139"
+},
+{
+"no": "49",
+"vertices": [
+"Porron",
+"Cabeza del Asno",
+"Carche"
+],
+"angles_printed": [
+"Cabeza del Asno 199 2 18.585, Carche 174 41 36.676",
+"Porron 115 26 55.041, Carche 247 53 21.314",
+"Porron 23 12 52.449, Cabeza del Asno 0 0 0.000"
+],
+"sum_minus_180_printed": 0.631,
+"corrections_printed": null,
+"sides_m": {
+"Porron-Cabeza del Asno": 33271,
+"Cabeza del Asno-Carche": 34777,
+"Porron-Carche": 62283
+},
+"page": "Porron p. 133; Cabeza del Asno p. 139; Carche p. 141"
+},
+{
+"no": "50",
+"vertices": [
+"Madroño",
+"Cabeza del Asno",
+"Carche"
+],
+"angles_printed": [
+"Cabeza del Asno 54 32 48.436, Carche 0 0 0.000",
+"Madroño 177 15 47.666, Carche 247 53 21.314",
+"Madroño 54 49 39.459, Cabeza del Asno 0 0 0.000"
+],
+"sum_minus_180_printed": 1.543,
+"corrections_printed": null,
+"sides_m": {
+"Madroño-Cabeza del Asno": 34903,
+"Cabeza del Asno-Carche": 34777,
+"Madroño-Carche": 40303
+},
+"page": "Madroño p. 136; Cabeza del Asno p. 139; Carche p. 141"
+},
+{
+"no": "51",
+"vertices": [
+"Madroño",
+"Carche",
+"La Oliva"
+],
+"angles_printed": [
+"Carche 0 0 0.000, La Oliva 310 11 34.311",
+"Madroño 54 49 39.459, La Oliva 127 10 15.122",
+"Madroño 57 51 1.295, Carche 0 0 0.000"
+],
+"sum_minus_180_printed": 2.647,
+"corrections_printed": null,
+"sides_m": {
+"Madroño-Carche": 40303,
+"Carche-La Oliva": 36354,
+"Madroño-La Oliva": 45342
+},
+"page": "Madroño p. 136; Carche p. 141; La Oliva p. 146"
+},
+{
+"no": "52",
+"vertices": [
+"Carche",
+"La Oliva",
+"Maigmó"
+],
+"angles_printed": [
+"La Oliva 127 10 15.122, Maigmó 188 19 5.219",
+"Carche 0 0 0.000, Maigmó 288 9 31.704",
+"Carche 197 29 32.998, La Oliva 244 30 17.111"
+],
+"sum_minus_180_printed": 2.506,
+"corrections_printed": null,
+"sides_m": {
+"Carche-La Oliva": 36354,
+"La Oliva-Maigmó": 43513,
+"Carche-Maigmó": 47221
+},
+"page": "Carche p. 141; La Oliva p. 146; Maigmó p. 149"
+},
+{
+"no": "53",
+"vertices": [
+"La Oliva",
+"Maigmó",
+"Aitana"
+],
+"angles_printed": [
+"Maigmó 288 9 31.704, Aitana 259 25 25.639",
+"La Oliva 244 30 17.111, Aitana 0 0 0.000",
+"La Oliva 35 46 13.953, Maigmó 0 0 0.000"
+],
+"sum_minus_180_printed": 2.907,
+"corrections_printed": null,
+"sides_m": {
+"La Oliva-Maigmó": 43513,
+"Maigmó-Aitana": 35769,
+"La Oliva-Aitana": 67193
+},
+"page": "La Oliva p. 146; Maigmó p. 149; Aitana p. 156"
+},
+{
+"no": "54",
+"vertices": [
+"La Oliva",
+"Egea",
+"Aitana"
+],
+"angles_printed": [
+"Egea 225 46 46.618, Aitana 259 25 25.639",
+"La Oliva 178 13 54.205, Aitana 63 26 57.750",
+"La Oliva 35 46 13.953, Egea 67 20 44.642"
+],
+"sum_minus_180_printed": 6.165,
+"corrections_printed": null,
+"sides_m": {
+"La Oliva-Egea": 38770,
+"Egea-Aitana": 41005,
+"La Oliva-Aitana": 67193
+},
+"page": "La Oliva p. 146; Egea p. 153; Aitana p. 156"
+},
+{
+"no": "55",
+"vertices": [
+"Maigmó",
+"Egea",
+"Aitana"
+],
+"angles_printed": [
+"Egea 297 51 13.437, Aitana 0 0 0.000",
+"Maigmó 113 57 30.269, Aitana 63 26 57.750",
+"Maigmó 0 0 0.000, Egea 67 20 44.642"
+],
+"sum_minus_180_printed": 3.724,
+"corrections_printed": null,
+"sides_m": {
+"Maigmó-Egea": 42797,
+"Egea-Aitana": 41005,
+"Maigmó-Aitana": 35769
+},
+"page": "Maigmó p. 149; Egea p. 153; Aitana p. 156"
+},
+{
+"no": "56",
+"vertices": [
+"Egea",
+"Aitana",
+"Monduber"
+],
+"angles_printed": [
+"Aitana 63 26 57.750, Monduber 0 0 0.000",
+"Egea 67 20 44.642, Monduber 117 5 14.168",
+"Egea 123 14 20.610, Aitana 56 25 47.258"
+],
+"sum_minus_180_printed": 0.628,
+"corrections_printed": null,
+"sides_m": {
+"Egea-Aitana": 41005,
+"Aitana-Monduber": 39929,
+"Egea-Monduber": 34046
+},
+"page": "Egea p. 153; Aitana p. 156; Monduber p. 160"
+},
+{
+"no": "57",
+"vertices": [
+"Aitana",
+"Monduber",
+"Mongó"
+],
+"angles_printed": [
+"Monduber 117 5 14.168, Mongó 180 38 17.320",
+"Aitana 56 25 47.258, Mongó 0 0 0.000",
+"Aitana 0 0 0.000, Monduber 60 1 17.186"
+],
+"sum_minus_180_printed": 7.596,
+"corrections_printed": null,
+"sides_m": {
+"Aitana-Monduber": 39929,
+"Monduber-Mongó": 41239,
+"Aitana-Mongó": 38401
+},
+"page": "Aitana p. 156; Monduber p. 160; Mongó p. 162"
+}
+]
+},
+"bases": []
+}

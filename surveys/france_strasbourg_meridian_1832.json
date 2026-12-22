@@ -1,0 +1,1507 @@
+{
+"id": "france_strasbourg_meridian_1832",
+"title": "France and Switzerland, meridian of Strasbourg (Henry)",
+"years": "1804 and following years",
+"region": "France and Switzerland, Strasbourg to Geneva, 46.2 to 48.6 N",
+"summary": "Colonel Henry measured this chain along the French and Swiss border, from Strasbourg to Geneva. For each triangle the book prints the spherical angles, the error of closure, the mean angles and the sides. The error put back into the angles gives the observed sum.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Kaysersthul",
+"Strasbourg (Flèche de la cathédrale)",
+"Bressoir ou Brézouars"
+],
+"ang": [
+"83 23 59.158",
+"40 44 03.620",
+"55 52 03.767"
+],
+"raw": 6.545,
+"obs": 6.545,
+"se": 5.411,
+"area": 1054668099.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.1786,
+0.995,
+0.2459
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.134,
+"note": "",
+"printed": [
+"92. 6662. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"45. 2602. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 0751. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "2",
+"v": [
+"Oberhergheim",
+"Kaysersthul",
+"Bressoir ou Brézouars"
+],
+"ang": [
+"87 29 36.708",
+"50 15 46.462",
+"42 14 43.343"
+],
+"raw": 6.512,
+"obs": 6.512,
+"se": 2.203,
+"area": 433120533.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.2449,
+0.995,
+0.3122
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.309,
+"note": "",
+"printed": [
+"97. 2145. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 8472. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 9388. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "3",
+"v": [
+"Balon",
+"Oberhergheim",
+"Bressoir ou Brézouars"
+],
+"ang": [
+"66 25 50.880",
+"70 09 01.346",
+"43 25 01.877"
+],
+"raw": -5.897,
+"obs": -5.897,
+"se": 1.782,
+"area": 349740033.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.3103,
+0.995,
+0.3775
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 7.679,
+"note": "",
+"printed": [
+"73. 8127. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 9456. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 2421. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "4",
+"v": [
+"Saussheim",
+"Oberhergheim",
+"Balon"
+],
+"ang": [
+"63 27 08.111",
+"70 22 32.200",
+"46 10 17.324"
+],
+"raw": -2.365,
+"obs": -2.365,
+"se": 1.102,
+"area": 211797537.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same triangle is counted in the survey of the parallel of Paris",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.3757,
+0.995,
+0.4429
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.467,
+"note": "",
+"printed": [
+"70. 5028. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 1954. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 3020. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "5",
+"v": [
+"Bölchenberg",
+"Oberhergheim",
+"Saussheim"
+],
+"ang": [
+"31 40 56.338",
+"67 37 47.964",
+"80 41 18.031"
+],
+"raw": 2.333,
+"obs": 2.333,
+"se": 1.62,
+"area": 315076645.3,
+"ab": "printed positions",
+"use": 0,
+"why": "the same triangle is counted in the survey of the parallel of Paris",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.4411,
+0.995,
+0.5083
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.713,
+"note": "",
+"printed": [
+"35. 2025. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 1443. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 6536. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "6",
+"v": [
+"Bölchenberg",
+"Oberhergheim",
+"Balon"
+],
+"ang": [
+"16 30 05.400 ..",
+"138 00 23.220",
+"25 29 32.806 .."
+],
+"raw": null,
+"obs": null,
+"se": 1.426,
+"area": 282674748.8,
+"ab": "printed positions",
+"use": 0,
+"why": "one angle is computed, not measured",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.5064,
+0.995,
+0.5737
+]
+],
+"src": "P",
+"how": "One angle is marked as computed on the page.",
+"pc": null,
+"note": "",
+"printed": [
+"18. 3350. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"153. 3405. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"28. 3249. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "7",
+"v": [
+"Rötifluh",
+"Bölchenberg",
+"Balon"
+],
+"ang": [
+"44 07 52.558",
+"79 05 43.836",
+"56 46 28.045"
+],
+"raw": 4.439,
+"obs": 4.439,
+"se": 9.299,
+"area": 1824918504.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.5718,
+0.995,
+0.639
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.86,
+"note": "",
+"printed": [
+"49. 0352. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"87. 8844. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"63. 0832. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "8",
+"v": [
+"Chasseral",
+"Rötifluh",
+"Balon"
+],
+"ang": [
+"66 29 53.545",
+"87 01 59.718",
+"26 28 11.273"
+],
+"raw": 4.536,
+"obs": 4.536,
+"se": 7.582,
+"area": 1493281240.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.6372,
+0.995,
+0.7044
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.046,
+"note": "",
+"printed": [
+"73. 8872. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 7039. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"29. 4112. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "9",
+"v": [
+"Chasseral",
+"Bölchenberg",
+"Balon"
+],
+"ang": [
+"35 00 12.467",
+"61 45 16.769",
+"83 14 41.845"
+],
+"raw": 11.081,
+"obs": 11.081,
+"se": 11.988,
+"area": 2359239058.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.7026,
+0.995,
+0.7698
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.907,
+"note": "",
+"printed": [
+"38. 8928. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 6163. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 4944. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "10",
+"v": [
+"Bantiger",
+"Rötifluh",
+"Chasseral"
+],
+"ang": [
+"63 59 44.347",
+"68 47 02.314",
+"47 13 14.506"
+],
+"raw": 1.166,
+"obs": 1.166,
+"se": 2.819,
+"area": 553289022.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 405",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p405.webp",
+"box": [
+[
+0.005,
+0.768,
+0.995,
+0.8352
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.652,
+"note": "",
+"printed": [
+"71. 1064. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"76. 4268. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 4676. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "11",
+"v": [
+"Widderkalm",
+"Bantiger",
+"Chasseral"
+],
+"ang": [
+"42 47 55.306",
+"95 31 29.021",
+"41 40 38.784"
+],
+"raw": 3.11,
+"obs": 3.11,
+"se": 3.92,
+"area": 761711984.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.1737,
+0.995,
+0.2407
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.81,
+"note": "",
+"printed": [
+"47. 5541. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"106. 1386. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 3083. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "12",
+"v": [
+"Chasseron",
+"Widderkalm",
+"Chasseral"
+],
+"ang": [
+"57 52 45.847",
+"47 33 04.158",
+"74 34 18.613"
+],
+"raw": 8.618,
+"obs": 8.618,
+"se": 7.193,
+"area": 1409431076.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.2379,
+0.995,
+0.3049
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.426,
+"note": "",
+"printed": [
+"64. 3103. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 8344. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 8574. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "13",
+"v": [
+"Molesson",
+"Widderkalm",
+"Chasseron"
+],
+"ang": [
+"113 01 00.602",
+"43 58 51.510",
+"23 00 02.995"
+],
+"raw": -4.892,
+"obs": -4.892,
+"se": 3.254,
+"area": 640951722.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.3026,
+0.995,
+0.3696
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 8.554,
+"note": "The page prints a computed excess of 3.66″. The area of the triangle gives 3.25″, and the table uses that value.",
+"printed": [
+"125. 5751. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 8686. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"25. 5573. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "14",
+"v": [
+"La Dole",
+"Molesson",
+"Chasseron"
+],
+"ang": [
+"43 29 16.940",
+"53 28 13.757",
+"83 02 36.301"
+],
+"raw": 6.998,
+"obs": 6.998,
+"se": 7.355,
+"area": 1434401956.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.3674,
+0.995,
+0.4344
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.356,
+"note": "",
+"printed": [
+"48. 3200. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"59. 4116. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 2705. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "15",
+"v": [
+"Saint-Sorlin",
+"La Dole",
+"Chasseron"
+],
+"ang": [
+"120 10 03.860",
+"29 58 44.368",
+"29 51 12.647"
+],
+"raw": 0.875,
+"obs": 0.875,
+"se": 2.527,
+"area": 485421525.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.433,
+0.995,
+0.5
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.652,
+"note": "",
+"printed": [
+"133. 5198. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 3101. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 1707. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "16",
+"v": [
+"Mont-Tendre",
+"Chasseron",
+"Saint-Sorlin"
+],
+"ang": [
+"73 21 18.274",
+"33 50 03.556",
+"72 48 39.564"
+],
+"raw": 1.393,
+"obs": 1.393,
+"se": 1.588,
+"area": 312895944.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.4986,
+0.995,
+0.5656
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.194,
+"note": "",
+"printed": [
+"81. 5056. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 5937. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 9011. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "17",
+"v": [
+"Lausanne",
+"Chasseron",
+"Mont-Tendre"
+],
+"ang": [
+"60 37 56.089",
+"42 56 48.469",
+"76 25 25.259"
+],
+"raw": 9.817,
+"obs": 9.817,
+"se": 2.203,
+"area": 425816066.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.5638,
+0.995,
+0.6308
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -7.614,
+"note": "",
+"printed": [
+"67. 3683. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 7178. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 9144. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "18",
+"v": [
+"Les Voisrons",
+"Lausanne",
+"Mont-Tendre"
+],
+"ang": [
+"38 42 28.447",
+"74 12 48.002",
+"67 04 53.465"
+],
+"raw": 9.914,
+"obs": 9.914,
+"se": 2.464,
+"area": 485379309.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.629,
+0.995,
+0.696
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -7.679,
+"note": "The page prints a computed excess of 2.24″. The area of the triangle gives 2.46″, and the table uses that value.",
+"printed": [
+"43. 0079. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 4584. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"74. 5342. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "19",
+"v": [
+"La Dole",
+"Les Voisrons",
+"Mont-Tendre"
+],
+"ang": [
+"96 24 45.788",
+"37 44 05.824",
+"45 51 04.500"
+],
+"raw": -3.888,
+"obs": -3.888,
+"se": 1.814,
+"area": 358363376.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.6937,
+0.995,
+0.7607
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.702,
+"note": "",
+"printed": [
+"107. 1258. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 9283. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 9464. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "20",
+"v": [
+"Genève",
+"Les Voisrons",
+"La Dole"
+],
+"ang": [
+"85 43 20.496",
+"59 51 57.596",
+"34 24 51.984"
+],
+"raw": 10.076,
+"obs": 10.076,
+"se": 1.069,
+"area": 207225025.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.758,
+0.995,
+0.825
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -9.007,
+"note": "",
+"printed": [
+"95. 2461. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 5168. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 2373. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "21",
+"v": [
+"Gex",
+"Genève",
+"Les Voisrons"
+],
+"ang": [
+"39 00 24.570",
+"101 56 11.332",
+"39 03 24.941"
+],
+"raw": 0.842,
+"obs": 0.842,
+"se": 0.68,
+"area": 133013863.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 406",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_strasbourg_meridian_1832/p406.webp",
+"box": [
+[
+0.005,
+0.8232,
+0.995,
+0.8902
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.162,
+"note": "",
+"printed": [
+"43. 3409. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"113. 2627. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 3965. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Strasbourg (Flèche de la cathédrale)",
+"lat": 48.582456,
+"lon": 7.752152
+},
+{
+"name": "Kaysersthul",
+"lat": 48.117457,
+"lon": 7.690861
+},
+{
+"name": "Bressoir ou Brézouars",
+"lat": 48.190158,
+"lon": 7.151667
+},
+{
+"name": "Oberhergheim",
+"lat": 47.962364,
+"lon": 7.402918
+},
+{
+"name": "Balon",
+"lat": 47.90155,
+"lon": 7.100043
+},
+{
+"name": "Saussheim",
+"lat": 47.791314,
+"lon": 7.389168
+},
+{
+"name": "Bölchenberg",
+"lat": 47.82314,
+"lon": 7.834442
+},
+{
+"name": "Rötifluh",
+"lat": 47.258578,
+"lon": 7.529621
+},
+{
+"name": "Chasseral",
+"lat": 47.133607,
+"lon": 7.060972
+},
+{
+"name": "Bantiger",
+"lat": 46.978484,
+"lon": 7.529495
+},
+{
+"name": "Widderkalm",
+"lat": 46.652193,
+"lon": 7.352409
+},
+{
+"name": "Chasseron",
+"lat": 46.85241,
+"lon": 6.539824
+},
+{
+"name": "Molesson",
+"lat": 46.549416,
+"lon": 7.018761
+},
+{
+"name": "La Dole",
+"lat": 46.425928,
+"lon": 6.101181
+},
+{
+"name": "Saint-Sorlin",
+"lat": 46.725617,
+"lon": 6.14064
+},
+{
+"name": "Mont-Tendre",
+"lat": 46.595357,
+"lon": 6.311564
+},
+{
+"name": "Lausanne",
+"lat": 46.523122,
+"lon": 6.63649
+},
+{
+"name": "Les Voisrons",
+"lat": 46.234485,
+"lon": 6.358633
+},
+{
+"name": "Genève",
+"lat": 46.201601,
+"lon": 6.150306
+},
+{
+"name": "Gex",
+"lat": 46.336293,
+"lon": 6.060313
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "",
+"vertices": [
+"Kaysersthul",
+"Strasbourg (Flèche de la cathédrale)",
+"Bressoir ou Brézouars"
+],
+"angles_printed": [
+"92.66629 gr",
+"45.26026 gr",
+"62.07512 gr"
+],
+"corrections_printed": [
+"-0.378″",
+"-0.378″",
+"-0.378″"
+],
+"spherical_excess_printed": "16.7 centesimal seconds",
+"sides_m": {
+"Strasbourg (Flèche de la cathédrale)-Bressoir ou Brézouars": 62284.33,
+"Kaysersthul-Bressoir ou Brézouars": 40914.52,
+"Kaysersthul-Strasbourg (Flèche de la cathédrale)": 51899.17
+},
+"page": "p. 405"
+},
+{
+"no": "2",
+"section": "",
+"vertices": [
+"Oberhergheim",
+"Kaysersthul",
+"Bressoir ou Brézouars"
+],
+"angles_printed": [
+"97.21459 gr",
+"55.84723 gr",
+"46.93886 gr"
+],
+"corrections_printed": [
+"-1.436″",
+"-1.436″",
+"-1.436″"
+],
+"spherical_excess_printed": "6.8 centesimal seconds",
+"sides_m": {
+"Kaysersthul-Bressoir ou Brézouars": 40914.52,
+"Oberhergheim-Bressoir ou Brézouars": 31492.56,
+"Oberhergheim-Kaysersthul": 27533.16
+},
+"page": "p. 405"
+},
+{
+"no": "3",
+"section": "",
+"vertices": [
+"Balon",
+"Oberhergheim",
+"Bressoir ou Brézouars"
+],
+"angles_printed": [
+"73.81279 gr",
+"77.94565 gr",
+"48.24211 gr"
+],
+"corrections_printed": [
+"+2.560″",
+"+2.560″",
+"+2.560″"
+],
+"spherical_excess_printed": "5.5 centesimal seconds",
+"sides_m": {
+"Oberhergheim-Bressoir ou Brézouars": 31492.56,
+"Balon-Bressoir ou Brézouars": 32317.47,
+"Balon-Oberhergheim": 23615.17
+},
+"page": "p. 405"
+},
+{
+"no": "4",
+"section": "",
+"vertices": [
+"Saussheim",
+"Oberhergheim",
+"Balon"
+],
+"angles_printed": [
+"70.50286 gr",
+"78.19548 gr",
+"51.30200 gr"
+],
+"corrections_printed": [
+"+1.156″",
+"+1.156″",
+"+1.156″"
+],
+"spherical_excess_printed": "3.4 centesimal seconds",
+"sides_m": {
+"Oberhergheim-Balon": 23615.17,
+"Saussheim-Balon": 24865.19,
+"Saussheim-Oberhergheim": 19044.37
+},
+"page": "p. 405"
+},
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Bölchenberg",
+"Oberhergheim",
+"Saussheim"
+],
+"angles_printed": [
+"35.20250 gr",
+"75.14436 gr",
+"89.65364 gr"
+],
+"corrections_printed": [
+"-0.238″",
+"-0.238″",
+"-0.238″"
+],
+"spherical_excess_printed": "5.0 centesimal seconds",
+"sides_m": {
+"Oberhergheim-Saussheim": 19044.39,
+"Bölchenberg-Saussheim": 33531.97,
+"Bölchenberg-Oberhergheim": 35782.97
+},
+"page": "p. 405"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Bölchenberg",
+"Oberhergheim",
+"Balon"
+],
+"angles_printed": [
+"18.33500 gr",
+"153.34050 gr",
+"28.32494 gr"
+],
+"corrections_printed": [
+"",
+"",
+""
+],
+"spherical_excess_printed": "4.4 centesimal seconds",
+"sides_m": {
+"Oberhergheim-Balon": 23615.19,
+"Bölchenberg-Balon": 55625.26,
+"Bölchenberg-Oberhergheim": 35782.97
+},
+"page": "p. 405"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Rötifluh",
+"Bölchenberg",
+"Balon"
+],
+"angles_printed": [
+"49.03524 gr",
+"87.88440 gr",
+"63.08323 gr"
+],
+"corrections_printed": [
+"+1.620″",
+"+1.620″",
+"+1.620″"
+],
+"spherical_excess_printed": "28.7 centesimal seconds",
+"sides_m": {
+"Bölchenberg-Balon": 55625.21,
+"Rötifluh-Balon": 78444.35,
+"Rötifluh-Bölchenberg": 66826.69
+},
+"page": "p. 405"
+},
+{
+"no": "8",
+"section": "",
+"vertices": [
+"Chasseral",
+"Rötifluh",
+"Balon"
+],
+"angles_printed": [
+"73.88721 gr",
+"96.70393 gr",
+"29.41120 gr"
+],
+"corrections_printed": [
+"+1.015″",
+"+1.015″",
+"+1.015″"
+],
+"spherical_excess_printed": "23.4 centesimal seconds",
+"sides_m": {
+"Rötifluh-Balon": 78444.35,
+"Chasseral-Balon": 85425.72,
+"Chasseral-Rötifluh": 38127.02
+},
+"page": "p. 405"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Chasseral",
+"Bölchenberg",
+"Balon"
+],
+"angles_printed": [
+"38.89283 gr",
+"68.61638 gr",
+"92.49449 gr"
+],
+"corrections_printed": [
+"+0.302″",
+"+0.302″",
+"+0.302″"
+],
+"spherical_excess_printed": "37.0 centesimal seconds",
+"sides_m": {
+"Bölchenberg-Balon": 55625.21,
+"Chasseral-Balon": 85426.18,
+"Chasseral-Bölchenberg": 96300.32
+},
+"page": "p. 405"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"Bantiger",
+"Rötifluh",
+"Chasseral"
+],
+"angles_printed": [
+"71.10645 gr",
+"76.42681 gr",
+"52.46761 gr"
+],
+"corrections_printed": [
+"+0.551″",
+"+0.551″",
+"+0.551″"
+],
+"spherical_excess_printed": "8.7 centesimal seconds",
+"sides_m": {
+"Rötifluh-Chasseral": 38127.02,
+"Bantiger-Chasseral": 39546.54,
+"Bantiger-Rötifluh": 31136.5
+},
+"page": "p. 405"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"Widderkalm",
+"Bantiger",
+"Chasseral"
+],
+"angles_printed": [
+"47.55419 gr",
+"106.13867 gr",
+"46.30835 gr"
+],
+"corrections_printed": [
+"+0.270″",
+"+0.270″",
+"+0.270″"
+],
+"spherical_excess_printed": "12.1 centesimal seconds",
+"sides_m": {
+"Bantiger-Chasseral": 39546.54,
+"Widderkalm-Chasseral": 57935.9,
+"Widderkalm-Bantiger": 38703.22
+},
+"page": "p. 406"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Chasseron",
+"Widderkalm",
+"Chasseral"
+],
+"angles_printed": [
+"64.31030 gr",
+"52.83447 gr",
+"82.85745 gr"
+],
+"corrections_printed": [
+"-0.475″",
+"-0.475″",
+"-0.475″"
+],
+"spherical_excess_printed": "22.2 centesimal seconds",
+"sides_m": {
+"Widderkalm-Chasseral": 57935.9,
+"Chasseron-Chasseral": 50475.87,
+"Chasseron-Widderkalm": 65942.13
+},
+"page": "p. 406"
+},
+{
+"no": "13",
+"section": "",
+"vertices": [
+"Molesson",
+"Widderkalm",
+"Chasseron"
+],
+"angles_printed": [
+"125.57514 gr",
+"48.86863 gr",
+"25.55736 gr"
+],
+"corrections_printed": [
+"+2.851″",
+"+2.851″",
+"+2.851″"
+],
+"spherical_excess_printed": "11.3 centesimal seconds",
+"sides_m": {
+"Widderkalm-Chasseron": 65942.13,
+"Molesson-Chasseron": 49752.86,
+"Molesson-Widderkalm": 27995.84
+},
+"page": "p. 406"
+},
+{
+"no": "14",
+"section": "",
+"vertices": [
+"La Dole",
+"Molesson",
+"Chasseron"
+],
+"angles_printed": [
+"48.32008 gr",
+"59.41169 gr",
+"92.27050 gr"
+],
+"corrections_printed": [
+"+0.119″",
+"+0.119″",
+"+0.119″"
+],
+"spherical_excess_printed": "22.7 centesimal seconds",
+"sides_m": {
+"Molesson-Chasseron": 49752.86,
+"La Dole-Chasseron": 58091.95,
+"La Dole-Molesson": 71762.42
+},
+"page": "p. 406"
+},
+{
+"no": "15",
+"section": "",
+"vertices": [
+"Saint-Sorlin",
+"La Dole",
+"Chasseron"
+],
+"angles_printed": [
+"133.51988 gr",
+"33.31016 gr",
+"33.17074 gr"
+],
+"corrections_printed": [
+"+0.551″",
+"+0.551″",
+"+0.551″"
+],
+"spherical_excess_printed": "7.8 centesimal seconds",
+"sides_m": {
+"La Dole-Chasseron": 58091.95,
+"Saint-Sorlin-Chasseron": 33574.89,
+"Saint-Sorlin-La Dole": 33447.35
+},
+"page": "p. 406"
+},
+{
+"no": "16",
+"section": "",
+"vertices": [
+"Mont-Tendre",
+"Chasseron",
+"Saint-Sorlin"
+],
+"angles_printed": [
+"81.50566 gr",
+"37.59371 gr",
+"80.90112 gr"
+],
+"corrections_printed": [
+"+0.065″",
+"+0.065″",
+"+0.065″"
+],
+"spherical_excess_printed": "4.9 centesimal seconds",
+"sides_m": {
+"Chasseron-Saint-Sorlin": 33574.89,
+"Mont-Tendre-Saint-Sorlin": 19511.8,
+"Mont-Tendre-Chasseron": 33478.14
+},
+"page": "p. 406"
+},
+{
+"no": "17",
+"section": "",
+"vertices": [
+"Lausanne",
+"Chasseron",
+"Mont-Tendre"
+],
+"angles_printed": [
+"67.36838 gr",
+"47.71788 gr",
+"84.91442 gr"
+],
+"corrections_printed": [
+"-2.538″",
+"-2.538″",
+"-2.538″"
+],
+"spherical_excess_printed": "6.8 centesimal seconds",
+"sides_m": {
+"Chasseron-Mont-Tendre": 33478.14,
+"Lausanne-Mont-Tendre": 26172.54,
+"Lausanne-Chasseron": 37341.64
+},
+"page": "p. 406"
+},
+{
+"no": "18",
+"section": "",
+"vertices": [
+"Les Voisrons",
+"Lausanne",
+"Mont-Tendre"
+],
+"angles_printed": [
+"43.00799 gr",
+"82.45847 gr",
+"74.53423 gr"
+],
+"corrections_printed": [
+"-2.560″",
+"-2.560″",
+"-2.560″"
+],
+"spherical_excess_printed": "6.9 centesimal seconds",
+"sides_m": {
+"Lausanne-Mont-Tendre": 26172.54,
+"Les Voisrons-Mont-Tendre": 40274.61,
+"Les Voisrons-Lausanne": 38549.26
+},
+"page": "p. 406"
+},
+{
+"no": "19",
+"section": "",
+"vertices": [
+"La Dole",
+"Les Voisrons",
+"Mont-Tendre"
+],
+"angles_printed": [
+"107.12583 gr",
+"41.92831 gr",
+"50.94642 gr"
+],
+"corrections_printed": [
+"+1.901″",
+"+1.901″",
+"+1.901″"
+],
+"spherical_excess_printed": "5.6 centesimal seconds",
+"sides_m": {
+"Les Voisrons-Mont-Tendre": 40274.61,
+"La Dole-Mont-Tendre": 24803.85,
+"La Dole-Les Voisrons": 29080.55
+},
+"page": "p. 406"
+},
+{
+"no": "20",
+"section": "",
+"vertices": [
+"Genève",
+"Les Voisrons",
+"La Dole"
+],
+"angles_printed": [
+"95.24614 gr",
+"66.51685 gr",
+"38.23734 gr"
+],
+"corrections_printed": [
+"-3.002″",
+"-3.002″",
+"-3.002″"
+],
+"spherical_excess_printed": "3.3 centesimal seconds",
+"sides_m": {
+"Les Voisrons-La Dole": 29080.55,
+"Genève-La Dole": 25220.47,
+"Genève-Les Voisrons": 16481.14
+},
+"page": "p. 406"
+},
+{
+"no": "21",
+"section": "",
+"vertices": [
+"Gex",
+"Genève",
+"Les Voisrons"
+],
+"angles_printed": [
+"43.34090 gr",
+"113.26274 gr",
+"43.39657 gr"
+],
+"corrections_printed": [
+"-0.054″",
+"-0.054″",
+"-0.054″"
+],
+"spherical_excess_printed": "2.1 centesimal seconds",
+"sides_m": {
+"Genève-Les Voisrons": 16481.14,
+"Gex-Les Voisrons": 25618.8,
+"Gex-Genève": 16498.92
+},
+"page": "p. 406"
+}
+]
+},
+"bases": []
+}

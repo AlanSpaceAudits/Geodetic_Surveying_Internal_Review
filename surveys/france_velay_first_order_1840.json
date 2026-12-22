@@ -1,0 +1,1752 @@
+{
+"id": "france_velay_first_order_1840",
+"title": "France, Velay and Vivarais first-order net (Puissant)",
+"years": "from 1835 (published 1840)",
+"region": "France, Saint-Étienne to Dent-de-Rez, 44.4 to 45.6 N",
+"summary": "First-order triangles between Ussel, Saint-Étienne, Dent-de-Rez and Rodez, measured by Loreilhe. The page prints the spherical angles, their sum, the error of each triangle, the mean angles and the sides.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Saint-Christot-en-Jarret",
+"Mont-Pila",
+"Saint-André"
+],
+"ang": [
+"105 32 38.548",
+"29 41 59.568",
+"44 45 21.658"
+],
+"raw": -0.227,
+"obs": -0.227,
+"se": 0.68,
+"area": 135301274.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 82",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p82.webp",
+"box": [
+[
+0.005,
+0.6842,
+0.995,
+0.753
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.907,
+"note": "",
+"printed": [
+"117. 2712. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"32. 9999. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"49. 7290. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "2",
+"v": [
+"Felletin",
+"Baternai",
+"Mont-Pila"
+],
+"ang": [
+"67 11 48.887",
+"36 00 52.121",
+"76 47 20.645"
+],
+"raw": 1.652,
+"obs": 1.652,
+"se": 2.268,
+"area": 447195694.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 82",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p82.webp",
+"box": [
+[
+0.005,
+0.7496,
+0.995,
+0.8184
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.616,
+"note": "",
+"printed": [
+"74. 6633. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"40. 0161. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 3212. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "3",
+"v": [
+"Crest-de-la-Perdrix",
+"Felletin",
+"Baternai"
+],
+"ang": [
+"74 49 08.101",
+"73 12 01.480",
+"31 58 52.363"
+],
+"raw": 1.944,
+"obs": 1.944,
+"se": 2.138,
+"area": 421952621.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 82",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p82.webp",
+"box": [
+[
+0.005,
+0.8165,
+0.995,
+0.8853
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.194,
+"note": "",
+"printed": [
+"83. 1321. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 3338. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"35. 5347. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "4",
+"v": [
+"Crest-de-la-Perdrix",
+"Saint-André",
+"Saint-Christot-en-Jarret"
+],
+"ang": [
+"26 35 26.048",
+"38 26 27.809",
+"114 58 08.897"
+],
+"raw": 2.754,
+"obs": 2.754,
+"se": 0.648,
+"area": 124435963.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.1654,
+0.995,
+0.2334
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.106,
+"note": "",
+"printed": [
+"29. 5448. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"42. 7120. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"127. 7432. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "5",
+"v": [
+"Saint-Maurice-en-Gourgois",
+"Crest-de-la-Perdrix",
+"Saint-Christot-en-Jarret"
+],
+"ang": [
+"38 43 51.467",
+"62 23 40.657",
+"78 52 28.589"
+],
+"raw": 0.713,
+"obs": 0.713,
+"se": 1.361,
+"area": 264960409.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.2317,
+0.995,
+0.2997
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.648,
+"note": "",
+"printed": [
+"43. 0344. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 3274. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"87. 6385. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "6",
+"v": [
+"Saint-Maurice-en-Gourgois",
+"Felletin",
+"Crest-de-la-Perdrix"
+],
+"ang": [
+"40 26 02.314",
+"64 32 48.491",
+"75 01 05.308"
+],
+"raw": -3.888,
+"obs": -3.888,
+"se": 1.652,
+"area": 325325227.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.2971,
+0.995,
+0.3651
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.54,
+"note": "",
+"printed": [
+"44. 9272. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"71. 7192. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"83. 3540. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "7",
+"v": [
+"Miaune",
+"Felletin",
+"Saint-Maurice-en-Gourgois"
+],
+"ang": [
+"54 17 40.560",
+"39 52 05.012",
+"85 50 14.946"
+],
+"raw": 0.518,
+"obs": 0.518,
+"se": 2.138,
+"area": 422516550.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.3634,
+0.995,
+0.4314
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.62,
+"note": "",
+"printed": [
+"60. 3275. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 2980. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"95. 3751. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "8",
+"v": [
+"Mégal",
+"Saint-Maurice-en-Gourgois",
+"Miaune"
+],
+"ang": [
+"39 48 45.158",
+"34 09 15.473",
+"106 01 58.656"
+],
+"raw": -0.713,
+"obs": -0.713,
+"se": 1.426,
+"area": 281833239.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.4292,
+0.995,
+0.4972
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.138,
+"note": "",
+"printed": [
+"44. 2363. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"37. 9494. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"117. 8146. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "9",
+"v": [
+"Mégal",
+"Felletin",
+"Miaune"
+],
+"ang": [
+"94 03 22.864",
+"34 12 19.559",
+"51 44 18.096"
+],
+"raw": 0.518,
+"obs": 0.518,
+"se": 1.814,
+"area": 358254813.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.4959,
+0.995,
+0.5639
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.296,
+"note": "",
+"printed": [
+"104. 5071. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 0061. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 4872. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "10",
+"v": [
+"Mégal",
+"Felletin",
+"Saint-Maurice-en-Gourgois"
+],
+"ang": [
+"54 14 37.716",
+"74 04 23.178",
+"51 40 59.786"
+],
+"raw": 0.68,
+"obs": 0.68,
+"se": 2.527,
+"area": 498938123.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.5608,
+0.995,
+0.6288
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.847,
+"note": "",
+"printed": [
+"60. 2710. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 3036. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 4260. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "11",
+"v": [
+"Croix-Bozon",
+"Dent-de-Rez",
+"L'Espirou"
+],
+"ang": [
+"55 57 36.580",
+"71 21 41.728",
+"52 40 46.423"
+],
+"raw": 4.73,
+"obs": 4.73,
+"se": 3.985,
+"area": 798926461.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.628,
+0.995,
+0.696
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.745,
+"note": "The page prints the angle at Croix-Bozon as 62.17768. The printed sum and the printed mean angle give 62.17788, which is used here.",
+"printed": [
+"62. 1778. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"79. 2905. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 5327. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "12",
+"v": [
+"Champ-de-Mars",
+"Dent-de-Rez",
+"L'Espirou"
+],
+"ang": [
+"79 25 30.356",
+"31 11 55.248",
+"69 22 38.640"
+],
+"raw": 4.244,
+"obs": 4.244,
+"se": 2.203,
+"area": 433287322.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.6934,
+0.995,
+0.7614
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.041,
+"note": "The page prints the angle at Champ-de-Mars as 88.24090. The printed sum and the printed mean angle give 88.24990, which is used here.",
+"printed": [
+"88. 2499. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"34. 6649. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 0857. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "13",
+"v": [
+"Champ-de-Mars",
+"Croix-Bozon",
+"Dent-de-Rez"
+],
+"ang": [
+"70 32 24.234",
+"69 17 48.563",
+"40 09 46.620"
+],
+"raw": -0.583,
+"obs": -0.583,
+"se": 2.624,
+"area": 517724256.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.7592,
+0.995,
+0.8272
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.208,
+"note": "",
+"printed": [
+"78. 3781. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"76. 9968. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"44. 6258. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "14",
+"v": [
+"Champ-de-Mars",
+"Felletin",
+"Mégal"
+],
+"ang": [
+"42 20 16.490",
+"51 21 59.522",
+"86 17 43.307"
+],
+"raw": -0.68,
+"obs": -0.68,
+"se": 2.948,
+"area": 580602680.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 83",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p83.webp",
+"box": [
+[
+0.005,
+0.8259,
+0.995,
+0.8939
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.629,
+"note": "",
+"printed": [
+"47. 0425. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 0743. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"95. 8841. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "15",
+"v": [
+"Mezenc",
+"Felletin",
+"Mégal"
+],
+"ang": [
+"52 15 43.690",
+"24 35 51.630",
+"103 08 13.924"
+],
+"raw": -10.757,
+"obs": -10.757,
+"se": 1.296,
+"area": 257116403.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.1572,
+0.995,
+0.2256
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 12.053,
+"note": "",
+"printed": [
+"58. 0702. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"27. 3319. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"114. 5981. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "16",
+"v": [
+"Mezenc",
+"Croix-Bozon",
+"L'Espirou"
+],
+"ang": [
+"84 31 24.222",
+"55 57 09.191",
+"39 31 25.648"
+],
+"raw": -0.94,
+"obs": -0.94,
+"se": 3.11,
+"area": 608475025.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.2238,
+0.995,
+0.2922
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.05,
+"note": "",
+"printed": [
+"93. 9153. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 1699. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 9157. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "17",
+"v": [
+"Mezenc",
+"Croix-Bozon",
+"Champ-de-Mars"
+],
+"ang": [
+"60 50 30.037",
+"42 36 56.246",
+"76 32 36.470"
+],
+"raw": 2.754,
+"obs": 2.754,
+"se": 1.458,
+"area": 285457694.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.2908,
+0.995,
+0.3592
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.296,
+"note": "",
+"printed": [
+"67. 6017. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 3505. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"85. 0481. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "18",
+"v": [
+"Mezenc",
+"Felletin",
+"Miaune"
+],
+"ang": [
+"62 10 52.151",
+"58 48 08.543",
+"59 00 53.280"
+],
+"raw": -6.026,
+"obs": -6.026,
+"se": 3.402,
+"area": 671242719.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.3573,
+0.995,
+0.4257
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 9.428,
+"note": "",
+"printed": [
+"69. 0911. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 3369. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 5729. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "19",
+"v": [
+"Mezenc",
+"Champ-de-Mars",
+"Felletin"
+],
+"ang": [
+"97 48 23.576",
+"55 25 27.311",
+"26 46 07.849"
+],
+"raw": -1.264,
+"obs": -1.264,
+"se": 2.106,
+"area": 412203071.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.423,
+0.995,
+0.4913
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.37,
+"note": "",
+"printed": [
+"108. 6742. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"61. 5828. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"29. 7435. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "20",
+"v": [
+"Pouzat",
+"Mezenc",
+"Champ-de-Mars"
+],
+"ang": [
+"59 35 25.930",
+"61 30 42.228",
+"58 53 51.745"
+],
+"raw": -0.097,
+"obs": -0.097,
+"se": 1.004,
+"area": 198580115.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.4895,
+0.995,
+0.5579
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.102,
+"note": "",
+"printed": [
+"66. 2118. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"68. 3464. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 4420. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "21",
+"v": [
+"Pouzat",
+"Champ-de-Mars",
+"L'Espirou"
+],
+"ang": [
+"53 17 43.166",
+"74 35 40.358",
+"52 06 31.874"
+],
+"raw": -4.601,
+"obs": -4.601,
+"se": 1.166,
+"area": 231483705.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.5556,
+0.995,
+0.624
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.767,
+"note": "",
+"printed": [
+"59. 2176. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"82. 8834. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 8993. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "22",
+"v": [
+"Pouzat",
+"Felletin",
+"Mégal"
+],
+"ang": [
+"75 11 37.010",
+"54 21 15.815",
+"50 27 16.117"
+],
+"raw": 8.942,
+"obs": 8.942,
+"se": 1.652,
+"area": 325147250.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.6217,
+0.995,
+0.6901
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -7.29,
+"note": "",
+"printed": [
+"83. 5477. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 3930. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 0597. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "23",
+"v": [
+"Pouzat",
+"Mégal",
+"Mezenc"
+],
+"ang": [
+"38 45 22.651",
+"52 41 01.651",
+"88 33 23.742"
+],
+"raw": -11.956,
+"obs": -11.956,
+"se": 0.907,
+"area": 176495804.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.6878,
+0.995,
+0.7562
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 12.863,
+"note": "",
+"printed": [
+"43. 0638. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 5388. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"98. 3975. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "24",
+"v": [
+"Mont-Farnier",
+"Croix-Bozon",
+"Mezenc"
+],
+"ang": [
+"47 51 20.725",
+"56 02 49.132",
+"76 05 44.603"
+],
+"raw": -5.54,
+"obs": -5.54,
+"se": 2.592,
+"area": 509856250.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.7543,
+0.995,
+0.8227
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 8.132,
+"note": "",
+"printed": [
+"53. 1739. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 2752. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 5516. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "25",
+"v": [
+"Mégal",
+"Mont-Farnier",
+"Mezenc"
+],
+"ang": [
+"78 32 42.803",
+"28 28 06.967",
+"72 59 17.066"
+],
+"raw": 6.836,
+"obs": 6.836,
+"se": 1.393,
+"area": 273232642.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 84",
+"apa": "Puissant, L. (1840). Nouvelle description géométrique de la France, deuxième partie. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.",
+"img": "france_velay_first_order_1840/p84.webp",
+"box": [
+[
+0.005,
+0.82,
+0.995,
+0.8883
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -5.443,
+"note": "",
+"printed": [
+"87. 2719. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"31. 6312. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 0973. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Saint-Christot-en-Jarret",
+"lat": 45.544098,
+"lon": 4.474212
+},
+{
+"name": "Mont-Pila",
+"lat": 45.393004,
+"lon": 4.612694
+},
+{
+"name": "Saint-André",
+"lat": 45.638642,
+"lon": 4.593947
+},
+{
+"name": "Baternai",
+"lat": 45.179964,
+"lon": 4.990875
+},
+{
+"name": "Felletin",
+"lat": 45.195904,
+"lon": 4.481246
+},
+{
+"name": "Crest-de-la-Perdrix",
+"lat": 45.382834,
+"lon": 4.573408
+},
+{
+"name": "Saint-Maurice-en-Gourgois",
+"lat": 45.402533,
+"lon": 4.183237
+},
+{
+"name": "Miaune",
+"lat": 45.224663,
+"lon": 3.970508
+},
+{
+"name": "Mégal",
+"lat": 45.055139,
+"lon": 4.131069
+},
+{
+"name": "Dent-de-Rez",
+"lat": 44.429455,
+"lon": 4.503037
+},
+{
+"name": "Croix-Bozon",
+"lat": 44.644167,
+"lon": 4.095392
+},
+{
+"name": "L'Espirou",
+"lat": 44.788399,
+"lon": 4.665638
+},
+{
+"name": "Champ-de-Mars",
+"lat": 44.778916,
+"lon": 4.386795
+},
+{
+"name": "Mezenc",
+"lat": 44.911337,
+"lon": 4.191333
+},
+{
+"name": "Pouzat",
+"lat": 44.969868,
+"lon": 4.446788
+},
+{
+"name": "Mont-Farnier",
+"lat": 44.91311,
+"lon": 3.757108
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "",
+"vertices": [
+"Saint-Christot-en-Jarret",
+"Mont-Pila",
+"Saint-André"
+],
+"angles_printed": [
+"117.27125 gr",
+"32.99996 gr",
+"49.72900 gr"
+],
+"corrections_printed": [
+"+0.302″",
+"+0.302″",
+"+0.302″"
+],
+"spherical_excess_printed": "2.1 centesimal seconds",
+"sides_m": {
+"Mont-Pila-Saint-André": 27338.4,
+"Saint-Christot-en-Jarret-Saint-André": 14059.2,
+"Saint-Christot-en-Jarret-Mont-Pila": 19979.4
+},
+"page": "p. 82"
+},
+{
+"no": "2",
+"section": "",
+"vertices": [
+"Felletin",
+"Baternai",
+"Mont-Pila"
+],
+"angles_printed": [
+"74.66330 gr",
+"40.01615 gr",
+"85.32125 gr"
+],
+"corrections_printed": [
+"+0.205″",
+"+0.205″",
+"+0.205″"
+],
+"spherical_excess_printed": "7.0 centesimal seconds",
+"sides_m": {
+"Baternai-Mont-Pila": 37953.0,
+"Felletin-Mont-Pila": 24208.0,
+"Felletin-Baternai": 40081.3
+},
+"page": "p. 82"
+},
+{
+"no": "3",
+"section": "",
+"vertices": [
+"Crest-de-la-Perdrix",
+"Felletin",
+"Baternai"
+],
+"angles_printed": [
+"83.13215 gr",
+"81.33381 gr",
+"35.53470 gr"
+],
+"corrections_printed": [
+"+0.065″",
+"+0.065″",
+"+0.065″"
+],
+"spherical_excess_printed": "6.6 centesimal seconds",
+"sides_m": {
+"Felletin-Baternai": 40081.3,
+"Crest-de-la-Perdrix-Baternai": 39758.2,
+"Crest-de-la-Perdrix-Felletin": 21996.2
+},
+"page": "p. 82"
+},
+{
+"no": "4",
+"section": "",
+"vertices": [
+"Crest-de-la-Perdrix",
+"Saint-André",
+"Saint-Christot-en-Jarret"
+],
+"angles_printed": [
+"29.54486 gr",
+"42.71207 gr",
+"127.74327 gr"
+],
+"corrections_printed": [
+"-0.702″",
+"-0.702″",
+"-0.702″"
+],
+"spherical_excess_printed": "2.0 centesimal seconds",
+"sides_m": {
+"Saint-André-Saint-Christot-en-Jarret": 14059.2,
+"Crest-de-la-Perdrix-Saint-Christot-en-Jarret": 19527.6,
+"Crest-de-la-Perdrix-Saint-André": 28474.1
+},
+"page": "p. 83"
+},
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Saint-Maurice-en-Gourgois",
+"Crest-de-la-Perdrix",
+"Saint-Christot-en-Jarret"
+],
+"angles_printed": [
+"43.03447 gr",
+"69.32743 gr",
+"87.63852 gr"
+],
+"corrections_printed": [
+"+0.216″",
+"+0.216″",
+"+0.216″"
+],
+"spherical_excess_printed": "4.2 centesimal seconds",
+"sides_m": {
+"Crest-de-la-Perdrix-Saint-Christot-en-Jarret": 19527.6,
+"Saint-Maurice-en-Gourgois-Saint-Christot-en-Jarret": 27657.9,
+"Saint-Maurice-en-Gourgois-Crest-de-la-Perdrix": 30624.5
+},
+"page": "p. 83"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Saint-Maurice-en-Gourgois",
+"Felletin",
+"Crest-de-la-Perdrix"
+],
+"angles_printed": [
+"44.92721 gr",
+"71.71924 gr",
+"83.35406 gr"
+],
+"corrections_printed": [
+"+1.847″",
+"+1.847″",
+"+1.847″"
+],
+"spherical_excess_printed": "5.1 centesimal seconds",
+"sides_m": {
+"Felletin-Crest-de-la-Perdrix": 21996.2,
+"Saint-Maurice-en-Gourgois-Crest-de-la-Perdrix": 30623.0,
+"Saint-Maurice-en-Gourgois-Felletin": 32761.8
+},
+"page": "p. 83"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Miaune",
+"Felletin",
+"Saint-Maurice-en-Gourgois"
+],
+"angles_printed": [
+"60.32750 gr",
+"44.29801 gr",
+"95.37515 gr"
+],
+"corrections_printed": [
+"+0.540″",
+"+0.540″",
+"+0.540″"
+],
+"spherical_excess_printed": "6.6 centesimal seconds",
+"sides_m": {
+"Felletin-Saint-Maurice-en-Gourgois": 32761.8,
+"Miaune-Saint-Maurice-en-Gourgois": 25862.5,
+"Miaune-Felletin": 40239.3
+},
+"page": "p. 83"
+},
+{
+"no": "8",
+"section": "",
+"vertices": [
+"Mégal",
+"Saint-Maurice-en-Gourgois",
+"Miaune"
+],
+"angles_printed": [
+"44.23638 gr",
+"37.94944 gr",
+"117.81462 gr"
+],
+"corrections_printed": [
+"+0.713″",
+"+0.713″",
+"+0.713″"
+],
+"spherical_excess_printed": "4.4 centesimal seconds",
+"sides_m": {
+"Saint-Maurice-en-Gourgois-Miaune": 25862.5,
+"Mégal-Miaune": 22677.4,
+"Mégal-Saint-Maurice-en-Gourgois": 38821.4
+},
+"page": "p. 83"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Mégal",
+"Felletin",
+"Miaune"
+],
+"angles_printed": [
+"104.50719 gr",
+"38.00617 gr",
+"57.48720 gr"
+],
+"corrections_printed": [
+"+0.432″",
+"+0.432″",
+"+0.432″"
+],
+"spherical_excess_printed": "5.6 centesimal seconds",
+"sides_m": {
+"Felletin-Miaune": 40239.3,
+"Mégal-Miaune": 22677.8,
+"Mégal-Felletin": 31674.9
+},
+"page": "p. 83"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"Mégal",
+"Felletin",
+"Saint-Maurice-en-Gourgois"
+],
+"angles_printed": [
+"60.27109 gr",
+"82.30364 gr",
+"57.42605 gr"
+],
+"corrections_printed": [
+"+0.616″",
+"+0.616″",
+"+0.616″"
+],
+"spherical_excess_printed": "7.8 centesimal seconds",
+"sides_m": {
+"Felletin-Saint-Maurice-en-Gourgois": 32761.8,
+"Mégal-Saint-Maurice-en-Gourgois": 38821.7,
+"Mégal-Felletin": 31675.3
+},
+"page": "p. 83"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"Croix-Bozon",
+"Dent-de-Rez",
+"L'Espirou"
+],
+"angles_printed": [
+"62.17788 gr",
+"79.29058 gr",
+"58.53277 gr"
+],
+"corrections_printed": [
+"-0.248″",
+"-0.248″",
+"-0.248″"
+],
+"spherical_excess_printed": "12.3 centesimal seconds",
+"sides_m": {
+"Dent-de-Rez-L'Espirou": 41917.2,
+"Croix-Bozon-L'Espirou": 47932.2,
+"Croix-Bozon-Dent-de-Rez": 40228.1
+},
+"page": "p. 83"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Champ-de-Mars",
+"Dent-de-Rez",
+"L'Espirou"
+],
+"angles_printed": [
+"88.24990 gr",
+"34.66499 gr",
+"77.08579 gr"
+],
+"corrections_printed": [
+"-0.680″",
+"-0.680″",
+"-0.680″"
+],
+"spherical_excess_printed": "6.8 centesimal seconds",
+"sides_m": {
+"Dent-de-Rez-L'Espirou": 41917.2,
+"Champ-de-Mars-L'Espirou": 22088.4,
+"Champ-de-Mars-Dent-de-Rez": 39909.0
+},
+"page": "p. 83"
+},
+{
+"no": "13",
+"section": "",
+"vertices": [
+"Champ-de-Mars",
+"Croix-Bozon",
+"Dent-de-Rez"
+],
+"angles_printed": [
+"78.37818 gr",
+"76.99680 gr",
+"44.62583 gr"
+],
+"corrections_printed": [
+"+1.069″",
+"+1.069″",
+"+1.069″"
+],
+"spherical_excess_printed": "8.1 centesimal seconds",
+"sides_m": {
+"Croix-Bozon-Dent-de-Rez": 40227.8,
+"Champ-de-Mars-Dent-de-Rez": 39909.9,
+"Champ-de-Mars-Croix-Bozon": 27517.4
+},
+"page": "p. 83"
+},
+{
+"no": "14",
+"section": "",
+"vertices": [
+"Champ-de-Mars",
+"Felletin",
+"Mégal"
+],
+"angles_printed": [
+"47.04250 gr",
+"57.07430 gr",
+"95.88411 gr"
+],
+"corrections_printed": [
+"+1.210″",
+"+1.210″",
+"+1.210″"
+],
+"spherical_excess_printed": "9.1 centesimal seconds",
+"sides_m": {
+"Felletin-Mégal": 31675.1,
+"Champ-de-Mars-Mégal": 36738.1,
+"Champ-de-Mars-Felletin": 46932.1
+},
+"page": "p. 83"
+},
+{
+"no": "15",
+"section": "",
+"vertices": [
+"Mezenc",
+"Felletin",
+"Mégal"
+],
+"angles_printed": [
+"58.07028 gr",
+"27.33199 gr",
+"114.59813 gr"
+],
+"corrections_printed": [
+"+4.018″",
+"+4.018″",
+"+4.018″"
+],
+"spherical_excess_printed": "4.0 centesimal seconds",
+"sides_m": {
+"Felletin-Mégal": 31675.1,
+"Mezenc-Mégal": 16672.4,
+"Mezenc-Felletin": 39004.6
+},
+"page": "p. 84"
+},
+{
+"no": "16",
+"section": "",
+"vertices": [
+"Mezenc",
+"Croix-Bozon",
+"L'Espirou"
+],
+"angles_printed": [
+"93.91530 gr",
+"62.16992 gr",
+"43.91574 gr"
+],
+"corrections_printed": [
+"+1.350″",
+"+1.350″",
+"+1.350″"
+],
+"spherical_excess_printed": "9.6 centesimal seconds",
+"sides_m": {
+"Croix-Bozon-L'Espirou": 47932.2,
+"Mezenc-L'Espirou": 39897.5,
+"Mezenc-Croix-Bozon": 30644.0
+},
+"page": "p. 84"
+},
+{
+"no": "17",
+"section": "",
+"vertices": [
+"Mezenc",
+"Croix-Bozon",
+"Champ-de-Mars"
+],
+"angles_printed": [
+"67.60173 gr",
+"47.35056 gr",
+"85.04816 gr"
+],
+"corrections_printed": [
+"-0.432″",
+"-0.432″",
+"-0.432″"
+],
+"spherical_excess_printed": "4.5 centesimal seconds",
+"sides_m": {
+"Croix-Bozon-Champ-de-Mars": 27517.4,
+"Mezenc-Champ-de-Mars": 21335.0,
+"Mezenc-Croix-Bozon": 30645.4
+},
+"page": "p. 84"
+},
+{
+"no": "18",
+"section": "",
+"vertices": [
+"Mezenc",
+"Felletin",
+"Miaune"
+],
+"angles_printed": [
+"69.09114 gr",
+"65.33694 gr",
+"65.57297 gr"
+],
+"corrections_printed": [
+"+3.143″",
+"+3.143″",
+"+3.143″"
+],
+"spherical_excess_printed": "10.5 centesimal seconds",
+"sides_m": {
+"Felletin-Miaune": 40239.3,
+"Mezenc-Miaune": 38918.0,
+"Mezenc-Felletin": 39005.1
+},
+"page": "p. 84"
+},
+{
+"no": "19",
+"section": "",
+"vertices": [
+"Mezenc",
+"Champ-de-Mars",
+"Felletin"
+],
+"angles_printed": [
+"108.67429 gr",
+"61.58285 gr",
+"29.74351 gr"
+],
+"corrections_printed": [
+"+1.123″",
+"+1.123″",
+"+1.123″"
+],
+"spherical_excess_printed": "6.5 centesimal seconds",
+"sides_m": {
+"Champ-de-Mars-Felletin": 46932.1,
+"Mezenc-Felletin": 39004.4,
+"Mezenc-Champ-de-Mars": 21335.7
+},
+"page": "p. 84"
+},
+{
+"no": "20",
+"section": "",
+"vertices": [
+"Pouzat",
+"Mezenc",
+"Champ-de-Mars"
+],
+"angles_printed": [
+"66.21182 gr",
+"68.34648 gr",
+"65.44201 gr"
+],
+"corrections_printed": [
+"+0.367″",
+"+0.367″",
+"+0.367″"
+],
+"spherical_excess_printed": "3.1 centesimal seconds",
+"sides_m": {
+"Mezenc-Champ-de-Mars": 21335.0,
+"Pouzat-Champ-de-Mars": 21742.8,
+"Pouzat-Mezenc": 21182.0
+},
+"page": "p. 84"
+},
+{
+"no": "21",
+"section": "",
+"vertices": [
+"Pouzat",
+"Champ-de-Mars",
+"L'Espirou"
+],
+"angles_printed": [
+"59.21762 gr",
+"82.88342 gr",
+"57.89932 gr"
+],
+"corrections_printed": [
+"+1.922″",
+"+1.922″",
+"+1.922″"
+],
+"spherical_excess_printed": "3.6 centesimal seconds",
+"sides_m": {
+"Champ-de-Mars-L'Espirou": 22088.4,
+"Pouzat-L'Espirou": 26561.0,
+"Pouzat-Champ-de-Mars": 21742.7
+},
+"page": "p. 84"
+},
+{
+"no": "22",
+"section": "",
+"vertices": [
+"Pouzat",
+"Felletin",
+"Mégal"
+],
+"angles_printed": [
+"83.54771 gr",
+"60.39302 gr",
+"56.05978 gr"
+],
+"corrections_printed": [
+"-2.430″",
+"-2.430″",
+"-2.430″"
+],
+"spherical_excess_printed": "5.1 centesimal seconds",
+"sides_m": {
+"Felletin-Mégal": 31675.1,
+"Pouzat-Mégal": 26623.6,
+"Pouzat-Felletin": 25264.0
+},
+"page": "p. 84"
+},
+{
+"no": "23",
+"section": "",
+"vertices": [
+"Pouzat",
+"Mégal",
+"Mezenc"
+],
+"angles_printed": [
+"43.06387 gr",
+"58.53887 gr",
+"98.39754 gr"
+],
+"corrections_printed": [
+"+4.288″",
+"+4.288″",
+"+4.288″"
+],
+"spherical_excess_printed": "2.8 centesimal seconds",
+"sides_m": {
+"Mégal-Mezenc": 16672.4,
+"Pouzat-Mezenc": 21181.0,
+"Pouzat-Mégal": 26623.8
+},
+"page": "p. 84"
+},
+{
+"no": "24",
+"section": "",
+"vertices": [
+"Mont-Farnier",
+"Croix-Bozon",
+"Mezenc"
+],
+"angles_printed": [
+"53.17390 gr",
+"62.27526 gr",
+"84.55164 gr"
+],
+"corrections_printed": [
+"+2.711″",
+"+2.711″",
+"+2.711″"
+],
+"spherical_excess_printed": "8.0 centesimal seconds",
+"sides_m": {
+"Croix-Bozon-Mezenc": 30644.7,
+"Mont-Farnier-Mezenc": 34283.3,
+"Mont-Farnier-Croix-Bozon": 40119.0
+},
+"page": "p. 84"
+},
+{
+"no": "25",
+"section": "",
+"vertices": [
+"Mégal",
+"Mont-Farnier",
+"Mezenc"
+],
+"angles_printed": [
+"87.27191 gr",
+"31.63122 gr",
+"81.09730 gr"
+],
+"corrections_printed": [
+"-1.814″",
+"-1.814″",
+"-1.814″"
+],
+"spherical_excess_printed": "4.3 centesimal seconds",
+"sides_m": {
+"Mont-Farnier-Mezenc": 34283.3,
+"Mégal-Mezenc": 16673.9,
+"Mégal-Mont-Farnier": 33449.4
+},
+"page": "p. 84"
+}
+]
+},
+"bases": []
+}

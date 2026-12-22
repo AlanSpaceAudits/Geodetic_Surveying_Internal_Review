@@ -1,0 +1,7506 @@
+{
+"id": "us_98th_kansas_nebraska_1901",
+"title": "US ninety-eighth meridian, Salina base to Page base",
+"years": "1890 to 1901",
+"region": "Kansas and Nebraska, north from the 39th-parallel arc near Salina to Page, 39 to 42.6 N",
+"summary": "The chain runs from the Salina base to the Shelton base and on to the Page base. Each triangle in the table on pp. 376-383 prints the correction to each angle, the error of closure, the corrected angles and the spherical excess.",
+"angle_status": "The printed angles are corrected angles. The printed correction is removed here to get back the observed angle.",
+"excess_formula": "The spherical excess is printed for each triangle and is computed from its size.",
+"refs": [
+"Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"Baldwin, A. L. (1902). On the measurement of nine base lines along the ninety-eighth meridian. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 3). U.S. Coast and Geodetic Survey; Government Printing Office."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Iron Mound",
+"Salina West Base",
+"Salina East Base"
+],
+"ang": [
+"44 16 27.12",
+"52 50 52.55",
+"82 52 41.38"
+],
+"raw": 1.05,
+"obs": 1.05,
+"se": 0.12,
+"area": 24320692.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.5883,
+0.892,
+0.6352
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.93,
+"note": "",
+"printed": [
+"44 16 26.78",
+"52 50 52.02",
+"82 52 41.32"
+]
+},
+{
+"id": "2",
+"v": [
+"North Pole Mound",
+"Salina East Base",
+"Salina West Base"
+],
+"ang": [
+"34 23 08.69",
+"74 29 25.21",
+"71 07 25.90"
+],
+"raw": -0.2,
+"obs": -0.2,
+"se": 0.18,
+"area": 34657153.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.6419,
+0.892,
+0.688
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.38,
+"note": "",
+"printed": [
+"34 23 08.78",
+"74 29 25.53",
+"71 07 25.87"
+]
+},
+{
+"id": "3",
+"v": [
+"North Pole Mound",
+"Iron Mound",
+"Salina West Base"
+],
+"ang": [
+"25 14 28.03",
+"30 47 14.99",
+"123 58 18.45"
+],
+"raw": 1.47,
+"obs": 1.47,
+"se": 0.22,
+"area": 43176195.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.6956,
+0.892,
+0.7421
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.25,
+"note": "",
+"printed": [
+"25 14 27.73",
+"30 47 14.60",
+"123 58 17.89"
+]
+},
+{
+"id": "4",
+"v": [
+"North Pole Mound",
+"Salina East Base",
+"Iron Mound"
+],
+"ang": [
+"9 08 40.66",
+"157 22 06.59",
+"13 29 12.13"
+],
+"raw": -0.62,
+"obs": -0.62,
+"se": 0.08,
+"area": 15801650.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.749,
+0.892,
+0.7959
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.7,
+"note": "",
+"printed": [
+"9 08 41.06",
+"157 22 06.85",
+"13 29 12.17"
+]
+},
+{
+"id": "5",
+"v": [
+"Heath",
+"North Pole Mound",
+"Iron Mound"
+],
+"ang": [
+"22 19 30.70",
+"100 28 05.99",
+"57 12 24.19"
+],
+"raw": 0.88,
+"obs": 0.88,
+"se": 1.81,
+"area": 356994723.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.8032,
+0.892,
+0.8492
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.93,
+"note": "",
+"printed": [
+"22 19 31.82",
+"100 28 05.85",
+"57 12 24.14"
+]
+},
+{
+"id": "6",
+"v": [
+"Thompson",
+"North Pole Mound",
+"Heath"
+],
+"ang": [
+"92 56 25.25",
+"51 50 58.80",
+"35 12 37.62"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 1.85,
+"area": 364748443.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.8565,
+0.892,
+0.9034
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.18,
+"note": "",
+"printed": [
+"92 56 25.90",
+"51 50 59.36",
+"35 12 36.59"
+]
+},
+{
+"id": "7",
+"v": [
+"Thompson",
+"Iron Mound",
+"Heath"
+],
+"ang": [
+"80 49 11.57",
+"41 38 44.32",
+"57 32 08.32"
+],
+"raw": 4.21,
+"obs": 4.21,
+"se": 3.17,
+"area": 624372611.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 376",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p376.webp",
+"box": [
+0.108,
+0.9099,
+0.892,
+0.9572
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.04,
+"note": "",
+"printed": [
+"80 49 10.90",
+"41 38 43.86",
+"57 32 08.41"
+]
+},
+{
+"id": "8",
+"v": [
+"Thompson",
+"North Pole Mound",
+"Iron Mound"
+],
+"ang": [
+"12 07 13.68",
+"152 19 04.79",
+"15 33 39.87"
+],
+"raw": -1.66,
+"obs": -1.66,
+"se": 0.49,
+"area": 97370555.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.1371,
+0.8922,
+0.1852
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.15,
+"note": "",
+"printed": [
+"12 07 15.00",
+"152 19 05.22",
+"15 33 40.27"
+]
+},
+{
+"id": "9",
+"v": [
+"Vine Creek",
+"Iron Mound",
+"North Pole Mound"
+],
+"ang": [
+"30 57 43.93",
+"45 39 52.00",
+"103 22 25.91"
+],
+"raw": 1.84,
+"obs": 1.84,
+"se": 1.13,
+"area": 221890875.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.192,
+0.8922,
+0.2397
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.71,
+"note": "",
+"printed": [
+"30 57 42.95",
+"45 39 52.41",
+"103 22 25.77"
+]
+},
+{
+"id": "10",
+"v": [
+"Thompson",
+"Vine Creek",
+"Iron Mound"
+],
+"ang": [
+"51 50 47.01",
+"66 55 43.53",
+"61 13 31.87"
+],
+"raw": 2.41,
+"obs": 2.41,
+"se": 3.06,
+"area": 601619189.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.2472,
+0.8922,
+0.2949
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.65,
+"note": "",
+"printed": [
+"51 50 46.87",
+"66 55 43.51",
+"61 13 32.68"
+]
+},
+{
+"id": "11",
+"v": [
+"Vine Creek",
+"North Pole Mound",
+"Thompson"
+],
+"ang": [
+"35 57 59.60",
+"104 18 29.30",
+"39 43 33.33"
+],
+"raw": 2.23,
+"obs": 2.23,
+"se": 1.43,
+"area": 282357758.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.3024,
+0.8922,
+0.3501
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.8,
+"note": "",
+"printed": [
+"35 58 00.55",
+"104 18 29.01",
+"39 43 31.87"
+]
+},
+{
+"id": "12",
+"v": [
+"Vine Creek",
+"North Pole Mound",
+"Heath"
+],
+"ang": [
+"14 40 50.10",
+"156 09 28.10",
+"9 09 41.08"
+],
+"raw": -0.72,
+"obs": -0.72,
+"se": 1.04,
+"area": 204020943.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.3571,
+0.8922,
+0.4048
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.76,
+"note": "",
+"printed": [
+"14 40 50.83",
+"156 09 28.37",
+"9 09 41.84"
+]
+},
+{
+"id": "13",
+"v": [
+"Thompson",
+"Vine Creek",
+"Heath"
+],
+"ang": [
+"132 39 58.58",
+"21 17 09.50",
+"26 02 56.54"
+],
+"raw": 4.62,
+"obs": 4.62,
+"se": 2.25,
+"area": 443085259.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.4119,
+0.8922,
+0.46
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -2.37,
+"note": "",
+"printed": [
+"132 39 57.77",
+"21 17 09.73",
+"26 02 54.75"
+]
+},
+{
+"id": "14",
+"v": [
+"Vine Creek",
+"Iron Mound",
+"Heath"
+],
+"ang": [
+"45 38 34.03",
+"102 52 16.19",
+"31 29 11.78"
+],
+"raw": 2.0,
+"obs": 2.0,
+"se": 3.98,
+"area": 782906542.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.467,
+0.8922,
+0.5151
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.98,
+"note": "",
+"printed": [
+"45 38 33.78",
+"102 52 16.54",
+"31 29 13.66"
+]
+},
+{
+"id": "15",
+"v": [
+"Lincoln",
+"Thompson",
+"Heath"
+],
+"ang": [
+"75 35 23.30",
+"58 20 09.09",
+"46 04 28.23"
+],
+"raw": 0.62,
+"obs": 0.62,
+"se": 1.6,
+"area": 315289001.2,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.5218,
+0.8922,
+0.5695
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.98,
+"note": "",
+"printed": [
+"75 35 24.17",
+"58 20 09.39",
+"46 04 28.04"
+]
+},
+{
+"id": "16",
+"v": [
+"Golden Belt",
+"Thompson",
+"Heath"
+],
+"ang": [
+"47 38 59.22",
+"38 54 02.43",
+"93 26 59.56"
+],
+"raw": 1.21,
+"obs": 1.21,
+"se": 2.15,
+"area": 422507792.8,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.5769,
+0.8922,
+0.6255
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.94,
+"note": "",
+"printed": [
+"47 38 58.45",
+"38 54 03.07",
+"93 27 00.63"
+]
+},
+{
+"id": "17",
+"v": [
+"Golden Belt",
+"Lincoln",
+"Heath"
+],
+"ang": [
+"68 30 27.01",
+"64 07 02.24",
+"47 22 31.33"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 1.39,
+"area": 273696878.8,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.6321,
+0.8922,
+0.6802
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.81,
+"note": "",
+"printed": [
+"68 30 27.33",
+"64 07 01.47",
+"47 22 32.59"
+]
+},
+{
+"id": "18",
+"v": [
+"Lincoln",
+"Thompson",
+"Golden Belt"
+],
+"ang": [
+"139 42 25.54",
+"19 26 06.66",
+"20 51 27.79"
+],
+"raw": -0.01,
+"obs": -0.01,
+"se": 0.85,
+"area": 166478087.2,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.6873,
+0.8922,
+0.7345
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.86,
+"note": "",
+"printed": [
+"139 42 25.64",
+"19 26 06.33",
+"20 51 28.88"
+]
+},
+{
+"id": "19",
+"v": [
+"Wilson",
+"Lincoln",
+"Heath"
+],
+"ang": [
+"40 05 14.95",
+"62 10 33.20",
+"77 44 12.74"
+],
+"raw": 0.89,
+"obs": 0.89,
+"se": 2.62,
+"area": 516270457.5,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.742,
+0.8922,
+0.7901
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.73,
+"note": "",
+"printed": [
+"40 05 15.19",
+"62 10 34.15",
+"77 44 13.28"
+]
+},
+{
+"id": "20",
+"v": [
+"Wilson",
+"Golden Belt",
+"Heath"
+],
+"ang": [
+"42 11 48.28",
+"107 26 31.10",
+"30 21 41.41"
+],
+"raw": 0.79,
+"obs": 0.79,
+"se": 1.31,
+"area": 258207220.3,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.7972,
+0.8922,
+0.8457
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.52,
+"note": "",
+"printed": [
+"42 11 49.43",
+"107 26 31.19",
+"30 21 40.69"
+]
+},
+{
+"id": "21",
+"v": [
+"Golden Belt",
+"Lincoln",
+"Wilson"
+],
+"ang": [
+"175 56 58.11",
+"1 56 29.04",
+"2 06 33.33"
+],
+"raw": 0.48,
+"obs": 0.48,
+"se": 0.08,
+"area": 15633641.6,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.8523,
+0.8922,
+0.9009
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.4,
+"note": "",
+"printed": [
+"175 56 58.52",
+"1 56 27.32",
+"2 06 34.24"
+]
+},
+{
+"id": "22",
+"v": [
+"Meades Ranch",
+"Lincoln",
+"Wilson"
+],
+"ang": [
+"62 23 31.27",
+"57 53 15.30",
+"59 43 17.58"
+],
+"raw": 4.15,
+"obs": 4.15,
+"se": 3.71,
+"area": 731213109.0,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 377",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p377.webp",
+"box": [
+0.1078,
+0.9079,
+0.8922,
+0.956
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.44,
+"note": "",
+"printed": [
+"62 23 31.39",
+"57 53 14.39",
+"59 43 17.93"
+]
+},
+{
+"id": "23",
+"v": [
+"Meades Ranch",
+"Lincoln",
+"Heath"
+],
+"ang": [
+"23 36 44.70",
+"120 03 48.50",
+"36 19 28.42"
+],
+"raw": 1.62,
+"obs": 1.62,
+"se": 2.5,
+"area": 492371511.7,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.1371,
+0.8922,
+0.1853
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.88,
+"note": "",
+"printed": [
+"23 36 46.06",
+"120 03 48.54",
+"36 19 27.90"
+]
+},
+{
+"id": "24",
+"v": [
+"Wilson",
+"Meades Ranch",
+"Heath"
+],
+"ang": [
+"99 48 32.53",
+"38 46 46.57",
+"41 24 44.32"
+],
+"raw": 3.42,
+"obs": 3.42,
+"se": 3.83,
+"area": 755112054.8,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.1928,
+0.8922,
+0.2397
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.41,
+"note": "",
+"printed": [
+"99 48 33.12",
+"38 46 45.32",
+"41 24 45.39"
+]
+},
+{
+"id": "25",
+"v": [
+"Golden Belt",
+"Meades Ranch",
+"Lincoln"
+],
+"ang": [
+"91 44 41.12",
+"32 18 35.07",
+"55 56 46.26"
+],
+"raw": 2.45,
+"obs": 2.45,
+"se": 1.89,
+"area": 372737548.6,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.248,
+0.8922,
+0.2946
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.56,
+"note": "",
+"printed": [
+"91 44 40.68",
+"32 18 34.14",
+"55 56 47.07"
+]
+},
+{
+"id": "26",
+"v": [
+"Golden Belt",
+"Meades Ranch",
+"Heath"
+],
+"ang": [
+"160 15 08.13",
+"8 41 50.37",
+"11 03 02.91"
+],
+"raw": 1.41,
+"obs": 1.41,
+"se": 0.78,
+"area": 154062915.8,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.3029,
+0.8922,
+0.3498
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.63,
+"note": "",
+"printed": [
+"160 15 08.01",
+"8 41 48.07",
+"11 03 04.70"
+]
+},
+{
+"id": "27",
+"v": [
+"Wilson",
+"Meades Ranch",
+"Golden Belt"
+],
+"ang": [
+"57 36 44.25",
+"30 04 56.20",
+"92 18 20.77"
+],
+"raw": 1.22,
+"obs": 1.22,
+"se": 1.74,
+"area": 342841918.7,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.3581,
+0.8922,
+0.4051
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.52,
+"note": "",
+"printed": [
+"57 36 43.69",
+"30 04 57.25",
+"92 18 20.80"
+]
+},
+{
+"id": "28",
+"v": [
+"Bunker Hill",
+"Meades Ranch",
+"Wilson"
+],
+"ang": [
+"72 27 18.85",
+"26 40 18.66",
+"80 52 25.31"
+],
+"raw": 2.82,
+"obs": 2.82,
+"se": 1.91,
+"area": 376191660.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.4134,
+0.8922,
+0.4603
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.91,
+"note": "",
+"printed": [
+"72 27 18.10",
+"26 40 18.98",
+"80 52 24.83"
+]
+},
+{
+"id": "29",
+"v": [
+"Waldo",
+"Meades Ranch",
+"Wilson"
+],
+"ang": [
+"62 59 56.22",
+"82 10 52.87",
+"34 49 12.93"
+],
+"raw": 2.02,
+"obs": 2.02,
+"se": 2.61,
+"area": 513840185.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.4682,
+0.8922,
+0.5156
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.59,
+"note": "",
+"printed": [
+"62 59 56.95",
+"82 10 52.71",
+"34 49 12.95"
+]
+},
+{
+"id": "30",
+"v": [
+"Waldo",
+"Meades Ranch",
+"Bunker Hill"
+],
+"ang": [
+"86 20 54.44",
+"55 30 34.21",
+"38 08 33.50"
+],
+"raw": 2.15,
+"obs": 2.15,
+"se": 2.25,
+"area": 442670704.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.5231,
+0.8922,
+0.5704
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.1,
+"note": "",
+"printed": [
+"86 20 54.50",
+"55 30 33.73",
+"38 08 34.02"
+]
+},
+{
+"id": "31",
+"v": [
+"Bunker Hill",
+"Waldo",
+"Wilson"
+],
+"ang": [
+"110 35 52.35",
+"23 20 58.22",
+"46 03 12.38"
+],
+"raw": 2.95,
+"obs": 2.95,
+"se": 1.55,
+"area": 305022179.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.5783,
+0.8922,
+0.6253
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.4,
+"note": "",
+"printed": [
+"110 35 52.12",
+"23 20 57.55",
+"46 03 11.88"
+]
+},
+{
+"id": "32",
+"v": [
+"Blue Hill",
+"Waldo",
+"Bunker Hill"
+],
+"ang": [
+"60 58 19.81",
+"67 20 20.58",
+"51 41 22.27"
+],
+"raw": 2.66,
+"obs": 2.66,
+"se": 2.49,
+"area": 490191683.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.6336,
+0.8922,
+0.6805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.17,
+"note": "",
+"printed": [
+"60 58 20.39",
+"67 20 20.77",
+"51 41 21.33"
+]
+},
+{
+"id": "33",
+"v": [
+"Blue Hill",
+"Meades Ranch",
+"Bunker Hill"
+],
+"ang": [
+"49 01 10.88",
+"41 08 57.21",
+"89 49 55.77"
+],
+"raw": 3.86,
+"obs": 3.86,
+"se": 3.84,
+"area": 756417935.8,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.6888,
+0.8922,
+0.7354
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.02,
+"note": "",
+"printed": [
+"49 01 11.30",
+"41 08 57.19",
+"89 49 55.35"
+]
+},
+{
+"id": "34",
+"v": [
+"Waldo",
+"Meades Ranch",
+"Blue Hill"
+],
+"ang": [
+"153 41 15.02",
+"14 21 37.00",
+"11 57 08.93"
+],
+"raw": 0.95,
+"obs": 0.95,
+"se": 0.9,
+"area": 176444451.5,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.7441,
+0.8922,
+0.7902
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.05,
+"note": "",
+"printed": [
+"153 41 15.27",
+"14 21 36.54",
+"11 57 09.09"
+]
+},
+{
+"id": "35",
+"v": [
+"Allen",
+"Waldo",
+"Bunker Hill"
+],
+"ang": [
+"65 34 08.54",
+"23 48 21.49",
+"90 37 32.76"
+],
+"raw": 2.79,
+"obs": 2.79,
+"se": 1.33,
+"area": 262410199.1,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.7993,
+0.8922,
+0.8455
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.46,
+"note": "",
+"printed": [
+"65 34 07.55",
+"23 48 19.98",
+"90 37 33.80"
+]
+},
+{
+"id": "36",
+"v": [
+"Allen",
+"Blue Hill",
+"Waldo"
+],
+"ang": [
+"54 04 59.09",
+"82 23 02.24",
+"43 31 59.09"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 2.04,
+"area": 401838187.7,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.8546,
+0.8922,
+0.9015
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.62,
+"note": "",
+"printed": [
+"54 05 00.20",
+"82 23 01.05",
+"43 32 00.79"
+]
+},
+{
+"id": "37",
+"v": [
+"Allen",
+"Blue Hill",
+"Bunker Hill"
+],
+"ang": [
+"119 39 07.63",
+"21 24 42.43",
+"38 56 10.49"
+],
+"raw": 0.55,
+"obs": 0.55,
+"se": 0.88,
+"area": 174056703.7,
+"ab": "printed positions",
+"use": 0,
+"why": "the same measured triangle is in the 39th-parallel arc",
+"page": "p. 378",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p378.webp",
+"box": [
+0.1078,
+0.9098,
+0.8922,
+0.9568
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.33,
+"note": "",
+"printed": [
+"119 39 07.74",
+"21 24 40.66",
+"38 56 12.48"
+]
+},
+{
+"id": "38",
+"v": [
+"Dial",
+"Meades Ranch",
+"Waldo"
+],
+"ang": [
+"110 45 15.53",
+"23 17 45.12",
+"45 57 00.69"
+],
+"raw": 1.34,
+"obs": 1.34,
+"se": 0.51,
+"area": 101035094.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.1371,
+0.892,
+0.1853
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.83,
+"note": "",
+"printed": [
+"110 45 14.94",
+"23 17 45.49",
+"45 57 00.08"
+]
+},
+{
+"id": "39",
+"v": [
+"Kill Creek",
+"Dial",
+"Waldo"
+],
+"ang": [
+"49 04 30.34",
+"77 13 23.26",
+"53 42 05.89"
+],
+"raw": -0.51,
+"obs": -0.51,
+"se": 0.31,
+"area": 61845815.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.1925,
+0.892,
+0.2394
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.82,
+"note": "",
+"printed": [
+"49 04 30.14",
+"77 13 23.42",
+"53 42 06.75"
+]
+},
+{
+"id": "40",
+"v": [
+"Lawrence 2",
+"Dial",
+"Kill Creek"
+],
+"ang": [
+"21 51 01.42",
+"59 02 43.28",
+"99 06 15.50"
+],
+"raw": 0.2,
+"obs": 0.2,
+"se": 0.78,
+"area": 153901185.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.2481,
+0.892,
+0.2946
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.58,
+"note": "",
+"printed": [
+"21 51 01.19",
+"59 02 43.51",
+"99 06 16.08"
+]
+},
+{
+"id": "41",
+"v": [
+"Old Well 2",
+"Meades Ranch",
+"Dial"
+],
+"ang": [
+"26 23 07.87",
+"78 27 04.67",
+"75 09 48.57"
+],
+"raw": 1.11,
+"obs": 1.11,
+"se": 2.12,
+"area": 418467174.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.3029,
+0.892,
+0.3494
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.01,
+"note": "",
+"printed": [
+"26 23 08.44",
+"78 27 04.84",
+"75 09 48.84"
+]
+},
+{
+"id": "42",
+"v": [
+"Lawrence 2",
+"Old Well 2",
+"Dial"
+],
+"ang": [
+"97 46 28.78",
+"44 24 45.38",
+"37 48 49.36"
+],
+"raw": 3.52,
+"obs": 3.52,
+"se": 2.1,
+"area": 413277745.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.3577,
+0.892,
+0.4046
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.42,
+"note": "",
+"printed": [
+"97 46 28.42",
+"44 24 44.40",
+"37 48 49.28"
+]
+},
+{
+"id": "43",
+"v": [
+"Brown",
+"Old Well 2",
+"Lawrence 2"
+],
+"ang": [
+"57 46 36.43",
+"79 06 15.49",
+"43 07 08.66"
+],
+"raw": 0.58,
+"obs": 0.58,
+"se": 1.47,
+"area": 289924853.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.4129,
+0.892,
+0.4598
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.89,
+"note": "",
+"printed": [
+"57 46 36.35",
+"79 06 16.20",
+"43 07 08.92"
+]
+},
+{
+"id": "44",
+"v": [
+"Lebanon",
+"Old Well 2",
+"Brown"
+],
+"ang": [
+"61 35 19.96",
+"40 50 35.07",
+"77 34 05.80"
+],
+"raw": 0.83,
+"obs": 0.83,
+"se": 0.88,
+"area": 173212229.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.4676,
+0.892,
+0.5149
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.05,
+"note": "",
+"printed": [
+"61 35 19.99",
+"40 50 35.14",
+"77 34 05.75"
+]
+},
+{
+"id": "45",
+"v": [
+"Lipps",
+"Brown",
+"Lawrence 2"
+],
+"ang": [
+"28 31 43.19",
+"126 43 24.84",
+"24 44 52.74"
+],
+"raw": 0.77,
+"obs": 0.77,
+"se": 1.76,
+"area": 345913893.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.5224,
+0.892,
+0.5701
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.99,
+"note": "",
+"printed": [
+"28 31 43.25",
+"126 43 24.95",
+"24 44 53.56"
+]
+},
+{
+"id": "46",
+"v": [
+"Cooper",
+"Lebanon",
+"Brown"
+],
+"ang": [
+"41 39 12.61",
+"92 33 05.25",
+"45 47 43.41"
+],
+"raw": 1.27,
+"obs": 1.27,
+"se": 0.72,
+"area": 142106526.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.5788,
+0.892,
+0.6253
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.55,
+"note": "",
+"printed": [
+"41 39 12.34",
+"92 33 05.33",
+"45 47 43.05"
+]
+},
+{
+"id": "47",
+"v": [
+"Lipps",
+"Cooper",
+"Brown"
+],
+"ang": [
+"56 59 14.88",
+"70 52 36.41",
+"52 08 09.52"
+],
+"raw": 0.81,
+"obs": 0.81,
+"se": 1.35,
+"area": 265052396.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.6332,
+0.892,
+0.6805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.54,
+"note": "",
+"printed": [
+"56 59 14.93",
+"70 52 36.52",
+"52 08 09.90"
+]
+},
+{
+"id": "48",
+"v": [
+"Herrick",
+"Cooper",
+"Lipps"
+],
+"ang": [
+"42 35 00.18",
+"60 49 27.05",
+"76 35 34.01"
+],
+"raw": 1.24,
+"obs": 1.24,
+"se": 1.68,
+"area": 331511385.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.6884,
+0.892,
+0.7361
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.44,
+"note": "",
+"printed": [
+"42 34 59.77",
+"60 49 27.30",
+"76 35 34.61"
+]
+},
+{
+"id": "49",
+"v": [
+"Blue Hill (Nebr.)",
+"Cooper",
+"Lipps"
+],
+"ang": [
+"30 55 07.86",
+"96 26 24.19",
+"52 38 29.58"
+],
+"raw": 1.63,
+"obs": 1.63,
+"se": 2.06,
+"area": 405989405.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.7432,
+0.892,
+0.7913
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.43,
+"note": "",
+"printed": [
+"30 55 08.46",
+"96 26 24.46",
+"52 38 29.14"
+]
+},
+{
+"id": "50",
+"v": [
+"Blue Hill (Nebr.)",
+"Cooper",
+"Herrick"
+],
+"ang": [
+"65 41 03.64",
+"35 36 57.14",
+"78 42 01.04"
+],
+"raw": 1.82,
+"obs": 1.82,
+"se": 1.74,
+"area": 342038023.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.7983,
+0.892,
+0.8452
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.08,
+"note": "",
+"printed": [
+"65 41 03.44",
+"35 36 57.16",
+"78 42 01.14"
+]
+},
+{
+"id": "51",
+"v": [
+"Herrick",
+"Blue Hill (Nebr.)",
+"Lipps"
+],
+"ang": [
+"121 17 01.22",
+"34 45 55.78",
+"23 57 04.43"
+],
+"raw": 1.43,
+"obs": 1.43,
+"se": 1.36,
+"area": 267560004.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.8535,
+0.892,
+0.9021
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.07,
+"note": "",
+"printed": [
+"121 17 00.91",
+"34 45 54.98",
+"23 57 05.47"
+]
+},
+{
+"id": "52",
+"v": [
+"Sand Creek",
+"Blue Hill (Nebr.)",
+"Herrick"
+],
+"ang": [
+"54 33 54.98",
+"57 00 20.16",
+"68 25 46.03"
+],
+"raw": 1.17,
+"obs": 1.17,
+"se": 1.08,
+"area": 213377022.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 379",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p379.webp",
+"box": [
+0.108,
+0.9087,
+0.892,
+0.956
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.09,
+"note": "",
+"printed": [
+"54 33 54.73",
+"57 00 20.11",
+"68 25 46.24"
+]
+},
+{
+"id": "53",
+"v": [
+"Lars",
+"Sand Creek",
+"Herrick"
+],
+"ang": [
+"53 48 43.51",
+"85 08 34.14",
+"41 02 42.69"
+],
+"raw": 0.34,
+"obs": 0.34,
+"se": 0.97,
+"area": 191476752.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.1239,
+0.8921,
+0.1977
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.63,
+"note": "",
+"printed": [
+"53 48 43.77",
+"85 08 34.39",
+"41 02 42.81"
+]
+},
+{
+"id": "54",
+"v": [
+"Lowell",
+"Sand Creek",
+"Lars"
+],
+"ang": [
+"52 56 45.26",
+"58 37 53.15",
+"68 25 22.24"
+],
+"raw": 0.65,
+"obs": 0.65,
+"se": 0.79,
+"area": 155552438.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.1927,
+0.8921,
+0.24
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.14,
+"note": "",
+"printed": [
+"52 56 45.55",
+"58 37 52.92",
+"68 25 22.32"
+]
+},
+{
+"id": "55",
+"v": [
+"Wanda",
+"Sand Creek",
+"Lowell"
+],
+"ang": [
+"76 22 46.04",
+"50 28 31.22",
+"53 08 42.95"
+],
+"raw": 0.21,
+"obs": 0.21,
+"se": 0.68,
+"area": 134811296.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.2474,
+0.8921,
+0.2947
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.47,
+"note": "",
+"printed": [
+"76 22 46.47",
+"50 28 31.41",
+"53 08 42.80"
+]
+},
+{
+"id": "56",
+"v": [
+"Wanda",
+"Blue Hill (Nebr.)",
+"Sand Creek"
+],
+"ang": [
+"41 11 38.30",
+"27 37 15.82",
+"111 11 06.51"
+],
+"raw": 0.63,
+"obs": 0.63,
+"se": 0.97,
+"area": 190594209.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.3025,
+0.8921,
+0.3498
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"41 11 37.61",
+"27 37 16.82",
+"111 11 06.54"
+]
+},
+{
+"id": "57",
+"v": [
+"Mason",
+"Blue Hill (Nebr.)",
+"Sand Creek"
+],
+"ang": [
+"46 45 16.32",
+"52 12 56.43",
+"81 01 48.56"
+],
+"raw": 1.31,
+"obs": 1.31,
+"se": 1.58,
+"area": 311196593.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.3581,
+0.8921,
+0.4049
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.27,
+"note": "",
+"printed": [
+"46 45 16.42",
+"52 12 56.86",
+"81 01 48.30"
+]
+},
+{
+"id": "58",
+"v": [
+"Mason",
+"Blue Hill (Nebr.)",
+"Wanda"
+],
+"ang": [
+"83 20 47.17",
+"24 35 40.61",
+"72 03 33.32"
+],
+"raw": 1.1,
+"obs": 1.1,
+"se": 1.18,
+"area": 232010722.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.4132,
+0.8921,
+0.46
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.08,
+"note": "",
+"printed": [
+"83 20 47.30",
+"24 35 40.04",
+"72 03 33.84"
+]
+},
+{
+"id": "59",
+"v": [
+"Wanda",
+"Mason",
+"Sand Creek"
+],
+"ang": [
+"113 15 11.62",
+"36 35 30.85",
+"30 09 17.95"
+],
+"raw": 0.42,
+"obs": 0.42,
+"se": 0.57,
+"area": 111408338.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.4683,
+0.8921,
+0.5151
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.15,
+"note": "",
+"printed": [
+"113 15 11.45",
+"36 35 30.87",
+"30 09 18.25"
+]
+},
+{
+"id": "60",
+"v": [
+"Prosser",
+"Mason",
+"Wanda"
+],
+"ang": [
+"55 34 06.74",
+"52 47 11.57",
+"71 38 41.53"
+],
+"raw": -0.16,
+"obs": -0.16,
+"se": 0.48,
+"area": 93643808.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.5238,
+0.8921,
+0.5702
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.64,
+"note": "",
+"printed": [
+"55 34 07.17",
+"52 47 11.76",
+"71 38 41.55"
+]
+},
+{
+"id": "61",
+"v": [
+"Prosser",
+"Wanda",
+"Lowell"
+],
+"ang": [
+"44 47 25.34",
+"98 43 20.81",
+"36 29 14.97"
+],
+"raw": 1.12,
+"obs": 1.12,
+"se": 0.57,
+"area": 111560153.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.5781,
+0.8921,
+0.6254
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.55,
+"note": "",
+"printed": [
+"44 47 25.06",
+"98 43 20.53",
+"36 29 14.98"
+]
+},
+{
+"id": "62",
+"v": [
+"Shelton West Base",
+"Prosser",
+"Lowell"
+],
+"ang": [
+"73 47 51.20",
+"43 04 34.03",
+"63 07 37.25"
+],
+"raw": 2.48,
+"obs": 2.48,
+"se": 0.85,
+"area": 166986726.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.6337,
+0.8921,
+0.6805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.63,
+"note": "",
+"printed": [
+"73 47 49.73",
+"43 04 33.76",
+"63 07 37.36"
+]
+},
+{
+"id": "63",
+"v": [
+"Shelton East Base",
+"Prosser",
+"Lowell"
+],
+"ang": [
+"78 20 41.15",
+"60 04 18.22",
+"41 35 02.18"
+],
+"raw": 1.55,
+"obs": 1.55,
+"se": 0.78,
+"area": 154590368.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.6884,
+0.8921,
+0.7352
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.77,
+"note": "",
+"printed": [
+"78 20 41.39",
+"60 04 17.66",
+"41 35 01.73"
+]
+},
+{
+"id": "64",
+"v": [
+"Shelton East Base",
+"Prosser",
+"Shelton West Base"
+],
+"ang": [
+"127 48 20.70",
+"16 59 44.19",
+"35 11 55.15"
+],
+"raw": 0.04,
+"obs": 0.04,
+"se": 0.25,
+"area": 48432340.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.7431,
+0.8921,
+0.7907
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.21,
+"note": "",
+"printed": [
+"127 48 20.31",
+"16 59 43.91",
+"35 11 56.03"
+]
+},
+{
+"id": "65",
+"v": [
+"Shelton East Base",
+"Lowell",
+"Shelton West Base"
+],
+"ang": [
+"49 27 39.55",
+"21 32 35.07",
+"108 59 46.35"
+],
+"raw": 0.97,
+"obs": 0.97,
+"se": 0.31,
+"area": 60828699.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.7982,
+0.8921,
+0.8458
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.66,
+"note": "",
+"printed": [
+"49 27 38.92",
+"21 32 35.63",
+"108 59 45.76"
+]
+},
+{
+"id": "66",
+"v": [
+"Valley",
+"Prosser",
+"Lowell"
+],
+"ang": [
+"46 40 11.42",
+"60 26 36.82",
+"72 53 12.31"
+],
+"raw": 0.55,
+"obs": 0.55,
+"se": 1.53,
+"area": 300825121.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.8533,
+0.8921,
+0.901
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.98,
+"note": "",
+"printed": [
+"46 40 12.62",
+"60 26 37.01",
+"72 53 11.90"
+]
+},
+{
+"id": "67",
+"v": [
+"Valley",
+"Shelton East Base",
+"Lowell"
+],
+"ang": [
+"46 16 25.31",
+"102 25 24.80",
+"31 18 10.13"
+],
+"raw": 0.24,
+"obs": 0.24,
+"se": 0.73,
+"area": 144712964.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 380",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p380.webp",
+"box": [
+0.1079,
+0.9084,
+0.8921,
+0.9561
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.49,
+"note": "",
+"printed": [
+"46 16 25.93",
+"102 25 24.63",
+"31 18 10.17"
+]
+},
+{
+"id": "68",
+"v": [
+"Valley",
+"Shelton East Base",
+"Shelton West Base"
+],
+"ang": [
+"32 34 59.64",
+"52 57 45.25",
+"94 27 14.73"
+],
+"raw": -0.38,
+"obs": -0.38,
+"se": 0.23,
+"area": 45936524.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.1375,
+0.8919,
+0.1856
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.61,
+"note": "",
+"printed": [
+"32 34 59.51",
+"52 57 45.71",
+"94 27 15.01"
+]
+},
+{
+"id": "69",
+"v": [
+"Valley",
+"Shelton West Base",
+"Lowell"
+],
+"ang": [
+"13 41 25.67",
+"156 32 58.92",
+"9 45 35.06"
+],
+"raw": -0.35,
+"obs": -0.35,
+"se": 0.19,
+"area": 37947740.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.1931,
+0.8919,
+0.2404
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.54,
+"note": "",
+"printed": [
+"13 41 26.42",
+"156 32 59.23",
+"9 45 34.54"
+]
+},
+{
+"id": "70",
+"v": [
+"Valley",
+"Prosser",
+"Shelton West Base"
+],
+"ang": [
+"32 58 45.75",
+"17 22 02.79",
+"129 39 09.88"
+],
+"raw": -1.58,
+"obs": -1.58,
+"se": 0.49,
+"area": 95890654.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.2479,
+0.8919,
+0.2949
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 2.07,
+"note": "",
+"printed": [
+"32 58 46.20",
+"17 22 03.25",
+"129 39 11.04"
+]
+},
+{
+"id": "71",
+"v": [
+"Valley",
+"Prosser",
+"Shelton East Base"
+],
+"ang": [
+"0 23 46.11",
+"0 22 18.60",
+"179 13 54.05"
+],
+"raw": -1.24,
+"obs": -1.24,
+"se": 0.01,
+"area": 1521789.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.3032,
+0.8919,
+0.3501
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.25,
+"note": "",
+"printed": [
+"0 23 46.66",
+"0 22 19.34",
+"179 13 54.01"
+]
+},
+{
+"id": "72",
+"v": [
+"Cameron",
+"Prosser",
+"Valley"
+],
+"ang": [
+"74 12 24.91",
+"42 32 20.79",
+"63 15 15.97"
+],
+"raw": 1.67,
+"obs": 1.67,
+"se": 1.45,
+"area": 285091823.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.3592,
+0.8919,
+0.4057
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.22,
+"note": "",
+"printed": [
+"74 12 25.15",
+"42 32 20.76",
+"63 15 15.54"
+]
+},
+{
+"id": "73",
+"v": [
+"Cameron",
+"Prosser",
+"Shelton East Base"
+],
+"ang": [
+"32 32 47.35",
+"42 54 39.39",
+"104 32 33.55"
+],
+"raw": 0.29,
+"obs": 0.29,
+"se": 0.75,
+"area": 148087405.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.4136,
+0.8919,
+0.4601
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.46,
+"note": "",
+"printed": [
+"32 32 47.08",
+"42 54 40.10",
+"104 32 33.57"
+]
+},
+{
+"id": "74",
+"v": [
+"Cameron",
+"Shelton East Base",
+"Valley"
+],
+"ang": [
+"41 39 37.56",
+"74 41 20.50",
+"63 39 02.08"
+],
+"raw": 0.14,
+"obs": 0.14,
+"se": 0.7,
+"area": 138526207.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.4684,
+0.8919,
+0.5162
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.56,
+"note": "",
+"printed": [
+"41 39 38.07",
+"74 41 20.41",
+"63 39 02.22"
+]
+},
+{
+"id": "75",
+"v": [
+"Pompey",
+"Prosser",
+"Cameron"
+],
+"ang": [
+"31 35 29.55",
+"28 40 07.02",
+"119 44 25.42"
+],
+"raw": 1.99,
+"obs": 1.99,
+"se": 1.58,
+"area": 311175066.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.5249,
+0.8919,
+0.5702
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.41,
+"note": "",
+"printed": [
+"31 35 29.45",
+"28 40 06.73",
+"119 44 25.40"
+]
+},
+{
+"id": "76",
+"v": [
+"Deer",
+"Cameron",
+"Valley"
+],
+"ang": [
+"30 26 23.03",
+"98 49 26.04",
+"50 44 12.31"
+],
+"raw": 1.38,
+"obs": 1.38,
+"se": 1.72,
+"area": 338735874.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.5781,
+0.8919,
+0.6262
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"30 26 23.34",
+"98 49 26.37",
+"50 44 12.01"
+]
+},
+{
+"id": "77",
+"v": [
+"Pompey",
+"Cameron",
+"Deer"
+],
+"ang": [
+"66 18 56.47",
+"67 13 43.39",
+"46 27 22.18"
+],
+"raw": 2.04,
+"obs": 2.04,
+"se": 1.94,
+"area": 382326430.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.6329,
+0.8919,
+0.6798
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.1,
+"note": "",
+"printed": [
+"66 18 56.77",
+"67 13 43.08",
+"46 27 22.09"
+]
+},
+{
+"id": "78",
+"v": [
+"Divide",
+"Cameron",
+"Valley"
+],
+"ang": [
+"29 52 37.87",
+"70 49 44.06",
+"79 17 39.38"
+],
+"raw": 1.31,
+"obs": 1.31,
+"se": 2.12,
+"area": 417915890.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.689,
+0.8919,
+0.7367
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.81,
+"note": "",
+"printed": [
+"29 52 38.07",
+"70 49 44.17",
+"79 17 39.88"
+]
+},
+{
+"id": "79",
+"v": [
+"Divide",
+"Deer",
+"Valley"
+],
+"ang": [
+"78 53 52.54",
+"72 32 42.19",
+"28 33 27.07"
+],
+"raw": 1.8,
+"obs": 1.8,
+"se": 2.01,
+"area": 396568727.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.7434,
+0.8919,
+0.7915
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.21,
+"note": "",
+"printed": [
+"78 53 52.34",
+"72 32 41.80",
+"28 33 27.87"
+]
+},
+{
+"id": "80",
+"v": [
+"Deer",
+"Cameron",
+"Divide"
+],
+"ang": [
+"102 59 05.22",
+"27 59 41.98",
+"49 01 14.67"
+],
+"raw": 1.87,
+"obs": 1.87,
+"se": 1.61,
+"area": 317388711.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.7986,
+0.8919,
+0.8455
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.26,
+"note": "",
+"printed": [
+"102 59 05.14",
+"27 59 42.20",
+"49 01 14.27"
+]
+},
+{
+"id": "81",
+"v": [
+"Brayton",
+"Pompey",
+"Deer"
+],
+"ang": [
+"50 12 18.46",
+"55 30 25.73",
+"74 17 18.49"
+],
+"raw": 2.68,
+"obs": 2.68,
+"se": 2.78,
+"area": 548398517.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.8534,
+0.8919,
+0.9003
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.1,
+"note": "",
+"printed": [
+"50 12 18.98",
+"55 30 25.31",
+"74 17 18.49"
+]
+},
+{
+"id": "82",
+"v": [
+"Yale",
+"Deer",
+"Divide"
+],
+"ang": [
+"31 38 52.66",
+"67 56 09.07",
+"80 24 58.98"
+],
+"raw": 0.71,
+"obs": 0.71,
+"se": 1.79,
+"area": 352711375.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 381",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p381.webp",
+"box": [
+0.1081,
+0.9086,
+0.8919,
+0.956
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.08,
+"note": "",
+"printed": [
+"31 38 52.50",
+"67 56 09.69",
+"80 24 59.60"
+]
+},
+{
+"id": "83",
+"v": [
+"Yale",
+"Brayton",
+"Deer"
+],
+"ang": [
+"52 31 05.52",
+"59 08 53.12",
+"68 20 05.04"
+],
+"raw": 3.68,
+"obs": 3.68,
+"se": 3.12,
+"area": 614405294.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.1365,
+0.8923,
+0.1847
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.56,
+"note": "",
+"printed": [
+"52 31 05.77",
+"59 08 52.75",
+"68 20 04.60"
+]
+},
+{
+"id": "84",
+"v": [
+"Daily",
+"Brayton",
+"Yale"
+],
+"ang": [
+"101 18 33.05",
+"55 49 38.63",
+"22 51 49.06"
+],
+"raw": 0.74,
+"obs": 0.74,
+"se": 1.39,
+"area": 274769021.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.1919,
+0.8923,
+0.2393
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.65,
+"note": "",
+"printed": [
+"101 18 33.19",
+"55 49 38.77",
+"22 51 49.43"
+]
+},
+{
+"id": "85",
+"v": [
+"Custer",
+"Brayton",
+"Yale"
+],
+"ang": [
+"68 00 38.14",
+"86 34 07.04",
+"25 25 17.22"
+],
+"raw": 2.4,
+"obs": 2.4,
+"se": 1.97,
+"area": 387332195.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.2468,
+0.8923,
+0.2941
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.43,
+"note": "",
+"printed": [
+"68 00 38.18",
+"86 34 06.75",
+"25 25 17.04"
+]
+},
+{
+"id": "86",
+"v": [
+"Custer",
+"Brayton",
+"Daily"
+],
+"ang": [
+"58 51 21.18",
+"30 44 28.41",
+"90 24 12.02"
+],
+"raw": 1.61,
+"obs": 1.61,
+"se": 0.4,
+"area": 78590172.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.3016,
+0.8923,
+0.3498
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.21,
+"note": "",
+"printed": [
+"58 51 20.63",
+"30 44 27.98",
+"90 24 11.79"
+]
+},
+{
+"id": "87",
+"v": [
+"Daily",
+"Yale",
+"Custer"
+],
+"ang": [
+"168 17 14.93",
+"2 33 28.16",
+"9 09 16.96"
+],
+"raw": 0.05,
+"obs": 0.05,
+"se": 0.17,
+"area": 33973001.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.3569,
+0.8923,
+0.4047
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.12,
+"note": "",
+"printed": [
+"168 17 15.01",
+"2 33 27.61",
+"9 09 17.55"
+]
+},
+{
+"id": "88",
+"v": [
+"Elm",
+"Daily",
+"Yale"
+],
+"ang": [
+"81 05 14.05",
+"57 26 22.21",
+"41 28 25.63"
+],
+"raw": 1.89,
+"obs": 1.89,
+"se": 1.71,
+"area": 337119106.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.4121,
+0.8923,
+0.4595
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.18,
+"note": "",
+"printed": [
+"81 05 14.24",
+"57 26 22.73",
+"41 28 24.74"
+]
+},
+{
+"id": "89",
+"v": [
+"Elm",
+"Custer",
+"Yale"
+],
+"ang": [
+"99 52 55.83",
+"41 12 10.53",
+"38 54 57.47"
+],
+"raw": 3.83,
+"obs": 3.83,
+"se": 2.07,
+"area": 407988384.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.4674,
+0.8923,
+0.5143
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.76,
+"note": "",
+"printed": [
+"99 52 55.37",
+"41 12 09.58",
+"38 54 57.12"
+]
+},
+{
+"id": "90",
+"v": [
+"Custer",
+"Daily",
+"Elm"
+],
+"ang": [
+"50 21 27.49",
+"110 50 52.72",
+"18 47 41.78"
+],
+"raw": 1.99,
+"obs": 1.99,
+"se": 0.53,
+"area": 104842280.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.5226,
+0.8923,
+0.5696
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.46,
+"note": "",
+"printed": [
+"50 21 27.13",
+"110 50 52.28",
+"18 47 41.12"
+]
+},
+{
+"id": "91",
+"v": [
+"Buffalo",
+"Custer",
+"Elm"
+],
+"ang": [
+"51 24 15.92",
+"42 44 10.03",
+"85 51 36.86"
+],
+"raw": 2.81,
+"obs": 2.81,
+"se": 1.74,
+"area": 342018855.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.5775,
+0.8923,
+0.6248
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.07,
+"note": "",
+"printed": [
+"51 24 14.46",
+"42 44 10.53",
+"85 51 36.75"
+]
+},
+{
+"id": "92",
+"v": [
+"Ono",
+"Custer",
+"Elm"
+],
+"ang": [
+"50 24 21.49",
+"90 54 21.16",
+"38 41 18.25"
+],
+"raw": 0.9,
+"obs": 0.9,
+"se": 1.63,
+"area": 320320359.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.6327,
+0.8923,
+0.6801
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.73,
+"note": "",
+"printed": [
+"50 24 22.18",
+"90 54 21.49",
+"38 41 17.96"
+]
+},
+{
+"id": "93",
+"v": [
+"Ono",
+"Custer",
+"Buffalo"
+],
+"ang": [
+"92 24 14.42",
+"48 10 11.13",
+"39 25 35.54"
+],
+"raw": 1.09,
+"obs": 1.09,
+"se": 1.55,
+"area": 304627014.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.6876,
+0.8923,
+0.7354
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.46,
+"note": "",
+"printed": [
+"92 24 14.23",
+"48 10 10.96",
+"39 25 36.36"
+]
+},
+{
+"id": "94",
+"v": [
+"Buffalo",
+"Ono",
+"Elm"
+],
+"ang": [
+"90 49 51.46",
+"41 59 52.93",
+"47 10 18.61"
+],
+"raw": 3.0,
+"obs": 3.0,
+"se": 1.66,
+"area": 326325510.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.7424,
+0.8923,
+0.7898
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -1.34,
+"note": "",
+"printed": [
+"90 49 50.82",
+"41 59 52.05",
+"47 10 18.79"
+]
+},
+{
+"id": "95",
+"v": [
+"Deloit",
+"Ono",
+"Buffalo"
+],
+"ang": [
+"42 05 27.14",
+"73 16 17.26",
+"64 38 16.66"
+],
+"raw": 1.06,
+"obs": 1.06,
+"se": 2.34,
+"area": 461823858.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.7977,
+0.8923,
+0.845
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.28,
+"note": "",
+"printed": [
+"42 05 27.21",
+"73 16 18.00",
+"64 38 17.13"
+]
+},
+{
+"id": "96",
+"v": [
+"McClure",
+"Ono",
+"Buffalo"
+],
+"ang": [
+"38 29 04.33",
+"50 47 38.67",
+"90 43 18.34"
+],
+"raw": 1.34,
+"obs": 1.34,
+"se": 2.26,
+"area": 445391049.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.8529,
+0.8923,
+0.9007
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.92,
+"note": "",
+"printed": [
+"38 29 04.98",
+"50 47 38.98",
+"90 43 18.30"
+]
+},
+{
+"id": "97",
+"v": [
+"McClure",
+"Deloit",
+"Buffalo"
+],
+"ang": [
+"93 27 53.05",
+"60 27 06.85",
+"26 05 01.68"
+],
+"raw": 1.58,
+"obs": 1.58,
+"se": 1.42,
+"area": 279808035.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 382",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p382.webp",
+"box": [
+0.1077,
+0.9086,
+0.8923,
+0.956
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.16,
+"note": "",
+"printed": [
+"93 27 53.40",
+"60 27 06.85",
+"26 05 01.17"
+]
+},
+{
+"id": "98",
+"v": [
+"Deloit",
+"Ono",
+"McClure"
+],
+"ang": [
+"102 32 33.99",
+"22 28 38.59",
+"54 58 48.72"
+],
+"raw": 1.3,
+"obs": 1.3,
+"se": 1.5,
+"area": 296240843.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.1376,
+0.8917,
+0.1857
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.2,
+"note": "",
+"printed": [
+"102 32 34.06",
+"22 28 39.02",
+"54 58 48.42"
+]
+},
+{
+"id": "99",
+"v": [
+"Hall",
+"Deloit",
+"McClure"
+],
+"ang": [
+"36 35 52.11",
+"98 10 31.50",
+"45 13 37.40"
+],
+"raw": 1.01,
+"obs": 1.01,
+"se": 0.85,
+"area": 166983994.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.1929,
+0.8917,
+0.2394
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.16,
+"note": "",
+"printed": [
+"36 35 52.40",
+"98 10 31.61",
+"45 13 36.84"
+]
+},
+{
+"id": "100",
+"v": [
+"Page Southwest Base",
+"Deloit",
+"McClure"
+],
+"ang": [
+"32 19 40.72",
+"57 52 10.48",
+"89 48 09.90"
+],
+"raw": 1.1,
+"obs": 1.1,
+"se": 1.14,
+"area": 224356496.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.2481,
+0.8917,
+0.2946
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.04,
+"note": "",
+"printed": [
+"32 19 40.45",
+"57 52 10.43",
+"89 48 10.26"
+]
+},
+{
+"id": "101",
+"v": [
+"Page Southwest Base",
+"Hall",
+"McClure"
+],
+"ang": [
+"71 00 46.21",
+"64 24 40.85",
+"44 34 32.50"
+],
+"raw": -0.44,
+"obs": -0.44,
+"se": 1.33,
+"area": 261434999.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.3033,
+0.8917,
+0.3502
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.77,
+"note": "",
+"printed": [
+"71 00 46.63",
+"64 24 41.28",
+"44 34 33.42"
+]
+},
+{
+"id": "102",
+"v": [
+"Hall",
+"Deloit",
+"Page Southwest Base"
+],
+"ang": [
+"101 00 32.96",
+"40 18 21.02",
+"38 41 05.49"
+],
+"raw": -0.53,
+"obs": -0.53,
+"se": 1.03,
+"area": 204062496.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.3581,
+0.8917,
+0.4054
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 1.56,
+"note": "",
+"printed": [
+"101 00 33.67",
+"40 18 21.18",
+"38 41 06.18"
+]
+},
+{
+"id": "103",
+"v": [
+"Old",
+"Hall",
+"Page Southwest Base"
+],
+"ang": [
+"83 06 08.78",
+"33 27 50.21",
+"63 26 01.17"
+],
+"raw": 0.16,
+"obs": 0.16,
+"se": 0.54,
+"area": 106882921.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.4129,
+0.8917,
+0.4606
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.38,
+"note": "",
+"printed": [
+"83 06 09.38",
+"33 27 49.80",
+"63 26 01.36"
+]
+},
+{
+"id": "104",
+"v": [
+"Walnut",
+"Hall",
+"Page Southwest Base"
+],
+"ang": [
+"40 53 49.16",
+"48 27 16.48",
+"90 38 56.24"
+],
+"raw": 1.88,
+"obs": 1.88,
+"se": 1.25,
+"area": 245935218.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.468,
+0.8917,
+0.5154
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.63,
+"note": "",
+"printed": [
+"40 53 48.88",
+"48 27 16.52",
+"90 38 55.85"
+]
+},
+{
+"id": "105",
+"v": [
+"Old",
+"Walnut",
+"Hall"
+],
+"ang": [
+"145 28 51.63",
+"19 31 43.27",
+"14 59 26.27"
+],
+"raw": 1.17,
+"obs": 1.17,
+"se": 0.39,
+"area": 76576996.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.5228,
+0.8917,
+0.5701
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.78,
+"note": "",
+"printed": [
+"145 28 51.30",
+"19 31 42.37",
+"14 59 26.72"
+]
+},
+{
+"id": "106",
+"v": [
+"Old",
+"Page Southwest Base",
+"Walnut"
+],
+"ang": [
+"131 24 59.59",
+"27 12 55.07",
+"21 22 05.89"
+],
+"raw": 0.55,
+"obs": 0.55,
+"se": 0.32,
+"area": 62475299.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.578,
+0.8917,
+0.6245
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.23,
+"note": "",
+"printed": [
+"131 24 59.32",
+"27 12 54.49",
+"21 22 06.51"
+]
+},
+{
+"id": "107",
+"v": [
+"Prairie",
+"Old",
+"Page Southwest Base"
+],
+"ang": [
+"46 30 22.72",
+"56 36 40.97",
+"76 52 56.10"
+],
+"raw": -0.21,
+"obs": -0.21,
+"se": 0.38,
+"area": 74399670.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.6328,
+0.8917,
+0.6805
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.59,
+"note": "",
+"printed": [
+"46 30 23.03",
+"56 36 41.37",
+"76 52 55.98"
+]
+},
+{
+"id": "108",
+"v": [
+"Prairie",
+"Walnut",
+"Old"
+],
+"ang": [
+"50 04 48.04",
+"55 06 54.10",
+"74 48 18.62"
+],
+"raw": 0.76,
+"obs": 0.76,
+"se": 0.55,
+"area": 107931123.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.6876,
+0.8917,
+0.7357
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.21,
+"note": "",
+"printed": [
+"50 04 48.01",
+"55 06 54.59",
+"74 48 17.95"
+]
+},
+{
+"id": "109",
+"v": [
+"Prairie",
+"Walnut",
+"Page Southwest Base"
+],
+"ang": [
+"96 35 10.76",
+"33 44 48.21",
+"49 40 01.03"
+],
+"raw": 0.0,
+"obs": 0.0,
+"se": 0.61,
+"area": 119855494.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.7423,
+0.8917,
+0.7909
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.61,
+"note": "",
+"printed": [
+"96 35 11.04",
+"33 44 48.08",
+"49 40 01.49"
+]
+},
+{
+"id": "110",
+"v": [
+"Page Northeast Base",
+"Old",
+"Page Southwest Base"
+],
+"ang": [
+"108 29 18.25",
+"42 46 43.77",
+"28 43 57.73"
+],
+"raw": -0.25,
+"obs": -0.25,
+"se": 0.12,
+"area": 22849842.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.7983,
+0.8917,
+0.8456
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.37,
+"note": "",
+"printed": [
+"108 29 18.81",
+"42 46 43.91",
+"28 43 57.40"
+]
+},
+{
+"id": "111",
+"v": [
+"Page Northeast Base",
+"Page Southwest Base",
+"Prairie"
+],
+"ang": [
+"93 27 20.33",
+"48 08 58.37",
+"38 23 41.63"
+],
+"raw": 0.33,
+"obs": 0.33,
+"se": 0.21,
+"area": 40751088.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.8531,
+0.8917,
+0.9012
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": -0.12,
+"note": "",
+"printed": [
+"93 27 19.91",
+"48 08 58.57",
+"38 23 41.73"
+]
+},
+{
+"id": "112",
+"v": [
+"Page Northeast Base",
+"Prairie",
+"Old"
+],
+"ang": [
+"158 03 21.42",
+"8 06 41.09",
+"13 49 57.20"
+],
+"raw": -0.29,
+"obs": -0.29,
+"se": 0.05,
+"area": 10798740.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 383",
+"apa": "Hayford, J. F. (1902). Triangulation northward along the ninety-eighth meridian in Kansas and Nebraska. In Report of the Superintendent of the Coast and Geodetic Survey for 1901 (Appendix 6). U.S. Coast and Geodetic Survey; Government Printing Office.",
+"img": "us_98th_kansas_nebraska_1901/p383.webp",
+"box": [
+0.1083,
+0.9087,
+0.8917,
+0.956
+],
+"src": "R",
+"how": "Observed angle = printed corrected angle − printed correction. Observed excess = printed spherical excess − printed error of closure.",
+"pc": 0.34,
+"note": "",
+"printed": [
+"158 03 21.29",
+"8 06 41.30",
+"13 49 57.46"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Allen",
+"lat": 38.82658,
+"lon": -98.871862
+},
+{
+"name": "Blue Hill",
+"lat": 38.982586,
+"lon": -99.099426
+},
+{
+"name": "Blue Hill (Nebr.)",
+"lat": 40.292572,
+"lon": -98.509887
+},
+{
+"name": "Brayton",
+"lat": 41.466125,
+"lon": -98.55953
+},
+{
+"name": "Brown",
+"lat": 39.776989,
+"lon": -98.704633
+},
+{
+"name": "Buffalo",
+"lat": 41.92996,
+"lon": -98.725814
+},
+{
+"name": "Bunker Hill",
+"lat": 38.871232,
+"lon": -98.705688
+},
+{
+"name": "Cameron",
+"lat": 40.945966,
+"lon": -98.672553
+},
+{
+"name": "Cooper",
+"lat": 39.97833,
+"lon": -98.58998
+},
+{
+"name": "Custer",
+"lat": 41.636481,
+"lon": -98.545852
+},
+{
+"name": "Daily",
+"lat": 41.595899,
+"lon": -98.648754
+},
+{
+"name": "Deer",
+"lat": 41.216879,
+"lon": -98.814638
+},
+{
+"name": "Deloit",
+"lat": 42.144883,
+"lon": -98.365428
+},
+{
+"name": "Dial",
+"lat": 39.251064,
+"lon": -98.768698
+},
+{
+"name": "Divide",
+"lat": 41.189197,
+"lon": -99.051757
+},
+{
+"name": "Elm",
+"lat": 41.733585,
+"lon": -98.857557
+},
+{
+"name": "Golden Belt",
+"lat": 38.978575,
+"lon": -98.306801
+},
+{
+"name": "Hall",
+"lat": 42.30095,
+"lon": -98.243565
+},
+{
+"name": "Heath",
+"lat": 38.844568,
+"lon": -98.049511
+},
+{
+"name": "Herrick",
+"lat": 40.248833,
+"lon": -98.751458
+},
+{
+"name": "Iron Mound",
+"lat": 38.808317,
+"lon": -97.51154
+},
+{
+"name": "Kill Creek",
+"lat": 39.280925,
+"lon": -98.897881
+},
+{
+"name": "Lars",
+"lat": 40.451711,
+"lon": -98.923043
+},
+{
+"name": "Lawrence 2",
+"lat": 39.520302,
+"lon": -98.857663
+},
+{
+"name": "Lebanon",
+"lat": 39.828203,
+"lon": -98.526999
+},
+{
+"name": "Lincoln",
+"lat": 39.09144,
+"lon": -98.098867
+},
+{
+"name": "Lipps",
+"lat": 39.994633,
+"lon": -98.858227
+},
+{
+"name": "Lowell",
+"lat": 40.606333,
+"lon": -98.829273
+},
+{
+"name": "Mason",
+"lat": 40.585247,
+"lon": -98.469535
+},
+{
+"name": "McClure",
+"lat": 42.201288,
+"lon": -98.554513
+},
+{
+"name": "Meades Ranch",
+"lat": 39.224079,
+"lon": -98.541807
+},
+{
+"name": "North Pole Mound",
+"lat": 38.952743,
+"lon": -97.608674
+},
+{
+"name": "Old",
+"lat": 42.463175,
+"lon": -98.303733
+},
+{
+"name": "Old Well 2",
+"lat": 39.611882,
+"lon": -98.566169
+},
+{
+"name": "Ono",
+"lat": 41.824559,
+"lon": -98.4361
+},
+{
+"name": "Page Northeast Base",
+"lat": 42.481556,
+"lon": -98.370267
+},
+{
+"name": "Page Southwest Base",
+"lat": 42.423755,
+"lon": -98.433263
+},
+{
+"name": "Pompey",
+"lat": 41.107091,
+"lon": -98.454532
+},
+{
+"name": "Prairie",
+"lat": 42.541575,
+"lon": -98.459246
+},
+{
+"name": "Prosser",
+"lat": 40.702177,
+"lon": -98.588941
+},
+{
+"name": "Salina East Base",
+"lat": 38.873643,
+"lon": -97.532708
+},
+{
+"name": "Salina West Base",
+"lat": 38.852134,
+"lon": -97.603009
+},
+{
+"name": "Sand Creek",
+"lat": 40.442564,
+"lon": -98.714948
+},
+{
+"name": "Shelton East Base",
+"lat": 40.777332,
+"lon": -98.744259
+},
+{
+"name": "Shelton West Base",
+"lat": 40.753267,
+"lon": -98.832114
+},
+{
+"name": "Thompson",
+"lat": 39.070778,
+"lon": -97.828906
+},
+{
+"name": "Valley",
+"lat": 40.849178,
+"lon": -98.889134
+},
+{
+"name": "Vine Creek",
+"lat": 39.101769,
+"lon": -97.389419
+},
+{
+"name": "Waldo",
+"lat": 39.165457,
+"lon": -98.830592
+},
+{
+"name": "Walnut",
+"lat": 42.586163,
+"lon": -98.246019
+},
+{
+"name": "Wanda",
+"lat": 40.583716,
+"lon": -98.638376
+},
+{
+"name": "Wilson",
+"lat": 38.864142,
+"lon": -98.48764
+},
+{
+"name": "Yale",
+"lat": 41.509248,
+"lon": -99.046415
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Iron Mound",
+"Salina West Base",
+"Salina East Base"
+],
+"angles_printed": [
+"44 16 27.12",
+"52 50 52.55",
+"82 52 41.38"
+],
+"corrections_printed": [
+"-0.34",
+"-0.53",
+"-0.06"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"Iron Mound-Salina West Base": 9313.8,
+"Iron Mound-Salina East Base": 7481.1,
+"Salina West Base-Salina East Base": 6552.4
+},
+"page": 376
+},
+{
+"no": "2",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"North Pole Mound",
+"Salina East Base",
+"Salina West Base"
+],
+"angles_printed": [
+"34 23 08.69",
+"74 29 25.21",
+"71 07 25.90"
+],
+"corrections_printed": [
+"+0.09",
+"+0.32",
+"-0.03"
+],
+"spherical_excess_printed": "0.18",
+"sides_m": {
+"North Pole Mound-Salina East Base": 10978.2,
+"North Pole Mound-Salina West Base": 11179.6,
+"Salina East Base-Salina West Base": 6552.4
+},
+"page": 376
+},
+{
+"no": "3",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"North Pole Mound",
+"Iron Mound",
+"Salina West Base"
+],
+"angles_printed": [
+"25 14 28.03",
+"30 47 14.99",
+"123 58 18.45"
+],
+"corrections_printed": [
+"-0.30",
+"-0.39",
+"-0.56"
+],
+"spherical_excess_printed": "0.22",
+"sides_m": {
+"North Pole Mound-Iron Mound": 18113.5,
+"North Pole Mound-Salina West Base": 11179.6,
+"Iron Mound-Salina West Base": 9313.8
+},
+"page": 376
+},
+{
+"no": "4",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"North Pole Mound",
+"Salina East Base",
+"Iron Mound"
+],
+"angles_printed": [
+"9 08 40.66",
+"157 22 06.59",
+"13 29 12.13"
+],
+"corrections_printed": [
+"+0.40",
+"+0.26",
+"+0.04"
+],
+"spherical_excess_printed": "0.08",
+"sides_m": {
+"North Pole Mound-Salina East Base": 10978.2,
+"North Pole Mound-Iron Mound": 18113.5,
+"Salina East Base-Iron Mound": 7481.1
+},
+"page": 376
+},
+{
+"no": "5",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Heath",
+"North Pole Mound",
+"Iron Mound"
+],
+"angles_printed": [
+"22 19 30.70",
+"100 28 05.99",
+"57 12 24.19"
+],
+"corrections_printed": [
+"+1.12",
+"-0.14",
+"-0.05"
+],
+"spherical_excess_printed": "1.81",
+"sides_m": {
+"Heath-North Pole Mound": 40084.6,
+"Heath-Iron Mound": 46890.3,
+"North Pole Mound-Iron Mound": 18113.5
+},
+"page": 376
+},
+{
+"no": "6",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Thompson",
+"North Pole Mound",
+"Heath"
+],
+"angles_printed": [
+"92 56 25.25",
+"51 50 58.80",
+"35 12 37.62"
+],
+"corrections_printed": [
+"+0.65",
+"+0.56",
+"-1.03"
+],
+"spherical_excess_printed": "1.85",
+"sides_m": {
+"Thompson-North Pole Mound": 23142.3,
+"Thompson-Heath": 31563.7,
+"North Pole Mound-Heath": 40084.6
+},
+"page": 376
+},
+{
+"no": "7",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Thompson",
+"Iron Mound",
+"Heath"
+],
+"angles_printed": [
+"80 49 11.57",
+"41 38 44.32",
+"57 32 08.32"
+],
+"corrections_printed": [
+"-0.67",
+"-0.46",
+"+0.09"
+],
+"spherical_excess_printed": "3.17",
+"sides_m": {
+"Thompson-Iron Mound": 40075.8,
+"Thompson-Heath": 31563.7,
+"Iron Mound-Heath": 46890.3
+},
+"page": 376
+},
+{
+"no": "8",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Thompson",
+"North Pole Mound",
+"Iron Mound"
+],
+"angles_printed": [
+"12 07 13.68",
+"152 19 04.79",
+"15 33 39.87"
+],
+"corrections_printed": [
+"+1.32",
+"+0.43",
+"+0.40"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Thompson-North Pole Mound": 23142.3,
+"Thompson-Iron Mound": 40075.8,
+"North Pole Mound-Iron Mound": 18113.5
+},
+"page": 377
+},
+{
+"no": "9",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Vine Creek",
+"Iron Mound",
+"North Pole Mound"
+],
+"angles_printed": [
+"30 57 43.93",
+"45 39 52.00",
+"103 22 25.91"
+],
+"corrections_printed": [
+"-0.98",
+"+0.41",
+"-0.14"
+],
+"spherical_excess_printed": "1.13",
+"sides_m": {
+"Vine Creek-Iron Mound": 34253.5,
+"Vine Creek-North Pole Mound": 25183.0,
+"Iron Mound-North Pole Mound": 18113.5
+},
+"page": 377
+},
+{
+"no": "10",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Thompson",
+"Vine Creek",
+"Iron Mound"
+],
+"angles_printed": [
+"51 50 47.01",
+"66 55 43.53",
+"61 13 31.87"
+],
+"corrections_printed": [
+"-0.14",
+"-0.02",
+"+0.81"
+],
+"spherical_excess_printed": "3.06",
+"sides_m": {
+"Thompson-Vine Creek": 38181.2,
+"Thompson-Iron Mound": 40075.8,
+"Vine Creek-Iron Mound": 34253.5
+},
+"page": 377
+},
+{
+"no": "11",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Vine Creek",
+"North Pole Mound",
+"Thompson"
+],
+"angles_printed": [
+"35 57 59.60",
+"104 18 29.30",
+"39 43 33.33"
+],
+"corrections_printed": [
+"+0.95",
+"-0.29",
+"-1.46"
+],
+"spherical_excess_printed": "1.43",
+"sides_m": {
+"Vine Creek-North Pole Mound": 25183.0,
+"Vine Creek-Thompson": 38181.2,
+"North Pole Mound-Thompson": 23142.3
+},
+"page": 377
+},
+{
+"no": "12",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Vine Creek",
+"North Pole Mound",
+"Heath"
+],
+"angles_printed": [
+"14 40 50.10",
+"156 09 28.10",
+"9 09 41.08"
+],
+"corrections_printed": [
+"+0.73",
+"+0.27",
+"+0.76"
+],
+"spherical_excess_printed": "1.04",
+"sides_m": {
+"Vine Creek-North Pole Mound": 25183.0,
+"Vine Creek-Heath": 63934.1,
+"North Pole Mound-Heath": 40084.6
+},
+"page": 377
+},
+{
+"no": "13",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Thompson",
+"Vine Creek",
+"Heath"
+],
+"angles_printed": [
+"132 39 58.58",
+"21 17 09.50",
+"26 02 56.54"
+],
+"corrections_printed": [
+"-0.81",
+"+0.23",
+"-1.79"
+],
+"spherical_excess_printed": "2.25",
+"sides_m": {
+"Thompson-Vine Creek": 38181.2,
+"Thompson-Heath": 31563.7,
+"Vine Creek-Heath": 63934.1
+},
+"page": 377
+},
+{
+"no": "14",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Vine Creek",
+"Iron Mound",
+"Heath"
+],
+"angles_printed": [
+"45 38 34.03",
+"102 52 16.19",
+"31 29 11.78"
+],
+"corrections_printed": [
+"-0.25",
+"+0.35",
+"+1.88"
+],
+"spherical_excess_printed": "3.98",
+"sides_m": {
+"Vine Creek-Iron Mound": 34253.5,
+"Vine Creek-Heath": 63934.1,
+"Iron Mound-Heath": 46890.3
+},
+"page": 377
+},
+{
+"no": "15",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lincoln",
+"Thompson",
+"Heath"
+],
+"angles_printed": [
+"75 35 23.30",
+"58 20 09.09",
+"46 04 28.23"
+],
+"corrections_printed": [
+"+0.87",
+"+0.30",
+"-0.19"
+],
+"spherical_excess_printed": "1.60",
+"sides_m": {
+"Lincoln-Thompson": 23471.9,
+"Lincoln-Heath": 27737.8,
+"Thompson-Heath": 31563.7
+},
+"page": 377
+},
+{
+"no": "16",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Golden Belt",
+"Thompson",
+"Heath"
+],
+"angles_printed": [
+"47 38 59.22",
+"38 54 02.43",
+"93 26 59.56"
+],
+"corrections_printed": [
+"-0.77",
+"+0.64",
+"+1.07"
+],
+"spherical_excess_printed": "2.15",
+"sides_m": {
+"Golden Belt-Thompson": 42631.9,
+"Golden Belt-Heath": 26820.2,
+"Thompson-Heath": 31563.7
+},
+"page": 377
+},
+{
+"no": "17",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Golden Belt",
+"Lincoln",
+"Heath"
+],
+"angles_printed": [
+"68 30 27.01",
+"64 07 02.24",
+"47 22 31.33"
+],
+"corrections_printed": [
+"+0.32",
+"-0.77",
+"+1.26"
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"Golden Belt-Lincoln": 21934.9,
+"Golden Belt-Heath": 26820.2,
+"Lincoln-Heath": 27737.8
+},
+"page": 377
+},
+{
+"no": "18",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lincoln",
+"Thompson",
+"Golden Belt"
+],
+"angles_printed": [
+"139 42 25.54",
+"19 26 06.66",
+"20 51 27.79"
+],
+"corrections_printed": [
+"+0.10",
+"-0.33",
+"+1.09"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"Lincoln-Thompson": 23471.9,
+"Lincoln-Golden Belt": 21934.9,
+"Thompson-Golden Belt": 42631.9
+},
+"page": 377
+},
+{
+"no": "19",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wilson",
+"Lincoln",
+"Heath"
+],
+"angles_printed": [
+"40 05 14.95",
+"62 10 33.20",
+"77 44 12.74"
+],
+"corrections_printed": [
+"+0.24",
+"+0.95",
+"+0.54"
+],
+"spherical_excess_printed": "2.62",
+"sides_m": {
+"Wilson-Lincoln": 42091.3,
+"Wilson-Heath": 38094.2,
+"Lincoln-Heath": 27737.8
+},
+"page": 377
+},
+{
+"no": "20",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wilson",
+"Golden Belt",
+"Heath"
+],
+"angles_printed": [
+"42 11 48.28",
+"107 26 31.10",
+"30 21 41.41"
+],
+"corrections_printed": [
+"+1.15",
+"+0.09",
+"-0.72"
+],
+"spherical_excess_printed": "1.31",
+"sides_m": {
+"Wilson-Golden Belt": 20182.6,
+"Wilson-Heath": 38094.2,
+"Golden Belt-Heath": 26820.2
+},
+"page": 377
+},
+{
+"no": "21",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Golden Belt",
+"Lincoln",
+"Wilson"
+],
+"angles_printed": [
+"175 56 58.11",
+"1 56 29.04",
+"2 06 33.33"
+],
+"corrections_printed": [
+"+0.41",
+"-1.72",
+"+0.91"
+],
+"spherical_excess_printed": "0.08",
+"sides_m": {
+"Golden Belt-Lincoln": 21934.9,
+"Golden Belt-Wilson": 20182.6,
+"Lincoln-Wilson": 42091.3
+},
+"page": 377
+},
+{
+"no": "22",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Meades Ranch",
+"Lincoln",
+"Wilson"
+],
+"angles_printed": [
+"62 23 31.27",
+"57 53 15.30",
+"59 43 17.58"
+],
+"corrections_printed": [
+"+0.12",
+"-0.91",
+"+0.35"
+],
+"spherical_excess_printed": "3.71",
+"sides_m": {
+"Meades Ranch-Lincoln": 41020.0,
+"Meades Ranch-Wilson": 40232.4,
+"Lincoln-Wilson": 42091.3
+},
+"page": 377
+},
+{
+"no": "23",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Meades Ranch",
+"Lincoln",
+"Heath"
+],
+"angles_printed": [
+"23 36 44.70",
+"120 03 48.50",
+"36 19 28.42"
+],
+"corrections_printed": [
+"+1.36",
+"+0.04",
+"-0.52"
+],
+"spherical_excess_printed": "2.50",
+"sides_m": {
+"Meades Ranch-Lincoln": 41020.0,
+"Meades Ranch-Heath": 59933.3,
+"Lincoln-Heath": 27737.8
+},
+"page": 378
+},
+{
+"no": "24",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wilson",
+"Meades Ranch",
+"Heath"
+],
+"angles_printed": [
+"99 48 32.53",
+"38 46 46.57",
+"41 24 44.32"
+],
+"corrections_printed": [
+"+0.59",
+"-1.25",
+"+1.07"
+],
+"spherical_excess_printed": "3.83",
+"sides_m": {
+"Wilson-Meades Ranch": 40232.4,
+"Wilson-Heath": 38094.2,
+"Meades Ranch-Heath": 59933.3
+},
+"page": 378
+},
+{
+"no": "25",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Golden Belt",
+"Meades Ranch",
+"Lincoln"
+],
+"angles_printed": [
+"91 44 41.12",
+"32 18 35.07",
+"55 56 46.26"
+],
+"corrections_printed": [
+"-0.44",
+"-0.93",
+"+0.81"
+],
+"spherical_excess_printed": "1.89",
+"sides_m": {
+"Golden Belt-Meades Ranch": 34001.4,
+"Golden Belt-Lincoln": 21934.9,
+"Meades Ranch-Lincoln": 41020.0
+},
+"page": 378
+},
+{
+"no": "26",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Golden Belt",
+"Meades Ranch",
+"Heath"
+],
+"angles_printed": [
+"160 15 08.13",
+"8 41 50.37",
+"11 03 02.91"
+],
+"corrections_printed": [
+"-0.12",
+"-2.30",
+"+1.79"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Golden Belt-Meades Ranch": 34001.4,
+"Golden Belt-Heath": 26820.2,
+"Meades Ranch-Heath": 59933.3
+},
+"page": 378
+},
+{
+"no": "27",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wilson",
+"Meades Ranch",
+"Golden Belt"
+],
+"angles_printed": [
+"57 36 44.25",
+"30 04 56.20",
+"92 18 20.77"
+],
+"corrections_printed": [
+"-0.56",
+"+1.05",
+"+0.03"
+],
+"spherical_excess_printed": "1.74",
+"sides_m": {
+"Wilson-Meades Ranch": 40232.4,
+"Wilson-Golden Belt": 20182.6,
+"Meades Ranch-Golden Belt": 34001.4
+},
+"page": 378
+},
+{
+"no": "28",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Bunker Hill",
+"Meades Ranch",
+"Wilson"
+],
+"angles_printed": [
+"72 27 18.85",
+"26 40 18.66",
+"80 52 25.31"
+],
+"corrections_printed": [
+"-0.75",
+"+0.32",
+"-0.48"
+],
+"spherical_excess_printed": "1.91",
+"sides_m": {
+"Bunker Hill-Meades Ranch": 41661.1,
+"Bunker Hill-Wilson": 18940.7,
+"Meades Ranch-Wilson": 40232.4
+},
+"page": 378
+},
+{
+"no": "29",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Waldo",
+"Meades Ranch",
+"Wilson"
+],
+"angles_printed": [
+"62 59 56.22",
+"82 10 52.87",
+"34 49 12.93"
+],
+"corrections_printed": [
+"+0.73",
+"-0.16",
+"+0.02"
+],
+"spherical_excess_printed": "2.61",
+"sides_m": {
+"Waldo-Meades Ranch": 25783.2,
+"Waldo-Wilson": 44734.6,
+"Meades Ranch-Wilson": 40232.4
+},
+"page": 378
+},
+{
+"no": "30",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Waldo",
+"Meades Ranch",
+"Bunker Hill"
+],
+"angles_printed": [
+"86 20 54.44",
+"55 30 34.21",
+"38 08 33.50"
+],
+"corrections_printed": [
+"+0.06",
+"-0.48",
+"+0.52"
+],
+"spherical_excess_printed": "2.25",
+"sides_m": {
+"Waldo-Meades Ranch": 25783.2,
+"Waldo-Bunker Hill": 34407.6,
+"Meades Ranch-Bunker Hill": 41661.1
+},
+"page": 378
+},
+{
+"no": "31",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Bunker Hill",
+"Waldo",
+"Wilson"
+],
+"angles_printed": [
+"110 35 52.35",
+"23 20 58.22",
+"46 03 12.38"
+],
+"corrections_printed": [
+"-0.23",
+"-0.67",
+"-0.50"
+],
+"spherical_excess_printed": "1.55",
+"sides_m": {
+"Bunker Hill-Waldo": 34407.6,
+"Bunker Hill-Wilson": 18940.7,
+"Waldo-Wilson": 44734.6
+},
+"page": 378
+},
+{
+"no": "32",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Blue Hill",
+"Waldo",
+"Bunker Hill"
+],
+"angles_printed": [
+"60 58 19.81",
+"67 20 20.58",
+"51 41 22.27"
+],
+"corrections_printed": [
+"+0.58",
+"+0.19",
+"-0.94"
+],
+"spherical_excess_printed": "2.49",
+"sides_m": {
+"Blue Hill-Waldo": 30876.8,
+"Blue Hill-Bunker Hill": 36312.8,
+"Waldo-Bunker Hill": 34407.6
+},
+"page": 378
+},
+{
+"no": "33",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Blue Hill",
+"Meades Ranch",
+"Bunker Hill"
+],
+"angles_printed": [
+"49 01 10.88",
+"41 08 57.21",
+"89 49 55.77"
+],
+"corrections_printed": [
+"+0.42",
+"-0.02",
+"-0.42"
+],
+"spherical_excess_printed": "3.84",
+"sides_m": {
+"Blue Hill-Meades Ranch": 55185.0,
+"Blue Hill-Bunker Hill": 36312.8,
+"Meades Ranch-Bunker Hill": 41661.1
+},
+"page": 378
+},
+{
+"no": "34",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Waldo",
+"Meades Ranch",
+"Blue Hill"
+],
+"angles_printed": [
+"153 41 15.02",
+"14 21 37.00",
+"11 57 08.93"
+],
+"corrections_printed": [
+"+0.25",
+"-0.46",
+"+0.16"
+],
+"spherical_excess_printed": "0.90",
+"sides_m": {
+"Waldo-Meades Ranch": 25783.2,
+"Waldo-Blue Hill": 30876.8,
+"Meades Ranch-Blue Hill": 55185.0
+},
+"page": 378
+},
+{
+"no": "35",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Allen",
+"Waldo",
+"Bunker Hill"
+],
+"angles_printed": [
+"65 34 08.54",
+"23 48 21.49",
+"90 37 32.76"
+],
+"corrections_printed": [
+"-0.99",
+"-1.51",
+"+1.04"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"Allen-Waldo": 37789.3,
+"Allen-Bunker Hill": 15253.9,
+"Waldo-Bunker Hill": 34407.6
+},
+"page": 378
+},
+{
+"no": "36",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Allen",
+"Blue Hill",
+"Waldo"
+],
+"angles_printed": [
+"54 04 59.09",
+"82 23 02.24",
+"43 31 59.09"
+],
+"corrections_printed": [
+"+1.11",
+"-1.19",
+"+1.70"
+],
+"spherical_excess_printed": "2.04",
+"sides_m": {
+"Allen-Blue Hill": 26260.1,
+"Allen-Waldo": 37789.3,
+"Blue Hill-Waldo": 30876.8
+},
+"page": 378
+},
+{
+"no": "37",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Allen",
+"Blue Hill",
+"Bunker Hill"
+],
+"angles_printed": [
+"119 39 07.63",
+"21 24 42.43",
+"38 56 10.49"
+],
+"corrections_printed": [
+"+0.11",
+"-1.77",
+"+1.99"
+],
+"spherical_excess_printed": "0.88",
+"sides_m": {
+"Allen-Blue Hill": 26260.1,
+"Allen-Bunker Hill": 15253.9,
+"Blue Hill-Bunker Hill": 36312.8
+},
+"page": 378
+},
+{
+"no": "38",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Dial",
+"Meades Ranch",
+"Waldo"
+],
+"angles_printed": [
+"110 45 15.53",
+"23 17 45.12",
+"45 57 00.69"
+],
+"corrections_printed": [
+"-0.59",
+"+0.37",
+"-0.61"
+],
+"spherical_excess_printed": "0.51",
+"sides_m": {
+"Dial-Meades Ranch": 19817.1,
+"Dial-Waldo": 10904.3,
+"Meades Ranch-Waldo": 25783.2
+},
+"page": 379
+},
+{
+"no": "39",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Kill Creek",
+"Dial",
+"Waldo"
+],
+"angles_printed": [
+"49 04 30.34",
+"77 13 23.26",
+"53 42 05.89"
+],
+"corrections_printed": [
+"-0.20",
+"+0.16",
+"+0.86"
+],
+"spherical_excess_printed": "0.31",
+"sides_m": {
+"Kill Creek-Dial": 11631.4,
+"Kill Creek-Waldo": 14074.5,
+"Dial-Waldo": 10904.3
+},
+"page": 379
+},
+{
+"no": "40",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lawrence 2",
+"Dial",
+"Kill Creek"
+],
+"angles_printed": [
+"21 51 01.42",
+"59 02 43.28",
+"99 06 15.50"
+],
+"corrections_printed": [
+"-0.23",
+"+0.23",
+"+0.58"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Lawrence 2-Dial": 30858.1,
+"Lawrence 2-Kill Creek": 26800.8,
+"Dial-Kill Creek": 11631.4
+},
+"page": 379
+},
+{
+"no": "41",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Old Well 2",
+"Meades Ranch",
+"Dial"
+],
+"angles_printed": [
+"26 23 07.87",
+"78 27 04.67",
+"75 09 48.57"
+],
+"corrections_printed": [
+"+0.57",
+"+0.17",
+"+0.27"
+],
+"spherical_excess_printed": "2.12",
+"sides_m": {
+"Old Well 2-Meades Ranch": 43105.4,
+"Old Well 2-Dial": 43689.3,
+"Meades Ranch-Dial": 19817.1
+},
+"page": 379
+},
+{
+"no": "42",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lawrence 2",
+"Old Well 2",
+"Dial"
+],
+"angles_printed": [
+"97 46 28.78",
+"44 24 45.38",
+"37 48 49.36"
+],
+"corrections_printed": [
+"-0.36",
+"-0.98",
+"-0.08"
+],
+"spherical_excess_printed": "2.10",
+"sides_m": {
+"Lawrence 2-Old Well 2": 27034.1,
+"Lawrence 2-Dial": 30858.1,
+"Old Well 2-Dial": 43689.3
+},
+"page": 379
+},
+{
+"no": "43",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Brown",
+"Old Well 2",
+"Lawrence 2"
+],
+"angles_printed": [
+"57 46 36.43",
+"79 06 15.49",
+"43 07 08.66"
+],
+"corrections_printed": [
+"-0.08",
+"+0.71",
+"+0.26"
+],
+"spherical_excess_printed": "1.47",
+"sides_m": {
+"Brown-Old Well 2": 21842.5,
+"Brown-Lawrence 2": 31380.1,
+"Old Well 2-Lawrence 2": 27034.1
+},
+"page": 379
+},
+{
+"no": "44",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lebanon",
+"Old Well 2",
+"Brown"
+],
+"angles_printed": [
+"61 35 19.96",
+"40 50 35.07",
+"77 34 05.80"
+],
+"corrections_printed": [
+"+0.03",
+"+0.07",
+"-0.05"
+],
+"spherical_excess_printed": "0.88",
+"sides_m": {
+"Lebanon-Old Well 2": 24251.3,
+"Lebanon-Brown": 16240.9,
+"Old Well 2-Brown": 21842.5
+},
+"page": 379
+},
+{
+"no": "45",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lipps",
+"Brown",
+"Lawrence 2"
+],
+"angles_printed": [
+"28 31 43.19",
+"126 43 24.84",
+"24 44 52.74"
+],
+"corrections_printed": [
+"+0.06",
+"+0.11",
+"+0.82"
+],
+"spherical_excess_printed": "1.76",
+"sides_m": {
+"Lipps-Brown": 27505.7,
+"Lipps-Lawrence 2": 52663.9,
+"Brown-Lawrence 2": 31380.1
+},
+"page": 379
+},
+{
+"no": "46",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Cooper",
+"Lebanon",
+"Brown"
+],
+"angles_printed": [
+"41 39 12.61",
+"92 33 05.25",
+"45 47 43.41"
+],
+"corrections_printed": [
+"-0.27",
+"+0.08",
+"-0.36"
+],
+"spherical_excess_printed": "0.72",
+"sides_m": {
+"Cooper-Lebanon": 17517.2,
+"Cooper-Brown": 24412.0,
+"Lebanon-Brown": 16240.9
+},
+"page": 379
+},
+{
+"no": "47",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lipps",
+"Cooper",
+"Brown"
+],
+"angles_printed": [
+"56 59 14.88",
+"70 52 36.41",
+"52 08 09.52"
+],
+"corrections_printed": [
+"+0.05",
+"+0.11",
+"+0.38"
+],
+"spherical_excess_printed": "1.35",
+"sides_m": {
+"Lipps-Cooper": 22983.2,
+"Lipps-Brown": 27505.7,
+"Cooper-Brown": 24412.0
+},
+"page": 379
+},
+{
+"no": "48",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Herrick",
+"Cooper",
+"Lipps"
+],
+"angles_printed": [
+"42 35 00.18",
+"60 49 27.05",
+"76 35 34.01"
+],
+"corrections_printed": [
+"-0.41",
+"+0.25",
+"+0.60"
+],
+"spherical_excess_printed": "1.68",
+"sides_m": {
+"Herrick-Cooper": 33040.0,
+"Herrick-Lipps": 29656.3,
+"Cooper-Lipps": 22983.2
+},
+"page": 379
+},
+{
+"no": "49",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Blue Hill (Nebr.)",
+"Cooper",
+"Lipps"
+],
+"angles_printed": [
+"30 55 07.86",
+"96 26 24.19",
+"52 38 29.58"
+],
+"corrections_printed": [
+"+0.60",
+"+0.27",
+"-0.44"
+],
+"spherical_excess_printed": "2.06",
+"sides_m": {
+"Blue Hill (Nebr.)-Cooper": 35553.5,
+"Blue Hill (Nebr.)-Lipps": 44447.5,
+"Cooper-Lipps": 22983.2
+},
+"page": 379
+},
+{
+"no": "50",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Blue Hill (Nebr.)",
+"Cooper",
+"Herrick"
+],
+"angles_printed": [
+"65 41 03.64",
+"35 36 57.14",
+"78 42 01.04"
+],
+"corrections_printed": [
+"-0.20",
+"+0.02",
+"+0.10"
+],
+"spherical_excess_printed": "1.74",
+"sides_m": {
+"Blue Hill (Nebr.)-Cooper": 35553.5,
+"Blue Hill (Nebr.)-Herrick": 21113.7,
+"Cooper-Herrick": 33040.0
+},
+"page": 379
+},
+{
+"no": "51",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Herrick",
+"Blue Hill (Nebr.)",
+"Lipps"
+],
+"angles_printed": [
+"121 17 01.22",
+"34 45 55.78",
+"23 57 04.43"
+],
+"corrections_printed": [
+"-0.31",
+"-0.80",
+"+1.04"
+],
+"spherical_excess_printed": "1.36",
+"sides_m": {
+"Herrick-Blue Hill (Nebr.)": 21113.7,
+"Herrick-Lipps": 29656.3,
+"Blue Hill (Nebr.)-Lipps": 44447.5
+},
+"page": 379
+},
+{
+"no": "52",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Sand Creek",
+"Blue Hill (Nebr.)",
+"Herrick"
+],
+"angles_printed": [
+"54 33 54.98",
+"57 00 20.16",
+"68 25 46.03"
+],
+"corrections_printed": [
+"-0.25",
+"-0.05",
+"+0.21"
+],
+"spherical_excess_printed": "1.08",
+"sides_m": {
+"Sand Creek-Blue Hill (Nebr.)": 24098.7,
+"Sand Creek-Herrick": 21734.3,
+"Blue Hill (Nebr.)-Herrick": 21113.7
+},
+"page": 379
+},
+{
+"no": "53",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lars",
+"Sand Creek",
+"Herrick"
+],
+"angles_printed": [
+"53 48 43.51",
+"85 08 34.14",
+"41 02 42.69"
+],
+"corrections_printed": [
+"+0.26",
+"+0.25",
+"+0.12"
+],
+"spherical_excess_printed": "0.97",
+"sides_m": {
+"Lars-Sand Creek": 17683.3,
+"Lars-Herrick": 26832.7,
+"Sand Creek-Herrick": 21734.3
+},
+"page": 380
+},
+{
+"no": "54",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Lowell",
+"Sand Creek",
+"Lars"
+],
+"angles_printed": [
+"52 56 45.26",
+"58 37 53.15",
+"68 25 22.24"
+],
+"corrections_printed": [
+"+0.29",
+"-0.23",
+"+0.08"
+],
+"spherical_excess_printed": "0.79",
+"sides_m": {
+"Lowell-Sand Creek": 20604.9,
+"Lowell-Lars": 18919.0,
+"Sand Creek-Lars": 17683.3
+},
+"page": 380
+},
+{
+"no": "55",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wanda",
+"Sand Creek",
+"Lowell"
+],
+"angles_printed": [
+"76 22 46.04",
+"50 28 31.22",
+"53 08 42.95"
+],
+"corrections_printed": [
+"+0.43",
+"+0.19",
+"-0.15"
+],
+"spherical_excess_printed": "0.68",
+"sides_m": {
+"Wanda-Sand Creek": 16964.2,
+"Wanda-Lowell": 16353.5,
+"Sand Creek-Lowell": 20604.9
+},
+"page": 380
+},
+{
+"no": "56",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wanda",
+"Blue Hill (Nebr.)",
+"Sand Creek"
+],
+"angles_printed": [
+"41 11 38.30",
+"27 37 15.82",
+"111 11 06.51"
+],
+"corrections_printed": [
+"-0.69",
+"+1.00",
+"+0.03"
+],
+"spherical_excess_printed": "0.97",
+"sides_m": {
+"Wanda-Blue Hill (Nebr.)": 34117.6,
+"Wanda-Sand Creek": 16964.2,
+"Blue Hill (Nebr.)-Sand Creek": 24098.7
+},
+"page": 380
+},
+{
+"no": "57",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Mason",
+"Blue Hill (Nebr.)",
+"Sand Creek"
+],
+"angles_printed": [
+"46 45 16.32",
+"52 12 56.43",
+"81 01 48.56"
+],
+"corrections_printed": [
+"+0.10",
+"+0.43",
+"-0.26"
+],
+"spherical_excess_printed": "1.58",
+"sides_m": {
+"Mason-Blue Hill (Nebr.)": 32678.8,
+"Mason-Sand Creek": 26146.5,
+"Blue Hill (Nebr.)-Sand Creek": 24098.7
+},
+"page": 380
+},
+{
+"no": "58",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Mason",
+"Blue Hill (Nebr.)",
+"Wanda"
+],
+"angles_printed": [
+"83 20 47.17",
+"24 35 40.61",
+"72 03 33.32"
+],
+"corrections_printed": [
+"+0.13",
+"-0.57",
+"+0.52"
+],
+"spherical_excess_printed": "1.18",
+"sides_m": {
+"Mason-Blue Hill (Nebr.)": 32678.8,
+"Mason-Wanda": 14295.7,
+"Blue Hill (Nebr.)-Wanda": 34117.6
+},
+"page": 380
+},
+{
+"no": "59",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Wanda",
+"Mason",
+"Sand Creek"
+],
+"angles_printed": [
+"113 15 11.62",
+"36 35 30.85",
+"30 09 17.95"
+],
+"corrections_printed": [
+"-0.17",
+"+0.02",
+"+0.30"
+],
+"spherical_excess_printed": "0.57",
+"sides_m": {
+"Wanda-Mason": 14295.7,
+"Wanda-Sand Creek": 16964.2,
+"Mason-Sand Creek": 26146.5
+},
+"page": 380
+},
+{
+"no": "60",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Prosser",
+"Mason",
+"Wanda"
+],
+"angles_printed": [
+"55 34 06.74",
+"52 47 11.57",
+"71 38 41.53"
+],
+"corrections_printed": [
+"+0.43",
+"+0.19",
+"+0.02"
+],
+"spherical_excess_printed": "0.48",
+"sides_m": {
+"Prosser-Mason": 16450.5,
+"Prosser-Wanda": 13803.2,
+"Mason-Wanda": 14295.7
+},
+"page": 380
+},
+{
+"no": "61",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Prosser",
+"Wanda",
+"Lowell"
+],
+"angles_printed": [
+"44 47 25.34",
+"98 43 20.81",
+"36 29 14.97"
+],
+"corrections_printed": [
+"-0.28",
+"-0.28",
+"+0.01"
+],
+"spherical_excess_printed": "0.57",
+"sides_m": {
+"Prosser-Wanda": 13803.2,
+"Prosser-Lowell": 22944.0,
+"Wanda-Lowell": 16353.5
+},
+"page": 380
+},
+{
+"no": "62",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Shelton West Base",
+"Prosser",
+"Lowell"
+],
+"angles_printed": [
+"73 47 51.20",
+"43 04 34.03",
+"63 07 37.25"
+],
+"corrections_printed": [
+"-1.47",
+"-0.27",
+"+0.11"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"Shelton West Base-Prosser": 21312.9,
+"Shelton West Base-Lowell": 16318.2,
+"Prosser-Lowell": 22944.0
+},
+"page": 380
+},
+{
+"no": "63",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Shelton East Base",
+"Prosser",
+"Lowell"
+],
+"angles_printed": [
+"78 20 41.15",
+"60 04 18.22",
+"41 35 02.18"
+],
+"corrections_printed": [
+"+0.24",
+"-0.56",
+"-0.45"
+],
+"spherical_excess_printed": "0.78",
+"sides_m": {
+"Shelton East Base-Prosser": 15548.9,
+"Shelton East Base-Lowell": 20303.0,
+"Prosser-Lowell": 22944.0
+},
+"page": 380
+},
+{
+"no": "64",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Shelton East Base",
+"Prosser",
+"Shelton West Base"
+],
+"angles_printed": [
+"127 48 20.70",
+"16 59 44.19",
+"35 11 55.15"
+],
+"corrections_printed": [
+"-0.39",
+"-0.28",
+"+0.88"
+],
+"spherical_excess_printed": "0.25",
+"sides_m": {
+"Shelton East Base-Prosser": 15548.9,
+"Shelton East Base-Shelton West Base": 7884.7,
+"Prosser-Shelton West Base": 21312.9
+},
+"page": 380
+},
+{
+"no": "65",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Shelton East Base",
+"Lowell",
+"Shelton West Base"
+],
+"angles_printed": [
+"49 27 39.55",
+"21 32 35.07",
+"108 59 46.35"
+],
+"corrections_printed": [
+"-0.63",
+"+0.56",
+"-0.59"
+],
+"spherical_excess_printed": "0.31",
+"sides_m": {
+"Shelton East Base-Lowell": 20303.0,
+"Shelton East Base-Shelton West Base": 7884.7,
+"Lowell-Shelton West Base": 16318.2
+},
+"page": 380
+},
+{
+"no": "66",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Prosser",
+"Lowell"
+],
+"angles_printed": [
+"46 40 11.42",
+"60 26 36.82",
+"72 53 12.31"
+],
+"corrections_printed": [
+"+1.20",
+"+0.19",
+"-0.41"
+],
+"spherical_excess_printed": "1.53",
+"sides_m": {
+"Valley-Prosser": 30145.3,
+"Valley-Lowell": 27437.3,
+"Prosser-Lowell": 22944.0
+},
+"page": 380
+},
+{
+"no": "67",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Shelton East Base",
+"Lowell"
+],
+"angles_printed": [
+"46 16 25.31",
+"102 25 24.80",
+"31 18 10.13"
+],
+"corrections_printed": [
+"+0.62",
+"-0.17",
+"+0.04"
+],
+"spherical_excess_printed": "0.73",
+"sides_m": {
+"Valley-Shelton East Base": 14597.1,
+"Valley-Lowell": 27437.3,
+"Shelton East Base-Lowell": 20303.0
+},
+"page": 380
+},
+{
+"no": "68",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Shelton East Base",
+"Shelton West Base"
+],
+"angles_printed": [
+"32 34 59.64",
+"52 57 45.25",
+"94 27 14.73"
+],
+"corrections_printed": [
+"-0.13",
+"+0.46",
+"+0.28"
+],
+"spherical_excess_printed": "0.23",
+"sides_m": {
+"Valley-Shelton East Base": 14597.1,
+"Valley-Shelton West Base": 11687.3,
+"Shelton East Base-Shelton West Base": 7884.7
+},
+"page": 381
+},
+{
+"no": "69",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Shelton West Base",
+"Lowell"
+],
+"angles_printed": [
+"13 41 25.67",
+"156 32 58.92",
+"9 45 35.06"
+],
+"corrections_printed": [
+"+0.75",
+"+0.31",
+"-0.52"
+],
+"spherical_excess_printed": "0.19",
+"sides_m": {
+"Valley-Shelton West Base": 11687.3,
+"Valley-Lowell": 27437.3,
+"Shelton West Base-Lowell": 16318.2
+},
+"page": 381
+},
+{
+"no": "70",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Prosser",
+"Shelton West Base"
+],
+"angles_printed": [
+"32 58 45.75",
+"17 22 02.79",
+"129 39 09.88"
+],
+"corrections_printed": [
+"+0.45",
+"+0.46",
+"+1.16"
+],
+"spherical_excess_printed": "0.49",
+"sides_m": {
+"Valley-Prosser": 30145.3,
+"Valley-Shelton West Base": 11687.3,
+"Prosser-Shelton West Base": 21312.9
+},
+"page": 381
+},
+{
+"no": "71",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Valley",
+"Prosser",
+"Shelton East Base"
+],
+"angles_printed": [
+"0 23 46.11",
+"0 22 18.60",
+"179 13 54.05"
+],
+"corrections_printed": [
+"+0.55",
+"+0.74",
+"-0.04"
+],
+"spherical_excess_printed": "0.01",
+"sides_m": {
+"Valley-Prosser": 30145.3,
+"Valley-Shelton East Base": 14597.1,
+"Prosser-Shelton East Base": 15548.9
+},
+"page": 381
+},
+{
+"no": "72",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Cameron",
+"Prosser",
+"Valley"
+],
+"angles_printed": [
+"74 12 24.91",
+"42 32 20.79",
+"63 15 15.97"
+],
+"corrections_printed": [
+"+0.24",
+"-0.03",
+"-0.43"
+],
+"spherical_excess_printed": "1.45",
+"sides_m": {
+"Cameron-Prosser": 27976.2,
+"Cameron-Valley": 21180.5,
+"Prosser-Valley": 30145.3
+},
+"page": 381
+},
+{
+"no": "73",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Cameron",
+"Prosser",
+"Shelton East Base"
+],
+"angles_printed": [
+"32 32 47.35",
+"42 54 39.39",
+"104 32 33.55"
+],
+"corrections_printed": [
+"-0.27",
+"+0.71",
+"+0.02"
+],
+"spherical_excess_printed": "0.75",
+"sides_m": {
+"Cameron-Prosser": 27976.2,
+"Cameron-Shelton East Base": 19678.4,
+"Prosser-Shelton East Base": 15548.9
+},
+"page": 381
+},
+{
+"no": "74",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Cameron",
+"Shelton East Base",
+"Valley"
+],
+"angles_printed": [
+"41 39 37.56",
+"74 41 20.50",
+"63 39 02.08"
+],
+"corrections_printed": [
+"+0.51",
+"-0.09",
+"+0.14"
+],
+"spherical_excess_printed": "0.70",
+"sides_m": {
+"Cameron-Shelton East Base": 19678.4,
+"Cameron-Valley": 21180.5,
+"Shelton East Base-Valley": 14597.1
+},
+"page": 381
+},
+{
+"no": "75",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Pompey",
+"Prosser",
+"Cameron"
+],
+"angles_printed": [
+"31 35 29.55",
+"28 40 07.02",
+"119 44 25.42"
+],
+"corrections_printed": [
+"-0.10",
+"-0.29",
+"-0.02"
+],
+"spherical_excess_printed": "1.58",
+"sides_m": {
+"Pompey-Prosser": 46370.0,
+"Pompey-Cameron": 25620.2,
+"Prosser-Cameron": 27976.2
+},
+"page": 381
+},
+{
+"no": "76",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Deer",
+"Cameron",
+"Valley"
+],
+"angles_printed": [
+"30 26 23.03",
+"98 49 26.04",
+"50 44 12.31"
+],
+"corrections_printed": [
+"+0.31",
+"+0.33",
+"-0.30"
+],
+"spherical_excess_printed": "1.72",
+"sides_m": {
+"Deer-Cameron": 32368.6,
+"Deer-Valley": 41312.0,
+"Cameron-Valley": 21180.5
+},
+"page": 381
+},
+{
+"no": "77",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Pompey",
+"Cameron",
+"Deer"
+],
+"angles_printed": [
+"66 18 56.47",
+"67 13 43.39",
+"46 27 22.18"
+],
+"corrections_printed": [
+"+0.30",
+"-0.31",
+"-0.09"
+],
+"spherical_excess_printed": "1.94",
+"sides_m": {
+"Pompey-Cameron": 25620.2,
+"Pompey-Deer": 32590.7,
+"Cameron-Deer": 32368.6
+},
+"page": 381
+},
+{
+"no": "78",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Divide",
+"Cameron",
+"Valley"
+],
+"angles_printed": [
+"29 52 37.87",
+"70 49 44.06",
+"79 17 39.38"
+],
+"corrections_printed": [
+"+0.20",
+"+0.11",
+"+0.50"
+],
+"spherical_excess_printed": "2.12",
+"sides_m": {
+"Divide-Cameron": 41779.1,
+"Divide-Valley": 40161.2,
+"Cameron-Valley": 21180.5
+},
+"page": 381
+},
+{
+"no": "79",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Divide",
+"Deer",
+"Valley"
+],
+"angles_printed": [
+"78 53 52.54",
+"72 32 42.19",
+"28 33 27.07"
+],
+"corrections_printed": [
+"-0.20",
+"-0.39",
+"+0.80"
+],
+"spherical_excess_printed": "2.01",
+"sides_m": {
+"Divide-Deer": 20125.4,
+"Divide-Valley": 40161.2,
+"Deer-Valley": 41312.0
+},
+"page": 381
+},
+{
+"no": "80",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Deer",
+"Cameron",
+"Divide"
+],
+"angles_printed": [
+"102 59 05.22",
+"27 59 41.98",
+"49 01 14.67"
+],
+"corrections_printed": [
+"-0.08",
+"+0.22",
+"-0.40"
+],
+"spherical_excess_printed": "1.61",
+"sides_m": {
+"Deer-Cameron": 32368.6,
+"Deer-Divide": 20125.4,
+"Cameron-Divide": 41779.1
+},
+"page": 381
+},
+{
+"no": "81",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Brayton",
+"Pompey",
+"Deer"
+],
+"angles_printed": [
+"50 12 18.46",
+"55 30 25.73",
+"74 17 18.49"
+],
+"corrections_printed": [
+"+0.52",
+"-0.42",
+"0.00"
+],
+"spherical_excess_printed": "2.78",
+"sides_m": {
+"Brayton-Pompey": 40832.2,
+"Brayton-Deer": 34959.8,
+"Pompey-Deer": 32590.7
+},
+"page": 381
+},
+{
+"no": "82",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Yale",
+"Deer",
+"Divide"
+],
+"angles_printed": [
+"31 38 52.66",
+"67 56 09.07",
+"80 24 58.98"
+],
+"corrections_printed": [
+"-0.16",
+"+0.62",
+"+0.62"
+],
+"spherical_excess_printed": "1.79",
+"sides_m": {
+"Yale-Deer": 37821.1,
+"Yale-Divide": 35547.3,
+"Deer-Divide": 20125.4
+},
+"page": 381
+},
+{
+"no": "83",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Yale",
+"Brayton",
+"Deer"
+],
+"angles_printed": [
+"52 31 05.52",
+"59 08 53.12",
+"68 20 05.04"
+],
+"corrections_printed": [
+"+0.25",
+"-0.37",
+"-0.44"
+],
+"spherical_excess_printed": "3.12",
+"sides_m": {
+"Yale-Brayton": 40942.9,
+"Yale-Deer": 37821.1,
+"Brayton-Deer": 34959.8
+},
+"page": 382
+},
+{
+"no": "84",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Daily",
+"Brayton",
+"Yale"
+],
+"angles_printed": [
+"101 18 33.05",
+"55 49 38.63",
+"22 51 49.06"
+],
+"corrections_printed": [
+"+0.14",
+"+0.14",
+"+0.37"
+],
+"spherical_excess_printed": "1.39",
+"sides_m": {
+"Daily-Brayton": 16223.0,
+"Daily-Yale": 34544.7,
+"Brayton-Yale": 40942.9
+},
+"page": 382
+},
+{
+"no": "85",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Custer",
+"Brayton",
+"Yale"
+],
+"angles_printed": [
+"68 00 38.14",
+"86 34 07.04",
+"25 25 17.22"
+],
+"corrections_printed": [
+"+0.04",
+"-0.29",
+"-0.18"
+],
+"spherical_excess_printed": "1.97",
+"sides_m": {
+"Custer-Brayton": 18954.5,
+"Custer-Yale": 44075.9,
+"Brayton-Yale": 40942.9
+},
+"page": 382
+},
+{
+"no": "86",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Custer",
+"Brayton",
+"Daily"
+],
+"angles_printed": [
+"58 51 21.18",
+"30 44 28.41",
+"90 24 12.02"
+],
+"corrections_printed": [
+"-0.55",
+"-0.43",
+"-0.23"
+],
+"spherical_excess_printed": "0.40",
+"sides_m": {
+"Custer-Brayton": 18954.5,
+"Custer-Daily": 9689.0,
+"Brayton-Daily": 16223.0
+},
+"page": 382
+},
+{
+"no": "87",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Daily",
+"Yale",
+"Custer"
+],
+"angles_printed": [
+"168 17 14.93",
+"2 33 28.16",
+"9 09 16.96"
+],
+"corrections_printed": [
+"+0.08",
+"-0.55",
+"+0.59"
+],
+"spherical_excess_printed": "0.17",
+"sides_m": {
+"Daily-Yale": 34544.7,
+"Daily-Custer": 9689.0,
+"Yale-Custer": 44075.9
+},
+"page": 382
+},
+{
+"no": "88",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Elm",
+"Daily",
+"Yale"
+],
+"angles_printed": [
+"81 05 14.05",
+"57 26 22.21",
+"41 28 25.63"
+],
+"corrections_printed": [
+"+0.19",
+"+0.52",
+"-0.89"
+],
+"spherical_excess_printed": "1.71",
+"sides_m": {
+"Elm-Daily": 23157.6,
+"Elm-Yale": 29470.9,
+"Daily-Yale": 34544.7
+},
+"page": 382
+},
+{
+"no": "89",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Elm",
+"Custer",
+"Yale"
+],
+"angles_printed": [
+"99 52 55.83",
+"41 12 10.53",
+"38 54 57.47"
+],
+"corrections_printed": [
+"-0.46",
+"-0.95",
+"-0.35"
+],
+"spherical_excess_printed": "2.07",
+"sides_m": {
+"Elm-Custer": 28104.4,
+"Elm-Yale": 29470.9,
+"Custer-Yale": 44075.9
+},
+"page": 382
+},
+{
+"no": "90",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Custer",
+"Daily",
+"Elm"
+],
+"angles_printed": [
+"50 21 27.49",
+"110 50 52.72",
+"18 47 41.78"
+],
+"corrections_printed": [
+"-0.36",
+"-0.44",
+"-0.66"
+],
+"spherical_excess_printed": "0.53",
+"sides_m": {
+"Custer-Daily": 9689.0,
+"Custer-Elm": 28104.4,
+"Daily-Elm": 23157.6
+},
+"page": 382
+},
+{
+"no": "91",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Buffalo",
+"Custer",
+"Elm"
+],
+"angles_printed": [
+"51 24 15.92",
+"42 44 10.03",
+"85 51 36.86"
+],
+"corrections_printed": [
+"-1.46",
+"+0.50",
+"-0.11"
+],
+"spherical_excess_printed": "1.74",
+"sides_m": {
+"Buffalo-Custer": 35865.4,
+"Buffalo-Elm": 24402.8,
+"Custer-Elm": 28104.4
+},
+"page": 382
+},
+{
+"no": "92",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Ono",
+"Custer",
+"Elm"
+],
+"angles_printed": [
+"50 24 21.49",
+"90 54 21.16",
+"38 41 18.25"
+],
+"corrections_printed": [
+"+0.69",
+"+0.33",
+"-0.29"
+],
+"spherical_excess_printed": "1.63",
+"sides_m": {
+"Ono-Custer": 22797.8,
+"Ono-Elm": 36467.3,
+"Custer-Elm": 28104.4
+},
+"page": 382
+},
+{
+"no": "93",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Ono",
+"Custer",
+"Buffalo"
+],
+"angles_printed": [
+"92 24 14.42",
+"48 10 11.13",
+"39 25 35.54"
+],
+"corrections_printed": [
+"-0.19",
+"-0.17",
+"+0.82"
+],
+"spherical_excess_printed": "1.55",
+"sides_m": {
+"Ono-Custer": 22797.8,
+"Ono-Buffalo": 26747.7,
+"Custer-Buffalo": 35865.4
+},
+"page": 382
+},
+{
+"no": "94",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Buffalo",
+"Ono",
+"Elm"
+],
+"angles_printed": [
+"90 49 51.46",
+"41 59 52.93",
+"47 10 18.61"
+],
+"corrections_printed": [
+"-0.64",
+"-0.88",
+"+0.18"
+],
+"spherical_excess_printed": "1.66",
+"sides_m": {
+"Buffalo-Ono": 26747.7,
+"Buffalo-Elm": 24402.8,
+"Ono-Elm": 36467.3
+},
+"page": 382
+},
+{
+"no": "95",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Deloit",
+"Ono",
+"Buffalo"
+],
+"angles_printed": [
+"42 05 27.14",
+"73 16 17.26",
+"64 38 16.66"
+],
+"corrections_printed": [
+"+0.07",
+"+0.74",
+"+0.47"
+],
+"spherical_excess_printed": "2.34",
+"sides_m": {
+"Deloit-Ono": 36057.7,
+"Deloit-Buffalo": 38215.0,
+"Ono-Buffalo": 26747.7
+},
+"page": 382
+},
+{
+"no": "96",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"McClure",
+"Ono",
+"Buffalo"
+],
+"angles_printed": [
+"38 29 04.33",
+"50 47 38.67",
+"90 43 18.34"
+],
+"corrections_printed": [
+"+0.65",
+"+0.31",
+"-0.04"
+],
+"spherical_excess_printed": "2.26",
+"sides_m": {
+"McClure-Ono": 42978.3,
+"McClure-Buffalo": 33305.7,
+"Ono-Buffalo": 26747.7
+},
+"page": 382
+},
+{
+"no": "97",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"McClure",
+"Deloit",
+"Buffalo"
+],
+"angles_printed": [
+"93 27 53.05",
+"60 27 06.85",
+"26 05 01.68"
+],
+"corrections_printed": [
+"+0.35",
+"0.00",
+"-0.51"
+],
+"spherical_excess_printed": "1.42",
+"sides_m": {
+"McClure-Deloit": 16833.1,
+"McClure-Buffalo": 33305.7,
+"Deloit-Buffalo": 38215.0
+},
+"page": 382
+},
+{
+"no": "98",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Deloit",
+"Ono",
+"McClure"
+],
+"angles_printed": [
+"102 32 33.99",
+"22 28 38.59",
+"54 58 48.72"
+],
+"corrections_printed": [
+"+0.07",
+"+0.43",
+"-0.30"
+],
+"spherical_excess_printed": "1.50",
+"sides_m": {
+"Deloit-Ono": 36057.7,
+"Deloit-McClure": 16833.1,
+"Ono-McClure": 42978.3
+},
+"page": 383
+},
+{
+"no": "99",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Hall",
+"Deloit",
+"McClure"
+],
+"angles_printed": [
+"36 35 52.11",
+"98 10 31.50",
+"45 13 37.40"
+],
+"corrections_printed": [
+"+0.29",
+"+0.11",
+"-0.56"
+],
+"spherical_excess_printed": "0.85",
+"sides_m": {
+"Hall-Deloit": 20043.6,
+"Hall-McClure": 27947.4,
+"Deloit-McClure": 16833.1
+},
+"page": 383
+},
+{
+"no": "100",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Page Southwest Base",
+"Deloit",
+"McClure"
+],
+"angles_printed": [
+"32 19 40.72",
+"57 52 10.48",
+"89 48 09.90"
+],
+"corrections_printed": [
+"-0.27",
+"-0.05",
+"+0.36"
+],
+"spherical_excess_printed": "1.14",
+"sides_m": {
+"Page Southwest Base-Deloit": 31477.6,
+"Page Southwest Base-McClure": 26656.6,
+"Deloit-McClure": 16833.1
+},
+"page": 383
+},
+{
+"no": "101",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Page Southwest Base",
+"Hall",
+"McClure"
+],
+"angles_printed": [
+"71 00 46.21",
+"64 24 40.85",
+"44 34 32.50"
+],
+"corrections_printed": [
+"+0.42",
+"+0.43",
+"+0.92"
+],
+"spherical_excess_printed": "1.33",
+"sides_m": {
+"Page Southwest Base-Hall": 20743.6,
+"Page Southwest Base-McClure": 26656.6,
+"Hall-McClure": 27947.4
+},
+"page": 383
+},
+{
+"no": "102",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Hall",
+"Deloit",
+"Page Southwest Base"
+],
+"angles_printed": [
+"101 00 32.96",
+"40 18 21.02",
+"38 41 05.49"
+],
+"corrections_printed": [
+"+0.71",
+"+0.16",
+"+0.69"
+],
+"spherical_excess_printed": "1.03",
+"sides_m": {
+"Hall-Deloit": 20043.6,
+"Hall-Page Southwest Base": 20743.6,
+"Deloit-Page Southwest Base": 31477.6
+},
+"page": 383
+},
+{
+"no": "103",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Old",
+"Hall",
+"Page Southwest Base"
+],
+"angles_printed": [
+"83 06 08.78",
+"33 27 50.21",
+"63 26 01.17"
+],
+"corrections_printed": [
+"+0.60",
+"-0.41",
+"+0.19"
+],
+"spherical_excess_printed": "0.54",
+"sides_m": {
+"Old-Hall": 18688.7,
+"Old-Page Southwest Base": 11521.6,
+"Hall-Page Southwest Base": 20743.6
+},
+"page": 383
+},
+{
+"no": "104",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Walnut",
+"Hall",
+"Page Southwest Base"
+],
+"angles_printed": [
+"40 53 49.16",
+"48 27 16.48",
+"90 38 56.24"
+],
+"corrections_printed": [
+"-0.28",
+"+0.04",
+"-0.39"
+],
+"spherical_excess_printed": "1.25",
+"sides_m": {
+"Walnut-Hall": 31682.1,
+"Walnut-Page Southwest Base": 23713.4,
+"Hall-Page Southwest Base": 20743.6
+},
+"page": 383
+},
+{
+"no": "105",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Old",
+"Walnut",
+"Hall"
+],
+"angles_printed": [
+"145 28 51.63",
+"19 31 43.27",
+"14 59 26.27"
+],
+"corrections_printed": [
+"-0.33",
+"-0.90",
+"+0.45"
+],
+"spherical_excess_printed": "0.39",
+"sides_m": {
+"Old-Walnut": 14461.4,
+"Old-Hall": 18688.7,
+"Walnut-Hall": 31682.1
+},
+"page": 383
+},
+{
+"no": "106",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Old",
+"Page Southwest Base",
+"Walnut"
+],
+"angles_printed": [
+"131 24 59.59",
+"27 12 55.07",
+"21 22 05.89"
+],
+"corrections_printed": [
+"-0.27",
+"-0.58",
+"+0.62"
+],
+"spherical_excess_printed": "0.32",
+"sides_m": {
+"Old-Page Southwest Base": 11521.6,
+"Old-Walnut": 14461.4,
+"Page Southwest Base-Walnut": 23713.4
+},
+"page": 383
+},
+{
+"no": "107",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Prairie",
+"Old",
+"Page Southwest Base"
+],
+"angles_printed": [
+"46 30 22.72",
+"56 36 40.97",
+"76 52 56.10"
+],
+"corrections_printed": [
+"+0.31",
+"+0.40",
+"-0.12"
+],
+"spherical_excess_printed": "0.38",
+"sides_m": {
+"Prairie-Old": 15467.6,
+"Prairie-Page Southwest Base": 13260.8,
+"Old-Page Southwest Base": 11521.6
+},
+"page": 383
+},
+{
+"no": "108",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Prairie",
+"Walnut",
+"Old"
+],
+"angles_printed": [
+"50 04 48.04",
+"55 06 54.10",
+"74 48 18.62"
+],
+"corrections_printed": [
+"-0.03",
+"+0.49",
+"-0.67"
+],
+"spherical_excess_printed": "0.55",
+"sides_m": {
+"Prairie-Walnut": 18196.7,
+"Prairie-Old": 15467.6,
+"Walnut-Old": 14461.4
+},
+"page": 383
+},
+{
+"no": "109",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Prairie",
+"Walnut",
+"Page Southwest Base"
+],
+"angles_printed": [
+"96 35 10.76",
+"33 44 48.21",
+"49 40 01.03"
+],
+"corrections_printed": [
+"+0.28",
+"-0.13",
+"+0.46"
+],
+"spherical_excess_printed": "0.61",
+"sides_m": {
+"Prairie-Walnut": 18196.7,
+"Prairie-Page Southwest Base": 13260.8,
+"Walnut-Page Southwest Base": 23713.4
+},
+"page": 383
+},
+{
+"no": "110",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Page Northeast Base",
+"Old",
+"Page Southwest Base"
+],
+"angles_printed": [
+"108 29 18.25",
+"42 46 43.77",
+"28 43 57.73"
+],
+"corrections_printed": [
+"+0.56",
+"+0.14",
+"-0.33"
+],
+"spherical_excess_printed": "0.12",
+"sides_m": {
+"Page Northeast Base-Old": 5840.1,
+"Page Northeast Base-Page Southwest Base": 8251.0,
+"Old-Page Southwest Base": 11521.6
+},
+"page": 383
+},
+{
+"no": "111",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Page Northeast Base",
+"Page Southwest Base",
+"Prairie"
+],
+"angles_printed": [
+"93 27 20.33",
+"48 08 58.37",
+"38 23 41.63"
+],
+"corrections_printed": [
+"-0.42",
+"+0.20",
+"+0.10"
+],
+"spherical_excess_printed": "0.21",
+"sides_m": {
+"Page Northeast Base-Page Southwest Base": 8251.0,
+"Page Northeast Base-Prairie": 9895.8,
+"Page Southwest Base-Prairie": 13260.8
+},
+"page": 383
+},
+{
+"no": "112",
+"section": "US ninety-eighth meridian, Salina base to Page base",
+"vertices": [
+"Page Northeast Base",
+"Prairie",
+"Old"
+],
+"angles_printed": [
+"158 03 21.42",
+"8 06 41.09",
+"13 49 57.20"
+],
+"corrections_printed": [
+"-0.13",
+"+0.21",
+"+0.26"
+],
+"spherical_excess_printed": "0.05",
+"sides_m": {
+"Page Northeast Base-Prairie": 9895.8,
+"Page Northeast Base-Old": 5840.1,
+"Prairie-Old": 15467.6
+},
+"page": 383
+}
+]
+},
+"bases": [
+{
+"id": "shelton_base",
+"type": "base",
+"survey": "us_98th_kansas_nebraska_1901",
+"name": "Shelton base",
+"country": "USA",
+"ends": [
+{
+"name": "Shelton West Base",
+"lat": 40.753267,
+"lon": -98.832114
+},
+{
+"name": "Shelton East Base",
+"lat": 40.777332,
+"lon": -98.744259
+}
+],
+"length_printed": "7884.7223 m",
+"length_m": 7884.7223,
+"apparatus": "Steel tapes of 50 and 100 metres and duplex base bars",
+"dates": "July to August 1900",
+"reductions": "reduced to sea level",
+"pages": "Appendix 3, Report for 1901, p. 268"
+},
+{
+"id": "page_base",
+"type": "base",
+"survey": "us_98th_kansas_nebraska_1901",
+"name": "Page base",
+"country": "USA",
+"ends": [
+{
+"name": "Page Southwest Base",
+"lat": 42.423755,
+"lon": -98.433263
+},
+{
+"name": "Page Northeast Base",
+"lat": 42.481556,
+"lon": -98.370267
+}
+],
+"length_printed": "8250.9880 ± 0.0056 m",
+"length_m": 8250.988,
+"apparatus": "Steel tapes of 50 and 100 metres and duplex base bars",
+"dates": "August to September 1900",
+"reductions": "reduced to sea level",
+"pages": "Appendix 3, Report for 1901, p. 270"
+}
+]
+}

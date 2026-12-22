@@ -1,0 +1,3430 @@
+{
+"id": "france_pyrenees_1832",
+"title": "France, chain of the Pyrenees (Corabœuf)",
+"years": "1825 to 1827",
+"region": "France, Mediterranean to Atlantic, 42.3 to 43.9 N",
+"summary": "Corabœuf measured this chain along the Pyrenees, from the Perpignan base to the Gourbera base near Dax. For each triangle the book prints the spherical angles, the error of closure, the mean angles and the sides. The error put back into the angles gives the observed sum.",
+"angle_status": "Observed angles: the printed spherical angles with the printed error put back.",
+"excess_formula": "Printed sum of the spherical angles − 200 grades. 1 grade = 0.9°, 1 centesimal second = 0.324″.",
+"refs": [
+"Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet."
+],
+"rows": [
+{
+"id": "1",
+"v": [
+"Espira",
+"Base de Perpignan (Terme austral)",
+"Base de Perpignan (Terme boréal)"
+],
+"ang": [
+"57 45 18.349",
+"43 25 38.456",
+"78 49 05.527"
+],
+"raw": 2.333,
+"obs": 2.333,
+"se": 0.292,
+"area": 54633895.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.1534,
+0.995,
+0.2208
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.041,
+"note": "",
+"printed": [
+"64. 1721. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"48. 2524. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"87. 5755. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "2",
+"v": [
+"Forceral",
+"Base de Perpignan (Terme austral)",
+"Espira"
+],
+"ang": [
+"55 34 42.193",
+"56 30 38.833",
+"67 54 35.474"
+],
+"raw": -3.499,
+"obs": -3.499,
+"se": 0.454,
+"area": 86357358.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.219,
+0.995,
+0.2864
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 3.953,
+"note": "",
+"printed": [
+"61. 7541. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"62. 7901. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 4558. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "3",
+"v": [
+"Tauch",
+"Forceral",
+"Espira"
+],
+"ang": [
+"41 52 09.174",
+"41 29 43.634",
+"96 38 06.025"
+],
+"raw": -1.166,
+"obs": -1.166,
+"se": 0.486,
+"area": 92911333.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.2841,
+0.995,
+0.3515
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.652,
+"note": "",
+"printed": [
+"46. 5215. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"46. 1062. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"107. 3724. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "4",
+"v": [
+"Pic de Bugarach",
+"Forceral",
+"Tauch"
+],
+"ang": [
+"41 56 48.343",
+"55 09 03.679",
+"82 54 07.459"
+],
+"raw": -0.518,
+"obs": -0.518,
+"se": 1.296,
+"area": 254261484.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.3496,
+0.995,
+0.417
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.814,
+"note": "",
+"printed": [
+"46. 6077. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"61. 2791. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 1136. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "5",
+"v": [
+"Madrès",
+"Forceral",
+"Pic de Bugarach"
+],
+"ang": [
+"45 32 48.538",
+"41 20 45.870",
+"93 06 25.852"
+],
+"raw": 0.259,
+"obs": 0.259,
+"se": 2.171,
+"area": 425033308.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.4161,
+0.995,
+0.4835
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.912,
+"note": "The angle at Madrès and Pic de Bugarach is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"50. 6077. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"45. 9402. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"103. 4526. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "6",
+"v": [
+"Pic du Canigou",
+"Forceral",
+"Pic de Bugarach"
+],
+"ang": [
+"50 08 13.996",
+"79 14 47.648",
+"50 36 56.315"
+],
+"raw": -2.041,
+"obs": -2.041,
+"se": 2.3,
+"area": 455000136.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.4821,
+0.995,
+0.5495
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.342,
+"note": "The angle at Pic du Canigou is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"55. 7084. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"88. 0521. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 2400. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "7",
+"v": [
+"Pic du Canigou",
+"Pic de Bugarach",
+"Madrès"
+],
+"ang": [
+"46 17 40.816",
+"42 29 29.548",
+"91 12 51.743"
+],
+"raw": 2.106,
+"obs": 2.106,
+"se": 1.879,
+"area": 367994184.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.5467,
+0.995,
+0.6141
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.227,
+"note": "",
+"printed": [
+"51. 4385. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 2128. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"101. 3492. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "8",
+"v": [
+"Pic du Canigou",
+"Forceral",
+"Madrès"
+],
+"ang": [
+"96 25 54.790",
+"37 54 01.778",
+"45 40 03.238"
+],
+"raw": -0.194,
+"obs": -0.194,
+"se": 2.041,
+"area": 397961012.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.6127,
+0.995,
+0.6801
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.236,
+"note": "The angle at Forceral is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"107. 1467. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"42. 1118. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 7419. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "9",
+"v": [
+"Pic du Col de Liousès",
+"Pic du Canigou",
+"Madrès"
+],
+"ang": [
+"60 53 24.392",
+"54 28 29.057",
+"64 38 06.940"
+],
+"raw": 0.389,
+"obs": 0.389,
+"se": 1.49,
+"area": 289494559.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.6783,
+0.995,
+0.7457
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.102,
+"note": "",
+"printed": [
+"67. 6557. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 5276. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"71. 8170. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "10",
+"v": [
+"Pic oriental du Col Rouge",
+"Pic du Col de Liousès",
+"Madrès"
+],
+"ang": [
+"62 04 50.243",
+"62 58 05.952",
+"54 57 05.263"
+],
+"raw": 1.458,
+"obs": 1.458,
+"se": 1.264,
+"area": 246301754.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.7438,
+0.995,
+0.8113
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.194,
+"note": "",
+"printed": [
+"68. 9784. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 9647. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"61. 0571. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "11",
+"v": [
+"Pic d'Appi-Saint-Barthélemy",
+"Madrès",
+"Pic de Bugarach"
+],
+"ang": [
+"34 04 27.070",
+"94 27 53.921",
+"51 27 38.848"
+],
+"raw": -0.162,
+"obs": -0.162,
+"se": 2.786,
+"area": 548288954.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 343",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p343.webp",
+"box": [
+[
+0.005,
+0.8094,
+0.995,
+0.8768
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.948,
+"note": "",
+"printed": [
+"37. 8605. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"104. 9613. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 1789. 6 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "12",
+"v": [
+"Pic d'Appi-Saint-Barthélemy",
+"Pic oriental du Col Rouge",
+"Madrès"
+],
+"ang": [
+"38 51 00.875",
+"86 25 04.174",
+"54 44 00.233"
+],
+"raw": 5.281,
+"obs": 5.281,
+"se": 2.009,
+"area": 393999685.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.1492,
+0.995,
+0.2169
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -3.272,
+"note": "",
+"printed": [
+"43. 1666. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 0194. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 8145. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "13",
+"v": [
+"Montcal",
+"Pic oriental du Col Rouge",
+"Pic d'Appi-Saint-Barthélemy"
+],
+"ang": [
+"45 53 26.369",
+"49 42 56.174",
+"84 23 42.738"
+],
+"raw": 5.281,
+"obs": 5.281,
+"se": 2.754,
+"area": 543308754.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.2141,
+0.995,
+0.2818
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.527,
+"note": "",
+"printed": [
+"50. 9893. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 2393. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 7721. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "14",
+"v": [
+"Tuc de la Courate",
+"Montcal",
+"Pic d'Appi-Saint-Barthélemy"
+],
+"ang": [
+"50 59 38.508",
+"83 00 04.313",
+"46 00 21.100"
+],
+"raw": 3.92,
+"obs": 3.92,
+"se": 2.722,
+"area": 532965510.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.2799,
+0.995,
+0.3476
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.199,
+"note": "",
+"printed": [
+"56. 6599. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 2234. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 1175. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "15",
+"v": [
+"Crabère",
+"Montcal",
+"Tuc de la Courate"
+],
+"ang": [
+"41 02 26.441",
+"47 07 06.323",
+"91 50 31.060"
+],
+"raw": 3.823,
+"obs": 3.823,
+"se": 2.819,
+"area": 554497544.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.3471,
+0.995,
+0.4148
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.004,
+"note": "",
+"printed": [
+"45. 6006. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 3537. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"102. 0465. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "16",
+"v": [
+"Gardan-de-Montagu",
+"Crabère",
+"Tuc de la Courate"
+],
+"ang": [
+"58 08 28.320",
+"49 37 44.303",
+"72 13 50.585"
+],
+"raw": 3.208,
+"obs": 3.208,
+"se": 2.689,
+"area": 528878619.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.4125,
+0.995,
+0.4802
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.518,
+"note": "",
+"printed": [
+"64. 6012. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 1432. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 2563. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "17",
+"v": [
+"Pic de Montespé",
+"Crabère",
+"Gardan-de-Montagu"
+],
+"ang": [
+"51 45 47.012",
+"85 31 28.938",
+"42 42 49.784"
+],
+"raw": 5.735,
+"obs": 5.735,
+"se": 3.402,
+"area": 670128514.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.4784,
+0.995,
+0.546
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.333,
+"note": "",
+"printed": [
+"57. 5142. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"95. 0272. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 4595. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "18",
+"v": [
+"Tuc de Maupas",
+"Crabère",
+"Pic de Montespé"
+],
+"ang": [
+"72 39 36.929",
+"52 43 27.721",
+"54 37 02.219"
+],
+"raw": 6.869,
+"obs": 6.869,
+"se": 2.009,
+"area": 394520065.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.5447,
+0.995,
+0.6123
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.86,
+"note": "",
+"printed": [
+"80. 7331. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 5821. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 6853. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "19",
+"v": [
+"Troumouse",
+"Tuc de Maupas",
+"Pic de Montespé"
+],
+"ang": [
+"46 23 51.094",
+"74 44 58.902",
+"58 51 17.262"
+],
+"raw": 7.258,
+"obs": 7.258,
+"se": 2.333,
+"area": 459969287.0,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.6091,
+0.995,
+0.6768
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -4.925,
+"note": "",
+"printed": [
+"51. 5523. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"83. 0547. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 3937. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "20",
+"v": [
+"Pic du Midi de Bigorre",
+"Troumouse",
+"Pic de Montespé"
+],
+"ang": [
+"94 27 06.444",
+"46 34 50.941",
+"38 57 58.986"
+],
+"raw": -3.629,
+"obs": -3.629,
+"se": 1.685,
+"area": 328064997.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.675,
+0.995,
+0.7426
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.314,
+"note": "",
+"printed": [
+"104. 9469. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"51. 7570. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 2965. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "21",
+"v": [
+"Pic de Baletous",
+"Troumouse",
+"Pic du Midi de Bigorre"
+],
+"ang": [
+"37 32 44.635",
+"70 24 49.630",
+"72 02 25.346"
+],
+"raw": -0.389,
+"obs": -0.389,
+"se": 2.138,
+"area": 418995533.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.7413,
+0.995,
+0.8089
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.527,
+"note": "",
+"printed": [
+"41. 7177. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"78. 2378. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"80. 0451. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "22",
+"v": [
+"Pic Lestibète",
+"Pic de Baletous",
+"Pic du Midi de Bigorre"
+],
+"ang": [
+"84 24 16.002",
+"58 36 23.022",
+"36 59 25.253"
+],
+"raw": 4.277,
+"obs": 4.277,
+"se": 1.782,
+"area": 351412655.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 344",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p344.webp",
+"box": [
+[
+0.005,
+0.8057,
+0.995,
+0.8734
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.495,
+"note": "",
+"printed": [
+"93. 7824. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 1179. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 1001. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "23",
+"v": [
+"Pic d'Escurets",
+"Pic de Baletous",
+"Pic Lestibète"
+],
+"ang": [
+"42 27 13.640",
+"47 23 46.295",
+"90 09 03.564"
+],
+"raw": 3.499,
+"obs": 3.499,
+"se": 1.393,
+"area": 271397973.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.165,
+0.995,
+0.2325
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.106,
+"note": "",
+"printed": [
+"47. 1706. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 6622. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"100. 1675. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "24",
+"v": [
+"Pic d'Anie",
+"Pic de Baletous",
+"Pic d'Escurets"
+],
+"ang": [
+"61 33 37.544",
+"38 04 08.879",
+"80 22 17.206"
+],
+"raw": 3.629,
+"obs": 3.629,
+"se": 1.912,
+"area": 377658968.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.2306,
+0.995,
+0.2981
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.717,
+"note": "",
+"printed": [
+"68. 4003. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"42. 2988. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"89. 3014. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "25",
+"v": [
+"Pic Cambeillon",
+"Pic d'Anie",
+"Pic d'Escurets"
+],
+"ang": [
+"58 18 10.202",
+"51 40 36.091",
+"70 01 15.262"
+],
+"raw": 1.555,
+"obs": 1.555,
+"se": 1.199,
+"area": 232769599.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.2963,
+0.995,
+0.3637
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.356,
+"note": "",
+"printed": [
+"64. 7808. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 4185. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 8009. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "26",
+"v": [
+"Pic d'Orhi",
+"Pic d'Anie",
+"Pic Cambeillon"
+],
+"ang": [
+"56 19 08.044",
+"73 00 42.106",
+"50 40 09.170"
+],
+"raw": -0.68,
+"obs": -0.68,
+"se": 1.49,
+"area": 291344895.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.3624,
+0.995,
+0.4298
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.171,
+"note": "",
+"printed": [
+"62. 5767. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"81. 1243. 3 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 2993. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "27",
+"v": [
+"Pic Méhalcu",
+"Pic d'Orhi",
+"Pic Cambeillon"
+],
+"ang": [
+"76 08 39.023",
+"50 37 20.950",
+"53 14 03.916"
+],
+"raw": 3.888,
+"obs": 3.888,
+"se": 1.393,
+"area": 276089826.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.4271,
+0.995,
+0.4945
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.495,
+"note": "",
+"printed": [
+"84. 6043. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"56. 2469. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"59. 1491. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "28",
+"v": [
+"Jurançon",
+"Pic d'Escurets",
+"Pic Lestibète"
+],
+"ang": [
+"49 01 32.077",
+"83 57 50.141",
+"47 00 40.633"
+],
+"raw": 2.851,
+"obs": 2.851,
+"se": 1.458,
+"area": 285143673.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.4945,
+0.995,
+0.562
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.393,
+"note": "",
+"printed": [
+"54. 4727. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"93. 2931. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 2346. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "29",
+"v": [
+"Pic Cambeillon",
+"Pic d'Escurets",
+"Jurançon"
+],
+"ang": [
+"51 33 39.362",
+"83 11 32.078",
+"45 14 50.471"
+],
+"raw": 1.912,
+"obs": 1.912,
+"se": 1.264,
+"area": 250101484.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.5611,
+0.995,
+0.6285
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.648,
+"note": "",
+"printed": [
+"57. 2898. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"92. 4357. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"50. 2747. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "30",
+"v": [
+"Loubieng",
+"Pic Cambeillon",
+"Jurançon"
+],
+"ang": [
+"62 45 41.152",
+"68 00 11.074",
+"49 14 12.311"
+],
+"raw": 4.536,
+"obs": 4.536,
+"se": 1.782,
+"area": 352619785.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.6253,
+0.995,
+0.6928
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -2.754,
+"note": "",
+"printed": [
+"69. 7346. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"75. 5586. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 7072. 2 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "31",
+"v": [
+"Pic Méhalcu",
+"Pic Cambeillon",
+"Loubieng"
+],
+"ang": [
+"53 48 35.485",
+"78 13 46.049",
+"47 57 40.345"
+],
+"raw": 1.879,
+"obs": 1.879,
+"se": 1.49,
+"area": 291873097.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.6901,
+0.995,
+0.7575
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -0.389,
+"note": "",
+"printed": [
+"59. 7886. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"86. 9215. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"53. 2901. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "33",
+"v": [
+"Lissératéca",
+"Pic d'Orhi",
+"Pic Méhalcu"
+],
+"ang": [
+"60 40 45.012",
+"66 30 47.048",
+"52 48 27.842"
+],
+"raw": -0.097,
+"obs": -0.097,
+"se": 1.264,
+"area": 246939046.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 345",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p345.webp",
+"box": [
+[
+0.005,
+0.8218,
+0.995,
+0.8892
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.361,
+"note": "",
+"printed": [
+"67. 4214. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 9035. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 6754. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "34",
+"v": [
+"Baigoura",
+"Lissératéca",
+"Pic Méhalcu"
+],
+"ang": [
+"61 12 16.686",
+"52 28 15.856",
+"66 19 26.972"
+],
+"raw": -0.486,
+"obs": -0.486,
+"se": 1.361,
+"area": 270239942.2,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.1625,
+0.995,
+0.2302
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.847,
+"note": "",
+"printed": [
+"68. 0053. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"58. 3013. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 6937. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "35",
+"v": [
+"La Rhune",
+"Lissératéca",
+"Baigoura"
+],
+"ang": [
+"39 15 59.299",
+"41 23 47.602",
+"99 20 15.983"
+],
+"raw": 2.884,
+"obs": 2.884,
+"se": 1.879,
+"area": 367144123.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.2274,
+0.995,
+0.2951
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.004,
+"note": "",
+"printed": [
+"43. 6293. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"45. 9960. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"110. 3752. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "36",
+"v": [
+"Biarrits (Clocher)",
+"La Rhune",
+"Baigoura"
+],
+"ang": [
+"65 44 00.010",
+"74 45 00.371",
+"39 30 59.004"
+],
+"raw": -0.616,
+"obs": -0.616,
+"se": 1.328,
+"area": 261771162.1,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.2942,
+0.995,
+0.3619
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.944,
+"note": "",
+"printed": [
+"73. 0372. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"83. 0558. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"43. 9073. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "37",
+"v": [
+"Hauran",
+"Biarrits (Clocher)",
+"Baigoura"
+],
+"ang": [
+"56 50 08.711",
+"76 18 05.342",
+"46 51 46.627"
+],
+"raw": 0.68,
+"obs": 0.68,
+"se": 1.879,
+"area": 368731408.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.3596,
+0.995,
+0.4273
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.199,
+"note": "",
+"printed": [
+"63. 1509. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 7795. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"52. 0700. 7 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "38",
+"v": [
+"Espermont",
+"Hauran",
+"Baigoura"
+],
+"ang": [
+"87 36 08.348",
+"49 16 10.592",
+"43 07 42.226"
+],
+"raw": 1.166,
+"obs": 1.166,
+"se": 1.555,
+"area": 304082790.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.4254,
+0.995,
+0.4931
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.389,
+"note": "",
+"printed": [
+"97. 3359. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 7440. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 9204. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "39",
+"v": [
+"Espermont",
+"Baigoura",
+"Pic Méhalcu"
+],
+"ang": [
+"50 15 20.455",
+"69 57 00.986",
+"59 47 41.021"
+],
+"raw": 2.462,
+"obs": 2.462,
+"se": 1.426,
+"area": 281944004.6,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.4913,
+0.995,
+0.5589
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.037,
+"note": "",
+"printed": [
+"55. 8395. 4 gr (angle sphérique, closed to 200 gr + computed excess)",
+"77. 7224. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"66. 4384. 8 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "41",
+"v": [
+"Tour de Borda",
+"Hauran",
+"Espermont"
+],
+"ang": [
+"54 15 58.273",
+"76 10 34.388",
+"49 33 30.092"
+],
+"raw": 2.754,
+"obs": 2.754,
+"se": 1.264,
+"area": 249970414.8,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.6234,
+0.995,
+0.6911
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.49,
+"note": "",
+"printed": [
+"60. 2956. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"84. 6400. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 0646. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "42",
+"v": [
+"Tilh",
+"Tour de Borda",
+"Espermont"
+],
+"ang": [
+"73 31 15.427",
+"51 55 02.791",
+"54 33 40.842"
+],
+"raw": -0.94,
+"obs": -0.94,
+"se": 1.328,
+"area": 262760875.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.6883,
+0.995,
+0.756
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.268,
+"note": "",
+"printed": [
+"81. 6901. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 6862. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"60. 6239. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "43",
+"v": [
+"Montfort",
+"Tour de Borda",
+"Tilh"
+],
+"ang": [
+"93 00 14.537",
+"37 46 52.640",
+"49 12 55.058"
+],
+"raw": 2.236,
+"obs": 2.236,
+"se": 0.68,
+"area": 131748204.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.7532,
+0.995,
+0.8209
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -1.555,
+"note": "",
+"printed": [
+"103. 3376. 6 gr (angle sphérique, closed to 200 gr + computed excess)",
+"41. 9790. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 6835. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "44",
+"v": [
+"Base de Gourbera (Terme oriental)",
+"Tour de Borda",
+"Montfort"
+],
+"ang": [
+"77 24 26.341",
+"49 18 35.842",
+"53 16 57.655"
+],
+"raw": -0.162,
+"obs": -0.162,
+"se": 0.518,
+"area": 101545830.7,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 346",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p346.webp",
+"box": [
+[
+0.005,
+0.8191,
+0.995,
+0.8867
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.68,
+"note": "",
+"printed": [
+"86. 0082. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"54. 7889. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"59. 2030. 5 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "45",
+"v": [
+"Base de Gourbera (Terme occidental)",
+"Tour de Borda",
+"Base de Gourbera (Terme oriental)"
+],
+"ang": [
+"67 52 00.894",
+"49 44 56.292",
+"62 23 00.449"
+],
+"raw": -2.365,
+"obs": -2.365,
+"se": 0.421,
+"area": 80305171.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.1657,
+0.995,
+0.2334
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 2.786,
+"note": "",
+"printed": [
+"75. 4079. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"55. 2769. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"69. 3152. 4 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "46",
+"v": [
+"Arzacq",
+"Loubieng",
+"Jurançon"
+],
+"ang": [
+"62 20 11.796",
+"51 36 38.351",
+"66 03 07.196"
+],
+"raw": -2.657,
+"obs": -2.657,
+"se": 2.009,
+"area": 392688676.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.232,
+0.995,
+0.2997
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 4.666,
+"note": "",
+"printed": [
+"69. 2633. 8 gr (angle sphérique, closed to 200 gr + computed excess)",
+"57. 3456. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"73. 3915. 9 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "47",
+"v": [
+"Tilh",
+"Loubieng",
+"Arzacq"
+],
+"ang": [
+"65 52 21.119",
+"79 30 55.631",
+"34 36 43.445"
+],
+"raw": 0.194,
+"obs": 0.194,
+"se": 1.62,
+"area": 316387402.3,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.2965,
+0.995,
+0.3642
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 1.426,
+"note": "",
+"printed": [
+"73. 1918. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"88. 3506. 5 gr (angle sphérique, closed to 200 gr + computed excess)",
+"38. 4580. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "48",
+"v": [
+"Saint-Laurent-de-la-Salanque",
+"Base de Perpignan (Terme boréal)",
+"Base de Perpignan (Terme austral)"
+],
+"ang": [
+"78 17 03.505",
+"58 40 26.238",
+"43 02 24.554"
+],
+"raw": -5.702,
+"obs": -5.702,
+"se": 0.194,
+"area": 40797820.5,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.3623,
+0.995,
+0.43
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 5.897,
+"note": "The angle at Base de Perpignan (Terme boréal) is marked \"déd.\": it is the sum or difference of other angles measured at that station.",
+"printed": [
+"86. 9831. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"65. 1938. 9 gr (angle sphérique, closed to 200 gr + computed excess)",
+"47. 8230. 0 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "49",
+"v": [
+"Vigie du fort Saint-Ange",
+"Base de Perpignan (Terme boréal)",
+"Saint-Laurent-de-la-Salanque"
+],
+"ang": [
+"54 55 40.678",
+"38 31 50.502",
+"86 32 34.426"
+],
+"raw": 5.605,
+"obs": 5.605,
+"se": 0.13,
+"area": 25292039.9,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.4291,
+0.995,
+0.4968
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": -5.476,
+"note": "",
+"printed": [
+"61. 0305. 1 gr (angle sphérique, closed to 200 gr + computed excess)",
+"42. 8113. 2 gr (angle sphérique, closed to 200 gr + computed excess)",
+"96. 1582. 1 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+},
+{
+"id": "50",
+"v": [
+"Fort de Socoa",
+"La Rhune",
+"Biarrits (Clocher)"
+],
+"ang": [
+"109 28 41.614",
+"40 40 15.416",
+"29 51 03.035"
+],
+"raw": 0.065,
+"obs": 0.065,
+"se": 0.324,
+"area": 65160482.4,
+"ab": "printed positions",
+"use": 1,
+"why": "",
+"page": "p. 347",
+"apa": "Puissant, L. (1832). Nouvelle description géométrique de la France, première partie. Mémorial du Dépôt général de la Guerre, 6. Paris: Ch. Picquet.",
+"img": "france_pyrenees_1832/p347.webp",
+"box": [
+[
+0.005,
+0.4949,
+0.995,
+0.5626
+]
+],
+"src": "R",
+"how": "Observed angle = printed angle sphérique + one third of the printed erreur (Puissant 1832, p. 52).",
+"pc": 0.259,
+"note": "",
+"printed": [
+"121. 6425. 0 gr (angle sphérique, closed to 200 gr + computed excess)",
+"45. 1899. 7 gr (angle sphérique, closed to 200 gr + computed excess)",
+"33. 1676. 3 gr (angle sphérique, closed to 200 gr + computed excess)"
+]
+}
+],
+"data": {
+"stations": [
+{
+"name": "Base de Perpignan (Terme austral)",
+"lat": 42.721491,
+"lon": 2.885747
+},
+{
+"name": "Base de Perpignan (Terme boréal)",
+"lat": 42.824392,
+"lon": 2.916648
+},
+{
+"name": "Espira",
+"lat": 42.826279,
+"lon": 2.800291
+},
+{
+"name": "Forceral",
+"lat": 42.727387,
+"lon": 2.699657
+},
+{
+"name": "Tauch",
+"lat": 42.9107,
+"lon": 2.679253
+},
+{
+"name": "Pic de Bugarach",
+"lat": 42.864175,
+"lon": 2.378718
+},
+{
+"name": "Madrès",
+"lat": 42.652242,
+"lon": 2.191938
+},
+{
+"name": "Pic du Canigou",
+"lat": 42.51939,
+"lon": 2.456139
+},
+{
+"name": "Pic du Col de Liousès",
+"lat": 42.434858,
+"lon": 2.146583
+},
+{
+"name": "Pic oriental du Col Rouge",
+"lat": 42.553809,
+"lon": 1.922947
+},
+{
+"name": "Pic d'Appi-Saint-Barthélemy",
+"lat": 42.819642,
+"lon": 1.770604
+},
+{
+"name": "Montcal",
+"lat": 42.672414,
+"lon": 1.405626
+},
+{
+"name": "Tuc de la Courate",
+"lat": 42.935855,
+"lon": 1.262003
+},
+{
+"name": "Crabère",
+"lat": 42.826394,
+"lon": 0.857716
+},
+{
+"name": "Gardan-de-Montagu",
+"lat": 43.160002,
+"lon": 1.023828
+},
+{
+"name": "Pic de Montespé",
+"lat": 42.95295,
+"lon": 0.477659
+},
+{
+"name": "Tuc de Maupas",
+"lat": 42.702045,
+"lon": 0.544694
+},
+{
+"name": "Troumouse",
+"lat": 42.723186,
+"lon": 0.135806
+},
+{
+"name": "Pic du Midi de Bigorre",
+"lat": 42.938057,
+"lon": 0.140368
+},
+{
+"name": "Pic de Baletous",
+"lat": 42.839762,
+"lon": -0.29128
+},
+{
+"name": "Pic Lestibète",
+"lat": 43.034597,
+"lon": -0.224861
+},
+{
+"name": "Pic d'Escurets",
+"lat": 43.088083,
+"lon": -0.514551
+},
+{
+"name": "Pic d'Anie",
+"lat": 42.945221,
+"lon": -0.72183
+},
+{
+"name": "Pic Cambeillon",
+"lat": 43.174834,
+"lon": -0.749047
+},
+{
+"name": "Pic d'Orhi",
+"lat": 42.989522,
+"lon": -1.007292
+},
+{
+"name": "Pic Méhalcu",
+"lat": 43.20721,
+"lon": -1.033882
+},
+{
+"name": "Jurançon",
+"lat": 43.287344,
+"lon": -0.414852
+},
+{
+"name": "Loubieng",
+"lat": 43.403691,
+"lon": -0.76464
+},
+{
+"name": "Lissératéca",
+"lat": 43.052199,
+"lon": -1.265707
+},
+{
+"name": "Baigoura",
+"lat": 43.291552,
+"lon": -1.294067
+},
+{
+"name": "La Rhune",
+"lat": 43.310177,
+"lon": -1.636836
+},
+{
+"name": "Biarrits (Clocher)",
+"lat": 43.475405,
+"lon": -1.556972
+},
+{
+"name": "Hauran",
+"lat": 43.599818,
+"lon": -1.288501
+},
+{
+"name": "Espermont",
+"lat": 43.459878,
+"lon": -1.07154
+},
+{
+"name": "Tour de Borda",
+"lat": 43.712157,
+"lon": -1.064293
+},
+{
+"name": "Tilh",
+"lat": 43.576195,
+"lon": -0.836004
+},
+{
+"name": "Montfort",
+"lat": 43.707683,
+"lon": -0.840264
+},
+{
+"name": "Base de Gourbera (Terme oriental)",
+"lat": 43.811009,
+"lon": -0.940461
+},
+{
+"name": "Base de Gourbera (Terme occidental)",
+"lat": 43.838752,
+"lon": -1.087507
+},
+{
+"name": "Arzacq",
+"lat": 43.535572,
+"lon": -0.410822
+},
+{
+"name": "Saint-Laurent-de-la-Salanque",
+"lat": 42.773517,
+"lon": 2.988617
+},
+{
+"name": "Vigie du fort Saint-Ange",
+"lat": 42.816085,
+"lon": 3.037847
+},
+{
+"name": "Fort de Socoa",
+"lat": 43.396353,
+"lon": -1.682885
+}
+],
+"triangles": [
+{
+"no": "1",
+"section": "",
+"vertices": [
+"Espira",
+"Base de Perpignan (Terme austral)",
+"Base de Perpignan (Terme boréal)"
+],
+"angles_printed": [
+"64.17212 gr",
+"48.25240 gr",
+"87.57557 gr"
+],
+"corrections_printed": [
+"-0.680″",
+"-0.680″",
+"-0.680″"
+],
+"spherical_excess_printed": "0.9 centesimal seconds",
+"sides_m": {
+"Base de Perpignan (Terme austral)-Base de Perpignan (Terme boréal)": 11706.4,
+"Espira-Base de Perpignan (Terme boréal)": 9514.78,
+"Espira-Base de Perpignan (Terme austral)": 13578.3
+},
+"page": "p. 343"
+},
+{
+"no": "2",
+"section": "",
+"vertices": [
+"Forceral",
+"Base de Perpignan (Terme austral)",
+"Espira"
+],
+"angles_printed": [
+"61.75417 gr",
+"62.79017 gr",
+"75.45580 gr"
+],
+"corrections_printed": [
+"+1.318″",
+"+1.318″",
+"+1.318″"
+],
+"spherical_excess_printed": "1.4 centesimal seconds",
+"sides_m": {
+"Base de Perpignan (Terme austral)-Espira": 13578.3,
+"Forceral-Espira": 13727.92,
+"Forceral-Base de Perpignan (Terme austral)": 15252.2
+},
+"page": "p. 343"
+},
+{
+"no": "3",
+"section": "",
+"vertices": [
+"Tauch",
+"Forceral",
+"Espira"
+],
+"angles_printed": [
+"46.52152 gr",
+"46.10623 gr",
+"107.37240 gr"
+],
+"corrections_printed": [
+"+0.551″",
+"+0.551″",
+"+0.551″"
+],
+"spherical_excess_printed": "1.5 centesimal seconds",
+"sides_m": {
+"Forceral-Espira": 13727.92,
+"Tauch-Espira": 13627.71,
+"Tauch-Forceral": 20430.43
+},
+"page": "p. 343"
+},
+{
+"no": "4",
+"section": "",
+"vertices": [
+"Pic de Bugarach",
+"Forceral",
+"Tauch"
+],
+"angles_printed": [
+"46.60770 gr",
+"61.27910 gr",
+"92.11360 gr"
+],
+"corrections_printed": [
+"+0.605″",
+"+0.605″",
+"+0.605″"
+],
+"spherical_excess_printed": "4.0 centesimal seconds",
+"sides_m": {
+"Forceral-Tauch": 20430.43,
+"Pic de Bugarach-Tauch": 25082.97,
+"Pic de Bugarach-Forceral": 30330.11
+},
+"page": "p. 343"
+},
+{
+"no": "5",
+"section": "",
+"vertices": [
+"Madrès",
+"Forceral",
+"Pic de Bugarach"
+],
+"angles_printed": [
+"50.60777 gr",
+"45.94028 gr",
+"103.45262 gr"
+],
+"corrections_printed": [
+"+0.637″",
+"+0.637″",
+"+0.637″"
+],
+"spherical_excess_printed": "6.7 centesimal seconds",
+"sides_m": {
+"Forceral-Pic de Bugarach": 30330.11,
+"Madrès-Pic de Bugarach": 28068.91,
+"Madrès-Forceral": 42427.24
+},
+"page": "p. 343"
+},
+{
+"no": "6",
+"section": "",
+"vertices": [
+"Pic du Canigou",
+"Forceral",
+"Pic de Bugarach"
+],
+"angles_printed": [
+"55.70847 gr",
+"88.05219 gr",
+"56.24005 gr"
+],
+"corrections_printed": [
+"+1.447″",
+"+1.447″",
+"+1.447″"
+],
+"spherical_excess_printed": "7.1 centesimal seconds",
+"sides_m": {
+"Forceral-Pic de Bugarach": 30330.11,
+"Pic du Canigou-Pic de Bugarach": 38819.86,
+"Pic du Canigou-Forceral": 30540.53
+},
+"page": "p. 343"
+},
+{
+"no": "7",
+"section": "",
+"vertices": [
+"Pic du Canigou",
+"Pic de Bugarach",
+"Madrès"
+],
+"angles_printed": [
+"51.43850 gr",
+"47.21280 gr",
+"101.34928 gr"
+],
+"corrections_printed": [
+"-0.076″",
+"-0.076″",
+"-0.076″"
+],
+"spherical_excess_printed": "5.8 centesimal seconds",
+"sides_m": {
+"Pic de Bugarach-Madrès": 28068.91,
+"Pic du Canigou-Madrès": 26227.61,
+"Pic du Canigou-Pic de Bugarach": 38819.47
+},
+"page": "p. 343"
+},
+{
+"no": "8",
+"section": "",
+"vertices": [
+"Pic du Canigou",
+"Forceral",
+"Madrès"
+],
+"angles_printed": [
+"107.14677 gr",
+"42.11189 gr",
+"50.74197 gr"
+],
+"corrections_printed": [
+"+0.745″",
+"+0.745″",
+"+0.745″"
+],
+"spherical_excess_printed": "6.3 centesimal seconds",
+"sides_m": {
+"Forceral-Madrès": 42427.24,
+"Pic du Canigou-Madrès": 26227.81,
+"Pic du Canigou-Forceral": 30540.34
+},
+"page": "p. 343"
+},
+{
+"no": "9",
+"section": "",
+"vertices": [
+"Pic du Col de Liousès",
+"Pic du Canigou",
+"Madrès"
+],
+"angles_printed": [
+"67.65579 gr",
+"60.52760 gr",
+"71.81707 gr"
+],
+"corrections_printed": [
+"+0.367″",
+"+0.367″",
+"+0.367″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Pic du Canigou-Madrès": 26227.71,
+"Pic du Col de Liousès-Madrès": 24431.67,
+"Pic du Col de Liousès-Pic du Canigou": 27125.63
+},
+"page": "p. 343"
+},
+{
+"no": "10",
+"section": "",
+"vertices": [
+"Pic oriental du Col Rouge",
+"Pic du Col de Liousès",
+"Madrès"
+],
+"angles_printed": [
+"68.97845 gr",
+"69.96478 gr",
+"61.05716 gr"
+],
+"corrections_printed": [
+"-0.065″",
+"-0.065″",
+"-0.065″"
+],
+"spherical_excess_printed": "3.9 centesimal seconds",
+"sides_m": {
+"Pic du Col de Liousès-Madrès": 24431.67,
+"Pic oriental du Col Rouge-Madrès": 24629.32,
+"Pic oriental du Col Rouge-Pic du Col de Liousès": 22636.04
+},
+"page": "p. 343"
+},
+{
+"no": "11",
+"section": "",
+"vertices": [
+"Pic d'Appi-Saint-Barthélemy",
+"Madrès",
+"Pic de Bugarach"
+],
+"angles_printed": [
+"37.86051 gr",
+"104.96139 gr",
+"57.17896 gr"
+],
+"corrections_printed": [
+"+0.983″",
+"+0.983″",
+"+0.983″"
+],
+"spherical_excess_printed": "8.6 centesimal seconds",
+"sides_m": {
+"Madrès-Pic de Bugarach": 28068.91,
+"Pic d'Appi-Saint-Barthélemy-Pic de Bugarach": 49947.24,
+"Pic d'Appi-Saint-Barthélemy-Madrès": 39186.76
+},
+"page": "p. 343"
+},
+{
+"no": "12",
+"section": "",
+"vertices": [
+"Pic d'Appi-Saint-Barthélemy",
+"Pic oriental du Col Rouge",
+"Madrès"
+],
+"angles_printed": [
+"43.16660 gr",
+"96.01947 gr",
+"60.81455 gr"
+],
+"corrections_printed": [
+"-1.091″",
+"-1.091″",
+"-1.091″"
+],
+"spherical_excess_printed": "6.2 centesimal seconds",
+"sides_m": {
+"Pic oriental du Col Rouge-Madrès": 24629.32,
+"Pic d'Appi-Saint-Barthélemy-Madrès": 39186.92,
+"Pic d'Appi-Saint-Barthélemy-Pic oriental du Col Rouge": 32057.56
+},
+"page": "p. 344"
+},
+{
+"no": "13",
+"section": "",
+"vertices": [
+"Montcal",
+"Pic oriental du Col Rouge",
+"Pic d'Appi-Saint-Barthélemy"
+],
+"angles_printed": [
+"50.98936 gr",
+"55.23930 gr",
+"93.77219 gr"
+],
+"corrections_printed": [
+"-0.842″",
+"-0.842″",
+"-0.842″"
+],
+"spherical_excess_printed": "8.5 centesimal seconds",
+"sides_m": {
+"Pic oriental du Col Rouge-Pic d'Appi-Saint-Barthélemy": 32057.56,
+"Montcal-Pic d'Appi-Saint-Barthélemy": 34059.23,
+"Montcal-Pic oriental du Col Rouge": 44434.5
+},
+"page": "p. 344"
+},
+{
+"no": "14",
+"section": "",
+"vertices": [
+"Tuc de la Courate",
+"Montcal",
+"Pic d'Appi-Saint-Barthélemy"
+],
+"angles_printed": [
+"56.65991 gr",
+"92.22343 gr",
+"51.11750 gr"
+],
+"corrections_printed": [
+"-0.400″",
+"-0.400″",
+"-0.400″"
+],
+"spherical_excess_printed": "8.4 centesimal seconds",
+"sides_m": {
+"Montcal-Pic d'Appi-Saint-Barthélemy": 34059.23,
+"Tuc de la Courate-Pic d'Appi-Saint-Barthélemy": 43503.32,
+"Tuc de la Courate-Montcal": 31531.55
+},
+"page": "p. 344"
+},
+{
+"no": "15",
+"section": "",
+"vertices": [
+"Crabère",
+"Montcal",
+"Tuc de la Courate"
+],
+"angles_printed": [
+"45.60065 gr",
+"52.35370 gr",
+"102.04652 gr"
+],
+"corrections_printed": [
+"-0.335″",
+"-0.335″",
+"-0.335″"
+],
+"spherical_excess_printed": "8.7 centesimal seconds",
+"sides_m": {
+"Montcal-Tuc de la Courate": 31531.55,
+"Crabère-Tuc de la Courate": 35189.36,
+"Crabère-Montcal": 47998.4
+},
+"page": "p. 344"
+},
+{
+"no": "16",
+"section": "",
+"vertices": [
+"Gardan-de-Montagu",
+"Crabère",
+"Tuc de la Courate"
+],
+"angles_printed": [
+"64.60128 gr",
+"55.14325 gr",
+"80.25630 gr"
+],
+"corrections_printed": [
+"-0.173″",
+"-0.173″",
+"-0.173″"
+],
+"spherical_excess_printed": "8.3 centesimal seconds",
+"sides_m": {
+"Crabère-Tuc de la Courate": 35189.36,
+"Gardan-de-Montagu-Tuc de la Courate": 31564.71,
+"Gardan-de-Montagu-Crabère": 39454.39
+},
+"page": "p. 344"
+},
+{
+"no": "17",
+"section": "",
+"vertices": [
+"Pic de Montespé",
+"Crabère",
+"Gardan-de-Montagu"
+],
+"angles_printed": [
+"57.51427 gr",
+"95.02721 gr",
+"47.45957 gr"
+],
+"corrections_printed": [
+"-0.778″",
+"-0.778″",
+"-0.778″"
+],
+"spherical_excess_printed": "10.5 centesimal seconds",
+"sides_m": {
+"Crabère-Gardan-de-Montagu": 39454.39,
+"Pic de Montespé-Gardan-de-Montagu": 50078.26,
+"Pic de Montespé-Crabère": 34073.5
+},
+"page": "p. 344"
+},
+{
+"no": "18",
+"section": "",
+"vertices": [
+"Tuc de Maupas",
+"Crabère",
+"Pic de Montespé"
+],
+"angles_printed": [
+"80.73312 gr",
+"58.58213 gr",
+"60.68537 gr"
+],
+"corrections_printed": [
+"-1.620″",
+"-1.620″",
+"-1.620″"
+],
+"spherical_excess_printed": "6.2 centesimal seconds",
+"sides_m": {
+"Crabère-Pic de Montespé": 34073.5,
+"Tuc de Maupas-Pic de Montespé": 28404.05,
+"Tuc de Maupas-Crabère": 29102.68
+},
+"page": "p. 344"
+},
+{
+"no": "19",
+"section": "",
+"vertices": [
+"Troumouse",
+"Tuc de Maupas",
+"Pic de Montespé"
+],
+"angles_printed": [
+"51.55230 gr",
+"83.05471 gr",
+"65.39371 gr"
+],
+"corrections_printed": [
+"-1.642″",
+"-1.642″",
+"-1.642″"
+],
+"spherical_excess_printed": "7.2 centesimal seconds",
+"sides_m": {
+"Tuc de Maupas-Pic de Montespé": 28404.05,
+"Troumouse-Pic de Montespé": 37843.47,
+"Troumouse-Tuc de Maupas": 33570.72
+},
+"page": "p. 344"
+},
+{
+"no": "20",
+"section": "",
+"vertices": [
+"Pic du Midi de Bigorre",
+"Troumouse",
+"Pic de Montespé"
+],
+"angles_printed": [
+"104.94698 gr",
+"51.75701 gr",
+"43.29653 gr"
+],
+"corrections_printed": [
+"+1.771″",
+"+1.771″",
+"+1.771″"
+],
+"spherical_excess_printed": "5.2 centesimal seconds",
+"sides_m": {
+"Troumouse-Pic de Montespé": 37843.47,
+"Pic du Midi de Bigorre-Pic de Montespé": 27570.74,
+"Pic du Midi de Bigorre-Troumouse": 23870.61
+},
+"page": "p. 344"
+},
+{
+"no": "21",
+"section": "",
+"vertices": [
+"Pic de Baletous",
+"Troumouse",
+"Pic du Midi de Bigorre"
+],
+"angles_printed": [
+"41.71774 gr",
+"78.23780 gr",
+"80.04512 gr"
+],
+"corrections_printed": [
+"+0.842″",
+"+0.842″",
+"+0.842″"
+],
+"spherical_excess_printed": "6.6 centesimal seconds",
+"sides_m": {
+"Troumouse-Pic du Midi de Bigorre": 23870.61,
+"Pic de Baletous-Pic du Midi de Bigorre": 36904.51,
+"Pic de Baletous-Troumouse": 37262.37
+},
+"page": "p. 344"
+},
+{
+"no": "22",
+"section": "",
+"vertices": [
+"Pic Lestibète",
+"Pic de Baletous",
+"Pic du Midi de Bigorre"
+],
+"angles_printed": [
+"93.78246 gr",
+"65.11796 gr",
+"41.10013 gr"
+],
+"corrections_printed": [
+"-0.832″",
+"-0.832″",
+"-0.832″"
+],
+"spherical_excess_printed": "5.5 centesimal seconds",
+"sides_m": {
+"Pic de Baletous-Pic du Midi de Bigorre": 36904.51,
+"Pic Lestibète-Pic du Midi de Bigorre": 31652.72,
+"Pic Lestibète-Pic de Baletous": 22310.84
+},
+"page": "p. 344"
+},
+{
+"no": "23",
+"section": "",
+"vertices": [
+"Pic d'Escurets",
+"Pic de Baletous",
+"Pic Lestibète"
+],
+"angles_printed": [
+"47.17066 gr",
+"52.66222 gr",
+"100.16755 gr"
+],
+"corrections_printed": [
+"-0.702″",
+"-0.702″",
+"-0.702″"
+],
+"spherical_excess_printed": "4.3 centesimal seconds",
+"sides_m": {
+"Pic de Baletous-Pic Lestibète": 22310.84,
+"Pic d'Escurets-Pic Lestibète": 24329.0,
+"Pic d'Escurets-Pic de Baletous": 33053.43
+},
+"page": "p. 345"
+},
+{
+"no": "24",
+"section": "",
+"vertices": [
+"Pic d'Anie",
+"Pic de Baletous",
+"Pic d'Escurets"
+],
+"angles_printed": [
+"68.40030 gr",
+"42.29886 gr",
+"89.30143 gr"
+],
+"corrections_printed": [
+"-0.572″",
+"-0.572″",
+"-0.572″"
+],
+"spherical_excess_printed": "5.9 centesimal seconds",
+"sides_m": {
+"Pic de Baletous-Pic d'Escurets": 33053.43,
+"Pic d'Anie-Pic d'Escurets": 23178.19,
+"Pic d'Anie-Pic de Baletous": 37060.31
+},
+"page": "p. 345"
+},
+{
+"no": "25",
+"section": "",
+"vertices": [
+"Pic Cambeillon",
+"Pic d'Anie",
+"Pic d'Escurets"
+],
+"angles_printed": [
+"64.78089 gr",
+"57.41851 gr",
+"77.80097 gr"
+],
+"corrections_printed": [
+"-0.119″",
+"-0.119″",
+"-0.119″"
+],
+"spherical_excess_printed": "3.7 centesimal seconds",
+"sides_m": {
+"Pic d'Anie-Pic d'Escurets": 23178.19,
+"Pic Cambeillon-Pic d'Escurets": 21371.71,
+"Pic Cambeillon-Pic d'Anie": 25602.18
+},
+"page": "p. 345"
+},
+{
+"no": "26",
+"section": "",
+"vertices": [
+"Pic d'Orhi",
+"Pic d'Anie",
+"Pic Cambeillon"
+],
+"angles_printed": [
+"62.57678 gr",
+"81.12433 gr",
+"56.29935 gr"
+],
+"corrections_printed": [
+"+0.724″",
+"+0.724″",
+"+0.724″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Pic d'Anie-Pic Cambeillon": 25602.18,
+"Pic d'Orhi-Pic Cambeillon": 29424.24,
+"Pic d'Orhi-Pic d'Anie": 23798.1
+},
+"page": "p. 345"
+},
+{
+"no": "27",
+"section": "",
+"vertices": [
+"Pic Méhalcu",
+"Pic d'Orhi",
+"Pic Cambeillon"
+],
+"angles_printed": [
+"84.60438 gr",
+"56.24695 gr",
+"59.14910 gr"
+],
+"corrections_printed": [
+"-0.832″",
+"-0.832″",
+"-0.832″"
+],
+"spherical_excess_printed": "4.3 centesimal seconds",
+"sides_m": {
+"Pic d'Orhi-Pic Cambeillon": 29424.24,
+"Pic Méhalcu-Pic Cambeillon": 23426.02,
+"Pic Méhalcu-Pic d'Orhi": 24277.88
+},
+"page": "p. 345"
+},
+{
+"no": "28",
+"section": "",
+"vertices": [
+"Jurançon",
+"Pic d'Escurets",
+"Pic Lestibète"
+],
+"angles_printed": [
+"54.47272 gr",
+"93.29311 gr",
+"52.23462 gr"
+],
+"corrections_printed": [
+"-0.464″",
+"-0.464″",
+"-0.464″"
+],
+"spherical_excess_printed": "4.5 centesimal seconds",
+"sides_m": {
+"Pic d'Escurets-Pic Lestibète": 24329.0,
+"Jurançon-Pic Lestibète": 32045.2,
+"Jurançon-Pic d'Escurets": 23571.27
+},
+"page": "p. 345"
+},
+{
+"no": "29",
+"section": "",
+"vertices": [
+"Pic Cambeillon",
+"Pic d'Escurets",
+"Jurançon"
+],
+"angles_printed": [
+"57.28986 gr",
+"92.43576 gr",
+"50.27477 gr"
+],
+"corrections_printed": [
+"-0.216″",
+"-0.216″",
+"-0.216″"
+],
+"spherical_excess_printed": "3.9 centesimal seconds",
+"sides_m": {
+"Pic d'Escurets-Jurançon": 23571.27,
+"Pic Cambeillon-Jurançon": 29881.31,
+"Pic Cambeillon-Pic d'Escurets": 21370.91
+},
+"page": "p. 345"
+},
+{
+"no": "30",
+"section": "",
+"vertices": [
+"Loubieng",
+"Pic Cambeillon",
+"Jurançon"
+],
+"angles_printed": [
+"69.73464 gr",
+"75.55869 gr",
+"54.70722 gr"
+],
+"corrections_printed": [
+"-0.918″",
+"-0.918″",
+"-0.918″"
+],
+"spherical_excess_printed": "5.5 centesimal seconds",
+"sides_m": {
+"Pic Cambeillon-Jurançon": 29881.31,
+"Loubieng-Jurançon": 31161.64,
+"Loubieng-Pic Cambeillon": 25455.23
+},
+"page": "p. 345"
+},
+{
+"no": "31",
+"section": "",
+"vertices": [
+"Pic Méhalcu",
+"Pic Cambeillon",
+"Loubieng"
+],
+"angles_printed": [
+"59.78869 gr",
+"86.92158 gr",
+"53.29019 gr"
+],
+"corrections_printed": [
+"-0.130″",
+"-0.130″",
+"-0.130″"
+],
+"spherical_excess_printed": "4.6 centesimal seconds",
+"sides_m": {
+"Pic Cambeillon-Loubieng": 25455.23,
+"Pic Méhalcu-Loubieng": 30877.44,
+"Pic Méhalcu-Pic Cambeillon": 23424.93
+},
+"page": "p. 345"
+},
+{
+"no": "33",
+"section": "",
+"vertices": [
+"Lissératéca",
+"Pic d'Orhi",
+"Pic Méhalcu"
+],
+"angles_printed": [
+"67.42144 gr",
+"73.90355 gr",
+"58.67540 gr"
+],
+"corrections_printed": [
+"+0.454″",
+"+0.454″",
+"+0.454″"
+],
+"spherical_excess_printed": "3.9 centesimal seconds",
+"sides_m": {
+"Pic d'Orhi-Pic Méhalcu": 24277.33,
+"Lissératéca-Pic Méhalcu": 25537.55,
+"Lissératéca-Pic d'Orhi": 22181.21
+},
+"page": "p. 345"
+},
+{
+"no": "34",
+"section": "",
+"vertices": [
+"Baigoura",
+"Lissératéca",
+"Pic Méhalcu"
+],
+"angles_printed": [
+"68.00534 gr",
+"58.30138 gr",
+"73.69370 gr"
+],
+"corrections_printed": [
+"+0.616″",
+"+0.616″",
+"+0.616″"
+],
+"spherical_excess_printed": "4.2 centesimal seconds",
+"sides_m": {
+"Lissératéca-Pic Méhalcu": 25537.55,
+"Baigoura-Pic Méhalcu": 23110.12,
+"Baigoura-Lissératéca": 26688.21
+},
+"page": "p. 346"
+},
+{
+"no": "35",
+"section": "",
+"vertices": [
+"La Rhune",
+"Lissératéca",
+"Baigoura"
+],
+"angles_printed": [
+"43.62931 gr",
+"45.99607 gr",
+"110.37520 gr"
+],
+"corrections_printed": [
+"-0.335″",
+"-0.335″",
+"-0.335″"
+],
+"spherical_excess_printed": "5.8 centesimal seconds",
+"sides_m": {
+"Lissératéca-Baigoura": 26688.21,
+"La Rhune-Baigoura": 27883.16,
+"La Rhune-Lissératéca": 41607.8
+},
+"page": "p. 346"
+},
+{
+"no": "36",
+"section": "",
+"vertices": [
+"Biarrits (Clocher)",
+"La Rhune",
+"Baigoura"
+],
+"angles_printed": [
+"73.03724 gr",
+"83.05587 gr",
+"43.90730 gr"
+],
+"corrections_printed": [
+"+0.648″",
+"+0.648″",
+"+0.648″"
+],
+"spherical_excess_printed": "4.1 centesimal seconds",
+"sides_m": {
+"La Rhune-Baigoura": 27883.16,
+"Biarrits (Clocher)-Baigoura": 29508.65,
+"Biarrits (Clocher)-La Rhune": 19461.62
+},
+"page": "p. 346"
+},
+{
+"no": "37",
+"section": "",
+"vertices": [
+"Hauran",
+"Biarrits (Clocher)",
+"Baigoura"
+],
+"angles_printed": [
+"63.15096 gr",
+"84.77955 gr",
+"52.07007 gr"
+],
+"corrections_printed": [
+"+0.400″",
+"+0.400″",
+"+0.400″"
+],
+"spherical_excess_printed": "5.8 centesimal seconds",
+"sides_m": {
+"Biarrits (Clocher)-Baigoura": 29508.65,
+"Hauran-Baigoura": 34248.12,
+"Hauran-Biarrits (Clocher)": 25723.21
+},
+"page": "p. 346"
+},
+{
+"no": "38",
+"section": "",
+"vertices": [
+"Espermont",
+"Hauran",
+"Baigoura"
+],
+"angles_printed": [
+"97.33595 gr",
+"54.74405 gr",
+"47.92048 gr"
+],
+"corrections_printed": [
+"+0.130″",
+"+0.130″",
+"+0.130″"
+],
+"spherical_excess_printed": "4.8 centesimal seconds",
+"sides_m": {
+"Hauran-Baigoura": 34248.12,
+"Espermont-Baigoura": 25975.52,
+"Espermont-Hauran": 23433.7
+},
+"page": "p. 346"
+},
+{
+"no": "39",
+"section": "",
+"vertices": [
+"Espermont",
+"Baigoura",
+"Pic Méhalcu"
+],
+"angles_printed": [
+"55.83954 gr",
+"77.72242 gr",
+"66.43848 gr"
+],
+"corrections_printed": [
+"-0.346″",
+"-0.346″",
+"-0.346″"
+],
+"spherical_excess_printed": "4.4 centesimal seconds",
+"sides_m": {
+"Baigoura-Pic Méhalcu": 23110.12,
+"Espermont-Pic Méhalcu": 28234.4,
+"Espermont-Baigoura": 25975.16
+},
+"page": "p. 346"
+},
+{
+"no": "41",
+"section": "",
+"vertices": [
+"Tour de Borda",
+"Hauran",
+"Espermont"
+],
+"angles_printed": [
+"60.29561 gr",
+"84.64009 gr",
+"55.06469 gr"
+],
+"corrections_printed": [
+"-0.497″",
+"-0.497″",
+"-0.497″"
+],
+"spherical_excess_printed": "3.9 centesimal seconds",
+"sides_m": {
+"Hauran-Espermont": 23433.54,
+"Tour de Borda-Espermont": 28032.2,
+"Tour de Borda-Hauran": 21970.7
+},
+"page": "p. 346"
+},
+{
+"no": "42",
+"section": "",
+"vertices": [
+"Tilh",
+"Tour de Borda",
+"Espermont"
+],
+"angles_printed": [
+"81.69018 gr",
+"57.68628 gr",
+"60.62395 gr"
+],
+"corrections_printed": [
+"+0.756″",
+"+0.756″",
+"+0.756″"
+],
+"spherical_excess_printed": "4.1 centesimal seconds",
+"sides_m": {
+"Tour de Borda-Espermont": 28032.2,
+"Tilh-Espermont": 23009.97,
+"Tilh-Tour de Borda": 23817.21
+},
+"page": "p. 346"
+},
+{
+"no": "43",
+"section": "",
+"vertices": [
+"Montfort",
+"Tour de Borda",
+"Tilh"
+],
+"angles_printed": [
+"103.33766 gr",
+"41.97905 gr",
+"54.68350 gr"
+],
+"corrections_printed": [
+"-0.518″",
+"-0.518″",
+"-0.518″"
+],
+"spherical_excess_printed": "2.1 centesimal seconds",
+"sides_m": {
+"Tour de Borda-Tilh": 23817.21,
+"Montfort-Tilh": 14611.6,
+"Montfort-Tour de Borda": 18058.42
+},
+"page": "p. 346"
+},
+{
+"no": "44",
+"section": "",
+"vertices": [
+"Base de Gourbera (Terme oriental)",
+"Tour de Borda",
+"Montfort"
+],
+"angles_printed": [
+"86.00820 gr",
+"54.78891 gr",
+"59.20305 gr"
+],
+"corrections_printed": [
+"+0.227″",
+"+0.227″",
+"+0.227″"
+],
+"spherical_excess_printed": "1.6 centesimal seconds",
+"sides_m": {
+"Tour de Borda-Montfort": 18058.42,
+"Base de Gourbera (Terme oriental)-Montfort": 14030.25,
+"Base de Gourbera (Terme oriental)-Tour de Borda": 14832.34
+},
+"page": "p. 346"
+},
+{
+"no": "45",
+"section": "",
+"vertices": [
+"Base de Gourbera (Terme occidental)",
+"Tour de Borda",
+"Base de Gourbera (Terme oriental)"
+],
+"angles_printed": [
+"75.40797 gr",
+"55.27692 gr",
+"69.31524 gr"
+],
+"corrections_printed": [
+"+0.929″",
+"+0.929″",
+"+0.929″"
+],
+"spherical_excess_printed": "1.3 centesimal seconds",
+"sides_m": {
+"Tour de Borda-Base de Gourbera (Terme oriental)": 14832.34,
+"Base de Gourbera (Terme occidental)-Base de Gourbera (Terme oriental)": 12220.91,
+"Base de Gourbera (Terme occidental)-Tour de Borda": 14187.98
+},
+"page": "p. 347"
+},
+{
+"no": "46",
+"section": "",
+"vertices": [
+"Arzacq",
+"Loubieng",
+"Jurançon"
+],
+"angles_printed": [
+"69.26338 gr",
+"57.34565 gr",
+"73.39159 gr"
+],
+"corrections_printed": [
+"+1.555″",
+"+1.555″",
+"+1.555″"
+],
+"spherical_excess_printed": "6.2 centesimal seconds",
+"sides_m": {
+"Loubieng-Jurançon": 31161.64,
+"Arzacq-Jurançon": 27577.14,
+"Arzacq-Loubieng": 32154.64
+},
+"page": "p. 347"
+},
+{
+"no": "47",
+"section": "",
+"vertices": [
+"Tilh",
+"Loubieng",
+"Arzacq"
+],
+"angles_printed": [
+"73.19185 gr",
+"88.35065 gr",
+"38.45800 gr"
+],
+"corrections_printed": [
+"+0.475″",
+"+0.475″",
+"+0.475″"
+],
+"spherical_excess_printed": "5.0 centesimal seconds",
+"sides_m": {
+"Loubieng-Arzacq": 32154.64,
+"Tilh-Arzacq": 34644.39,
+"Tilh-Loubieng": 20012.73
+},
+"page": "p. 347"
+},
+{
+"no": "48",
+"section": "",
+"vertices": [
+"Saint-Laurent-de-la-Salanque",
+"Base de Perpignan (Terme boréal)",
+"Base de Perpignan (Terme austral)"
+],
+"angles_printed": [
+"86.98317 gr",
+"65.19389 gr",
+"47.82300 gr"
+],
+"corrections_printed": [
+"+1.966″",
+"+1.966″",
+"+1.966″"
+],
+"spherical_excess_printed": "0.6 centesimal seconds",
+"sides_m": {
+"Base de Perpignan (Terme boréal)-Base de Perpignan (Terme austral)": 11706.4,
+"Saint-Laurent-de-la-Salanque-Base de Perpignan (Terme austral)": 10212.65,
+"Saint-Laurent-de-la-Salanque-Base de Perpignan (Terme boréal)": 8159.8
+},
+"page": "p. 347"
+},
+{
+"no": "49",
+"section": "",
+"vertices": [
+"Vigie du fort Saint-Ange",
+"Base de Perpignan (Terme boréal)",
+"Saint-Laurent-de-la-Salanque"
+],
+"angles_printed": [
+"61.03051 gr",
+"42.81132 gr",
+"96.15821 gr"
+],
+"corrections_printed": [
+"-1.825″",
+"-1.825″",
+"-1.825″"
+],
+"spherical_excess_printed": "0.4 centesimal seconds",
+"sides_m": {
+"Base de Perpignan (Terme boréal)-Saint-Laurent-de-la-Salanque": 8159.8,
+"Vigie du fort Saint-Ange-Saint-Laurent-de-la-Salanque": 6210.66,
+"Vigie du fort Saint-Ange-Base de Perpignan (Terme boréal)": 9951.97
+},
+"page": "p. 347"
+},
+{
+"no": "50",
+"section": "",
+"vertices": [
+"Fort de Socoa",
+"La Rhune",
+"Biarrits (Clocher)"
+],
+"angles_printed": [
+"121.64250 gr",
+"45.18997 gr",
+"33.16763 gr"
+],
+"corrections_printed": [
+"+0.086″",
+"+0.086″",
+"+0.086″"
+],
+"spherical_excess_printed": "1.0 centesimal seconds",
+"sides_m": {
+"La Rhune-Biarrits (Clocher)": 19461.62,
+"Fort de Socoa-Biarrits (Clocher)": 13453.37,
+"Fort de Socoa-La Rhune": 10274.95
+},
+"page": "p. 347"
+}
+]
+},
+"bases": [
+{
+"id": "gourbera_base",
+"type": "base",
+"survey": "france_pyrenees_1832",
+"name": "Gourbera base",
+"country": "France",
+"ends": [
+{
+"name": "Eastern end",
+"lat": 43.811009,
+"lon": -0.940461
+},
+{
+"name": "Western end",
+"lat": 43.838752,
+"lon": -1.087507
+}
+],
+"length_printed": "12220.031 m",
+"length_m": 12220.031,
+"apparatus": "Platinum rods nos. 2, 3 and 4",
+"dates": "1827, mid April to end of July",
+"reductions": "reduced to the horizon and to sea level",
+"pages": "Puissant (1832), pp. 341 and 349"
+}
+]
+}
