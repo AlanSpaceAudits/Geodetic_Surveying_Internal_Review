@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Triangle Table: every survey, every triangle</title>
+<style>
+:root{--ink:#1d232b;--dim:#5b6573;--rule:#d9dee5;--blue:#257de0;--orange:#f47230}
+*{box-sizing:border-box}html,body{overflow-x:hidden}body{margin:0;background:#fbfbf8;color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+header{padding:14px 18px 6px}h1{font-size:22px;margin:0 0 4px}.sub{color:var(--dim);font-size:13px}
+#ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;padding:10px 18px;background:#fff;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#ctl label{display:flex;flex-direction:column;font-size:12px;color:var(--dim);gap:3px}
+#ctl input[type=number]{width:92px;padding:4px 6px;border:1px solid var(--rule);border-radius:5px}
+#ctl select,#ctl input[type=text]{padding:4px 6px;border:1px solid var(--rule);border-radius:5px}
+#sv{min-width:380px;height:120px}
+.chk{flex-direction:row!important;align-items:center;color:var(--ink)!important;font-size:13px!important}
+button{background:#1d2733;color:#fff;border:0;border-radius:5px;padding:5px 10px;cursor:pointer;font:12.5px system-ui}
+#sum{padding:12px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+#sum div{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:8px 10px}#sum b{display:block;font-size:20px}
+h2{font-size:16px;margin:14px 18px 6px}
+.wrap{padding:0 18px 18px}table{border-collapse:collapse;width:100%;background:#fff;font-size:12.5px}
+#tb{table-layout:fixed;min-width:1630px}#tb td{overflow-wrap:anywhere}#tb th{white-space:normal}td.ang{font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--rule);padding:4px 6px;text-align:right;vertical-align:top}
+th{background:#eef1f5;position:sticky;top:0;cursor:pointer;user-select:none;white-space:nowrap}th:hover{background:#dfe5ec}
+td.l,th.l{text-align:left}.nw{white-space:nowrap}.pos{color:#1b7f4a;font-weight:600}.neg{color:#b3261e;font-weight:600}
+.big{background:#fff4e8}.x{color:var(--dim)}
+#gt td,#gt th{text-align:right}#gt td:first-child,#gt th:first-child{text-align:left}
+#tbl{max-height:78vh;overflow:auto;border:1px solid var(--rule);border-radius:6px}
+#tbl th{top:0}
+#gt tr.srow{cursor:pointer}#gt tr.srow:hover{background:#eef6ff}#gt tr.pin{background:#dcebff;font-weight:600}tr.pinr td:first-child{box-shadow:inset 4px 0 0 #257de0}
+details{margin:6px 18px}summary{cursor:pointer;font-weight:600;color:#1f5f9a}
+#mw{position:fixed;inset:0;background:rgba(15,20,28,.55);display:none;z-index:50}#mw.on{display:block}
+#mf{position:absolute;inset:4vh 4vw;background:#fff;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;overflow:hidden}
+#mb{display:flex;align-items:center;gap:12px;padding:9px 14px;background:#1d2733;color:#fff}#mb .sp{flex:1}#mb button{background:#33475e}
+#mi{padding:8px 14px;font-size:13px;border-bottom:1px solid var(--rule)}#ms{flex:1;width:100%;cursor:grab;background:#e8eef2}
+.land{fill:#f7f5ef;stroke:#b9b4a6;stroke-width:.6;vector-effect:non-scaling-stroke}
+.ct{fill:#2a9d8f;fill-opacity:.16;stroke:#24323f;stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}.ct:hover{fill-opacity:.5}
+.ct.two{fill:#e07a1f;fill-opacity:.32}.ct.nos{fill:#8d99ae;fill-opacity:.3}
+.ow{stroke:#7b2cbf;stroke-width:2.2;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;pointer-events:none}
+.ccirc{fill:none;stroke:#e07a1f;stroke-width:3;vector-effect:non-scaling-stroke}.mlab.mcomp{fill:#c2410c;font-weight:700}.mlab.mone{fill:#7b2cbf;font-weight:700}
+.ct.sel{fill-opacity:.75;stroke:#ffd60a;stroke-width:4.5;paint-order:stroke}.ct.sel+.selo{pointer-events:none}
+.lg{display:inline-flex;gap:10px;align-items:center;font-size:12px;color:#cbd5e1}.lg i{display:inline-block;width:14px;height:10px;border:1px solid #24323f;vertical-align:-1px;margin-right:4px}
+.cs{fill:#fff;stroke:#24323f;stroke-width:1;vector-effect:non-scaling-stroke}
+.mlab{paint-order:stroke;stroke:#fff;fill:#1d232b;font-family:system-ui}.mside{fill:#1f5f9a;font-weight:600}.mang{fill:#9a3412}
+#tb tr.click{cursor:pointer}#tb tr.click:hover td{background:#eef6ff}
+</style></head><body>
+<header><h1>Master Triangle Table</h1>
+<div class="sub">Every triangle of every transcribed survey. Observed excess = the sum of the three measured angles − 180°, before any figure adjustment. Click a column to sort; the controls filter the table and every number below.</div></header>
+<div id="ctl">
+ <label>Surveys (Ctrl/Shift for several)<select id="sv" multiple></select></label>
+ <div style="display:flex;flex-direction:column;gap:4px"><button id="all">All surveys</button><button id="none">Clear</button></div>
+ <label>|Figure adjustment| ≥ ″<input type="number" id="fa" step="0.1" value="0"></label>
+ <label>|Observed − computed| ≥ ″<input type="number" id="dd" step="0.1" value="0"></label>
+ <label>Observed vs computed<select id="sg"><option value="">any</option><option value="hi">observed higher</option><option value="lo">observed lower</option></select></label>
+ <label>Observed excess ≥ ″<input type="number" id="ox" step="0.5" value=""></label>
+ <label>Computed excess ≥ ″<input type="number" id="cx" step="0.5" value="0"></label>
+ <label>Goose SNR ≥<input type="number" id="snr" step="0.5" value="0"></label>
+ <label>Tiers<span><label class="chk"><input type="checkbox" class="ti" value="A" checked>A</label><label class="chk"><input type="checkbox" class="ti" value="B" checked>B</label><label class="chk"><input type="checkbox" class="ti" value="C" checked>C</label></span></label>
+ <label class="chk"><input type="checkbox" id="uo" checked> only triangles with an observed sum</label>
+ <label>Search<input type="text" id="q" placeholder="station or survey"></label>
+</div>
+<div id="sum"></div>
+<h2>Sigma analysis, per survey, on the filtered triangles <span class="sub">(click a survey to bring its triangles to the top of the table)</span></h2>
+<details open><summary>How it is computed (Goose's pre-declared rule)</summary><div class="sub" style="margin:6px 0 0">
+σ per survey = 1.4826 × the median absolute residual from that survey's own fit, observed excess = k × area, over all its triangles with an observed sum (no ellipsoid used). Each triangle: z = observed excess ÷ σ (how many σ it sits above a flat surface's 0″) and SNR = (area ÷ 6,371²) ÷ σ. Fit: weighted least squares through the origin, weights tier ÷ σ² (A 1, B 0.5, C 0.25), sandwich error inflated by √(χ²/dof) when above 1. K ÷ σ<sub>K</sub> is how many standard errors the fitted curvature sits from 0, the flat-surface value. Sign test: the chance of at least that many positive excesses if positive and negative were equally likely.</div></details>
+<div class="wrap" style="overflow-x:auto"><table id="gt"></table></div>
+<h2>Triangles</h2>
+<div class="sub" style="margin:0 18px 6px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+ <span><span style="display:inline-block;width:14px;height:12px;background:#fff4e8;border:1px solid #e9c9a5;vertical-align:-1px"></span> shaded: |figure adjustment| ≥ <input type="number" id="shade" value="2" step="0.5" style="width:60px;padding:2px 4px;border:1px solid #d9dee5;border-radius:4px">″</span>
+ <span><span style="display:inline-block;width:4px;height:12px;background:#257de0;vertical-align:-1px"></span> blue edge: the survey pinned from the table above</span>
+ <span><span class="pos">green</span> / <span class="neg">red</span>: above / below zero (observed excess) or above / below computed (observed − computed)</span></div>
+<div class="wrap"><div id="tbl"><table id="tb"></table></div><div class="sub" id="more"></div></div>
+<div id="mw"><div id="mf"><div id="mb"><b id="mt"></b><span class="sp"></span><span class="lg"><span><i style="background:#2a9d8f;opacity:.7"></i>three angles measured, sum used</span><span><i style="background:#e07a1f"></i>an angle computed</span><span><i style="background:#8d99ae"></i>no observed sum</span><span><i style="background:transparent;border:0;border-top:3px dashed #a78bfa;height:0"></i>sighted from one end only</span><span><i style="background:transparent;border:3px solid #ffd60a"></i>selected</span></span><span class="sub" style="color:#cbd5e1">drag, wheel to zoom, click a triangle (click again to cycle overlapping ones)</span><button id="mx">Close ✕</button></div><div id="mi"></div><svg id="ms"><g id="mvp"></g></svg></div></div>
+<script>
+const D=%DATA%,S=D.s;
+// rows: [si,id,v,ang,area,tier,raw,sl,fa,se,diff,use,why,page]
+const T=D.r.map(r=>({si:r[0],id:r[1],v:r[2],ang:r[3],area:r[4],tier:r[5],raw:r[6],sl:r[7],fa:r[8],se:r[9],diff:r[10],use:r[11],why:r[12],page:r[13]}));
+const K0=206264.806/6371**2, TW={A:1,B:.5,C:.25};
+// sigma per survey: 1.4826 MAD of residuals from the survey's own one-parameter fit
+const SIG=S.map((s,si)=>{const u=T.filter(t=>t.si==si&&t.use&&t.area>0);if(u.length<3)return null;
+ const k=u.reduce((a,t)=>a+t.area*t.raw,0)/u.reduce((a,t)=>a+t.area*t.area,0),res=u.map(t=>t.raw-k*t.area).sort((a,b)=>a-b);
+ const med=a=>a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2,m=med(res);return 1.4826*med(res.map(x=>Math.abs(x-m)).sort((a,b)=>a-b))||null});
+const SH=S.map(s=>{let t=s.t.split(/[(:]/)[0].trim().replace(/,$/,"");return t.length>48?t.slice(0,46).replace(/\s\S*$/,"")+"…":t});
+T.forEach(t=>{const s=SIG[t.si];t.z=s&&t.raw!=null?t.raw/s:null;t.snr=s?K0*t.area/s:null;t.st=SH[t.si];t.afa=t.fa==null?null:Math.abs(t.fa);t.vs=t.v.join(", ")});
+const sv=document.getElementById("sv");sv.innerHTML=S.map((s,i)=>`<option value="${i}" selected>${s.t}</option>`).join("");
+document.getElementById("all").onclick=()=>{[...sv.options].forEach(o=>o.selected=true);go()};
+document.getElementById("none").onclick=()=>{[...sv.options].forEach(o=>o.selected=false);go()};
+const num=id=>{const v=document.getElementById(id).value;return v===""?null:+v};
+const E=s=>String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const f3=x=>x==null?"":x.toFixed(3), fs=x=>x==null?"–":(x>=0?"+":"")+x.toFixed(3);
+// sign test, one-sided: P(X >= k), X ~ Bin(n, 1/2)
+function lg(n){let s=0;for(let i=2;i<=n;i++)s+=Math.log(i);return s}
+function signp(k,n){if(!n)return null;let p=0;const ln=lg(n);for(let i=k;i<=n;i++)p+=Math.exp(ln-lg(i)-lg(n-i)-n*Math.LN2);return Math.min(1,p)}
+function wfit(ts){const u=ts.filter(t=>t.use&&t.area>0&&SIG[t.si]);if(u.length<2)return null;
+ let swa2=0,swae=0;for(const t of u){const w=TW[t.tier]/SIG[t.si]**2;swa2+=w*t.area**2;swae+=w*t.area*t.raw}
+ const K=swae/swa2;let sand=0,chi=0;for(const t of u){const w=TW[t.tier]/SIG[t.si]**2,r=t.raw-K*t.area;sand+=w*w*t.area**2*r*r;chi+=r*r/SIG[t.si]**2}
+ let sK=Math.sqrt(sand)/swa2;const red=u.length>1?chi/(u.length-1):1;if(red>1)sK*=Math.sqrt(red);
+ const R=Math.sqrt(206264.806/K);return {n:u.length,K,sK,R,sR:R*sK/(2*K),nsig:K/sK,red}}
+const pfmt=p=>p==null?"":p<1e-12?"< 10⁻¹²":p<0.001?p.toExponential(1):p.toFixed(3);
+let SORT={k:"afa",d:-1},PIN=null;
+const W={st:170,id:70,vs:210,ang:190,area:80,tier:44,raw:90,sl:80,fa:80,se:90,diff:100,z:70,snr:56,page:120,why:180};
+const COLS=[["st","Survey",1],["id","No.",1],["vs","Triangle",1],["ang","Measured angles",1],["area","Area km²"],["tier","Tier"],["raw","Observed excess ″"],["sl","Sea-level red. ″"],["fa","Figure adj. ″"],["se","Computed excess ″"],["diff","Observed − computed ″"],["z","z = obs ÷ σ"],["snr","SNR"],["page","Page",1],["why","Not used because",1]];
+function filt(){const sel=new Set([...sv.selectedOptions].map(o=>+o.value)),fa=num("fa")||0,dd=num("dd")||0,sg=document.getElementById("sg").value,ox=num("ox"),cx=num("cx"),snr=num("snr")||0,
+ ti=new Set([...document.querySelectorAll(".ti:checked")].map(x=>x.value)),uo=document.getElementById("uo").checked,q=document.getElementById("q").value.toLowerCase();
+ return T.filter(t=>sel.has(t.si)&&ti.has(t.tier)&&(!uo||t.use)&&(fa<=0||(t.afa!=null&&t.afa>=fa))&&(dd<=0||(t.diff!=null&&Math.abs(t.diff)>=dd))
+  &&(!sg||(t.diff!=null&&(sg=="hi"?t.diff>0:t.diff<0)))&&(ox==null||(t.raw!=null&&t.raw>=ox))&&(!cx||(t.se!=null&&t.se>=cx))&&(snr<=0||(t.snr!=null&&t.snr>=snr))
+  &&(!q||t.vs.toLowerCase().includes(q)||t.st.toLowerCase().includes(q)))}
+function go(){const F=filt(),U=F.filter(t=>t.use&&t.raw!=null);
+ const pos=U.filter(t=>t.raw>0).length,z2=U.filter(t=>t.z!=null&&t.z>=2).length,hi=U.filter(t=>t.diff!=null&&t.diff>0).length,nd=U.filter(t=>t.diff!=null).length,all=wfit(F);
+ document.getElementById("sum").innerHTML=`<div><b>${F.length}</b>triangles shown</div><div><b>${U.length?(100*pos/U.length).toFixed(1):0}%</b>observed excess above 0″ (${pos} of ${U.length})</div>
+ <div><b>${U.length?(100*z2/U.length).toFixed(1):0}%</b>at least 2σ above 0″ (${z2})</div><div><b>${nd?(100*hi/nd).toFixed(1):0}%</b>observed higher than computed (${hi} of ${nd})</div>
+ <div><b>${all?Math.round(all.R).toLocaleString("en")+" ± "+Math.round(all.sR):"–"}</b>R km, weighted fit, all shown</div><div><b>${all?all.nsig.toFixed(1)+"σ":"–"}</b>K from 0 (flat)</div>`;
+ // per survey
+ const g=S.map((s,si)=>{const ts=F.filter(t=>t.si==si);if(!ts.length)return "";const u=ts.filter(t=>t.use&&t.raw!=null),f=wfit(ts),p=u.filter(t=>t.raw>0).length,
+  zz=u.filter(t=>t.z!=null),mz=zz.length?zz.reduce((a,t)=>a+t.z,0)/zz.length:null,mr=u.length?u.reduce((a,t)=>a+t.raw,0)/u.length:null,
+  se=u.length>1?Math.sqrt(u.reduce((a,t)=>a+(t.raw-mr)**2,0)/(u.length-1)/u.length):null;
+  return `<tr data-si="${si}" class="srow${PIN===si?" pin":""}"><td title="${E(s.t)}">${PIN===si?"📌 ":""}${E(SH[si])}</td><td>${u.length}</td><td>${SIG[si]?SIG[si].toFixed(2):"–"}</td><td>${u.filter(t=>t.snr>=2).length}</td><td>${p} (${u.length?(100*p/u.length).toFixed(0):0}%)</td><td>${pfmt(signp(p,u.length))}</td>
+  <td>${mr==null?"":mr.toFixed(2)}</td><td>${se&&mr!=null?(mr/se).toFixed(1)+"σ":"–"}</td><td>${mz==null?"":mz.toFixed(2)}</td><td>${f?Math.round(f.R).toLocaleString("en")+" ± "+Math.round(f.sR).toLocaleString("en"):"–"}</td><td>${f?f.nsig.toFixed(1)+"σ":"–"}</td><td>${f?f.red.toFixed(2):"–"}</td></tr>`}).join("");
+ document.getElementById("gt").innerHTML=`<tr><th>Survey</th><th>Triangles</th><th>σ ″</th><th>SNR ≥ 2</th><th>Observed excess > 0</th><th>Sign test p</th><th>Mean observed excess ″</th><th>Mean ÷ its standard error</th><th>Mean z</th><th>R (weighted fit), km</th><th>K from 0</th><th>χ²/dof</th></tr>`+g;
+ // main table
+ const k=SORT.k,d=SORT.d;F.sort((a,b)=>{if(PIN!=null&&(a.si===PIN)!==(b.si===PIN))return a.si===PIN?-1:1;const x=a[k],y=b[k];if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return (typeof x=="string"?x.localeCompare(y):x-y)*d});
+ const MAX=1500,V=F.slice(0,MAX),SH2=num("shade")??2;
+ document.getElementById("tb").innerHTML=`<colgroup>${COLS.map(c=>`<col style="width:${W[c[0]]||70}px">`).join("")}</colgroup><tr>${COLS.map(([c,h,l])=>`<th class="${l?"l":""}" data-k="${c}">${h}${SORT.k==c?(SORT.d>0?" ▲":" ▼"):""}</th>`).join("")}</tr>`+
+  V.map(t=>`<tr data-i="${T.indexOf(t)}" class="click ${t.afa!=null&&t.afa>=SH2?"big":""}${PIN===t.si?" pinr":""}"><td class="l">${E(t.st)}</td><td class="l nw">${E(t.id)}</td><td class="l">${E(t.vs)}</td><td class="l ang" title="${E(t.ang.join("\n"))}">${t.ang.map(a=>E(String(a).length>42?String(a).slice(0,40)+"…":a)).join("<br>")}</td><td>${t.area.toLocaleString("en")}</td><td>${t.tier}</td>
+  <td class="${t.raw>0?"pos":t.raw<0?"neg":""}">${f3(t.raw)}</td><td>${fs(t.sl)}</td><td>${fs(t.fa)}</td><td>${f3(t.se)}</td><td class="${t.diff>0?"pos":t.diff<0?"neg":""}">${fs(t.diff)}</td>
+  <td>${t.z==null?"":t.z.toFixed(2)}</td><td>${t.snr==null?"":t.snr.toFixed(2)}</td><td class="l nw">${E(t.page)}</td><td class="l x">${E(t.why)}</td></tr>`).join("");
+ document.getElementById("more").textContent=F.length>MAX?`Showing the first ${MAX} of ${F.length} after sorting; filter or sort to see the rest.`:"";
+ document.querySelectorAll("#tb tr[data-i]").forEach(r=>r.onclick=()=>openMap(T[+r.dataset.i]));
+ document.querySelectorAll("#gt tr.srow").forEach(r=>r.onclick=()=>{const si=+r.dataset.si;PIN=PIN===si?null:si;go();
+  if(PIN!=null)document.getElementById("tbl").scrollTop=0,document.getElementById("tbl").scrollIntoView({behavior:"smooth",block:"start"});});
+ document.querySelectorAll("#tb th").forEach(h=>h.onclick=()=>{const c=h.dataset.k;SORT=SORT.k==c?{k:c,d:-SORT.d}:{k:c,d:typeof T[0][c]=="string"?1:-1};go()});}
+document.querySelectorAll("#ctl input,#ctl select,#shade").forEach(e=>e.addEventListener("input",go));
+// chain map
+const NS="http://www.w3.org/2000/svg",mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const ms=document.getElementById("ms"),mvp=document.getElementById("mvp");let MK=1,MVB=[0,0,1,1],MT=null;
+const MP=ll=>[ll[1]*MK,-ll[0]];
+function hv(a,b){const r=Math.PI/180,d=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 2*6371*Math.asin(Math.sqrt(d))}
+function setMVB(){ms.setAttribute("viewBox",MVB.join(" "));const r=ms.getBoundingClientRect(),u=Math.max(MVB[2]/r.width,MVB[3]/r.height);
+ ms.querySelectorAll(".mlab").forEach(t=>{t.setAttribute("font-size",(+t.dataset.fs)*u);t.setAttribute("stroke-width",3*u)});ms.querySelectorAll(".cs").forEach(c=>c.setAttribute("r",3.5*u));ms.querySelectorAll(".ccirc").forEach(c=>c.setAttribute("r",(+c.dataset.rp)*u));
+ ms.querySelectorAll("text[data-dy]").forEach(t=>{if(!t.dataset.y0)t.dataset.y0=t.getAttribute("y");t.setAttribute("y",+t.dataset.y0+(+t.dataset.dy)*u)});}
+function fit(lls,pad){const xs=lls.map(p=>MP(p)[0]),ys=lls.map(p=>MP(p)[1]);let w=Math.max(...xs)-Math.min(...xs),h=Math.max(...ys)-Math.min(...ys);const r=ms.getBoundingClientRect(),asp=r.width/r.height;
+ let hh=Math.max(h,w/asp)*pad+.02,ww=hh*asp;MVB=[(Math.max(...xs)+Math.min(...xs))/2-ww/2,(Math.max(...ys)+Math.min(...ys))/2-hh/2,ww,hh];setMVB();}
+function openMap(t){const sid=S[t.si].id,ch=D.ch[sid]||[];const me=ch.find(c=>c.id==String(t.id));
+ document.getElementById("mw").classList.add("on");document.getElementById("mt").textContent=S[t.si].t;
+ if(!ch.length){mvp.innerHTML="";document.getElementById("mi").textContent="No station positions for this survey.";return}
+ const lat=ch[0].ll[0][0];MK=Math.cos(lat*Math.PI/180);mvp.innerHTML="";
+ const gl=mk("g",{}),gt=mk("g",{}),gs=mk("g",{}),gx=mk("g",{});mvp.append(gl,gt,gs,gx);
+ for(const f of D.land.features){const g=f.geometry,ps=g.type=="Polygon"?[g.coordinates]:g.coordinates;for(const p of ps)for(const r of p)gl.appendChild(mk("path",{class:"land",d:"M"+r.map(c=>MP([c[1],c[0]]).join(",")).join("L")+"Z"}))}
+ const seen=new Set();
+ ch.forEach(c=>{const rw=T.find(x=>x.si==t.si&&String(x.id)==c.id),st=c.a.some(a=>String(a).includes(".."))?"two":rw&&rw.use?"":"nos";
+  const e=mk("polygon",{class:"ct "+st,points:c.ll.map(p=>MP(p).join(",")).join(" ")});c.st=st;c.el=e;gt.appendChild(e);
+  c.n.forEach((n,i)=>{if(seen.has(n))return;seen.add(n);const [x,y]=MP(c.ll[i]);gs.appendChild(mk("circle",{class:"cs",cx:x,cy:y,r:.01}))})});
+ ch.filter(c=>c.st=="two").forEach(c=>gt.appendChild(c.el));
+ const gw=mk("g",{});mvp.insertBefore(gw,gs);const sw=new Set();
+ ch.forEach(c=>c.s.forEach(([a,b,m,fa,fb])=>{if(!(fa===false||fb===false))return;const k=[a,b].sort().join("|");if(sw.has(k))return;sw.add(k);
+  const ia=c.n.indexOf(a),ib=c.n.indexOf(b);if(ia<0||ib<0)return;const [x1,y1]=MP(c.ll[ia]),[x2,y2]=MP(c.ll[ib]);gw.appendChild(mk("line",{class:"ow",x1,y1,x2,y2}))}));
+ let CUR=null;
+ ms.onclick=ev=>{if(MOVED)return;const r=ms.getBoundingClientRect(),u=Math.max(MVB[2]/r.width,MVB[3]/r.height),
+  px=MVB[0]+(ev.clientX-r.left)*u-(r.width*u-MVB[2])/2,py=MVB[1]+(ev.clientY-r.top)*u-(r.height*u-MVB[3])/2;
+  const inside=c=>{const q=c.ll.map(MP),s=(a,b)=>(b[0]-a[0])*(py-a[1])-(b[1]-a[1])*(px-a[0]),d1=s(q[0],q[1]),d2=s(q[1],q[2]),d3=s(q[2],q[0]);return !((d1<0||d2<0||d3<0)&&(d1>0||d2>0||d3>0))};
+  const hit=ch.filter(inside).sort((a,b)=>(a.st=="two"?0:1)-(b.st=="two"?0:1));if(!hit.length)return;
+  const k=hit.indexOf(CUR);sel(hit[k<0?0:(k+1)%hit.length]);};
+ function sel(c){CUR=c;ch.forEach(x=>x.el.classList.toggle("sel",x===c));gt.appendChild(c.el);gx.innerHTML="";const row=T.find(x=>x.si==t.si&&String(x.id)==c.id);
+  const cen=[c.ll.reduce((a,p)=>a+p[0],0)/3,c.ll.reduce((a,p)=>a+p[1],0)/3];
+  c.n.forEach((n,i)=>{const [x,y]=MP(c.ll[i]),[cx,cy]=MP(cen),dx=x-cx,dy=y-cy,L=Math.hypot(dx,dy)||1;
+   const nm=mk("text",{class:"mlab","data-fs":13,x:x+dx/L*0.0001,y:y+dy/L*0.0001,"text-anchor":dx<0?"end":"start","dominant-baseline":dy<0?"auto":"hanging"});nm.textContent=n;nm.dataset.off=JSON.stringify([dx/L,dy/L]);gx.appendChild(nm);
+   const comp=String(c.a[i]||"").includes("..");
+   const an=mk("text",{class:"mlab "+(comp?"mcomp":"mang"),"data-fs":comp?12.5:11.5,x:x-dx*0.22,y:y-dy*0.22,"text-anchor":"middle"});
+   an.textContent=comp?"computed: "+String(c.a[i]).replace(/\s*\.+\s*$/,"").replace(/^\s*(\d+)\s+(\d+)\s*$/,"$1° $2′ (not measured)"):String(c.a[i]||"").replace(/^\s*(\d+)\s+(\d+)\s+([\d.,]+)\s*$/,"$1° $2′ $3″");gx.appendChild(an);
+   if(comp)gx.appendChild(mk("circle",{class:"ccirc",cx:x,cy:y,r:.0001,"data-rp":14}))});
+  for(const [a,b,m,fa,fb] of c.s){const ia=c.n.indexOf(a),ib=c.n.indexOf(b);if(ia<0||ib<0)continue;const [x1,y1]=MP(c.ll[ia]),[x2,y2]=MP(c.ll[ib]),[cx,cy]=MP(cen);
+   const mx=(x1+x2)/2,my=(y1+y2)/2,ox=mx-cx,oy=my-cy,L=Math.hypot(ox,oy)||1;const tx=mk("text",{class:"mlab mside","data-fs":12,x:mx+ox*0.12,y:my+oy*0.12,"text-anchor":"middle"});
+   tx.textContent=(m/1000).toLocaleString("en",{maximumFractionDigits:3})+" km";gx.appendChild(tx);
+   if(fa===false||fb===false){const t2=mk("text",{class:"mlab mone","data-fs":11,x:mx+ox*0.12,y:my+oy*0.12,"text-anchor":"middle","data-dy":14});t2.textContent="sighted from "+(fa===false?b:a)+" only";gx.appendChild(t2)}}
+  const r=row||{};document.getElementById("mi").innerHTML=`<b>Triangle ${E(c.id)}</b>: ${c.n.map(E).join(", ")} · area ${r.area!=null?r.area.toLocaleString("en"):"–"} km² · observed excess <b>${f3(r.raw)}″</b> · computed ${f3(r.se)}″ · observed − computed ${fs(r.diff)}″ · figure adjustment ${fs(r.fa)}″${r.z!=null?" · z = "+r.z.toFixed(2):""} · ${E(r.page||"")}<span class="sub"> · sides measured between stations on the map: ${c.s.map(([a,b,m])=>{const ia=c.n.indexOf(a),ib=c.n.indexOf(b);return ia<0||ib<0?"":(hv(c.ll[ia],c.ll[ib])).toFixed(2)+" km"}).filter(Boolean).join(", ")}</span>`;
+  fit(c.ll,3.2);
+  // push names outward by a few pixels at the current scale
+  const rr=ms.getBoundingClientRect(),u=Math.max(MVB[2]/rr.width,MVB[3]/rr.height);gx.querySelectorAll("text[data-off]").forEach(tn=>{const [ox,oy]=JSON.parse(tn.dataset.off);tn.setAttribute("x",+tn.getAttribute("x")+ox*8*u);tn.setAttribute("y",+tn.getAttribute("y")+oy*8*u)})}
+ sel(me||ch[0]);if(!me)document.getElementById("mi").innerHTML+=' <span class="neg">This triangle has no printed positions; showing the chain.</span>';}
+ms.addEventListener("wheel",e=>{e.preventDefault();const r=ms.getBoundingClientRect(),u=Math.max(MVB[2]/r.width,MVB[3]/r.height),mx=MVB[0]+(e.clientX-r.left)*u-(r.width*u-MVB[2])/2,my=MVB[1]+(e.clientY-r.top)*u-(r.height*u-MVB[3])/2,f=e.deltaY>0?1.2:1/1.2;
+ MVB=[mx-(mx-MVB[0])*f,my-(my-MVB[1])*f,MVB[2]*f,MVB[3]*f];setMVB()},{passive:false});
+let MD=null,MOVED=false;ms.onmousedown=e=>{MD=[e.clientX,e.clientY,MVB[0],MVB[1]];MOVED=false};window.addEventListener("mouseup",()=>MD=null);
+window.addEventListener("mousemove",e=>{if(!MD)return;if(Math.abs(e.clientX-MD[0])+Math.abs(e.clientY-MD[1])>4)MOVED=true;const r=ms.getBoundingClientRect(),u=Math.max(MVB[2]/r.width,MVB[3]/r.height);MVB[0]=MD[2]-(e.clientX-MD[0])*u;MVB[1]=MD[3]-(e.clientY-MD[1])*u;setMVB()});
+document.getElementById("mx").onclick=()=>document.getElementById("mw").classList.remove("on");
+document.getElementById("mw").onclick=e=>{if(e.target.id=="mw")e.target.classList.remove("on")};
+document.addEventListener("keydown",e=>{if(e.key=="Escape")document.getElementById("mw").classList.remove("on")});
+go();
+</script></body></html>

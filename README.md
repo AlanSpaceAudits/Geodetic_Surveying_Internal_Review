@@ -1,11 +1,14 @@
 # How the Big Triangulations Were Measured
 
-### ▶ [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/)
+### ▶ [Launch the Master Triangle Table](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Master_Triangle_Table.html)
+
+All pages: [landing page](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/)
 
 A check of how the angles of the large triangulation surveys were observed, corrected and adjusted, read from the survey reports themselves. Every claim links to the printed page.
 
 | Item | Open |
 |---|---|
+| **Master Triangle Table**: every triangle of 20 surveys, filterable and sortable, with the live sigma analysis and a chain map for each triangle | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Master_Triangle_Table.html) |
 | The review: claims about the surveys checked against the printed reports, with every citation opening the page | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/review.html) |
 | World triangulation map: 19 surveys, 1,938 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
 | The 39th-parallel arc, triangle by triangle (Schott, 1900) | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Transcontinental_Triangulation_Map.html) |
@@ -25,6 +28,7 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | File | What it is |
 |---|---|
 | `review.html` | The written review. Each quotation carries a citation such as [1, p. 47]; click it to open the cited pages with the passage highlighted in pink and a note on what the page supports. |
+| `Master_Triangle_Table.html` | The master table. Built by `build/build_master.py` from `build/master_template.html`. |
 | `Survey_Measurements_and_Corrections.html` | Every survey's triangles stage by stage, station records, and comparison charts. Built by `build/build_corrections.py`. |
 | `World_Triangulation_Map.html` | Interactive map of every transcribed survey (19 surveys, 1,938 triangles). |
 | `Transcontinental_Triangulation_Map.html` | The same map for the U.S. arc of the 39th parallel alone (Schott, 1900), 504 triangles. |
@@ -92,6 +96,17 @@ Length as printed, dates, observers, apparatus, probable error, reductions and r
 python3 build/build.py          # review.html
 python3 sim/build_map.py        # Transcontinental_Triangulation_Map.html
 python3 sim/build_world.py      # World_Triangulation_Map.html
+python3 build/build_master.py   # Master_Triangle_Table.html (after build_world.py)
 ```
 
 The map builders read the transcribed survey data (stations, triangles, station records, bases) and the per-triangle observed sums and areas from the companion data projects.
+
+## Master Triangle Table
+
+- **Columns:** survey, triangle number, stations, the measured angles as printed, area, provenance tier, observed excess (the three measured angles minus 180°), sea-level reduction, figure adjustment, computed excess, observed minus computed, z (observed excess ÷ the survey's σ), SNR, page, and why a triangle is not used.
+- **Sorting:** click any column header; click again to reverse. It opens sorted by the largest figure adjustment.
+- **Filters:** surveys, minimum |figure adjustment|, minimum |observed − computed|, observed higher or lower than computed, minimum observed and computed excess, minimum SNR, tiers A/B/C, only triangles with an observed sum, and a station or survey search.
+- **Summary tiles** and the **per-survey sigma table** recompute on the filtered triangles. Click a survey in the sigma table to bring its triangles to the top of the table.
+- **Sigma analysis** follows Goose's pre-declared rule: σ per survey = 1.4826 × the median absolute residual from the survey's own fit, excess = k × area; SNR = (area ÷ 6,371²) ÷ σ; weighted least squares through the origin with weights tier ÷ σ² and a sandwich error inflated by √(χ²/dof). Also shown: the share of positive excesses with a sign test, and mean ÷ standard error.
+- **Chain map:** click a triangle row. The survey's chain is drawn on land with the same colours as the world map; the selected triangle has a yellow outline, station names, measured angles and side lengths. A computed corner is ringed and labelled, a line sighted from one end only is dashed purple and labelled with the end that sighted it. Click a triangle on the map to switch; click again on overlapping triangles to cycle through them.
+- **Shading:** rows whose |figure adjustment| is at least the value set above the table are shaded.
