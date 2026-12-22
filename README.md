@@ -9,6 +9,7 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | The review: claims about the surveys checked against the printed reports, with every citation opening the page | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/review.html) |
 | World triangulation map: 19 surveys, 1,938 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
 | The 39th-parallel arc, triangle by triangle (Schott, 1900) | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Transcontinental_Triangulation_Map.html) |
+| What the surveys measured and how they corrected it: 20 surveys side by side, every triangle stage by stage, station records and charts | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Survey_Measurements_and_Corrections.html) |
 | Sources with download links | [List](project_sources/master_source.md) |
 
 ## Related work
@@ -24,6 +25,7 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | File | What it is |
 |---|---|
 | `review.html` | The written review. Each quotation carries a citation such as [1, p. 47]; click it to open the cited pages with the passage highlighted in pink and a note on what the page supports. |
+| `Survey_Measurements_and_Corrections.html` | Every survey's triangles stage by stage, station records, and comparison charts. Built by `build/build_corrections.py`. |
 | `World_Triangulation_Map.html` | Interactive map of every transcribed survey (19 surveys, 1,938 triangles). |
 | `Transcontinental_Triangulation_Map.html` | The same map for the U.S. arc of the 39th parallel alone (Schott, 1900), 504 triangles. |
 | `project_sources/master_source.md` | Every source with full citation and download link. |
