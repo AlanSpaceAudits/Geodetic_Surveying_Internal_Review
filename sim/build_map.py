@@ -18,6 +18,9 @@ rows = {r["id"]: r for r in json.loads(subprocess.run(
     ["node", "-e", f"global.window={{}};eval(require('fs').readFileSync('{RAW}','utf8'));"
                    "process.stdout.write(JSON.stringify(window.DATA.find(d=>d.id=='us39n').rows))"],
     capture_output=True, text=True, check=True).stdout)}
+for k, b in json.load(open(pathlib.Path(__file__).resolve().parents[1] / "build/schott_boxes.json")).items():   # boxes set from the printed rows by build/schott_boxes.py
+    if k.startswith("us39n|"):
+        rows[k.split("|")[1]]["box"] = b
 
 ALIAS = dict(re.findall(r"'([^']+)' = ([A-Z][\w' .-]+?)(?:,| \(|\. )", data["notes"] if isinstance(data["notes"], str) else ""))
 pos = {}

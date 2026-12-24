@@ -16,6 +16,9 @@ DATA = {d["id"]: d for d in json.loads(subprocess.run(
 BASES = json.load(open(ARCS / "bases/bases.json"))["records"]
 EXTRA = {d["id"]: d for d in (json.loads(f.read_text()) for f in sorted((R / "surveys").glob("*.json")))}   # transcribed in this repository
 DATA.update(EXTRA)
+for k, b in json.loads((R / "build/schott_boxes.json").read_text()).items():   # boxes set from the printed rows by build/schott_boxes.py
+    sid, tid = k.split("|")
+    next(r for r in DATA[sid]["rows"] if str(r["id"]) == tid)["box"] = b
 for k in ("struve_arc", "france_meridian_delambre"):   # replaced by a fuller transcription in surveys/
     DATA.pop(k)
 for d in EXTRA.values():

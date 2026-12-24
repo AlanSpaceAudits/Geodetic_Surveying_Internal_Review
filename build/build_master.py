@@ -99,6 +99,8 @@ SLIP = {("us39n", "1-22"): "Mahon: 45.26 − 2.35 = 42.91, printed 43.91. The an
         ("russia47n", "M1"): "Peresechino: seconds printed 50.97. The printed sum needs 50.37."}
 # page boxes found by matching the printed angle digits to the page, for rows without a box in the source data
 BOXES = json.loads((R / "build/page_boxes.json").read_text())
+# Schott (1900, 1902) pages: boxes set from the printed rows by build/schott_boxes.py
+SCHOTT = json.loads((R / "build/schott_boxes.json").read_text())
 
 
 def computed(sid, r):
@@ -157,7 +159,7 @@ for d in DATA:
                      None if se is None or raw is None else round(raw - se, 4),
                      1 if r.get("use") and raw is not None else 0, "one angle is computed, not measured" if comp and not r.get("more") else r.get("why") or "", r.get("page") or "",
                      src, how, pc, note, r.get("printed") or (r.get("ang") if used and ang != r.get("ang") else 0),
-                     shot(d["id"], r), r.get("box") or BOXES.get(f'{d["id"]}|{r["id"]}') or 0, APA.index(r["apa"]) if r.get("apa") else -1, 1 if comp else 0] + ([r["more"]] if r.get("more") else []))
+                     shot(d["id"], r), SCHOTT.get(f'{d["id"]}|{r["id"]}') or r.get("box") or BOXES.get(f'{d["id"]}|{r["id"]}') or 0, APA.index(r["apa"]) if r.get("apa") else -1, 1 if comp else 0] + ([r["more"]] if r.get("more") else []))
 # a triangle counts once: no two counted rows of different surveys may have the same three angles (within 0.1″)
 seen, clash = {}, {}
 for r in rows:
