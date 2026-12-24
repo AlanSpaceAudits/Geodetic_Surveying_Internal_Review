@@ -101,6 +101,8 @@ SLIP = {("us39n", "1-22"): "Mahon: 45.26 − 2.35 = 42.91, printed 43.91. The an
 BOXES = json.loads((R / "build/page_boxes.json").read_text())
 # Schott (1900, 1902) pages: boxes set from the printed rows by build/schott_boxes.py
 SCHOTT = json.loads((R / "build/schott_boxes.json").read_text())
+# boxes corrected against the printed angles, found by build/check_boxes.py
+SCHOTT |= json.loads((R / "build/box_fixes.json").read_text())
 
 
 def computed(sid, r):
