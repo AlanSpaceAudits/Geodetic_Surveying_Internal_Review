@@ -208,4 +208,15 @@ Download point for all five: NOAA Central Library, "Coast and Geodetic Survey Sp
 55. Puissant, L. (1840) *Nouvelle description géométrique de la France, deuxième partie*. Mémorial du Dépôt général de la Guerre, 7. Paris: Ch. Picquet.
     - Scan: <https://archive.org/details/bub_gb_rfFWEJatDBMC> (scan image = book page + 28)
 
+## Method references (Triangle excess, explained)
+
+56. Clarke, A. R. (1880) *Geodesy*. Oxford: Clarendon Press.
+    - Use: p. 280, refraction in the vertical plane and sideways.
+
+57. Ghilani, C. D., & Wolf, P. R. (2012) *Elementary surveying: an introduction to geomatics*. Pearson.
+    - Use: p. 10, plane surveying; p. 57, the normal curve; p. 61, the error of a series.
+
+58. Popper, K. (2002) *The logic of scientific discovery*. London: Routledge.
+    - Use: p. 66, falsification by a reproducible effect.
+
 Original field records (not online): U.S. National Archives, Record Group 23, Records of the Coast and Geodetic Survey, "Observations of horizontal and vertical angles" ("GH" series), 1817-1948. Guide: <https://www.archives.gov/research/guide-fed-records/groups/023.html>

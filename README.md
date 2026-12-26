@@ -9,6 +9,7 @@ A check of how the angles of the large triangulation surveys were observed, corr
 | Item | Open |
 |---|---|
 | **Master Triangle Table**: every triangle of 90 surveys, filterable and sortable, with the live sigma analysis and a chain map for each triangle | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Master_Triangle_Table.html) |
+| Triangle Excess, Explained: signal, noise, the filter, corrections and sideways refraction, in high-school steps with sliders | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Triangle_Excess_Explained.html) |
 | The review: claims about the surveys checked against the printed reports, with every citation opening the page | [Read](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/review.html) |
 | World triangulation map: 90 surveys, 8,879 of 8,886 triangles, survey analysis and excess threshold filter | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/World_Triangulation_Map.html) |
 | The 39th-parallel arc, triangle by triangle (Schott, 1900) | [Launch](https://alanspaceaudits.github.io/Geodetic_Surveying_Internal_Review/Transcontinental_Triangulation_Map.html) |
@@ -29,6 +30,7 @@ A check of how the angles of the large triangulation surveys were observed, corr
 |---|---|
 | `review.html` | The written review. Each quotation carries a citation such as [1, p. 47]; click it to open the cited pages with the passage highlighted in pink and a note on what the page supports. |
 | `Master_Triangle_Table.html` | The master table. Built by `build/build_master.py` from `build/master_template.html`. |
+| `Triangle_Excess_Explained.html` | Signal, noise and the filter explained on 7,844 measured triangles. Built by `build/build_explainer.py` from `build/explainer_template.html`. |
 | `Survey_Measurements_and_Corrections.html` | Every survey's triangles stage by stage, station records, and comparison charts. Built by `build/build_corrections.py`. |
 | `World_Triangulation_Map.html` | Interactive map of every transcribed survey (90 surveys, 8,879 of 8,886 triangles). |
 | `Transcontinental_Triangulation_Map.html` | The same map for the U.S. arc of the 39th parallel alone (Schott, 1900), 504 triangles. |
@@ -100,6 +102,7 @@ python3 sim/build_map.py        # Transcontinental_Triangulation_Map.html
 python3 sim/build_world.py      # World_Triangulation_Map.html
 python3 sim/place.py            # self-check of the station placer
 python3 build/build_master.py   # Master_Triangle_Table.html (after build_world.py)
+python3 build/build_explainer.py  # Triangle_Excess_Explained.html (after build_master.py, needs numpy)
 ```
 
 The map builders read the transcribed survey data (stations, triangles, station records, bases) and the per-triangle observed sums and areas from the companion data projects.
