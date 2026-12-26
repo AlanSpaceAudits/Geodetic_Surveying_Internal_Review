@@ -27,7 +27,7 @@ input[type=range]{width:100%;height:30px;accent-color:var(--lamp);margin:4px 0 0
 button{font:600 1rem Overpass,system-ui,sans-serif;color:var(--text);background:var(--hill);border:1px solid var(--line);border-radius:6px;padding:10px 15px;cursor:pointer}button:hover{border-color:var(--lamp)}button[aria-pressed=true]{background:var(--lamp);color:#1b1404;border-color:var(--lamp)}
 .set{display:flex;flex-wrap:wrap;gap:8px}
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 22px;margin:16px 0;border-top:1px solid var(--line);padding-top:14px}.nums b{display:block;font-size:2rem;line-height:1.15;font-variant-numeric:tabular-nums}.nums span{font-size:.97rem;color:var(--dim)}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1.03rem;margin:12px 0 18px}th{font-weight:600;color:var(--dim);text-align:right;vertical-align:bottom;line-height:1.3}td{text-align:right}th,td{padding:9px 12px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0}tr.on td{background:var(--hill)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1.03rem;margin:12px 0 18px}th{font-weight:600;color:var(--dim);text-align:right;vertical-align:bottom;line-height:1.3}td{text-align:right}th,td{padding:9px 12px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0}tr.on td{background:var(--hill)}td small{display:block;font-weight:400;font-size:.86rem;color:var(--text)}
 details{margin:12px 0 18px;max-width:780px}summary{cursor:pointer;color:var(--lamp);font-size:1rem;padding:4px 0}details img{display:block;width:100%;margin:8px 0 0;border-radius:3px}
 blockquote{margin:18px 0;padding:0 0 0 20px;border-left:4px solid var(--dim);max-width:66ch;font-size:1.14rem}
 ol.q{padding:0;margin:20px 0;list-style:none;counter-reset:q}ol.q li{counter-increment:q;display:grid;grid-template-columns:2.6rem 1fr;padding:17px 0;border-top:1px solid var(--line)}ol.q li::before{content:counter(q);font-weight:800;font-size:1.6rem;line-height:1.2;color:var(--lamp)}ol.q b{display:block;font-size:1.2rem;line-height:1.35}ol.q span{color:var(--dim)}
@@ -144,8 +144,9 @@ ol.q{padding:0;margin:20px 0;list-style:none;counter-reset:q}ol.q li{counter-inc
 <div class="key"><span><i id="dk" style="background:var(--lamp)"></i><span id="dkt">measured</span></span><span><i style="background:#66789f"></i>removed by the filter</span><span><i class="l" style="background:var(--flat)"></i>flat surface</span><span><i class="l" style="background:var(--globe)"></i>sphere, R = 6,371 km</span></div>
 <canvas id="cv" style="height:min(62vh,520px)" role="img" aria-label="Scatter of excess against area for 7,844 triangles. The table by area below gives the same data."></canvas>
 <p class="cap" id="do" style="margin:8px 0 0"></p>
-<div class="nums"><div><b id="d1"></b><span>triangles kept</span></div><div><b id="d2"></b><span>of them at or below 180°</span></div><div><b class="f" id="d3"></b><span>expected on a flat surface</span></div><div><b class="g" id="d4"></b><span>expected on a sphere</span></div></div>
+<div class="nums"><div><b id="d1"></b><span>triangles kept</span></div><div><b id="d2"></b><span>of them at or below 180°</span></div><div><b class="g" id="d4"></b><span>predicted by a sphere, misses by <span id="d6"></span></span></div><div><b class="f" id="d3"></b><span>predicted by a flat surface, misses by <span id="d5"></span></span></div></div>
 <h3>By area</h3>
+<p>Compare each prediction with the count. The surface with the smaller miss fits better.</p>
 <div class="scroll"><table id="ct"></table></div>
 <p>The middle miss stays near 1″ in every row. The mean excess climbs from about 0″ to 20″.</p>
 </section>
@@ -161,7 +162,7 @@ ol.q{padding:0;margin:20px 0;list-style:none;counter-reset:q}ol.q li{counter-inc
 <p>The 79 triangles of the same French survey, taken together, sit 4σ above flat.</p>
 <h3>Is a low triangle a black swan?</h3>
 <p>One black swan refutes “all swans are white”. The sphere does not say that every <i>reading</i> is above 180°. It says that the readings scatter around a line that rises with area.</p>
-<p>With this noise, a sphere gives about 1,539 low sums. The books hold 1,624. A flat surface gives 3,922.</p>
+<p>The books hold 1,624 low sums. With this noise, a sphere predicts 1,539 and misses by 85. A flat surface predicts 3,922 and misses by 2,298.</p>
 <p>Karl Popper wrote the rule for this case:</p>
 <blockquote>“Thus a few stray basic statements contradicting a theory will hardly induce us to reject it as falsified. We shall take it as falsified only if we discover a reproducible effect which refutes the theory.”</blockquote>
 <p>The rule applies to both surfaces. The reproducible effect in the data is an excess that rises with area, in 389 of 389 triangles of 2,000 km² or more.</p>
@@ -173,7 +174,8 @@ ol.q{padding:0;margin:20px 0;list-style:none;counter-reset:q}ol.q li{counter-inc
 <p>Goose wrote the analysis rule down before running it. The rule keeps a triangle when its signal is at least 2 times its survey’s noise:</p>
 <div class="work"><p><b>signal ÷ noise = (A ÷ 196.8) ÷ σ ≥ 2</b></p><p>A is the area in km². σ is the noise of that survey.</p></div>
 <p>Look at what is in the formula: the area and the noise. The triangle’s own angle sum is not in it. A low triangle and a high triangle of the same size, in the same survey, are both kept or both removed.</p>
-<p>So a flat surface has a fair test. If the ground is flat, half of the kept triangles are still at or below 180°. That is 1,051 of 2,102. The count is 16.</p>
+<p>So a flat surface has a fair test. If the ground is flat, half of the kept triangles are still at or below 180°. The rule keeps 2,102 triangles.</p>
+<div class="work"><p><b>Counted at or below 180°: <span class="m">16</span></b></p><p>A sphere predicts <b class="g">7</b>. It misses by 9.</p><p>A flat surface predicts <b class="f">1,051</b>. It misses by 1,035.</p></div>
 <p>The number 196.8 only sets the scale. A different radius moves the cut to a slightly larger or smaller area. It cannot lift a sum above 180°.</p>
 </div><div>
 <h3 style="margin-top:0">How σ is found for each survey</h3>
@@ -184,6 +186,7 @@ ol.q{padding:0;margin:20px 0;list-style:none;counter-reset:q}ol.q li{counter-inc
 <p><a href="https://alanspaceaudits.github.io/theorema-egregium/goose/RULE.md">Read the rule</a> or <a href="https://alanspaceaudits.github.io/theorema-egregium/goose/">read Goose’s report</a>.</p>
 </div></div>
 <h3>Every cut, side by side</h3>
+<p>Compare each prediction with the count. The surface with the smaller miss fits better.</p>
 <div class="scroll"><table id="cu"></table></div>
 <p>The radius stays the same with the filter on or off. The filter only removes the triangles that are too small to answer the question.</p>
 </section>
@@ -313,7 +316,7 @@ const dot=(p,c,al)=>{g.globalAlpha=al;g.fillStyle=c;g.beginPath();g.arc(x(p.a),y
 for(const p of P)if(p.a<=XM&&p.q<cut)dot(p,"#66789f",.3);
 g.globalAlpha=1;for(const p of P)if(p.a<=XM&&p.q>=cut)dot(p,LAB[M][1],XM>9000?.6:.5);
 g.globalAlpha=1;for(const[c,k]of[[C.flat,0],[C.globe,K]]){for(const[cc,lw]of[["#0e1a33",7],[c,3.5]]){g.strokeStyle=cc;g.lineWidth=lw;g.beginPath();g.moveTo(x(0),y(0));g.lineTo(x(XM),y(k*XM));g.stroke()}}g.restore();
-const kept=P.filter(p=>p.q>=cut),out=P.filter(p=>p.a<=XM&&(p[M]>top||p[M]<bot)).length;$("do").textContent=out?`${out} readings lie beyond the frame. They sit on its top or bottom edge.`:"";$("dco").textContent=cut?cut.toFixed(1):"0 (keep all)";$("d1").textContent=n0(kept.length);$("d2").textContent=n0(kept.filter(p=>p[M]<=0).length);$("d3").textContent=n0(kept.length/2);const sp=kept.reduce((q,p)=>q+low(p.q),0);$("d4").textContent=sp>=.5?n0(sp):"under 1";
+const kept=P.filter(p=>p.q>=cut),out=P.filter(p=>p.a<=XM&&(p[M]>top||p[M]<bot)).length;$("do").textContent=out?`${out} readings lie beyond the frame. They sit on its top or bottom edge.`:"";$("dco").textContent=cut?cut.toFixed(1):"0 (keep all)";$("d1").textContent=n0(kept.length);$("d2").textContent=n0(kept.filter(p=>p[M]<=0).length);$("d3").textContent=n0(kept.length/2);const sp=kept.reduce((q,p)=>q+low(p.q),0);$("d4").textContent=sp>=.5?n0(sp):"under 1";const lo=kept.filter(p=>p[M]<=0).length;$("d5").textContent=miss(kept.length/2,lo);$("d6").textContent=miss(sp,lo);
 $("dk").style.background=LAB[M][1];$("dkt").textContent=LAB[M][0]}
 for(const[id,k]of[["dm","m"],["dx","x"]])$(id).onclick=e=>{const b=e.target.closest("button");if(!b)return;[...$(id).children].forEach(q=>q.setAttribute("aria-pressed",q==b));if(k=="m")M=b.dataset.m;else XM=+b.dataset.x;plot()};
 $("dc").oninput=plot;addEventListener("resize",()=>{plot();noise()});document.fonts.ready.then(plot);plot();
@@ -324,8 +327,10 @@ tip.style.display="block";tip.style.left=Math.max(6,Math.min(innerWidth-tip.offs
 $("cv").onpointerleave=e=>{if(e.pointerType!="touch")tip.style.display="none"};
 document.addEventListener("pointerdown",e=>{if(e.target!=$("cv"))tip.style.display="none"});addEventListener("scroll",()=>tip.style.display="none",{passive:true});
 
-$("ct").innerHTML="<tr><th>Area, km²<th>Triangles<th>At or below 180°<th>Flat surface gives<th>Sphere gives<th>Mean excess<th>Sphere, mean<th>Middle miss</tr>"+D.cls.map(c=>`<tr><td>${name(c)}<td>${n0(c.n)}<td class="m">${c.low}<td class="f">${n0(c.flat)}<td class="g">${c.sph>=.5?n0(c.sph):"under 1"}<td>${c.mean.toFixed(2).replace("-","−")}″<td>${c.msph.toFixed(2)}″<td>${c.miss.toFixed(2)}″</tr>`).join("");
-$("cu").innerHTML="<tr><th>Signal ÷ noise at least<th>Triangles<th>Surveys<th>At or below 180°<th>Flat surface gives<th>Sphere gives<th>R, km<th>From flat</tr>"+D.cuts.map(c=>`<tr${c.c==2?' class="on"':""}><td>${c.c?c.c+(c.c==2?" (Goose’s rule)":""):"no cut"}<td>${n0(c.n)}<td>${c.sv}<td class="m">${n0(c.low)}<td class="f">${n0(c.flat)}<td class="g">${c.sph>=.5?n0(c.sph):"under 1"}<td>${n0(c.R)} ± ${c.sR}<td>${c.nsig}σ</tr>`).join("");
+function miss(v,low){return v<.5&&!low?"under 1":n0(Math.abs(Math.round(v)-low))}
+const pr=(k,v,low)=>`<td class="${k}">${v>=.5?n0(v):"under 1"}<small>misses by ${miss(v,low)}</small>`;
+$("ct").innerHTML="<tr><th>Area, km²<th>Triangles<th>Counted at or below 180°<th>Sphere predicts<th>Flat predicts<th>Mean excess<th>Sphere, mean<th>Middle miss</tr>"+D.cls.map(c=>`<tr><td>${name(c)}<td>${n0(c.n)}<td class="m">${n0(c.low)}${pr("g",c.sph,c.low)}${pr("f",c.flat,c.low)}<td>${c.mean.toFixed(2).replace("-","−")}″<td>${c.msph.toFixed(2)}″<td>${c.miss.toFixed(2)}″</tr>`).join("");
+$("cu").innerHTML="<tr><th>Signal ÷ noise at least<th>Triangles<th>Surveys<th>Counted at or below 180°<th>Sphere predicts<th>Flat predicts<th>R, km<th>From flat</tr>"+D.cuts.map(c=>`<tr${c.c==2?' class="on"':""}><td>${c.c?c.c+(c.c==2?" (Goose’s rule)":""):"no cut"}<td>${n0(c.n)}<td>${c.sv}<td class="m">${n0(c.low)}${pr("g",c.sph,c.low)}${pr("f",c.flat,c.low)}<td>${n0(c.R)} ± ${c.sR}<td>${c.nsig}σ</tr>`).join("");
 
 function bend(){const d=+$("bd").value,f=v=>(v<0?"−":"")+Math.abs(v).toFixed(2)+"″",a=45.424+d,b=70.03-d,M=[60,80],T=[181,36],S=[422,289],F=[315,412],B="#7cc7ff",O="#ffa25e",q=d*.42,cx=(M[0]+S[0])/2-q*.5,cy=(M[1]+S[1])/2+q*.86;
 const tri=(p,c)=>`<path d="M${M}L${p}L${S}Q${cx} ${cy} ${M}Z" fill="${c}30" stroke="${c}" stroke-width="2.5"/>`,N=(p,t,x,y,k="start")=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="${C.lamp}"/>`+X(x,y,t,k,"fill:"+C.text+";font-weight:700;font-size:18px");
