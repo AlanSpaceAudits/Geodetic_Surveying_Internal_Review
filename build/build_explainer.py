@@ -88,6 +88,8 @@ wt = [TIER[t["t"]] / t["sg"] ** 2 for t in rest]
 kr = sum(w * t["a"] * t["e"] for w, t in zip(wt, rest)) / sum(w * t["a"] ** 2 for w, t in zip(wt, rest))
 got = [(round(t["a"]), round(kr * t["a"], 2), round(t["e"], 2), round(t["e"] - kr * t["a"], 2)) for t in U if frozenset(t["v"]) in pair]
 assert len(rest) == 7840 and round(1 / kr, 1) == 198.7 and sorted(got) == [(8560, 43.07, 45.42, 2.35), (13920, 70.04, 70.03, -.01)], got
+assert (cuts[0]["n"], cuts[0]["R"], cuts[0]["sR"], cuts[2]["n"], cuts[2]["low"]) == (7844, 6401, 11, 2102, 16)
+assert [round(100 * (c["n"] - c["low"]) / c["n"]) for c in cls] == [51, 64, 70, 80, 88, 95, 99, 100]
 short = lambda s: re.split(r"[(:]", s)[0].strip().rstrip(",")
 used = sorted(SIG)
 data = dict(K0=K0, cuts=cuts, cls=cls, s=[[short(D["s"][s]["t"]), round(SIG[s], 3)] for s in used],
